@@ -607,14 +607,26 @@ code {
   color: var(--ink);
 }
 
-.sess-link:hover {
+/* A row says it's clickable quietly: the name turns cardinal and the bar
+   deepens. No underline (some browsers carry a link's underline into every
+   line of text inside it) and no background band. */
+.sess-link:hover,
+.sess-link:hover * {
   color: var(--ink);
   text-decoration: none;
-  background: var(--paper-alt);
 }
 
-.sess-link:hover .sess-name {
+.sess-link:hover .sess-bar {
+  filter: saturate(1.25) brightness(0.92);
+}
+
+.sess-link:hover .sess-name,
+.sess-link:focus-visible .sess-name {
   color: var(--cardinal);
+}
+
+.sess-link:hover .sess-facts {
+  color: var(--ink-soft);
 }
 
 .sess-name {
@@ -709,14 +721,10 @@ code {
   font-size: 0.8rem;
 }
 
-.sess-dot {
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-}
-
-.sess-key-gap {
-  margin-left: 1rem;
+/* A seat whose race hasn't been called: a grey outline. */
+.sess-seats i.leg-u {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--other-party);
 }
 
 /* The ChatGPT note hangs under its session like a margin annotation. */
@@ -739,9 +747,6 @@ code {
   .sess-note,
   .sess-chambers {
     margin-left: 0.25rem;
-  }
-  .sess-key-gap {
-    margin-left: 0;
   }
 }
 
@@ -784,10 +789,10 @@ code {
   text-align: center;
 }
 
-.home-spark-col:hover {
+.home-spark-col:hover,
+.home-spark-col:hover * {
   color: var(--ink);
   text-decoration: none;
-  background: color-mix(in srgb, var(--cardinal) 8%, transparent);
 }
 
 .home-spark-col:hover .home-spark-bar {

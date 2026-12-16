@@ -7,12 +7,23 @@
 # the dots alone don't, such as who independents caucus with or who broke a
 # tie. A session with no entry here gets no dots.
 #
+# For a new session before every race is called, add `uncalled: <seats>`
+# inside `seats`, between the independents and the Republicans; those seats
+# are drawn as grey outlines and the caption counts them. Move them into a
+# party as races are called.
+#
 # Sources: Clerk of the U.S. House and U.S. Senate party-division pages;
 # California State Assembly and Senate rosters. Check vacancies before adding
 # a new session: these are seats held when the session began.
 #
-# Still to add once the November 2026 results are final:
-#   california (2027–2028) and federal (120th Congress).
+# The 2027–2028 entries are from the November 2026 elections, all races
+# called as of December 13, 2026 (the last two, Louisiana's 5th and 6th House
+# districts, went to runoffs on December 12). The 120th Congress takes office
+# January 3, 2027.
+
+california:
+  - { name: Assembly, seats: { D: 68, R: 12 }, majority: D }
+  - { name: Senate, seats: { D: 32, R: 8 }, majority: D }
 
 california-2025:
   - { name: Assembly, seats: { D: 60, R: 20 }, majority: D }
@@ -25,6 +36,10 @@ california-2023:
 california-2021:
   - { name: Assembly, seats: { D: 60, I: 1, R: 19 }, majority: D }
   - { name: Senate, seats: { D: 31, R: 9 }, majority: D }
+
+federal:
+  - { name: House, seats: { D: 260, R: 175 }, majority: D, note: "Elected in November 2026. Takes office January 3, 2027." }
+  - { name: Senate, seats: { D: 54, I: 2, R: 44 }, majority: D, note: "Both independents caucus with Democrats, for a 56–44 majority. Takes office January 3, 2027." }
 
 federal-119:
   - { name: House, seats: { D: 215, R: 220 }, majority: R }
