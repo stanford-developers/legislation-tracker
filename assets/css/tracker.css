@@ -201,11 +201,8 @@ code {
   color: var(--ink);
 }
 
-.home-card:hover {
-  border-color: var(--cardinal);
-  color: var(--ink);
-  text-decoration: none;
-}
+/* The card itself isn't a link: its name, each column and the footer link
+   are, so there's no card-wide hover. */
 
 .home-card-name {
   font-family: var(--font-display);
@@ -663,6 +660,65 @@ code {
   font-weight: 600;
 }
 
+/* One dot per seat, filled column by column from the left (Democrats, then
+   independents, then Republicans), so the majority reads as the wider block. */
+.sess-chambers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 2.5rem;
+  margin: -0.5rem 0 1.6rem calc(11rem + 2rem + 0.25rem);
+}
+
+.sess-chamber {
+  margin: 0;
+  --dot: 5px;
+}
+
+.sess-chamber figcaption {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.sess-chamber-name {
+  color: var(--ink);
+  font-weight: 600;
+  margin-right: 0.3rem;
+}
+
+.sess-seats {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--dot);
+  gap: 2px;
+  width: max-content;
+}
+
+.sess-seats i {
+  display: block;
+  width: var(--dot);
+  height: var(--dot);
+  border-radius: 50%;
+}
+
+.sess-chamber-note {
+  display: block;
+  max-width: 34ch;
+  margin-top: 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
+.sess-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+}
+
+.sess-key-gap {
+  margin-left: 1rem;
+}
+
 /* The ChatGPT note hangs under its session like a margin annotation. */
 .sess-note {
   margin: -0.6rem 0 1.4rem calc(11rem + 2rem + 0.25rem);
@@ -680,8 +736,12 @@ code {
     grid-template-areas: "name" "years" "bar" "facts";
     row-gap: 0.4rem;
   }
-  .sess-note {
+  .sess-note,
+  .sess-chambers {
     margin-left: 0.25rem;
+  }
+  .sess-key-gap {
+    margin-left: 0;
   }
 }
 
@@ -694,6 +754,12 @@ code {
 
 .home-card-name {
   font-size: 2rem;
+  color: var(--ink);
+  align-self: flex-start;
+}
+
+.home-card-name:hover {
+  color: var(--cardinal);
 }
 
 .home-spark {
@@ -707,6 +773,9 @@ code {
 
 .home-spark-col {
   flex: 1;
+  color: var(--ink);
+  border-radius: 3px 3px 0 0;
+  padding: 0 0.2rem;
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -715,8 +784,23 @@ code {
   text-align: center;
 }
 
+.home-spark-col:hover {
+  color: var(--ink);
+  text-decoration: none;
+  background: color-mix(in srgb, var(--cardinal) 8%, transparent);
+}
+
+.home-spark-col:hover .home-spark-bar {
+  background: var(--cardinal-deep);
+}
+
+.home-spark-col:hover .home-spark-label {
+  color: var(--ink);
+}
+
 .home-spark-bar {
   display: block;
+  transition: background 0.12s;
   min-height: 2px;
   background: var(--cardinal);
   border-radius: 2px 2px 0 0;
@@ -738,6 +822,7 @@ code {
 }
 
 .home-card-go {
+  align-self: flex-start;
   margin-top: 0.6rem;
   color: var(--cardinal);
   font-size: 0.92rem;

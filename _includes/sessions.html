@@ -6,7 +6,9 @@
 
   One row per session listed under `sessions` in _config.yml, newest first.
   Each row's bar is drawn to one scale across the tracker's sessions, so its
-  length is the session's bill count, split by how far the bills got.
+  length is the session's bill count, split by how far the bills got and
+  building left to right toward becoming law. Under it, one dot per seat in
+  each chamber (_data/chambers.yml) shows which party held it.
 {%- endcomment -%}
 {%- assign sessions = site.sessions[include.group] -%}
 {%- assign most = 1 -%}
@@ -18,17 +20,21 @@
   <h1 class="page-title">{{ include.name }}</h1>
   <p class="page-standfirst">Artificial intelligence bills in the {{ include.legislature }}, session by session. Choose a session to see how far each bill got and who sponsored it.</p>
 
-  <ul class="sess-key" aria-label="Bar colors">
-    <li><span class="sess-swatch sess-signed"></span>Became law</li>
+  <ul class="sess-key" aria-label="Colors">
+    <li><span class="sess-swatch sess-stalled"></span>Introduced</li>
+    <li><span class="sess-swatch sess-passed"></span>Passed one chamber</li>
     <li><span class="sess-swatch sess-vetoed"></span>Vetoed</li>
-    <li><span class="sess-swatch sess-passed"></span>Passed one house</li>
-    <li><span class="sess-swatch sess-stalled"></span>Didn't leave the first house</li>
+    <li><span class="sess-swatch sess-signed"></span>Became law</li>
+    <li class="sess-key-gap"><span class="sess-dot leg-d"></span>Democratic seat</li>
+    <li><span class="sess-dot leg-r"></span>Republican seat</li>
+    <li><span class="sess-dot leg-o"></span>Independent</li>
   </ul>
 
   <ol class="sess-list">
     {%- for s in sessions %}
     {%- assign d = site.data[s.key].bills %}
-    <li class="sess-row{% if s.chatgpt %} has-note{% endif %}">
+    {%- assign chambers = site.data.chambers[s.key] %}
+    <li class="sess-row">
       <a class="sess-link" href="{{ s.url | relative_url }}">
         <span class="sess-name">{{ s.label }}</span>
         {%- if s.years %}<span class="sess-years">{{ s.years }}</span>{% endif %}
@@ -41,19 +47,41 @@
         {%- assign bip = d.bills | where: "bipartisan", true | size %}
         {%- assign width = total | times: 100.0 | divided_by: most %}
         <span class="sess-bar" style="width: max({{ width }}%, 6px)" aria-hidden="true">
-          {%- if signed > 0 %}<span class="sess-signed" style="flex: {{ signed }}"></span>{% endif %}
-          {%- if vetoed > 0 %}<span class="sess-vetoed" style="flex: {{ vetoed }}"></span>{% endif %}
-          {%- if passed > 0 %}<span class="sess-passed" style="flex: {{ passed }}"></span>{% endif %}
           {%- if stalled > 0 %}<span class="sess-stalled" style="flex: {{ stalled }}"></span>{% endif %}
+          {%- if passed > 0 %}<span class="sess-passed" style="flex: {{ passed }}"></span>{% endif %}
+          {%- if vetoed > 0 %}<span class="sess-vetoed" style="flex: {{ vetoed }}"></span>{% endif %}
+          {%- if signed > 0 %}<span class="sess-signed" style="flex: {{ signed }}"></span>{% endif %}
         </span>
         <span class="sess-facts">
-          <strong>{{ total }} {% if total == 1 %}bill{% else %}bills{% endif %}</strong>{% if signed > 0 %}, {{ signed }} became law{% endif %}{% if vetoed > 0 %}, {{ vetoed }} vetoed{% endif %}{% if passed > 0 %}, {{ passed }} passed one house without becoming law{% endif %}.
-          {% if bip == 0 %}None{% else %}{{ bip | times: 100 | divided_by: total }}%{% endif %} had sponsors from both parties{% unless d.session_ended %}; the session is still under way{% endunless %}.
+          <strong>{{ total }} {% if total == 1 %}bill{% else %}bills{% endif %}</strong>{% if passed > 0 %}, {{ passed }} passed one chamber without becoming law{% endif %}{% if vetoed > 0 %}, {{ vetoed }} vetoed{% endif %}{% if signed > 0 %}, {{ signed }} became law{% endif %}.
+          {%- if bip > 0 %} {{ bip | times: 100 | divided_by: total }}% had sponsors from both parties.{% endif %}
+          {%- unless d.session_ended %} The session is still under way.{% endunless %}
         </span>
         {%- else %}
         <span class="sess-facts">No bills yet. The {{ s.label }} convenes January 3, 2027.</span>
         {%- endif %}
       </a>
+
+      {%- if chambers %}
+      <div class="sess-chambers">
+        {%- for c in chambers %}
+        {%- assign seats = 0 %}{% for p in c.seats %}{% assign seats = seats | plus: p[1] %}{% endfor %}
+        {%- if seats > 200 %}{% assign rows = 15 %}{% else %}{% assign rows = seats | divided_by: 20.0 | ceil %}{% endif %}
+        <figure class="sess-chamber">
+          <figcaption>
+            <span class="sess-chamber-name">{{ c.name }}</span>
+            {% if c.majority == "D" %}Democratic{% else %}Republican{% endif %} majority:
+            {% for p in c.seats %}{{ p[1] }} {{ p[0] }}{% unless forloop.last %}, {% endunless %}{% endfor %}
+          </figcaption>
+          <span class="sess-seats" style="grid-template-rows: repeat({{ rows }}, var(--dot))" aria-hidden="true">
+            {%- for p in c.seats %}{% assign cls = "leg-o" %}{% if p[0] == "D" %}{% assign cls = "leg-d" %}{% elsif p[0] == "R" %}{% assign cls = "leg-r" %}{% endif %}{% for i in (1..p[1]) %}<i class="{{ cls }}"></i>{% endfor %}{% endfor -%}
+          </span>
+          {%- if c.note %}<span class="sess-chamber-note">{{ c.note }}</span>{% endif %}
+        </figure>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+
       {%- if s.chatgpt %}
       <p class="sess-note">{{ s.chatgpt }}</p>
       {%- endif %}

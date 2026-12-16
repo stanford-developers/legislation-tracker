@@ -14,7 +14,7 @@
 {%- assign data = site.data[include.key].bills -%}
 {%- assign towns = site.data[include.key].legislators -%}
 {%- capture desk %}On the {{ include.executive }}'s desk{% endcapture -%}
-{%- assign stages = "Introduced|In committee, first house|On the floor, first house|In committee, second house|On the floor, second house|" | append: desk | append: "|Signed|Vetoed" | split: "|" -%}
+{%- assign stages = "Introduced|In committee, first chamber|On the floor, first chamber|In committee, second chamber|On the floor, second chamber|" | append: desk | append: "|Signed|Vetoed" | split: "|" -%}
 <div class="wrap page">
   {%- assign sessions = site.sessions[include.group] %}
   <nav class="crumbs" aria-label="Session">

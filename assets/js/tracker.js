@@ -1,6 +1,6 @@
 /* The Sankey diagram on each tracker page (/california/, /federal/).
  *
- * Every bill in a two-house legislature walks the same path, so the layout is fixed rather
+ * Every bill in a two-chamber legislature walks the same path, so the layout is fixed rather
  * than computed by a general Sankey library: one column per step, the bills
  * still moving along the top, and the bills that stopped at each step dropping
  * to a node along the bottom of the next column. Node and band heights are
@@ -44,30 +44,30 @@
 
   var STAGE_NAMES = [
     "Introduced",
-    "In committee, first house",
-    "On the floor, first house",
-    "In committee, second house",
-    "On the floor, second house",
+    "In committee, first chamber",
+    "On the floor, first chamber",
+    "In committee, second chamber",
+    "On the floor, second chamber",
     "On the " + EXEC + "'s desk",
     "Signed",
     "Vetoed"
   ];
-  // Short labels drawn in the chart; the column headers say which house.
+  // Short labels drawn in the chart; the column headers say which chamber.
   var SHORT = ["Introduced", "Committee", "Floor", "Committee", "Floor", EXEC];
   var STOPPED_AT = [
     "Never sent to a committee",
-    "Stopped in committee, first house",
-    "Stopped on the floor, first house",
-    "Stopped in committee, second house",
-    "Stopped on the floor, second house"
+    "Stopped in committee, first chamber",
+    "Stopped on the floor, first chamber",
+    "Stopped in committee, second chamber",
+    "Stopped on the floor, second chamber"
   ];
   // The same places for bills that may still move.
   var WAITING_AT = [
     "Waiting to be sent to a committee",
-    "In committee, first house",
-    "On the floor, first house",
-    "In committee, second house",
-    "On the floor, second house"
+    "In committee, first chamber",
+    "On the floor, first chamber",
+    "In committee, second chamber",
+    "On the floor, second chamber"
   ];
 
   function count(test) {
@@ -217,9 +217,9 @@
       width: width, height: TOP + PLOT_H + BOTTOM, "aria-hidden": "true"
     }, chart);
 
-    // Column headers for the two houses, each spanning its committee and
+    // Column headers for the two chambers, each spanning its committee and
     // floor columns.
-    [["House of origin", 1], ["Second house", 3]].forEach(function (h) {
+    [["First chamber", 1], ["Second chamber", 3]].forEach(function (h) {
       var x0 = colX(h[1]), x1 = colX(h[1] + 1) + NODE_W + 40;
       text(svg, x0, 14, h[0].toUpperCase(), "leg-house");
       el("line", { x1: x0, x2: x1, y1: 22, y2: 22, "class": "leg-house-rule" }, svg);
@@ -425,15 +425,20 @@
     var both = pool.filter(bipartisan).length;
     var moved = pool.filter(function (b) { return b.stage >= 3; });
     var movedBoth = moved.filter(bipartisan).length;
-    var line = both + " of " + plural(pool.length) + (topic ? " on " + topic.toLowerCase() : "") +
-      " (" + pct(both, pool.length) + ") had sponsors from both parties.";
-    if (moved.length) {
-      line += " Of the " + plural(moved.length) + " that passed at least one house, " +
-        (movedBoth === moved.length ? (moved.length === 1 ? "it was" : "all were")
-          : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".";
-    } else {
-      line += " None has passed a house yet.";
+    // Only what happened: no sentence for a count of zero.
+    var parts = [];
+    if (both) {
+      parts.push(both + " of " + plural(pool.length) + (topic ? " tagged " + topic : "") +
+        " (" + pct(both, pool.length) + ") had sponsors from both parties.");
+      if (movedBoth) {
+        parts.push("Of the " + plural(moved.length) + " that passed at least one chamber, " +
+          (movedBoth === moved.length ? (moved.length === 1 ? "it was" : "all were")
+            : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".");
+      }
     }
+    if (!data.session_ended) parts.push("The session is still under way.");
+    if (!parts.length) { bipLine.hidden = true; return; }
+    var line = parts.join(" ");
     bipLine.textContent = line;
     bipLine.hidden = false;
   }
