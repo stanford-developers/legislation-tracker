@@ -76,7 +76,7 @@ requests, so the script refreshes each tracker at most once every 7 days
 sooner; `--force` overrides. A bare run only refreshes the current sessions,
 since past ones are finished. It prints how many requests it used.
 
-After editing `script/topics.yml`, retag every session from the cached bill
+After editing `script/topics.yml`, retag every session (topics and short titles) from the cached bill
 records with `ruby script/update.rb --retag`. It makes no LegiScan requests.
 
 The script prints bills its search found but filtered out (add any that

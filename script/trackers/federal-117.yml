@@ -8,3 +8,9 @@ session: 2021
 
 include: []
 exclude: []
+
+# Titles to show in place of the one worked out from LegiScan's run-together
+# title, for bills whose real name isn't in it. HR 7776 was a water-resources
+# bill that became the vehicle for the FY2023 defense authorization.
+short_titles:
+  HB7776: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023

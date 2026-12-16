@@ -480,6 +480,14 @@ code {
   font-weight: 600;
 }
 
+.leg-includes {
+  display: block;
+  margin: 0.1rem 0 0.15rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.92rem;
+}
+
 .leg-author,
 .leg-date {
   display: block;

@@ -6,7 +6,7 @@
 #   ruby script/update.rb                  # the current sessions
 #   ruby script/update.rb california-2025  # one tracker, current or past
 #   ruby script/update.rb --force ...      # skip the once-a-week limit
-#   ruby script/update.rb --retag          # redo topics only, from the cache
+#   ruby script/update.rb --retag          # redo topics and titles, from the cache
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
 # most once every 7 days (last runs are kept in .legiscan-cache/runs.json);
@@ -153,6 +153,55 @@ end
 
 # --- One tracker -----------------------------------------------------------
 
+# --- Short titles ------------------------------------------------------------
+#
+# LegiScan titles a federal bill with every short title in it, run together:
+# "TAKE IT DOWN Act Tools to Address Known Exploitation … Act", or for a
+# package like the NDAA, dozens of acts. Split them apart, show one, and list
+# the AI-related acts folded into a package.
+
+ACT = /\S.*?\bAct\b(?: of \d{4}| for Fiscal Year \d{4})?(?=\s|\z)/
+
+def short_titles(title)
+  title = title.squeeze(" ").strip
+  parts = title.scan(ACT).map(&:strip)
+  # Only a title made entirely of short titles is split: "Earth Act to Stop
+  # Climate Pollution by 2030" is one title that happens to contain "Act".
+  parts.join(" ") == title ? parts : [title]
+end
+
+# "TAG Act" abbreviates "Transparent Automated Governance Act": its capitals
+# appear, in order, among the initials of the longer title.
+def acronym_pair?(a, b)
+  short, long = [a, b].sort_by(&:length)
+  caps = ->(w) { w.delete(".–—-") =~ /\A[A-Z]{2,}\z/ }
+  letters = short.split.select(&caps).join.delete(".–—-").chars
+  return false if letters.empty?
+
+  # An all-caps word in the long title counts in full ("AI Leadership To …").
+  initials = long.split(/[\s\-–—]+/).map { |w| caps.(w) ? w.delete(".–—-") : w[/[[:alnum:]]/].to_s }.join.upcase
+  i = 0
+  initials.each_char { |c| i += 1 if i < letters.size && c == letters[i] }
+  return true if i == letters.size
+
+  # Loosely built acronyms ("SAFE CROSS Act" for "Study on AI For Enhanced
+  # Crossing Safety Act"): an acronym other than "AI" that starts with the
+  # long title's first letter.
+  letters.join.sub(/\AAI(?=..)/, "").length >= 3 && letters.first == long[/[[:alnum:]]/].to_s.upcase
+end
+
+# The title to show, and the AI-related acts a package also carries.
+def display_title(raw, ai, override)
+  parts = short_titles(raw.to_s.strip)
+  pair = parts.size >= 2 && acronym_pair?(parts[0], parts[1])
+  shown = override || (pair ? parts.first(2).min_by(&:length) : parts.first)
+  covered = pair ? parts.first(2) : parts.first(1)
+  includes = (parts - covered).select { |t| t =~ ai }.reject { |t| t == shown || acronym_pair?(shown, t) }
+  # Drop the long form of an included acronym pair.
+  includes = includes.reject { |t| includes.any? { |o| o != t && o.length < t.length && acronym_pair?(o, t) } }
+  [shown, includes]
+end
+
 def topics_for(bill)
   subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
   text = "#{bill["title"].to_s.strip} #{bill["description"].to_s.strip} #{subjects.join(" ")}"
@@ -173,6 +222,9 @@ def retag(names)
     path = File.join(ROOT, "_data", name, "bills.yml")
     next puts("#{name}: no bills yet") unless File.exist?(path)
 
+    ai = Regexp.union(settings.fetch("title_patterns").map { |p| pattern(p) })
+    overrides = settings.fetch("short_titles", nil) || {}
+
     header = File.readlines(path).take_while { |l| l.start_with?("#") }.join
     data = YAML.load_file(path)
     missing = 0
@@ -182,6 +234,8 @@ def retag(names)
 
       topics = topics_for(record)
       if topics.empty? then b.delete("topics") else b["topics"] = topics end
+      b["title"], includes = display_title(record["title"], ai, overrides[b["number"]])
+      if includes.empty? then b.delete("includes") else b["includes"] = includes end
     end
     File.write(path, header + data.to_yaml)
     hand_path = File.join(ROOT, "_data", name, "topics.yml")
@@ -287,13 +341,14 @@ def update(name)
     # A bill is bipartisan when both a Democrat and a Republican are on it.
     signers = bill.fetch("sponsors", []).select { |s| s["committee_sponsor"].to_i.zero? }
     parties = signers.map { |s| s["party"].to_s }.reject(&:empty?).tally
-    title = bill["title"].to_s.strip
+    title, includes = display_title(bill["title"], keep, (settings["short_titles"] || {})[number])
     summary = bill["description"].to_s.strip
     topics = topics_for(bill)
 
     bills << {
       "number" => number,
       "title" => title,
+      "includes" => includes.empty? ? nil : includes,
       "summary" => summary,
       "authors" => authors.empty? ? nil : authors,
       "cosponsors" => [signers.size - authors.size, 0].max,

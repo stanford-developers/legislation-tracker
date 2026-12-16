@@ -105,8 +105,7 @@ bills:
   last_action_date: '2021-05-31'
   url: https://www.congress.gov/bill/117th-congress/house-bill/3611/all-info
 - number: HB3723
-  title: AI for Consumer Product Safety Act Blockchain Innovation Act Digital Taxonomy
-    Act
+  title: AI for Consumer Product Safety Act
   summary: To direct the Consumer Product Safety Commission to establish a pilot program
     to explore the use of artificial intelligence in support of the mission of the
     Commission and direct the Secretary of Commerce and the Federal Trade Commission
@@ -157,7 +156,7 @@ bills:
   last_action_date: '2021-06-11'
   url: https://www.congress.gov/bill/117th-congress/house-bill/3844/all-info
 - number: HB4468
-  title: AI for Agency Impact Act Artificial Intelligence for Agency Impact Act
+  title: AI for Agency Impact Act
   summary: To amend chapter 3 of title 5, United States Code, to require Executive
     agencies to establish and implement an AI strategy, objectives, and metrics plan
     for trustworthy artificial intelligence adoption to better achieve the missions
@@ -206,23 +205,7 @@ bills:
   last_action_date: '2021-07-20'
   url: https://www.congress.gov/bill/117th-congress/house-bill/4469/all-info
 - number: HB4521
-  title: United States Innovation and Competition Act of 2021 Cyber Response and Recovery   Act
-    Federal Rotational Cyber   Workforce Program Act of 2021 Facilitating Federal
-    Employee   Reskilling Act Meeting the   China Challenge Act of 2021 Trade Act
-    of 2021 Merger Filing Fee Modernization Act of 2021 Safeguarding American Innovation
-    Act National Risk Management Act of 2021 No TikTok on Government Devices Act American
-    Security Drone Act of 2021 Make PPE in America Act National Aeronautics and Space   Administration
-    Authorization Act of 2021 Strategic   Competition Act of 2021 Countering Chinese
-    Communist   Party Malign Influence Act Build America, Buy America   Act Space
-    Preservation and   Conjunction Emergency Act of 2021 Taiwan Fellowship Act BuyAmerican.gov
-    Act of 2021 Advancing American AI Act Promoting   United States International
-    Leadership in 5G Act of 2021 Securing   America's Future Act Aeronautics Innovation
-    Act National   Strategy to Ensure American Leadership Act of 2021 Improving Minority
-    Participation And Careers in Telecommunications Act Bioeconomy   Research and
-    Development Act of 2021 Sister City   Transparency Act Shark Fin   Sales Elimination
-    Act of 2021 Combating   Sexual Harassment in Science Act of 2021 Supporting   Early-Career
-    Researchers Act Advancing IoT   for Precision Agriculture Act of 2021 Endless   Frontier
-    Act
+  title: United States Innovation and Competition Act of 2021
   summary: To provide for a coordinated Federal research initiative to ensure continued
     United States leadership in engineering biology.
   authors:
@@ -249,6 +232,8 @@ bills:
   last_action: Message on Senate action sent to the House.
   last_action_date: '2022-05-05'
   url: https://www.congress.gov/bill/117th-congress/house-bill/4521/all-info
+  includes:
+  - Advancing American AI Act
 - number: HB4985
   title: Digital Defense Leadership Act
   summary: To implement certain recommendations of the National Security Commission
@@ -342,8 +327,7 @@ bills:
   last_action_date: '2021-11-10'
   url: https://www.congress.gov/bill/117th-congress/house-bill/5921/all-info
 - number: HB6553
-  title: AI JOBS Act of 2022 Artificial Intelligence Job Opportunities and Background
-    Summary Act of 2022
+  title: AI JOBS Act of 2022
   summary: To promote a 21st century artificial intelligence workforce.
   authors:
   - name: Darren Soto
@@ -387,8 +371,7 @@ bills:
   last_action_date: '2022-02-04'
   url: https://www.congress.gov/bill/117th-congress/house-bill/6580/all-info
 - number: HB7296
-  title: GOOD AI Act of 2022 Government Ownership and Oversight of Data in Artificial
-    Intelligence Act of 2022
+  title: GOOD AI Act of 2022
   summary: To establish the Artificial Intelligence Hygiene Working Group, and for
     other purposes.
   authors:
@@ -412,8 +395,7 @@ bills:
   last_action_date: '2022-03-30'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7296/all-info
 - number: HB7683
-  title: AI Training Act Artificial Intelligence Training for the Acquisition Workforce
-    Act
+  title: AI Training Act
   summary: To require the Director of the Office of Management and Budget to establish
     or otherwise provide an artificial intelligence training program for the acquisition
     workforce, and for other purposes.
@@ -438,30 +420,7 @@ bills:
   last_action_date: '2022-05-11'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7683/all-info
 - number: HB7776
-  title: Water Resources Development Act of 2022 Intragovernmental Cybersecurity and
-    Counterintelligence Information Sharing Act Daniel Anderl Judicial Security and
-    Privacy Act of 2022 FedRAMP Authorization Act Burma Unified through Rigorous Military
-    Accountability Act of 2022 Financial Data Transparency Act of 2022 Global Health
-    Security and International Pandemic Prevention, Preparedness and Response Act
-    of 2022 Global Catastrophic Risk Management Act of 2022 DHS Joint Task Forces
-    Reauthorization Act of 2022 Access to Congressionally Mandated Reports Act Iran
-    Nuclear Weapons Capability and Terrorism Monitoring Act of 2022 FENTANYL Results
-    Act Otto Warmbier Countering North Korean Censorship and Surveillance Act of 2022
-    Fighting Emerging Narcotics Through Additional Nations to Yield Lasting Results
-    Act BURMA Act of 2022 United States-Ecuador Partnership Act of 2022 Transnational
-    Criminal Investigative Unit Stipend Act Strategic EV Management Act of 2022 Diplomatic
-    Support and Security Act of 2022 Secure Embassy Construction and Counterterrorism
-    Act of 2022 Military to Mariners Act of 2022 Department of State Authorization
-    Act of 2022 Don Young Coast Guard Authorization Act of 2022 Commission on Reform
-    and Modernization of the Department of State Act Technological Hazards Preparedness
-    and Training Act of 2022 Intelligence Authorization Act for Fiscal Year 2023 Advancing
-    American AI Act Ukraine Invasion War Crimes Deterrence and Accountability Act
-    Taiwan Fellowship Act Securing Inspector General Independence Act of 2022 PLUM
-    Act of 2022 Military Construction Authorization Act for Fiscal Year 2023 United
-    States-Taiwan Public Health Protection Act Periodically Listing Updates to Management
-    Act of 2022 Performance Enhancement Reform Act Taiwan Enhanced Resilience Act
-    Integrity Committee Transparency Act of 2022 21st Century Assistive Technology
-    Act
+  title: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
   summary: To provide for improvements to the rivers and harbors of the United States,
     to provide for the conservation and development of water and related resources,
     and for other purposes.
@@ -493,6 +452,8 @@ bills:
   last_action: 'Became Public Law No: 117-263.'
   last_action_date: '2022-12-23'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7776/all-info
+  includes:
+  - Advancing American AI Act
 - number: HB7811
   title: AI for National Security Act
   summary: To make certain improvements to the enterprise-wide procurement of cyber
@@ -517,20 +478,7 @@ bills:
   last_action_date: '2022-05-18'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7811/all-info
 - number: HB7900
-  title: National Defense Authorization Act for Fiscal Year 2023 Ensuring Diversity
-    in Community Banking Act AI in Counterterrorism Oversight Enhancement Act Rights
-    for the Transportation Security Administration Workforce Act of 2022 Integrity
-    Committee Transparency Act of 2022 Securing Inspector General Independence Act
-    of 2022 Secure And Fair Enforcement Banking Act of 2022 PLUM Act of 2022 Periodically
-    Listing Updates to Management Act of 2022 Wild Olympics Wilderness and Wild and
-    Scenic Rivers Act Rim of the Valley Corridor Preservation Act San Gabriel Mountains
-    Foothills and Rivers Protection Act Central Coast Heritage Protection Act Northwest
-    California Wilderness, Recreation, and Working Forests Act Colorado Wilderness
-    Act of 2020 Global Health Security Act of 2022 BURMA Act of 2022 Burma Unified
-    through Rigorous Military Accountability Act of 2022 District of Columbia National
-    Guard Home Rule Act Libya Stabilization Act Taiwan Peace and Stability Act Protecting
-    America’s Wilderness Act FedRAMP Authorization Act Don Young Coast Guard Authorization
-    Act of 2022 Rights for the TSA Workforce Act of 2022
+  title: National Defense Authorization Act for Fiscal Year 2023
   summary: To authorize appropriations for fiscal year 2023 for military activities
     of the Department of Defense and for military construction, to prescribe military
     personnel strengths for such fiscal year, and for other purposes.
@@ -558,9 +506,10 @@ bills:
     S6063-6466)'
   last_action_date: '2022-10-11'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7900/all-info
+  includes:
+  - AI in Counterterrorism Oversight Enhancement Act
 - number: HB8160
-  title: Political BIAS Emails Act of 2022 Political Bias In Algorithm Sorting Emails
-    Act of 2022
+  title: Political BIAS Emails Act of 2022
   summary: To prohibit providers of email services from using filtering algorithms
     to flag emails from political campaigns that consumers have elected to receive
     as spam.
@@ -584,9 +533,7 @@ bills:
   last_action_date: '2022-06-21'
   url: https://www.congress.gov/bill/117th-congress/house-bill/8160/all-info
 - number: HB9508
-  title: ANTI-SOCIAL CCP Act Averting the National Threat of Internet Surveillance,
-    Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist
-    Party Act
+  title: ANTI-SOCIAL CCP Act
   summary: To protect Americans from the threat posed by certain foreign adversaries
     using current or potential future social media companies that those foreign adversaries
     control to surveil Americans, learn sensitive data about Americans, or spread
@@ -705,8 +652,7 @@ bills:
   last_action_date: '2022-12-19'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1353/all-info
 - number: SB1705
-  title: AICT Act of 2021 Artificial Intelligence Capabilities and Transparency Act
-    of 2021
+  title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
     research, development, procurement, fielding, and sustainment of artificial intelligence
     for the economic and national security interests of the United States, and for
@@ -826,8 +772,7 @@ bills:
   last_action_date: '2021-06-17'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2120/all-info
 - number: SB2551
-  title: AI Training Act Artificial Intelligence Training for the Acquisition Workforce
-    Act
+  title: AI Training Act
   summary: A bill to require the Director of the Office of Management and Budget to
     establish or otherwise provide an artificial intelligence training program for
     the acquisition workforce, and for other purposes.
@@ -923,8 +868,7 @@ bills:
   last_action_date: '2021-10-20'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3029/all-info
 - number: SB3035
-  title: GOOD AI Act of 2021 Government Ownership and Oversight of Data in Artificial
-    Intelligence Act of 2021
+  title: GOOD AI Act of 2021
   summary: A bill to establish the Artificial Intelligence Hygiene Working Group,
     and for other purposes.
   authors:
@@ -997,8 +941,7 @@ bills:
   last_action_date: '2022-02-03'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3572/all-info
 - number: SB3608
-  title: Social Media NUDGE Act Nudging Users to Drive Good Experiences on Social
-    Media Act
+  title: Social Media NUDGE Act
   summary: A bill to require the Federal Trade Commission to identify content-agnostic
     platform interventions to reduce the harm of algorithmic amplification and social
     media addiction on covered platforms, and for other purposes.
@@ -1054,8 +997,7 @@ bills:
   last_action_date: '2022-05-24'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/4295/all-info
 - number: SB4409
-  title: Political BIAS Emails Act of 2022 Political Bias In Algorithm Sorting Emails
-    Act of 2022
+  title: Political BIAS Emails Act of 2022
   summary: A bill to prohibit providers of email services from using filtering algorithms
     to flag emails from political campaigns that consumers have elected to receive
     as spam.
@@ -1080,9 +1022,7 @@ bills:
   last_action_date: '2022-06-15'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/4409/all-info
 - number: SB5245
-  title: ANTI-SOCIAL CCP Act Averting the National Threat of Internet Surveillance,
-    Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist
-    Party Act
+  title: ANTI-SOCIAL CCP Act
   summary: A bill to protect Americans from the threat posed by certain foreign adversaries
     using current or potential future social media companies that those foreign adversaries
     control to surveil Americans, learn sensitive data about Americans, or spread

@@ -50,6 +50,10 @@ title_patterns:
 include: []
 exclude: []
 
+# Titles to show in place of the one worked out from LegiScan's run-together
+# title, for bills whose real name isn't in it: { HB1234: "Short Title Act" }.
+short_titles: {}
+
 # How congress.gov words each step.
 actions:
   # A committee's vote ("Ordered to be Reported") leaves a bill in committee;

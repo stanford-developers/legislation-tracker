@@ -65,6 +65,7 @@
         <tr data-number="{{ bill.number }}">
           <td class="leg-num"><a href="{{ bill.url }}" target="_blank" rel="noopener">{{ bill.number }}</a></td>
           <td>{{ bill.title | escape }}
+            {%- if bill.includes %}<span class="leg-includes">Includes the {{ bill.includes | join: ", the " | escape }}</span>{% endif %}
             {%- for a in bill.authors %}
             {%- assign city = towns[a.name] %}
             <span class="leg-author">{{ a.title }} {{ a.name | escape }} ({{ a.party }}{% if city %}-{{ city | escape }}{% elsif a.state %}-{{ a.state }}{% else %}, District {{ a.district }}{% endif %})</span>
