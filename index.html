@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="wrap page">
+  <h1 class="page-title">AI Legislation Tracker</h1>
+  <p class="page-standfirst">Artificial intelligence bills moving through the California Legislature and the U.S. Congress.</p>
+  <div class="home-cards">
+    {%- assign keys = "california,federal" | split: "," %}
+    {%- for key in keys %}
+    {%- assign d = site.data[key].bills %}
+    <a class="home-card" href="{{ '/' | append: key | append: '/' | relative_url }}">
+      <span class="home-card-name">{% if key == "california" %}California{% else %}Federal{% endif %}</span>
+      {%- if d %}
+      <span class="home-card-count">{{ d.bills.size }}</span>
+      <span class="home-card-note">bills, {{ d.years }} session</span>
+      {%- else %}
+      <span class="home-card-note">No bills yet{% if key == "federal" %}: the 120th Congress convenes January 3, 2027{% endif %}.</span>
+      {%- endif %}
+    </a>
+    {%- endfor %}
+  </div>
+</div>

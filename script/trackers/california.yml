@@ -1,0 +1,61 @@
+# California tracker settings for script/update.rb. Edit, then run:
+#
+#   ruby script/update.rb california
+
+name: California
+legislature: California Legislature
+state: CA            # LegiScan's state code
+
+# The first year of the two-year session: 2027 for 2027–2028.
+session: 2027
+
+# The session ends by the state constitution (Art. IV, Sec. 3) at midnight on
+# November 30 of its second year. LegiScan can lag in marking it adjourned.
+session_end: { month: 11, day: 30, years_after_start: 1 }
+
+executive: Governor
+lower_chamber: Assembly
+titles: { Assembly: Assemblymember, Senate: Senator }
+
+# LegiScan full-text search. Anything it returns is then kept only if its title
+# or summary matches one of `title_patterns`, so this can be broad.
+search: >-
+  "artificial intelligence" OR "machine learning" OR "automated decision" OR
+  "generative" OR "large language model" OR "frontier model" OR "deepfake" OR
+  "digital replica" OR "chatbot" OR "algorithm" OR "algorithmic"
+
+# Ruby regular expressions, case-insensitive. Bills the search found that
+# match none are printed by the script, so you can add any that belong.
+title_patterns:
+  - artificial intelligence
+  - \bAI\b
+  - machine learning
+  - automated decision
+  - algorithm
+  - generative
+  - large language model
+  - frontier model
+  - deepfake
+  - digital replica
+  - synthetic (media|content|image)
+  - chatbot
+
+# Hand curation, by bill number as LegiScan writes it ("AB1018", "SB53").
+# `include` adds bills the filters missed, including constitutional amendments
+# (ACA, SCA), which are otherwise left out; `exclude` drops false positives.
+include: [AB26, AB78, SB25, ACA1]
+exclude: []
+
+# How the Legislature words each step in a bill's history (regular
+# expressions, case-insensitive). See stage_of in script/update.rb.
+actions:
+  floor: ordered to (second|third) reading|ordered to consent calendar|read third time|inactive file
+  passed: read third time.*\bpassed\b
+  enrolled: enrolled and presented to the governor
+  signed: approved by (the )?governor|chaptered by secretary of state
+  vetoed: vetoed by (the )?governor
+  died: \bdied\b|joint rule 56|joint rule 61|art\. iv, sec\. 10\(c\)
+
+# Committees a bill is parked in before it reaches a real one. Senate bills go
+# to Rules "for assignment" the day they're introduced.
+holding_committees: [Rules]

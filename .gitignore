@@ -1,0 +1,13 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+.DS_Store
+
+# Local secrets. .env.example is the committed template.
+.env
+
+# LegiScan bill cache for script/update.rb
+.legiscan-cache/

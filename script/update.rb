@@ -1,0 +1,285 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Refreshes the bill data for each tracker from the LegiScan API.
+#
+#   ruby script/update.rb              # every tracker
+#   ruby script/update.rb california   # just one
+#
+# Each tracker's settings (which legislature and session, what counts as an AI
+# bill, hand corrections, how that legislature words each step) live in
+# script/trackers/<name>.yml. Its bills are written to _data/<name>/bills.yml,
+# which is committed: GitHub Pages can't fetch at build time, and the key must
+# never reach the browser.
+#
+# The API key is read from .env (copy .env.example); a LEGISCAN_API_KEY set in
+# the environment wins. A free key comes from https://legiscan.com/legiscan.
+#
+# Each bill's record is cached in .legiscan-cache/ under its change hash, so a
+# re-run only downloads bills that changed, as LegiScan asks. Delete the
+# folder to force a full refresh.
+#
+# Standard library only, so this runs with plain `ruby`.
+
+require "net/http"
+require "uri"
+require "json"
+require "yaml"
+require "fileutils"
+require "date"
+
+ROOT = File.expand_path("..", __dir__)
+TRACKER_DIR = File.join(ROOT, "script", "trackers")
+CACHE_DIR = File.join(ROOT, ".legiscan-cache")
+API = "https://api.legiscan.com/"
+
+ENV_FILE = File.join(ROOT, ".env")
+if File.exist?(ENV_FILE)
+  File.foreach(ENV_FILE) do |line|
+    next if line.strip.empty? || line.lstrip.start_with?("#")
+
+    name, value = line.split("=", 2)
+    next if value.nil?
+
+    ENV[name.strip.delete_prefix("export ").strip] ||= value.strip.delete_prefix('"').delete_suffix('"')
+                                                           .delete_prefix("'").delete_suffix("'")
+  end
+end
+
+KEY = ENV.fetch("LEGISCAN_API_KEY", "").strip
+abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY." if KEY.empty?
+
+class TrackerError < StandardError; end
+
+def api(op, params = {})
+  uri = URI(API)
+  uri.query = URI.encode_www_form({ key: KEY, op: op }.merge(params))
+  response = Net::HTTP.get_response(uri)
+  raise TrackerError, "LegiScan #{op} failed: HTTP #{response.code}" unless response.is_a?(Net::HTTPSuccess)
+
+  body = JSON.parse(response.body)
+  # Never echo the URL: it carries the key.
+  raise TrackerError, "LegiScan #{op} failed: #{body.dig("alert", "message").to_s.sub(KEY, "[key]")}" if body["status"] != "OK"
+
+  body
+end
+
+def bill_record(id, change_hash)
+  FileUtils.mkdir_p(CACHE_DIR)
+  path = File.join(CACHE_DIR, "#{id}.json")
+  if File.exist?(path)
+    cached = JSON.parse(File.read(path))
+    return cached if cached["change_hash"] == change_hash
+  end
+
+  bill = api("getBill", id: id)["bill"]
+  File.write(path, JSON.generate(bill))
+  bill
+end
+
+def normalize(numbers)
+  Array(numbers).map { |n| n.to_s.upcase.delete(" -") }
+end
+
+def pattern(source)
+  source && Regexp.new(source.to_s, Regexp::IGNORECASE)
+end
+
+# --- How far each bill got -------------------------------------------------
+#
+# The pages draw the path a bill takes through any two-house legislature:
+# committee and floor in the chamber where it was introduced, the same in the
+# second chamber, then the executive. `stage` is the furthest step reached:
+#
+#   0 introduced, not yet sent to a committee
+#   1 in committee, house of origin
+#   2 on the floor, house of origin
+#   3 in committee, second house
+#   4 on the floor, second house
+#   5 passed both houses — on the executive's desk
+#   6 signed
+#   7 vetoed
+#
+# LegiScan's `progress` events cover the big steps (passed a chamber,
+# enrolled, signed, vetoed). Committee referrals and arrival on the floor come
+# from the chamber of each history entry and the legislature's own wording,
+# set per tracker under `actions`.
+
+def stage_of(bill, act, holding)
+  origin = bill["body"]
+  events = bill.fetch("progress", []).map { |p| p["event"].to_i }
+  history = bill.fetch("history", [])
+  in_origin = history.select { |h| h["chamber"] == origin }
+  in_second = history.reject { |h| h["chamber"] == origin }
+  referrals = bill.fetch("referrals", [])
+  said = ->(entries, key) { act[key] && entries.any? { |h| h["action"] =~ act[key] } }
+
+  return 7 if events.include?(5) || said.(history, :vetoed)
+  return 6 if events.include?(4) || events.include?(8) || said.(history, :signed)
+  return 5 if events.include?(3) || said.(history, :enrolled)
+  return 4 if said.(in_second, :floor)
+  # Passing the house of origin (engrossment) puts a bill in the second house
+  # even before it is referred there.
+  return 3 if events.include?(2) || said.(in_origin, :passed) ||
+              referrals.any? { |r| r["chamber"] != origin } || !in_second.empty?
+  return 2 if said.(in_origin, :floor)
+  return 1 if referrals.any? { |r| !holding.include?(r["name"]) } ||
+              in_origin.any? { |h| h["action"] =~ /referred to/i && holding.none? { |c| h["action"].include?(c) } }
+
+  0
+end
+
+# --- One tracker -----------------------------------------------------------
+
+def update(name)
+  settings = YAML.load_file(File.join(TRACKER_DIR, "#{name}.yml"))
+  data_dir = File.join(ROOT, "_data", name)
+  output = File.join(data_dir, "bills.yml")
+  puts "== #{settings["name"]}"
+
+  year = Integer(settings.fetch("session"))
+  session = api("getSessionList", state: settings.fetch("state"))["sessions"].find do |s|
+    s["year_start"] == year && s["special"].to_i.zero?
+  end
+  raise TrackerError, "LegiScan has no #{year} #{settings["legislature"]} session yet." unless session
+
+  puts "Session: #{session["session_name"]} (id #{session["session_id"]})"
+
+  candidates = {}
+  page = 1
+  loop do
+    result = api("getSearchRaw", id: session["session_id"], query: settings.fetch("search").squeeze(" ").strip,
+                                 page: page)["searchresult"]
+    result["results"].each { |r| candidates[r["bill_id"]] = r["change_hash"] }
+    break if page >= result.dig("summary", "page_total").to_i
+
+    page += 1
+  end
+
+  include_numbers = normalize(settings["include"])
+  exclude_numbers = normalize(settings["exclude"])
+  unless include_numbers.empty?
+    api("getMasterListRaw", id: session["session_id"])["masterlist"].each_value do |entry|
+      next unless entry.is_a?(Hash) && include_numbers.include?(entry["number"])
+
+      candidates[entry["bill_id"]] = entry["change_hash"]
+    end
+  end
+  puts "Search returned #{candidates.size} candidate bills."
+
+  keep = Regexp.union(settings.fetch("title_patterns").map { |p| pattern(p) })
+  act = settings.fetch("actions", {}).to_h { |k, v| [k.to_sym, pattern(v)] }
+  holding = Array(settings["holding_committees"])
+  titles = settings.fetch("titles")
+  lower = settings.fetch("lower_chamber")
+  ends = settings.fetch("session_end")
+  ended = session["sine_die"].to_i == 1 ||
+          Date.today >= Date.new(year + ends["years_after_start"], ends["month"], ends["day"])
+
+  bills = []
+  review = []
+  candidates.each_with_index do |(id, hash), i|
+    print "\rReading bills: #{i + 1}/#{candidates.size}"
+    bill = bill_record(id, hash)
+    number = bill["bill_number"]
+    next if exclude_numbers.include?(number)
+    # Bills only, unless named in `include`: resolutions and constitutional
+    # amendments don't go to the executive, so they don't fit the path drawn.
+    next unless bill["bill_type_id"].to_s == "1" || include_numbers.include?(number)
+
+    unless include_numbers.include?(number) || "#{bill["title"]} #{bill["description"]}" =~ keep
+      review << "#{number}  #{bill["title"]}"
+      next
+    end
+
+    stage = stage_of(bill, act, holding)
+    last = bill.fetch("history", []).last || {}
+    # Authors (LegiScan type 1) and principal coauthors (type 3), in the order
+    # the bill lists them; ordinary cosponsors (type 2) are left out.
+    authors = bill.fetch("sponsors", [])
+                  .select { |s| [1, 3].include?(s["sponsor_type_id"].to_i) && s["committee_sponsor"].to_i.zero? }
+                  .sort_by { |s| s["sponsor_order"].to_i }
+                  .map do |s|
+                    chamber = s["role"] == "Sen" ? "Senate" : lower
+                    { "name" => s["name"], "title" => titles[chamber], "party" => s["party"],
+                      # Congress districts read "HD-CA-23"; California's "SD-018".
+                      "state" => s["district"].to_s[/\A[HS]D-([A-Z]{2})\b/, 1],
+                      "district" => s["district"].to_s[/\d+/].to_i }.compact
+                  end
+
+    bills << {
+      "number" => number,
+      "title" => bill["title"].to_s.strip,
+      "summary" => bill["description"].to_s.strip,
+      "authors" => authors.empty? ? nil : authors,
+      "stage" => stage,
+      # Below the executive's desk, a bill that stopped moving is dead once
+      # the session has ended, or earlier if the record says so.
+      "ended" => stage >= 5 || ended || bill["status"].to_i == 6 ||
+                 (act[:died] && bill.fetch("history", []).any? { |h| h["action"] =~ act[:died] }),
+      "last_action" => last["action"],
+      "last_action_date" => last["date"],
+      "url" => bill["state_link"].to_s.empty? ? bill["url"] : bill["state_link"]
+    }.compact
+  end
+  puts
+
+  bills.sort_by! { |b| [b["number"][/\A\D+/], b["number"][/\d+/].to_i] }
+  raise TrackerError, "No bills matched; leaving #{output.sub("#{ROOT}/", "")} as it is." if bills.empty?
+
+  data = {
+    "session" => session["session_name"],
+    "years" => "#{session["year_start"]}–#{session["year_end"]}",
+    "session_ended" => ended,
+    "fetched" => Time.now.strftime("%Y-%m-%d"),
+    "bills" => bills
+  }
+  header = <<~YAML
+    # #{settings["name"]} AI bills, from LegiScan. Generated — do not edit by hand.
+    # Settings: script/trackers/#{name}.yml. To refresh: ruby script/update.rb #{name}
+  YAML
+  FileUtils.mkdir_p(data_dir)
+  File.write(output, header + data.to_yaml)
+
+  counts = bills.group_by { |b| b["stage"] }.transform_values(&:size)
+  puts "Wrote #{bills.size} bills to _data/#{name}/bills.yml."
+  puts "  furthest stage reached: #{counts.sort.map { |s, n| "#{s}=#{n}" }.join(', ')}"
+
+  # Topic tags are kept by hand, so a refresh never touches them. Flag tags
+  # whose bill number matches nothing — usually a typo — and untagged bills.
+  numbers = bills.map { |b| b["number"] }
+  topics = File.exist?(File.join(data_dir, "topics.yml")) ? (YAML.load_file(File.join(data_dir, "topics.yml")) || {}) : {}
+  stray = topics.keys.map(&:to_s) - numbers
+  untagged = numbers - topics.keys.map(&:to_s)
+  puts "\n_data/#{name}/topics.yml tags bills that aren't in the set: #{stray.join(', ')}" unless stray.empty?
+  puts "\n#{untagged.size} bills have no topic yet: #{untagged.join(', ')}" unless untagged.empty?
+
+  # Hometowns ("D-Menlo Park") are kept by hand where a tracker has them;
+  # without one a member shows their state or district.
+  towns_path = File.join(data_dir, "legislators.yml")
+  if File.exist?(towns_path)
+    towns = YAML.load_file(towns_path) || {}
+    missing = bills.flat_map { |b| Array(b["authors"]).map { |a| a["name"] } }.uniq - towns.keys
+    puts "\nNo hometown in _data/#{name}/legislators.yml for: #{missing.join(', ')}" unless missing.empty?
+  end
+
+  return if review.empty?
+
+  puts "\nThe search also found these, whose titles don't match. Add any that"
+  puts "belong to `include` in script/trackers/#{name}.yml:"
+  review.sort.each { |line| puts "  #{line}" }
+end
+
+names = ARGV.empty? ? Dir[File.join(TRACKER_DIR, "*.yml")].map { |f| File.basename(f, ".yml") }.sort : ARGV
+failed = false
+names.each do |name|
+  abort "No tracker named #{name}; see script/trackers/." unless File.exist?(File.join(TRACKER_DIR, "#{name}.yml"))
+  begin
+    update(name)
+  rescue TrackerError => e
+    warn e.message
+    failed = true
+  end
+  puts
+end
+exit 1 if failed

@@ -1,0 +1,55 @@
+# Federal tracker settings for script/update.rb. Edit, then run:
+#
+#   ruby script/update.rb federal
+
+name: Federal
+legislature: U.S. Congress
+state: US            # LegiScan's code for Congress
+
+# The first year of the Congress: 2027 for the 120th (2027–2028).
+session: 2027
+
+# A Congress ends at noon on January 3 after its second year (20th Amendment).
+session_end: { month: 1, day: 3, years_after_start: 2 }
+
+executive: President
+lower_chamber: House
+titles: { House: Representative, Senate: Senator }
+
+# Congress's full text mentions AI in many unrelated bills (appropriations,
+# the NDAA), so the title filter below does most of the work.
+search: >-
+  "artificial intelligence" OR "machine learning" OR "automated decision" OR
+  "generative" OR "large language model" OR "frontier model" OR "deepfake" OR
+  "digital replica" OR "chatbot" OR "algorithmic"
+
+title_patterns:
+  - artificial intelligence
+  - \bAI\b
+  - machine learning
+  - automated decision
+  - algorithm
+  - generative
+  - large language model
+  - frontier model
+  - deepfake
+  - digital replica
+  - synthetic (media|content|image)
+  - chatbot
+
+# By bill number as LegiScan writes it ("HB1234", "SB5"). `include` also takes
+# joint resolutions (HJR, SJR), which are otherwise left out.
+include: []
+exclude: []
+
+# How congress.gov words each step.
+actions:
+  # A committee's vote ("Ordered to be Reported") leaves a bill in committee;
+  # the filed report ("Reported by the Committee on…") sends it to the floor.
+  floor: placed on (the )?(union|house|senate legislative|private) calendar|(?<!ordered to be )reported by the committee|reported (with|without) amendment|considered under suspension|motion to suspend the rules|motion to proceed
+  passed: on motion to suspend the rules and pass the bill.*agreed to|on passage passed|passed (the )?(house|senate)|passed/agreed to in (house|senate)
+  enrolled: presented to (the )?president
+  signed: became public law|signed by (the )?president
+  vetoed: vetoed by (the )?president
+
+holding_committees: []

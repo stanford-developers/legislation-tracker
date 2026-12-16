@@ -1,0 +1,32 @@
+# Topic tags for the bills on /california/, kept by hand. A LegiScan refresh
+# never touches this file. One line per bill, its number written the way
+# LegiScan writes it (no space: "AB1018", not "AB 1018"), then its topics:
+#
+#   AB1018: [Automated decisions, Employment]
+#   SB53: [Frontier models]
+#
+# Spell a topic the same way every time: each distinct spelling becomes its
+# own filter button. script/update.rb lists any number here that
+# matches no bill, and any bill without a topic.
+
+AB1: [Catastrophic risk, IVOs, Reporting, Whistleblowers]
+AB13: [Privacy, Reporting]
+AB21: [IVOs]
+AB24: [Liability]
+AB25: [Labor]
+AB26: [Liability]
+AB30: [Compute]
+AB44: [Labor]
+AB78: [Privacy]
+AB79: [Reporting]
+ACA1: [Labor, Personhood]
+SB6: [Liability]
+SB8: [Agentic AI, Reporting]
+SB11: [RSI]
+SB13: [IVOs]
+SB21: [Reporting]
+SB25: [Cybersecurity]
+SB27: [Compute, Reporting]
+SB28: [Whistleblowers]
+SB29: [Personhood]
+SB30: [Privacy]

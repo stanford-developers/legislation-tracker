@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  {%- comment -%} Private site: keep it out of search engines even if a page leaks. {%- endcomment %}
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <script>
+    (function () {
+      var t = "light";
+      try { if (window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/tracker.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="tabs" aria-label="Trackers">
+        <a href="{{ '/california/' | relative_url }}"{% if page.tracker == 'california' %} aria-current="page"{% endif %}>California</a>
+        <a href="{{ '/federal/' | relative_url }}"{% if page.tracker == 'federal' %} aria-current="page"{% endif %}>Federal</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer class="foot">
+    <div class="wrap">For members of the <a href="{{ site.lab_url }}">{{ site.lab }}</a> at Stanford. Bill data from <a href="https://legiscan.com/" target="_blank" rel="noopener">LegiScan</a>.</div>
+  </footer>
+</body>
+</html>

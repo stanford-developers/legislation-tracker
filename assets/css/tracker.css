@@ -1,0 +1,498 @@
+:root {
+  /* Surfaces alternate between sections so the page reads as bands without
+     needing boxes or rules to separate them. */
+  --paper: #ffffff;
+  --paper-alt: #f7f5f2;
+  --ink: #1b1a18;
+  --ink-soft: #5c5850;
+  --rule: #e3dfd7;
+  --cardinal: #8c1515;
+  --cardinal-deep: #5e0e0e;
+  --cardinal-tint: #f2e6e6;
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --nav-ink: #4a4a4a;
+  --switch-track: #b9b3aa;
+  --switch-knob: #ffffff;
+
+
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Helvetica, Arial, sans-serif;
+
+  --nav-height: 60px;
+  --measure: 68ch;
+}
+
+:root[data-theme="dark"] {
+  --paper: #14120f;
+  --paper-alt: #1c1916;
+  --ink: #ece7dd;
+  --ink-soft: #a49c8e;
+  --rule: #332e28;
+  --cardinal: #e39494;
+  --cardinal-deep: #f0bcbc;
+  --cardinal-tint: #33241f;
+  --nav-bg: rgba(20, 18, 15, 0.94);
+  --nav-ink: #bdb5a8;
+  --switch-track: #5c564d;
+  --switch-knob: #ece7dd;
+
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--cardinal);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--cardinal-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cardinal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--cardinal-tint);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ---------- Header and footer ---------- */
+
+.top {
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  min-height: var(--nav-height);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.brand:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.tabs a {
+  color: var(--nav-ink);
+  font-size: 0.95rem;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.tabs a:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tabs a[aria-current="page"] {
+  color: var(--ink);
+  border-bottom-color: var(--cardinal);
+}
+
+.foot {
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  padding: 1.5rem 0 2rem;
+}
+
+/* ---------- Pages ---------- */
+
+.page {
+  padding-top: 3.25rem;
+  padding-bottom: 4rem;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 5vw, 2.9rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.page-standfirst {
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  margin: 0.4rem 0 2.5rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.empty-state {
+  max-width: var(--measure);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* ---------- Home ---------- */
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--paper-alt);
+  color: var(--ink);
+}
+
+.home-card:hover {
+  border-color: var(--cardinal);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.home-card-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.home-card-count {
+  font-size: 2.4rem;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--cardinal);
+}
+
+.home-card-note {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+/* ---------- Tracker pages ---------- */
+
+/* The Sankey diagram is drawn by assets/js/tracker.js. Its colors live
+   here so the theme toggle restyles it without a redraw: bills still moving
+   are cardinal, bills that stopped are the neutral rule color, and vetoes are
+   ink — the label beside each node says which is which. */
+.leg-figure {
+  margin: 0 0 3rem;
+}
+
+/* Below ~720px the chart scrolls sideways inside its own box rather than
+   squeezing seven columns of labels together. */
+.leg-chart {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.leg-chart svg {
+  display: block;
+  font-family: var(--font-body);
+}
+
+.leg-house {
+  fill: var(--ink-soft);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.leg-house-rule {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.leg-count {
+  fill: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.leg-count-sm {
+  font-size: 14px;
+}
+
+.leg-label {
+  fill: var(--ink-soft);
+  font-size: 13px;
+}
+
+.leg-label-sm {
+  font-size: 12px;
+}
+
+.leg-zero {
+  opacity: 0.55;
+}
+
+.leg-ghost {
+  fill: none;
+  stroke: var(--ink-soft);
+  stroke-dasharray: 3 3;
+  opacity: 0.6;
+}
+
+.leg-band {
+  fill: var(--cardinal);
+  opacity: 0.22;
+  transition: opacity 0.15s;
+  cursor: pointer;
+}
+
+.leg-band-stop,
+.leg-band-awaiting {
+  fill: var(--ink-soft);
+  opacity: 0.16;
+}
+
+.leg-band-vetoed {
+  fill: var(--ink);
+  opacity: 0.2;
+}
+
+:root[data-theme="dark"] .leg-band-stop,
+:root[data-theme="dark"] .leg-band-awaiting {
+  opacity: 0.26;
+}
+
+.leg-chart.is-hovering .leg-band:not(.is-lit),
+.leg-chart.has-selection .leg-band:not(.is-selected):not(.is-lit) {
+  opacity: 0.08;
+}
+
+.leg-band.is-lit,
+.leg-band.is-selected {
+  opacity: 0.5;
+}
+
+.leg-node {
+  cursor: pointer;
+  outline: none;
+}
+
+.leg-node rect {
+  fill: var(--cardinal);
+}
+
+.leg-node-sink rect,
+.leg-node-awaiting rect {
+  fill: var(--ink-soft);
+}
+
+.leg-node-vetoed rect {
+  fill: var(--ink);
+}
+
+.leg-node .leg-hit {
+  fill: transparent;
+}
+
+.leg-node:focus-visible .leg-hit,
+.leg-node.is-selected .leg-hit {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+
+/* Topic buttons, one row above the chart that wraps on narrow screens. */
+.leg-topic-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1.75rem;
+}
+
+.leg-chip {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--ink);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+
+.leg-chip:hover {
+  border-color: var(--cardinal);
+}
+
+.leg-chip[aria-pressed="true"] {
+  background: var(--cardinal);
+  border-color: var(--cardinal);
+  color: var(--paper);
+}
+
+.leg-chip-count {
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+}
+
+.leg-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.35rem;
+}
+
+.leg-tag {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  background: var(--paper-alt);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.05rem 0.4rem;
+}
+
+.leg-tooltip {
+  position: fixed;
+  z-index: 50;
+  max-width: 300px;
+  padding: 0.45rem 0.65rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+.leg-table-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.leg-table-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.45rem;
+  margin: 0;
+}
+
+.leg-clear {
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--cardinal);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  cursor: pointer;
+}
+
+.leg-clear:hover {
+  border-color: var(--cardinal);
+}
+
+.leg-table-wrap {
+  overflow-x: auto;
+}
+
+.leg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.leg-table th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border-bottom: 1px solid var(--ink-soft);
+  padding: 0.5rem 0.75rem 0.5rem 0;
+}
+
+.leg-table td {
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+  padding: 0.65rem 0.75rem 0.65rem 0;
+}
+
+.leg-num {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.leg-author,
+.leg-date {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+}
+
+.leg-last {
+  color: var(--ink-soft);
+  min-width: 14rem;
+}
+
+.leg-source {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .leg-table th:nth-child(4),
+  .leg-table td:nth-child(4) {
+    display: none;
+  }
+}
