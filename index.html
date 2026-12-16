@@ -19,4 +19,12 @@ layout: default
     </a>
     {%- endfor %}
   </div>
+  <p class="home-past">Past sessions:
+    {%- for key in keys %}
+    {%- for s in site.sessions[key] offset: 1 %}
+    {%- assign pd = site.data[s.key].bills %}
+    <a href="{{ s.url | relative_url }}">{% if key == "california" %}California{% else %}Federal{% endif %}, {{ s.label }}</a>{% if pd %} ({{ pd.bills.size }} bills){% endif %}{% unless forloop.parentloop.last and forloop.last %} ·{% endunless %}
+    {%- endfor %}
+    {%- endfor %}
+  </p>
 </div>

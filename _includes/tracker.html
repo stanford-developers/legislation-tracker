@@ -16,6 +16,14 @@
 {%- capture desk %}On the {{ include.executive }}'s desk{% endcapture -%}
 {%- assign stages = "Introduced|In committee, first house|On the floor, first house|In committee, second house|On the floor, second house|" | append: desk | append: "|Signed|Vetoed" | split: "|" -%}
 <div class="wrap page">
+  {%- assign sessions = site.sessions[include.group] %}
+  {%- if sessions.size > 1 %}
+  <nav class="session-nav" aria-label="Session">
+    {%- for s in sessions %}
+    <a href="{{ s.url | relative_url }}"{% if s.key == include.key %} aria-current="page"{% endif %}>{{ s.label }}</a>
+    {%- endfor %}
+  </nav>
+  {%- endif %}
   <h1 class="page-title">AI bills: {{ include.name }}</h1>
   <p class="page-standfirst">
     {%- if data %}

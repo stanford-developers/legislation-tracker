@@ -1,0 +1,12 @@
+# 119th Congress, 2025–2026 (archived). Inherits everything from federal.yml
+# except what's set here. To refresh:
+#
+#   ruby script/update.rb federal-119
+
+base: federal
+session: 2025
+
+# Added from the search's title misses: NO FAKES (digital replicas), deepfake
+# exploitation, the AGI steering committee, automated governance.
+include: [HB2794, HB8915, SB1367, SB4591, HB2564, SB2604, SB5648]
+exclude: []

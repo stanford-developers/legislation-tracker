@@ -1,0 +1,15 @@
+# California 2025–2026 session (archived). Inherits everything from
+# california.yml except what's set here. To refresh:
+#
+#   ruby script/update.rb california-2025
+
+base: california
+session: 2025
+
+# Bill numbers restart each session, so the current session's curation
+# doesn't carry over.
+# Added from the search's title misses: bots, election deepfakes, altered
+# listing photos, AI in legal filings, AI displacement, synthetic performers,
+# digital replicas.
+include: [AB410, AB502, AB723, AB2025, SB574, SB951, SB1050, SB1142]
+exclude: []

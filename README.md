@@ -17,11 +17,18 @@ lab member access, add them to the repo (Settings → Collaborators and teams).
 | `/` | `index.html` |
 | `/california/` | `california.html` |
 | `/federal/` | `federal.html` |
+| `/california/2025-2026/` | `california-2025.html` (past session) |
+| `/federal/119th/` | `federal-119.html` (past session) |
 
 Both tracker pages render `_includes/tracker.html`; `assets/js/tracker.js`
 draws the diagram and topic filter; styles are in `assets/css/tracker.css`.
 (Not `style.css`: the github-pages gem's default theme builds a file at that
 path and can overwrite ours during a local `jekyll serve`.)
+
+Past sessions are trackers of their own (`california-2025`, `federal-119`):
+their settings file names the current tracker as `base` and overrides the
+session year and hand curation. The session switcher on each tracker page is
+listed under `sessions` in `_config.yml`.
 
 ## Data
 

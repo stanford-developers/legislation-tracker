@@ -133,6 +133,11 @@ end
 
 def update(name)
   settings = YAML.load_file(File.join(TRACKER_DIR, "#{name}.yml"))
+  # A past session's tracker names its current one as `base` and overrides
+  # only what differs (the session year, hand curation).
+  if (base = settings.delete("base"))
+    settings = YAML.load_file(File.join(TRACKER_DIR, "#{base}.yml")).merge(settings)
+  end
   data_dir = File.join(ROOT, "_data", name)
   output = File.join(data_dir, "bills.yml")
   puts "== #{settings["name"]}"

@@ -17,3 +17,13 @@ exclude:
   - vendor
   - .bundle
   - .legiscan-cache
+
+# Each tracker's sessions, newest first, for the session switcher on its pages
+# and the home page. `key` is the folder under _data/ and script/trackers/.
+sessions:
+  california:
+    - { key: california, label: "2027–2028", url: /california/ }
+    - { key: california-2025, label: "2025–2026", url: /california/2025-2026/ }
+  federal:
+    - { key: federal, label: "120th Congress", url: /federal/ }
+    - { key: federal-119, label: "119th Congress", url: /federal/119th/ }
