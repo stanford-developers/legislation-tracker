@@ -18,6 +18,7 @@
   --dem: #35609f;
   --rep: #b3473c;
   --other-party: #a39d93;
+  --dem-caucus: #a3bde3;   /* independents who caucus with Democrats */
 
 
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
@@ -44,6 +45,7 @@
   --dem: #8eaee3;
   --rep: #e39a8f;
   --other-party: #6f685e;
+  --dem-caucus: #4b6894;
 
 }
 
@@ -938,6 +940,7 @@ code {
 .leg-d { background: var(--dem); }
 .leg-r { background: var(--rep); }
 .leg-o { background: var(--other-party); }
+.leg-id { background: var(--dem-caucus); }
 
 .leg-split-text {
   display: block;

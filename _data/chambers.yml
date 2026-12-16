@@ -5,7 +5,9 @@
 # vote). Parties are listed in the order they're drawn, left to right
 # (Democrats, then independents, then Republicans). `note` explains anything
 # the dots alone don't, such as who independents caucus with or who broke a
-# tie. A session with no entry here gets no dots.
+# tie. `caucus: D` draws the chamber's independents in light blue, to show
+# they caucus with Democrats; otherwise they're grey. A session with no entry
+# here gets no dots.
 #
 # For a new session before every race is called, add `uncalled: <seats>`
 # inside `seats`, between the independents and the Republicans; those seats
@@ -39,16 +41,16 @@ california-2021:
 
 federal:
   - { name: House, seats: { D: 260, R: 175 }, majority: D, note: "Elected in November 2026. Takes office January 3, 2027." }
-  - { name: Senate, seats: { D: 54, I: 2, R: 44 }, majority: D, note: "Both independents caucus with Democrats, for a 56–44 majority. Takes office January 3, 2027." }
+  - { name: Senate, seats: { D: 54, I: 2, R: 44 }, caucus: D, majority: D, note: "Both independents caucus with Democrats, for a 56–44 majority. Takes office January 3, 2027." }
 
 federal-119:
   - { name: House, seats: { D: 215, R: 220 }, majority: R }
-  - { name: Senate, seats: { D: 45, I: 2, R: 53 }, majority: R, note: "Both independents caucused with Democrats." }
+  - { name: Senate, seats: { D: 45, I: 2, R: 53 }, caucus: D, majority: R, note: "Both independents caucused with Democrats." }
 
 federal-118:
   - { name: House, seats: { D: 213, R: 222 }, majority: R }
-  - { name: Senate, seats: { D: 48, I: 3, R: 49 }, majority: D, note: "All three independents caucused with Democrats, giving them a 51–49 majority." }
+  - { name: Senate, seats: { D: 48, I: 3, R: 49 }, caucus: D, majority: D, note: "All three independents caucused with Democrats, giving them a 51–49 majority." }
 
 federal-117:
   - { name: House, seats: { D: 222, R: 213 }, majority: D }
-  - { name: Senate, seats: { D: 48, I: 2, R: 50 }, majority: D, note: "Both independents caucused with Democrats, and Vice President Harris served as tiebreaker." }
+  - { name: Senate, seats: { D: 48, I: 2, R: 50 }, caucus: D, majority: D, note: "Both independents caucused with Democrats, and Vice President Harris served as tiebreaker." }
