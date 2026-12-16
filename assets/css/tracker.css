@@ -148,7 +148,18 @@ code {
   border-top: 1px solid var(--rule);
   color: var(--ink-soft);
   font-size: 0.85rem;
-  padding: 1.5rem 0 2rem;
+  padding: 1.75rem 0 2.25rem;
+  text-align: center;
+}
+
+.foot p {
+  max-width: 62ch;
+  margin: 0 auto;
+}
+
+.foot-copy {
+  margin-top: 0.6rem !important;
+  font-size: 0.8rem;
 }
 
 /* ---------- Pages ---------- */

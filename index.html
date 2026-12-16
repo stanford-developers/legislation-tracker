@@ -2,15 +2,15 @@
 layout: default
 ---
 {%- comment -%}
-  Two ways in, California or Congress. Each card's little chart is the
+  Two ways in, Congress or California. Each card's little chart is the
   number of AI bills in each session since 2021–2022, oldest on the left;
   click a column to open that session, or the name for all its sessions.
 {%- endcomment -%}
 <div class="wrap page">
   <h1 class="page-title">AI Legislation Tracker</h1>
-  <p class="page-standfirst">Artificial intelligence bills in the California Legislature and the U.S. Congress, from the session ChatGPT came out in to today.</p>
+  <p class="page-standfirst">Artificial intelligence in the United States Congress and California Legislature.</p>
   <div class="home-cards">
-    {%- assign groups = "california,federal" | split: "," %}
+    {%- assign groups = "federal,california" | split: "," %}
     {%- for g in groups %}
     {%- assign sessions = site.sessions[g] %}
     {%- assign most = 1 %}{% assign total = 0 %}
@@ -19,7 +19,7 @@ layout: default
     {%- capture gname %}{% if g == "california" %}California{% else %}Federal{% endif %}{% endcapture %}
     <div class="home-card">
       <a class="home-card-name" href="{{ chooser }}">{{ gname }}</a>
-      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}U.S. Congress{% endif %}: {{ total }} bills across {{ sessions.size }} sessions</span>
+      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills across {{ sessions.size }} sessions</span>
       {%- comment %} Each column links straight to its session. {% endcomment %}
       <span class="home-spark">
         {%- for s in sessions reversed %}

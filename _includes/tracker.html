@@ -27,14 +27,7 @@
   </nav>
   {%- assign current = sessions | where: "key", include.key | first %}
   <h1 class="page-title">{% if include.group == "federal" %}{{ current.label }}{% else %}{{ include.name }} {{ current.label }}{% endif %}</h1>
-  <p class="page-standfirst">
-    {%- if data %}
-    How far each of the {{ data.bills.size }} artificial intelligence bills in the
-    {{ data.years }} session of the {{ include.legislature }} has moved{% if data.session_ended %} before the session ended{% endif %}.
-    {%- else %}
-    Artificial intelligence bills in the {{ include.legislature }}, and how far each has moved.
-    {%- endif %}
-  </p>
+  <p class="page-standfirst">Artificial intelligence bills in the {{ include.legislature }}.</p>
 
   {%- if data %}
   <div class="leg-filters">

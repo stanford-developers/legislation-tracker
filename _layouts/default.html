@@ -25,8 +25,8 @@
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav class="tabs" aria-label="Trackers">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-        <a href="{{ '/california/' | relative_url }}"{% if page.tracker == 'california' %} aria-current="page"{% endif %}>California</a>
         <a href="{{ '/federal/' | relative_url }}"{% if page.tracker == 'federal' %} aria-current="page"{% endif %}>Federal</a>
+        <a href="{{ '/california/' | relative_url }}"{% if page.tracker == 'california' %} aria-current="page"{% endif %}>California</a>
       </nav>
     </div>
   </header>
@@ -34,7 +34,10 @@
     {{ content }}
   </main>
   <footer class="foot">
-    <div class="wrap">A project of the <a href="{{ site.lab_url }}">{{ site.lab }}</a> at Stanford. Bill data from <a href="https://legiscan.com/" target="_blank" rel="noopener">LegiScan</a>, used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Topics follow <a href="https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation" target="_blank" rel="noopener">NCSL</a>'s categories.</div>
+    <div class="wrap">
+      <p>An ongoing research project from the <a href="{{ site.lab_url }}">{{ site.lab }}</a> at Stanford University. Bill data from the <a href="https://legiscan.com/legiscan" target="_blank" rel="noopener">LegiScan API</a>, used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. AI topics follow a modified set of categories based on <a href="https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation" target="_blank" rel="noopener">NCSL</a>'s research.</p>
+      <p class="foot-copy">&copy; {{ site.lab }}</p>
+    </div>
   </footer>
 </body>
 </html>
