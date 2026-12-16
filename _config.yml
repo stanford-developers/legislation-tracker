@@ -1,10 +1,10 @@
-# AI Legislation Tracker — a private site for AI Governance Lab members.
-# Served by GitHub Pages from a private repo with private Pages visibility, so
-# only people with access to the repo can open it.
+# AI Legislation Tracker, from Stanford's AI Governance Lab. Served by GitHub
+# Pages from this public repo at
+# https://stanford-developers.github.io/legislation-tracker/
 title: "AI Legislation Tracker"
 lab: "AI Governance Lab"
 lab_url: "https://aigovlab.stanford.edu/"
-baseurl: ""
+baseurl: "/legislation-tracker"   # the repo name: Pages serves the site under it
 
 markdown: kramdown
 timezone: America/Los_Angeles

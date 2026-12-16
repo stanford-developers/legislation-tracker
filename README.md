@@ -1,14 +1,16 @@
 # AI Legislation Tracker
 
-A private site for AI Governance Lab members that tracks artificial
+A public site from Stanford's AI Governance Lab that tracks artificial
 intelligence bills in the California Legislature and the U.S. Congress. Each
 session's page draws a Sankey diagram of how far its AI bills have moved
 (committee, floor, second house, the Governor or President), with topic and
 bipartisan filters and a table of every bill and its sponsors.
 
-It is served by GitHub Pages from this private repo with **private Pages
-visibility**, so only people with access to the repo can open it. To give a
-lab member access, add them to the repo (Settings → Collaborators and teams).
+It is served by GitHub Pages from this public repo at
+**https://stanford-developers.github.io/legislation-tracker/**. Anyone with
+the link can open it, but for now it asks search engines not to index it
+(the `robots` meta tag in `_layouts/default.html`); delete that tag when the
+site should be findable.
 
 ## Pages
 

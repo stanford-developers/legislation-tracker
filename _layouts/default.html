@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  {%- comment -%} Private site: keep it out of search engines even if a page leaks. {%- endcomment %}
+  {%- comment -%} Public, but not yet listed in search engines. Delete this tag to let them index it. {%- endcomment %}
   <meta name="robots" content="noindex, nofollow" />
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <script>
@@ -33,7 +33,7 @@
     {{ content }}
   </main>
   <footer class="foot">
-    <div class="wrap">For members of the <a href="{{ site.lab_url }}">{{ site.lab }}</a> at Stanford. Bill data from <a href="https://legiscan.com/" target="_blank" rel="noopener">LegiScan</a>.</div>
+    <div class="wrap">A project of the <a href="{{ site.lab_url }}">{{ site.lab }}</a> at Stanford. Bill data from <a href="https://legiscan.com/" target="_blank" rel="noopener">LegiScan</a>, used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; topics follow <a href="https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation" target="_blank" rel="noopener">NCSL</a>'s categories.</div>
   </footer>
 </body>
 </html>
