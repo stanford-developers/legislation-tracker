@@ -1,0 +1,15 @@
+# California 2021–2022 session (archived). Inherits everything from
+# california.yml except what's set here. To refresh:
+#
+#   ruby script/update.rb california-2021
+
+base: california
+session: 2021
+
+# Bill numbers restart each session, so the current session's curation
+# doesn't carry over.
+# AB1651 regulated automated decision systems in the workplace. (AB13 was
+# the session's other automated-decisions bill, but it was later gutted and
+# amended into a victim-compensation bill, so it's left out.)
+include: [AB1651]
+exclude: []

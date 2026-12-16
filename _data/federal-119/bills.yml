@@ -16,6 +16,13 @@ bills:
     party: R
     state: AZ
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Health care
+  - Research and innovation
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -35,6 +42,12 @@ bills:
     party: R
     state: AZ
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-01-07'
@@ -52,6 +65,10 @@ bills:
     party: R
     state: GA
     district: 12
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-01-13'
@@ -67,6 +84,14 @@ bills:
     party: R
     state: FL
     district: 27
+  cosponsors: 41
+  parties:
+    R: 31
+    D: 11
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Sexual imagery and exploitation
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 59.
   last_action_date: '2025-04-28'
@@ -84,6 +109,16 @@ bills:
     party: D
     state: IL
     district: 17
+  cosponsors: 28
+  parties:
+    D: 24
+    R: 5
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
+  - Criminal justice
+  - Telecommunications
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H519)
   last_action_date: '2025-02-06'
@@ -98,6 +133,14 @@ bills:
     party: R
     state: FL
     district: 12
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Sexual imagery and exploitation
+  - Children and teens
+  - Criminal justice
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-02-13'
@@ -113,6 +156,12 @@ bills:
     party: D
     state: CA
     district: 9
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Audits and oversight
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-02-27'
@@ -128,6 +177,15 @@ bills:
     party: D
     state: CO
     district: 7
+  cosponsors: 11
+  parties:
+    R: 7
+    D: 5
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Financial services
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-02-27'
@@ -143,6 +201,14 @@ bills:
     party: R
     state: TX
     district: 11
+  cosponsors: 3
+  parties:
+    R: 3
+    D: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - National security
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Homeland Security and Governmental Affairs.
@@ -161,6 +227,14 @@ bills:
     party: D
     state: FL
     district: 9
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Consumer protection
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -176,6 +250,13 @@ bills:
     party: D
     state: FL
     district: 10
+  cosponsors: 17
+  parties:
+    D: 18
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-03-03'
@@ -193,6 +274,16 @@ bills:
     party: R
     state: IA
     district: 3
+  cosponsors: 7
+  parties:
+    D: 5
+    R: 3
+  bipartisan: true
+  topics:
+  - National security
+  - Financial services
+  - Criminal justice
+  - Consumer protection
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 615.
   last_action_date: '2026-06-24'
@@ -208,6 +299,13 @@ bills:
     party: R
     state: CA
     district: 23
+  cosponsors: 36
+  parties:
+    D: 28
+    R: 9
+  bipartisan: true
+  topics:
+  - Chips and compute
   stage: 3
   last_action: Motion to reconsider laid on the table Agreed to without objection.
   last_action_date: '2026-12-14'
@@ -223,6 +321,14 @@ bills:
     party: R
     state: SC
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Sexual imagery and exploitation
+  - Criminal justice
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-01'
@@ -238,6 +344,10 @@ bills:
     party: R
     state: FL
     district: 18
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-04-09'
@@ -253,6 +363,14 @@ bills:
     party: R
     state: FL
     district: 27
+  cosponsors: 10
+  parties:
+    D: 6
+    R: 5
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -267,6 +385,13 @@ bills:
     party: D
     state: NY
     district: 13
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Education
+  - Research and innovation
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committees on Education and Workforce, Small Business, and Energy
@@ -285,6 +410,16 @@ bills:
     party: R
     state: TX
     district: 4
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Government use of AI
+  - National security
+  - Chips and compute
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -299,10 +434,41 @@ bills:
     party: R
     state: CA
     district: 23
+  cosponsors: 10
+  parties:
+    D: 8
+    R: 3
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2025-05-15'
   url: https://www.congress.gov/bill/119th-congress/house-bill/3460/all-info
+- number: HB3562
+  title: DEFIANCE Act of 2025 Disrupt Explicit Forged Images And Non-Consensual Edits
+    Act of 2025
+  summary: To improve rights to relief for individuals affected by non-consensual
+    activities involving intimate digital forgeries, and for other purposes.
+  authors:
+  - name: Alexandria Ocasio-Cortez
+    title: Representative
+    party: D
+    state: NY
+    district: 14
+  cosponsors: 83
+  parties:
+    D: 43
+    R: 41
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Criminal justice
+  stage: 1
+  last_action: Referred to the House Committee on the Judiciary.
+  last_action_date: '2025-05-21'
+  url: https://www.congress.gov/bill/119th-congress/house-bill/3562/all-info
 - number: HB3647
   title: SAFE CROSS Act Study on AI For Enhanced Crossing Safety Act
   summary: To direct the Administrator of the Federal Railroad Administration to conduct
@@ -315,6 +481,13 @@ bills:
     party: D
     state: CA
     district: 15
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Transportation
   stage: 1
   last_action: Referred to the Subcommittee on Railroads, Pipelines, and Hazardous
     Materials.
@@ -331,6 +504,14 @@ bills:
     party: R
     state: GA
     district: 10
+  cosponsors: 4
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Small business
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -347,6 +528,14 @@ bills:
     party: R
     state: SC
     district: 1
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Government use of AI
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-06-05'
@@ -362,6 +551,13 @@ bills:
     party: R
     state: TX
     district: 4
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-06-06'
@@ -376,6 +572,13 @@ bills:
     party: R
     state: IL
     district: 16
+  cosponsors: 8
+  parties:
+    D: 7
+    R: 2
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Intelligence (Permanent Select).
   last_action_date: '2025-06-11'
@@ -390,6 +593,14 @@ bills:
     party: R
     state: MI
     district: 2
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-06-25'
@@ -405,6 +616,13 @@ bills:
     party: R
     state: NY
     district: 17
+  cosponsors: 7
+  parties:
+    D: 6
+    R: 2
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the House Committee on Agriculture.
   last_action_date: '2025-07-07'
@@ -419,6 +637,14 @@ bills:
     party: D
     state: AZ
     district: 3
+  cosponsors: 6
+  parties:
+    D: 6
+    R: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Criminal justice
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-07-23'
@@ -433,6 +659,12 @@ bills:
     party: D
     state: TX
     district: 35
+  cosponsors: 45
+  parties:
+    D: 46
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on the Judiciary, and Education and Workforce, for a period to
@@ -450,6 +682,14 @@ bills:
     party: R
     state: AR
     district: 2
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Financial services
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 619.
   last_action_date: '2026-06-24'
@@ -466,6 +706,15 @@ bills:
     party: R
     state: FL
     district: 16
+  cosponsors: 7
+  parties:
+    R: 7
+    D: 1
+  bipartisan: true
+  topics:
+  - Privacy and surveillance
+  - Financial services
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2025-08-15'
@@ -480,6 +729,13 @@ bills:
     party: D
     state: IL
     district: 8
+  cosponsors: 5
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - National security
+  - Chips and compute
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-08-22'
@@ -496,6 +752,13 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Health care
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-08-26'
@@ -510,6 +773,13 @@ bills:
     party: D
     state: CA
     district: 21
+  cosponsors: 6
+  parties:
+    R: 4
+    D: 3
+  bipartisan: true
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-09-09'
@@ -524,6 +794,14 @@ bills:
     party: D
     state: TX
     district: 32
+  cosponsors: 10
+  parties:
+    D: 7
+    R: 4
+  bipartisan: true
+  topics:
+  - Elections
+  - Government use of AI
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2025-09-10'
@@ -539,6 +817,13 @@ bills:
     party: D
     state: VA
     district: 7
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committees on Energy and Commerce, and Science, Space, and Technology, for a period
@@ -556,6 +841,12 @@ bills:
     party: R
     state: WY
     district: 0
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-09-11'
@@ -573,6 +864,15 @@ bills:
     party: R
     state: CA
     district: 23
+  cosponsors: 12
+  parties:
+    D: 8
+    R: 5
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Government use of AI
+  - Chips and compute
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -590,6 +890,14 @@ bills:
     party: R
     state: CA
     district: 20
+  cosponsors: 28
+  parties:
+    R: 15
+    D: 14
+  bipartisan: true
+  topics:
+  - Education
+  - Research and innovation
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 33 - 0.'
@@ -606,6 +914,15 @@ bills:
     party: R
     state: IN
     district: 9
+  cosponsors: 7
+  parties:
+    D: 5
+    R: 3
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Education
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee in the Nature of a Substitute
     (Amended) by Voice Vote.
@@ -623,6 +940,13 @@ bills:
     party: R
     state: WA
     district: 5
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Government use of AI
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2025-12-19'
@@ -637,6 +961,15 @@ bills:
     party: R
     state: TX
     district: 13
+  cosponsors: 5
+  parties:
+    R: 5
+    D: 1
+  bipartisan: true
+  topics:
+  - Education
+  - National security
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-09-18'
@@ -651,6 +984,13 @@ bills:
     party: D
     state: NY
     district: 9
+  cosponsors: 33
+  parties:
+    D: 34
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-09-19'
@@ -665,6 +1005,13 @@ bills:
     party: R
     state: NJ
     district: 7
+  cosponsors: 8
+  parties:
+    D: 8
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
   stage: 3
   last_action: Motion to reconsider laid on the table Agreed to without objection.
   last_action_date: '2026-12-14'
@@ -680,6 +1027,13 @@ bills:
     party: R
     state: MO
     district: 4
+  cosponsors: 4
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
+  topics:
+  - Small business
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -696,6 +1050,13 @@ bills:
     party: D
     state: MI
     district: 3
+  cosponsors: 6
+  parties:
+    D: 5
+    R: 2
+  bipartisan: true
+  topics:
+  - Small business
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -713,6 +1074,15 @@ bills:
     party: R
     state: MI
     district: 2
+  cosponsors: 4
+  parties:
+    R: 3
+    D: 2
+  bipartisan: true
+  topics:
+  - Chips and compute
+  - Research and innovation
+  - Financial services
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-10-31'
@@ -728,6 +1098,13 @@ bills:
     party: R
     state: KY
     district: 6
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-11-07'
@@ -743,6 +1120,13 @@ bills:
     party: D
     state: CA
     district: 44
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Health care
+  - Education
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-18'
@@ -758,6 +1142,12 @@ bills:
     party: D
     state: CA
     district: 29
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Education
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-11-19'
@@ -772,6 +1162,13 @@ bills:
     party: R
     state: PA
     district: 13
+  cosponsors: 7
+  parties:
+    D: 5
+    R: 3
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -789,6 +1186,14 @@ bills:
     party: R
     state: FL
     district: 3
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Automated decisions and bias
+  - Transparency and labeling
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -804,6 +1209,14 @@ bills:
     party: R
     state: UT
     district: 3
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-21'
@@ -819,6 +1232,13 @@ bills:
     party: R
     state: GU
     district: 0
+  cosponsors: 8
+  parties:
+    D: 5
+    R: 4
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 47 - 0.'
   last_action_date: '2026-01-21'
@@ -834,6 +1254,12 @@ bills:
     party: R
     state: VA
     district: 2
+  cosponsors: 2
+  parties:
+    R: 3
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Energy and Commerce, for a period to be subsequently
@@ -851,6 +1277,15 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Financial services
+  - Criminal justice
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-11-25'
@@ -866,6 +1301,16 @@ bills:
     party: D
     state: MA
     district: 4
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - Deepfakes and digital replicas
+  - Privacy and surveillance
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-12-01'
@@ -880,6 +1325,12 @@ bills:
     party: D
     state: NY
     district: 9
+  cosponsors: 29
+  parties:
+    D: 30
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -899,6 +1350,12 @@ bills:
     party: D
     state: OH
     district: 1
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -916,6 +1373,14 @@ bills:
     party: D
     state: OR
     district: 1
+  cosponsors: 13
+  parties:
+    D: 13
+    R: 1
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on House Administration, and Oversight and Government Reform,
@@ -934,6 +1399,13 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 11
+  parties:
+    D: 9
+    R: 3
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -951,6 +1423,14 @@ bills:
     party: R
     state: IN
     district: 9
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Transparency and labeling
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -966,6 +1446,13 @@ bills:
     party: D
     state: OH
     district: 1
+  cosponsors: 25
+  parties:
+    D: 25
+    R: 1
+  bipartisan: true
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 44 - 0.'
   last_action_date: '2026-07-21'
@@ -982,6 +1469,14 @@ bills:
     party: D
     state: WA
     district: 2
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
+  - Jobs and workers
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-12-09'
@@ -997,6 +1492,14 @@ bills:
     party: D
     state: IL
     district: 11
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-12-10'
@@ -1011,6 +1514,14 @@ bills:
     party: D
     state: CA
     district: 51
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Government use of AI
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-12-10'
@@ -1026,6 +1537,13 @@ bills:
     party: D
     state: MO
     district: 5
+  cosponsors: 10
+  parties:
+    D: 11
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Education
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -1045,6 +1563,13 @@ bills:
     party: R
     state: FL
     district: 21
+  cosponsors: 46
+  parties:
+    R: 42
+    D: 5
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 42 - 2.'
@@ -1062,6 +1587,13 @@ bills:
     party: D
     state: NY
     district: 5
+  cosponsors: 16
+  parties:
+    D: 17
+  bipartisan: false
+  topics:
+  - Chips and compute
+  - Financial services
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-12-18'
@@ -1077,6 +1609,14 @@ bills:
     party: D
     state: VA
     district: 7
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - National security
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2025-12-18'
@@ -1091,6 +1631,13 @@ bills:
     party: R
     state: FL
     district: 6
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Chips and compute
+  - Financial services
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 37 - 7.'
@@ -1107,6 +1654,13 @@ bills:
     party: R
     state: WA
     district: 5
+  cosponsors: 10
+  parties:
+    R: 11
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - National security
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 45 - 0.'
   last_action_date: '2026-03-26'
@@ -1123,6 +1677,13 @@ bills:
     party: D
     state: PR
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Health care
+  - Privacy and surveillance
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-14'
@@ -1138,6 +1699,12 @@ bills:
     party: D
     state: PA
     district: 12
+  cosponsors: 16
+  parties:
+    D: 17
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-01-15'
@@ -1154,6 +1721,14 @@ bills:
     party: D
     state: CA
     district: 44
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Elections
+  - Education
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-20'
@@ -1171,6 +1746,14 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 5
+  parties:
+    D: 5
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-01-20'
@@ -1187,6 +1770,15 @@ bills:
     party: D
     state: PA
     district: 4
+  cosponsors: 8
+  parties:
+    D: 7
+    R: 2
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Transparency and labeling
+  - Copyright and creative work
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-01-22'
@@ -1201,6 +1793,13 @@ bills:
     party: R
     state: NY
     district: 17
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-22'
@@ -1216,6 +1815,12 @@ bills:
     party: R
     state: UT
     district: 1
+  cosponsors: 2
+  parties:
+    R: 3
+  bipartisan: false
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Oversight and Government Reform, for a period to be subsequently
@@ -1233,6 +1838,13 @@ bills:
     party: D
     state: NJ
     district: 8
+  cosponsors: 5
+  parties:
+    D: 5
+    R: 1
+  bipartisan: true
+  topics:
+  - Telecommunications
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 37 - 0.'
   last_action_date: '2026-09-16'
@@ -1248,6 +1860,13 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-02-09'
@@ -1262,6 +1881,14 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 4
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Financial services
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-13'
@@ -1277,6 +1904,14 @@ bills:
     party: R
     state: FL
     district: 17
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Energy and data centers
+  - Financial services
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-20'
@@ -1293,6 +1928,16 @@ bills:
     party: D
     state: PR
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
+  - Jobs and workers
+  - Education
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-02-26'
@@ -1307,6 +1952,13 @@ bills:
     party: D
     state: PR
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-02-25'
@@ -1326,6 +1978,15 @@ bills:
     party: R
     state: KY
     district: 2
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Education
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -1342,6 +2003,13 @@ bills:
     party: D
     state: VA
     district: 4
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Telecommunications
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-04'
@@ -1356,6 +2024,15 @@ bills:
     party: R
     state: FL
     district: 16
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Deepfakes and digital replicas
+  - Consumer protection
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on the Judiciary, Science, Space, and Technology, and Foreign Affairs,
@@ -1375,6 +2052,14 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Education
+  - Research and innovation
+  - Financial services
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-05'
@@ -1391,6 +2076,14 @@ bills:
     party: D
     state: CA
     district: 17
+  cosponsors: 4
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-12'
@@ -1406,6 +2099,11 @@ bills:
     party: D
     state: VA
     district: 10
+  cosponsors: 7
+  parties:
+    D: 6
+    R: 2
+  bipartisan: true
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-17'
@@ -1420,6 +2118,14 @@ bills:
     party: D
     state: CA
     district: 15
+  cosponsors: 8
+  parties:
+    D: 9
+  bipartisan: false
+  topics:
+  - Chatbots and companions
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-18'
@@ -1435,6 +2141,14 @@ bills:
     party: R
     state: WY
     district: 0
+  cosponsors: 4
+  parties:
+    R: 4
+    D: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -1450,6 +2164,10 @@ bills:
     party: D
     state: VA
     district: 8
+  cosponsors: 35
+  parties:
+    D: 36
+  bipartisan: false
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on the Judiciary, for a period to be subsequently determined by
@@ -1468,6 +2186,15 @@ bills:
     party: D
     state: VA
     district: 8
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Transparency and labeling
+  - Copyright and creative work
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-26'
@@ -1482,6 +2209,12 @@ bills:
     party: D
     state: NH
     district: 1
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on the Judiciary, for a period to be subsequently determined by
@@ -1500,6 +2233,14 @@ bills:
     party: R
     state: MI
     district: 4
+  cosponsors: 21
+  parties:
+    R: 20
+    D: 2
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.'
   last_action_date: '2026-04-22'
@@ -1515,6 +2256,12 @@ bills:
     party: R
     state: AZ
     district: 5
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-04-16'
@@ -1530,6 +2277,14 @@ bills:
     party: R
     state: UT
     district: 1
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H3000-3001)
   last_action_date: '2026-04-21'
@@ -1548,6 +2303,15 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -1565,6 +2329,15 @@ bills:
     party: D
     state: NJ
     district: 10
+  cosponsors: 10
+  parties:
+    D: 11
+  bipartisan: false
+  topics:
+  - Elections
+  - Health care
+  - Energy and data centers
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-04-23'
@@ -1579,6 +2352,11 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 4
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committees on Energy and Commerce, Agriculture, Oversight and
@@ -1598,6 +2376,12 @@ bills:
     party: R
     state: AZ
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-04-27'
@@ -1613,6 +2397,16 @@ bills:
     party: R
     state: UT
     district: 1
+  cosponsors: 7
+  parties:
+    R: 5
+    D: 3
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Transparency and labeling
+  - Criminal justice
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -1632,6 +2426,12 @@ bills:
     party: D
     state: MI
     district: 3
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Small business
   stage: 1
   last_action: Referred to the House Committee on Small Business.
   last_action_date: '2026-05-04'
@@ -1646,6 +2446,12 @@ bills:
     party: R
     state: FL
     district: 6
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Education
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15.'
   last_action_date: '2026-07-21'
@@ -1661,6 +2467,14 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-05-14'
@@ -1676,6 +2490,13 @@ bills:
     party: R
     state: MN
     district: 1
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Small business
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -1693,6 +2514,14 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 6
+  parties:
+    D: 5
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Consumer protection
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -1709,6 +2538,14 @@ bills:
     party: R
     state: FL
     district: 27
+  cosponsors: 32
+  parties:
+    D: 25
+    R: 8
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-05-20'
@@ -1725,6 +2562,14 @@ bills:
     party: D
     state: CA
     district: 51
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Automated decisions and bias
+  - Government use of AI
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Oversight and Government Reform, for a period to be subsequently
@@ -1747,6 +2592,14 @@ bills:
     party: D
     state: VA
     district: 8
+  cosponsors: 22
+  parties:
+    D: 23
+  bipartisan: false
+  topics:
+  - Health care
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Energy and Commerce, for a period to be subsequently
@@ -1764,6 +2617,13 @@ bills:
     party: R
     state: WY
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-06-11'
@@ -1778,6 +2638,15 @@ bills:
     party: R
     state: NY
     district: 17
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Health care
+  - Privacy and surveillance
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-06-11'
@@ -1793,6 +2662,14 @@ bills:
     party: R
     state: TN
     district: 7
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-11'
@@ -1807,6 +2684,10 @@ bills:
     party: D
     state: CA
     district: 29
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-06-15'
@@ -1824,6 +2705,12 @@ bills:
     party: R
     state: FL
     district: 11
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Ordered to be Reported in the Nature of a Substitute (Amended) by Voice
     Vote.
@@ -1841,6 +2728,13 @@ bills:
     party: D
     state: NC
     district: 2
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 35 - 0.'
@@ -1858,6 +2752,13 @@ bills:
     party: D
     state: CA
     district: 18
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -1874,6 +2775,16 @@ bills:
     party: R
     state: TN
     district: 1
+  cosponsors: 6
+  parties:
+    R: 4
+    D: 3
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Chips and compute
+  - Research and innovation
+  - Energy and data centers
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Energy and Natural Resources.
@@ -1890,6 +2801,15 @@ bills:
     party: R
     state: TX
     district: 36
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Government use of AI
+  - Research and innovation
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 0.'
   last_action_date: '2026-06-25'
@@ -1904,6 +2824,13 @@ bills:
     party: D
     state: NV
     district: 4
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-06-18'
@@ -1920,6 +2847,13 @@ bills:
     party: R
     state: CA
     district: 23
+  cosponsors: 7
+  parties:
+    R: 6
+    D: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 29 - 0.'
@@ -1935,6 +2869,14 @@ bills:
     party: D
     state: VA
     district: 10
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H4134)
   last_action_date: '2026-06-23'
@@ -1949,6 +2891,14 @@ bills:
     party: R
     state: MI
     district: 5
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Jobs and workers
+  - Research and innovation
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 782.
   last_action_date: '2026-11-18'
@@ -1964,6 +2914,12 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-06-24'
@@ -1980,6 +2936,14 @@ bills:
     party: D
     state: CA
     district: 18
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Research and innovation
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-24'
@@ -1994,6 +2958,12 @@ bills:
     party: D
     state: NY
     district: 14
+  cosponsors: 20
+  parties:
+    D: 21
+  bipartisan: false
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Foreign Affairs, for a period to be subsequently determined by
@@ -2011,6 +2981,11 @@ bills:
     party: R
     state: TX
     district: 1
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-06-25'
@@ -2026,6 +3001,14 @@ bills:
     party: R
     state: FL
     district: 16
+  cosponsors: 3
+  parties:
+    R: 3
+    D: 1
+  bipartisan: true
+  topics:
+  - Financial services
+  - Consumer protection
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 701.
   last_action_date: '2026-09-08'
@@ -2044,6 +3027,10 @@ bills:
     party: R
     state: AK
     district: 0
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-29'
@@ -2061,6 +3048,10 @@ bills:
     party: R
     state: AZ
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the Subcommittee on Border Security and Enforcement.
   last_action_date: '2026-07-07'
@@ -2075,6 +3066,13 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 6
+  parties:
+    D: 5
+    R: 2
+  bipartisan: true
+  topics:
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-02'
@@ -2089,6 +3087,13 @@ bills:
     party: D
     state: NC
     district: 4
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Chatbots and companions
+  - Privacy and surveillance
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
@@ -2104,10 +3109,40 @@ bills:
     party: R
     state: TX
     district: 10
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Health care
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9632/all-info
+- number: HB9643
+  title: Comment Integrity and Management Act
+  summary: To amend section 206 of the E-Government Act of 2002 to improve the integrity
+    and management of mass comments and computer-generated comments in the regulatory
+    review process, and for other purposes.
+  authors:
+  - name: Clay Higgins
+    title: Representative
+    party: R
+    state: LA
+    district: 3
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Government use of AI
+  stage: 1
+  last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 24 - 19.'
+  last_action_date: '2026-07-22'
+  url: https://www.congress.gov/bill/119th-congress/house-bill/9643/all-info
 - number: HB9686
   title: FARM AI Act of 2026 Fostering Agricultural Research and Modernization through
     Artificial Intelligence Act of 2026
@@ -2119,6 +3154,13 @@ bills:
     party: R
     state: IA
     district: 3
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Agriculture.
   last_action_date: '2026-07-14'
@@ -2133,6 +3175,10 @@ bills:
     party: R
     state: AZ
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-07-15'
@@ -2149,6 +3195,13 @@ bills:
     party: D
     state: VA
     district: 8
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-07-16'
@@ -2164,6 +3217,13 @@ bills:
     party: D
     state: NJ
     district: 3
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -2181,6 +3241,12 @@ bills:
     party: R
     state: IA
     district: 1
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Chatbots and companions
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-16'
@@ -2197,6 +3263,14 @@ bills:
     party: R
     state: NC
     district: 3
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Health care
+  - National security
+  - Research and innovation
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-07-29'
@@ -2211,6 +3285,12 @@ bills:
     party: R
     state: FL
     district: 8
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-07-23'
@@ -2225,6 +3305,14 @@ bills:
     party: R
     state: OH
     district: 5
+  cosponsors: 26
+  parties:
+    D: 16
+    R: 11
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Jobs and workers
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -2240,6 +3328,13 @@ bills:
     party: D
     state: CA
     district: 36
+  cosponsors: 16
+  parties:
+    D: 15
+    R: 2
+  bipartisan: true
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-07-24'
@@ -2257,6 +3352,15 @@ bills:
     party: D
     state: NY
     district: 25
+  cosponsors: 5
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - Elections
+  - Government use of AI
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-07-23'
@@ -2272,6 +3376,14 @@ bills:
     party: R
     state: CA
     district: 23
+  cosponsors: 12
+  parties:
+    D: 7
+    R: 6
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -2288,6 +3400,12 @@ bills:
     party: D
     state: MI
     district: 12
+  cosponsors: 9
+  parties:
+    D: 10
+  bipartisan: false
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Natural Resources.
   last_action_date: '2026-07-23'
@@ -2303,6 +3421,13 @@ bills:
     party: R
     state: UT
     district: 2
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-07-27'
@@ -2320,6 +3445,14 @@ bills:
     party: D
     state: CA
     district: 17
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Elections
+  - Government use of AI
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-07-30'
@@ -2335,6 +3468,12 @@ bills:
     party: R
     state: CA
     district: 48
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-08-03'
@@ -2350,6 +3489,12 @@ bills:
     party: D
     state: CA
     district: 27
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-08-03'
@@ -2364,6 +3509,13 @@ bills:
     party: D
     state: TX
     district: 35
+  cosponsors: 5
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Financial services
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Ways and Means, for a period to be subsequently determined
@@ -2381,6 +3533,13 @@ bills:
     party: D
     state: FL
     district: 14
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-08-17'
@@ -2395,6 +3554,13 @@ bills:
     party: D
     state: RI
     district: 2
+  cosponsors: 10
+  parties:
+    D: 11
+  bipartisan: false
+  topics:
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-08-24'
@@ -2409,6 +3575,12 @@ bills:
     party: R
     state: CO
     district: 8
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 26 - 21.'
   last_action_date: '2026-09-16'
@@ -2425,6 +3597,14 @@ bills:
     party: D
     state: CA
     district: 27
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-08-27'
@@ -2440,6 +3620,14 @@ bills:
     party: D
     state: CA
     district: 51
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-08-31'
@@ -2456,6 +3644,15 @@ bills:
     party: D
     state: OH
     district: 1
+  cosponsors: 7
+  parties:
+    D: 6
+    R: 2
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Health care
+  - Financial services
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -2474,6 +3671,13 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-09-08'
@@ -2488,6 +3692,11 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Oversight and Government Reform, for a period to
@@ -2507,6 +3716,15 @@ bills:
     party: R
     state: TX
     district: 10
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Health care
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-09-14'
@@ -2522,6 +3740,13 @@ bills:
     party: R
     state: MI
     district: 7
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-29'
@@ -2539,6 +3764,13 @@ bills:
     party: R
     state: MI
     district: 7
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - National security
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-23'
@@ -2555,6 +3787,12 @@ bills:
     party: R
     state: NE
     district: 2
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-09-17'
@@ -2574,6 +3812,14 @@ bills:
     party: R
     state: NC
     district: 6
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - National security
+  - Privacy and surveillance
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Intelligence (Permanent Select), for a period to be subsequently
@@ -2594,6 +3840,14 @@ bills:
     party: D
     state: OR
     district: 1
+  cosponsors: 8
+  parties:
+    D: 9
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Education
+  - Privacy and surveillance
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on Science, Space, and Technology, and Ways and Means, for a
@@ -2614,6 +3868,14 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - National security
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-22'
@@ -2628,6 +3890,13 @@ bills:
     party: D
     state: TX
     district: 35
+  cosponsors: 13
+  parties:
+    D: 14
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Government use of AI
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-09-24'
@@ -2642,6 +3911,10 @@ bills:
     party: R
     state: NJ
     district: 7
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-09-24'
@@ -2657,6 +3930,14 @@ bills:
     party: D
     state: CA
     district: 47
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -2675,6 +3956,13 @@ bills:
     party: R
     state: TX
     district: 11
+  cosponsors: 7
+  parties:
+    R: 5
+    D: 3
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-25'
@@ -2690,6 +3978,14 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-10-01'
@@ -2704,6 +4000,14 @@ bills:
     party: D
     state: CA
     district: 27
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -2722,6 +4026,13 @@ bills:
     party: D
     state: LA
     district: 2
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
+  - National security
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-10-07'
@@ -2737,6 +4048,10 @@ bills:
     party: R
     state: MI
     district: 7
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-10-09'
@@ -2756,6 +4071,16 @@ bills:
     party: D
     state: NY
     district: 9
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Elections
+  - Government use of AI
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-10-15'
@@ -2770,6 +4095,14 @@ bills:
     party: D
     state: OH
     district: 11
+  cosponsors: 34
+  parties:
+    D: 35
+  bipartisan: false
+  topics:
+  - Elections
+  - Government use of AI
+  - Consumer protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-10-19'
@@ -2785,6 +4118,14 @@ bills:
     party: R
     state: NC
     district: 10
+  cosponsors: 3
+  parties:
+    R: 3
+    D: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - Research and innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-10-22'
@@ -2800,6 +4141,12 @@ bills:
     party: D
     state: CA
     district: 1
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-10-29'
@@ -2814,6 +4161,13 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Intelligence (Permanent Select), for a period to be subsequently
@@ -2844,6 +4198,14 @@ bills:
     party: R
     state: TX
     district: 8
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-17'
@@ -2861,6 +4223,13 @@ bills:
     party: R
     state: MI
     district: 2
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2026-11-17'
@@ -2879,6 +4248,14 @@ bills:
     party: R
     state: CA
     district: 20
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - National security
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-18'
@@ -2897,6 +4274,14 @@ bills:
     party: R
     state: TN
     district: 7
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Cybersecurity and infrastructure
+  - Government use of AI
   stage: 1
   last_action: Referred to the Committee on Homeland Security, and in addition to
     the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -2914,6 +4299,15 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Research and innovation
+  - Transparency and labeling
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-11-24'
@@ -2927,6 +4321,12 @@ bills:
     party: D
     state: NJ
     district: 8
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -2946,6 +4346,10 @@ bills:
     party: D
     state: PA
     district: 6
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-12-03'
@@ -2961,6 +4365,13 @@ bills:
     party: D
     state: NJ
     district: 5
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-12-09'
@@ -2982,6 +4393,13 @@ bills:
     party: R
     state: IL
     district: 16
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2026-12-09'
@@ -2997,6 +4415,12 @@ bills:
     party: D
     state: MA
     district: 3
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-12-09'
@@ -3014,6 +4438,13 @@ bills:
     party: D
     state: MI
     district: 6
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Health care
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-12-10'
@@ -3033,6 +4464,15 @@ bills:
     party: D
     state: CA
     district: 16
+  cosponsors: 3
+  parties:
+    D: 2
+    I: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committee on Science, Space, and Technology, for a period to be subsequently determined
@@ -3051,6 +4491,14 @@ bills:
     party: R
     state: TX
     district: 0
+  cosponsors: 21
+  parties:
+    D: 11
+    R: 11
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Sexual imagery and exploitation
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 119-12.'
@@ -3069,6 +4517,15 @@ bills:
     party: D
     state: MN
     district: 0
+  cosponsors: 8
+  parties:
+    D: 9
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Transparency and labeling
+  - Criminal justice
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-01-23'
@@ -3085,6 +4542,13 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Criminal justice
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-01-29'
@@ -3101,6 +4565,13 @@ bills:
     party: R
     state: NC
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3116,6 +4587,13 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3132,6 +4610,12 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 7
+  parties:
+    R: 8
+  bipartisan: false
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -3148,6 +4632,14 @@ bills:
     party: D
     state: MN
     district: 0
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Elections
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-03-31'
@@ -3165,6 +4657,13 @@ bills:
     party: R
     state: TN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Committee on Health, Education, Labor, and Pensions. Hearings held.
   last_action_date: '2026-03-19'
@@ -3183,6 +4682,15 @@ bills:
     party: D
     state: MI
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - Jobs and workers
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3199,6 +4707,14 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 13
+  parties:
+    D: 7
+    R: 7
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -3214,6 +4730,11 @@ bills:
     party: D
     state: HI
     district: 0
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 199.
@@ -3230,6 +4751,15 @@ bills:
     party: D
     state: WA
     district: 0
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
+  - Copyright and creative work
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3245,6 +4775,13 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 4
+  parties:
+    R: 3
+    D: 2
+  bipartisan: true
+  topics:
+  - Health care
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2025-04-09'
@@ -3262,6 +4799,13 @@ bills:
     party: D
     state: NM
     district: 0
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3277,6 +4821,13 @@ bills:
     party: R
     state: LA
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3294,6 +4845,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 6
+  parties:
+    D: 4
+    R: 3
+  bipartisan: true
+  topics:
+  - Elections
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3309,6 +4868,16 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Government use of AI
+  - National security
+  - Chips and compute
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -3323,11 +4892,43 @@ bills:
     party: R
     state: IA
     district: 0
+  cosponsors: 13
+  parties:
+    D: 10
+    R: 4
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
   last_action_date: '2025-05-15'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/1792/all-info
+- number: SB1837
+  title: DEFIANCE Act of 2025 Disrupt Explicit Forged Images And Non-Consensual Edits
+    Act of 2025
+  summary: A bill to improve rights to relief for individuals affected by non-consensual
+    activities involving intimate digital forgeries, and for other purposes.
+  authors:
+  - name: Richard Durbin
+    title: Senator
+    party: D
+    state: IL
+    district: 0
+  cosponsors: 8
+  parties:
+    D: 5
+    R: 3
+    I: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Criminal justice
+  stage: 3
+  last_action: Held at the desk.
+  last_action_date: '2026-01-13'
+  url: https://www.congress.gov/bill/119th-congress/senate-bill/1837/all-info
 - number: SB2081
   title: RISE Act of 2025 Responsible Innovation and Safe Expertise Act of 2025
   summary: A bill to establish immunity from civil liability for certain artificial
@@ -3338,6 +4939,13 @@ bills:
     party: R
     state: WY
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Research and innovation
+  - Liability and courts
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3354,6 +4962,15 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Financial services
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -3370,6 +4987,13 @@ bills:
     party: D
     state: OR
     district: 0
+  cosponsors: 7
+  parties:
+    D: 8
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Automated decisions and bias
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3385,6 +5009,14 @@ bills:
     party: R
     state: FL
     district: 0
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -3420,6 +5052,19 @@ bills:
     party: R
     state: MS
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Children and teens
+  - Automated decisions and bias
+  - National security
+  - Research and innovation
+  - Energy and data centers
+  - Liability and courts
+  - Criminal justice
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2025-11-12'
@@ -3435,6 +5080,14 @@ bills:
     party: D
     state: MN
     district: 0
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Elections
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-07-17'
@@ -3450,6 +5103,16 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Sexual imagery and exploitation
+  - Privacy and surveillance
+  - Liability and courts
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-07-21'
@@ -3468,6 +5131,15 @@ bills:
     party: R
     state: TX
     district: 0
+  cosponsors: 3
+  parties:
+    R: 3
+    D: 1
+  bipartisan: true
+  topics:
+  - Sexual imagery and exploitation
+  - Children and teens
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3485,6 +5157,15 @@ bills:
     party: D
     state: VT
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Transparency and labeling
+  - Copyright and creative work
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-07-24'
@@ -3499,6 +5180,14 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 4
+  parties:
+    D: 3
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -3515,6 +5204,14 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-07-31'
@@ -3534,6 +5231,14 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
+  - Jobs and workers
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-07-31'
@@ -3550,6 +5255,13 @@ bills:
     party: D
     state: CO
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3565,6 +5277,13 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3582,6 +5301,13 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3599,6 +5325,10 @@ bills:
     party: R
     state: TX
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3618,6 +5348,14 @@ bills:
     party: R
     state: UT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3634,6 +5372,12 @@ bills:
     party: D
     state: IL
     district: 0
+  cosponsors: 5
+  parties:
+    D: 3
+    R: 2
+    I: 1
+  bipartisan: true
   stage: 1
   last_action: 'Read twice and referred to the Committee on the Judiciary. (text:
     CR S6836-6838)'
@@ -3649,6 +5393,13 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Committee on Homeland Security and Governmental Affairs. Hearings held.
   last_action_date: '2026-09-30'
@@ -3664,6 +5415,12 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3680,6 +5437,16 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 20
+  parties:
+    D: 14
+    R: 7
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Transparency and labeling
+  - Criminal justice
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 406.
@@ -3695,6 +5462,14 @@ bills:
     party: R
     state: LA
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Education
+  - Research and innovation
+  - Privacy and surveillance
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3710,6 +5485,13 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3727,6 +5509,15 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 5
+  parties:
+    D: 3
+    R: 3
+  bipartisan: true
+  topics:
+  - Chips and compute
+  - Research and innovation
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -3743,6 +5534,14 @@ bills:
     party: R
     state: UT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Liability and courts
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3759,6 +5558,13 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Select Committee on Intelligence.
   last_action_date: '2025-11-19'
@@ -3774,6 +5580,15 @@ bills:
     party: R
     state: PA
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Chips and compute
+  - Energy and data centers
   stage: 1
   last_action: 'Committee on Energy and Natural Resources Subcommittee on Energy.
     Hearings held. With printed Hearing: S.Hrg. 119-366.'
@@ -3789,6 +5604,12 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3805,6 +5626,13 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3821,6 +5649,13 @@ bills:
     party: D
     state: NH
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -3838,6 +5673,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 4
+  parties:
+    R: 3
+    D: 2
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -3856,6 +5699,16 @@ bills:
     party: R
     state: UT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
+  - Criminal justice
+  - Telecommunications
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3871,6 +5724,12 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3887,6 +5746,14 @@ bills:
     party: D
     state: NJ
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -3903,6 +5770,14 @@ bills:
     party: R
     state: TX
     district: 0
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Education
+  - National security
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-12-11'
@@ -3917,6 +5792,13 @@ bills:
     party: D
     state: MN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3932,11 +5814,40 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 10
+  parties:
+    D: 10
+    I: 1
+  bipartisan: false
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
   last_action_date: '2025-12-17'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/3557/all-info
+- number: SB3563
+  title: A bill to require the Secretary of Defense assess and, as appropriate, implement
+    open technical standards for digital content provenance, and for other purposes.
+  summary: A bill to require the Secretary of Defense assess and, as appropriate,
+    implement open technical standards for digital content provenance, and for other
+    purposes.
+  authors:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
+  - Transparency and labeling
+  stage: 1
+  last_action: Read twice and referred to the Committee on Armed Services.
+  last_action_date: '2025-12-18'
+  url: https://www.congress.gov/bill/119th-congress/senate-bill/3563/all-info
 - number: SB3586
   title: AI for Mainstreet Act
   summary: A bill to amend the Small Business Act to require small business development
@@ -3948,6 +5859,13 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 7
+  parties:
+    D: 4
+    R: 4
+  bipartisan: true
+  topics:
+  - Small business
   stage: 1
   last_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
   last_action_date: '2026-01-07'
@@ -3963,6 +5881,12 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 6
+  parties:
+    D: 7
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -3979,6 +5903,13 @@ bills:
     party: D
     state: NJ
     district: 0
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -3995,6 +5926,15 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Transparency and labeling
+  - Copyright and creative work
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-02-10'
@@ -4010,6 +5950,13 @@ bills:
     party: R
     state: KS
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Small business
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4027,6 +5974,13 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Star Print ordered on the bill.
   last_action_date: '2026-03-19'
@@ -4041,6 +5995,14 @@ bills:
     party: R
     state: KS
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4056,6 +6018,15 @@ bills:
     party: R
     state: MT
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Deepfakes and digital replicas
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4073,6 +6044,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4088,6 +6067,13 @@ bills:
     party: R
     state: NC
     district: 0
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4103,6 +6089,12 @@ bills:
     party: D
     state: MI
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-03-17'
@@ -4118,6 +6110,14 @@ bills:
     party: R
     state: MS
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Liability and courts
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -4132,6 +6132,14 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Privacy and surveillance
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 753.
@@ -4148,6 +6156,12 @@ bills:
     party: I
     state: VT
     district: 0
+  cosponsors: 0
+  parties:
+    I: 1
+  bipartisan: false
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4164,6 +6178,10 @@ bills:
     party: D
     state: HI
     district: 0
+  cosponsors: 5
+  parties:
+    D: 6
+  bipartisan: false
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4182,6 +6200,13 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Privacy and surveillance
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-04-27'
@@ -4198,6 +6223,15 @@ bills:
     party: R
     state: TX
     district: 0
+  cosponsors: 4
+  parties:
+    R: 3
+    D: 2
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
+  - Health care
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 754.
@@ -4213,6 +6247,13 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4229,6 +6270,13 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 7
+  parties:
+    D: 4
+    R: 4
+  bipartisan: true
+  topics:
+  - Chips and compute
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4246,6 +6294,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 12
+  parties:
+    D: 7
+    R: 6
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -4262,6 +6318,14 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4278,6 +6342,14 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 15
+  parties:
+    D: 8
+    R: 8
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 446.
@@ -4294,6 +6366,13 @@ bills:
     party: R
     state: NC
     district: 0
+  cosponsors: 5
+  parties:
+    D: 3
+    R: 3
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Agriculture, Nutrition,
     and Forestry.
@@ -4309,6 +6388,13 @@ bills:
     party: D
     state: NY
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-02'
@@ -4324,6 +6410,16 @@ bills:
     party: R
     state: LA
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Sexual imagery and exploitation
+  - Children and teens
+  - Chatbots and companions
+  - Criminal justice
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-06-03'
@@ -4340,6 +6436,13 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-04'
@@ -4356,6 +6459,12 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-08'
@@ -4375,6 +6484,14 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Health care
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Read twice and referred to the Committee on Environment and Public
     Works.
@@ -4391,6 +6508,14 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4408,6 +6533,14 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Research and innovation
+  - Transparency and labeling
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -4424,6 +6557,13 @@ bills:
     party: R
     state: FL
     district: 0
+  cosponsors: 3
+  parties:
+    R: 4
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -4440,6 +6580,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Energy and data centers
   stage: 1
   last_action: Read twice and referred to the Committee on Energy and Natural Resources.
   last_action_date: '2026-06-11'
@@ -4456,6 +6604,15 @@ bills:
     party: D
     state: OR
     district: 0
+  cosponsors: 5
+  parties:
+    D: 5
+    I: 1
+  bipartisan: false
+  topics:
+  - Elections
+  - Government use of AI
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2026-06-11'
@@ -4470,6 +6627,12 @@ bills:
     party: I
     state: VT
     district: 0
+  cosponsors: 0
+  parties:
+    I: 1
+  bipartisan: false
+  topics:
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-06-18'
@@ -4484,6 +6647,14 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 6
+  parties:
+    D: 6
+    I: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4502,6 +6673,16 @@ bills:
     party: R
     state: UT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Children and teens
+  - Privacy and surveillance
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4517,6 +6698,13 @@ bills:
     party: D
     state: HI
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4532,6 +6720,14 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Chatbots and companions
+  - Health care
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4549,6 +6745,13 @@ bills:
     party: R
     state: FL
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4566,6 +6769,13 @@ bills:
     party: R
     state: MT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4583,6 +6793,14 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4599,6 +6817,14 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Agentic AI
+  - Automated decisions and bias
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4615,6 +6841,15 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Energy and data centers
+  - Transparency and labeling
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-07-21'
@@ -4630,6 +6865,13 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-07-21'
@@ -4645,6 +6887,15 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Sexual imagery and exploitation
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -4661,6 +6912,13 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - National security
+  - Privacy and surveillance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4676,6 +6934,14 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Jobs and workers
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -4690,6 +6956,15 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Chatbots and companions
+  - Transparency and labeling
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4708,6 +6983,14 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Elections
+  - Government use of AI
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2026-07-27'
@@ -4722,6 +7005,14 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4737,6 +7028,13 @@ bills:
     party: D
     state: IL
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Children and teens
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2026-12-11'
@@ -4751,6 +7049,12 @@ bills:
     party: R
     state: MT
     district: 0
+  cosponsors: 4
+  parties:
+    R: 5
+  bipartisan: false
+  topics:
+  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4768,6 +7072,17 @@ bills:
     party: D
     state: OR
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Elections
+  - Government use of AI
+  - Transparency and labeling
+  - Liability and courts
+  - Consumer protection
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-04'
@@ -4783,6 +7098,15 @@ bills:
     party: R
     state: TN
     district: 0
+  cosponsors: 5
+  parties:
+    D: 3
+    R: 3
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -4800,6 +7124,14 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-06'
@@ -4815,6 +7147,12 @@ bills:
     party: D
     state: MI
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-08-06'
@@ -4830,6 +7168,13 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -4845,6 +7190,13 @@ bills:
     party: R
     state: OH
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Foreign Relations.
   last_action_date: '2026-08-07'
@@ -4859,6 +7211,10 @@ bills:
     party: R
     state: LA
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4874,6 +7230,13 @@ bills:
     party: D
     state: DE
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4890,6 +7253,13 @@ bills:
     party: I
     state: VT
     district: 0
+  cosponsors: 0
+  parties:
+    I: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4905,6 +7275,12 @@ bills:
     party: D
     state: AZ
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-09-24'
@@ -4919,6 +7295,12 @@ bills:
     party: D
     state: MA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4934,6 +7316,12 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Government use of AI
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4949,6 +7337,13 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 2
+  parties:
+    R: 2
+    D: 1
+  bipartisan: true
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-09-29'
@@ -4964,6 +7359,15 @@ bills:
     party: D
     state: MI
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Government use of AI
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -4981,6 +7385,12 @@ bills:
     party: D
     state: HI
     district: 0
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-09-30'
@@ -4997,6 +7407,14 @@ bills:
     party: D
     state: VA
     district: 0
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Transparency and labeling
+  - Financial services
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -5012,6 +7430,13 @@ bills:
     party: D
     state: MI
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-11-30'
@@ -5028,6 +7453,12 @@ bills:
     party: D
     state: CA
     district: 0
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5043,6 +7474,12 @@ bills:
     party: D
     state: CT
     district: 0
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-12-09'
@@ -5058,6 +7495,12 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Energy and data centers
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5080,6 +7523,13 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: Read twice and referred to the Select Committee on Intelligence.
   last_action_date: '2026-12-10'
@@ -5097,6 +7547,12 @@ bills:
     party: R
     state: AR
     district: 0
+  cosponsors: 1
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Frontier models and safety
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5113,6 +7569,11 @@ bills:
     party: R
     state: TN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-12-10'
@@ -5132,6 +7593,15 @@ bills:
     party: R
     state: SD
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Education
+  - Research and innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5150,6 +7620,12 @@ bills:
     party: R
     state: MO
     district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -5168,6 +7644,14 @@ bills:
     party: R
     state: IN
     district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.

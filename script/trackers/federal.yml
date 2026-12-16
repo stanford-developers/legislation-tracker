@@ -21,7 +21,9 @@ titles: { House: Representative, Senate: Senator }
 search: >-
   "artificial intelligence" OR "machine learning" OR "automated decision" OR
   "generative" OR "large language model" OR "frontier model" OR "deepfake" OR
-  "digital replica" OR "chatbot" OR "algorithmic"
+  "digital replica" OR "chatbot" OR "deceptive media" OR
+  "artificial voice" OR "computer-generated" OR "content provenance" OR
+  "digitally altered" OR "algorithmic"
 
 title_patterns:
   - artificial intelligence
@@ -36,6 +38,12 @@ title_patterns:
   - digital replica
   - synthetic (media|content|image)
   - chatbot
+  - deceptive media
+  - artificial voice
+  - computer-generated
+  - provenance
+  - digitally altered
+  - forged images
 
 # By bill number as LegiScan writes it ("HB1234", "SB5"). `include` also takes
 # joint resolutions (HJR, SJR), which are otherwise left out.

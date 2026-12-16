@@ -1,0 +1,932 @@
+# California AI bills, from LegiScan. Generated — do not edit by hand.
+# Settings: script/trackers/california-2023.yml. To refresh: ruby script/update.rb california-2023
+---
+session: 2023-2024 Session
+years: 2023–2024
+session_ended: true
+fetched: '2026-12-16'
+bills:
+- number: AB302
+  title: 'Department of Technology: high-risk automated decision systems: inventory.'
+  summary: An act to add Section 11546.45.5 to the Government Code, relating to automated
+    decision systems.
+  authors:
+  - name: Chris Ward
+    title: Assemblymember
+    party: D
+    district: 78
+  - name: Benjamin Allen
+    title: Senator
+    party: D
+    district: 24
+  cosponsors: 1
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 800, Statutes of 2023.
+  last_action_date: '2023-10-13'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB302
+- number: AB331
+  title: Automated decision tools.
+  summary: An act to add Chapter 25 (commencing with Section 22756) to Division 8
+    of the Business and Professions Code, relating to artificial intelligence.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: 'From committee: Filed with the Chief Clerk pursuant to Joint Rule
+    56.'
+  last_action_date: '2024-02-01'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB331
+- number: AB1008
+  title: 'California Consumer Privacy Act of 2018: personal information.'
+  summary: An act to amend Section 1798.140 of the Civil Code, relating to privacy.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Privacy and surveillance
+  - Consumer protection
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 802, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1008
+- number: AB1791
+  title: Digital content provenance.
+  summary: An act to add Chapter 11.1 (commencing with Section 21760) to Division
+    8 of the Business and Professions Code, relating to social media platforms.
+  authors:
+  - name: Akilah Weber Pierson
+    title: Assemblymember
+    party: D
+    district: 79
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
+  stage: 3
+  ended: true
+  last_action: 'In committee: Held under submission.'
+  last_action_date: '2024-08-15'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1791
+- number: AB1831
+  title: 'Crimes: child pornography.'
+  summary: An act to amend Sections 311, 311.2, 311.11, and 311.12 of the Penal Code,
+    relating to crimes.
+  authors:
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  - name: Kate Sanchez
+    title: Assemblymember
+    party: R
+    district: 71
+  - name: Aisha Wahab
+    title: Senator
+    party: D
+    district: 10
+  - name: Benjamin Allen
+    title: Senator
+    party: D
+    district: 24
+  - name: Bob Archuleta
+    title: Senator
+    party: D
+    district: 30
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  - name: Monique Limon
+    title: Senator
+    party: D
+    district: 19
+  - name: Rosilicie Ochoa Bogh
+    title: Senator
+    party: R
+    district: 23
+  - name: Anthony Portantino
+    title: Senator
+    party: D
+    district: 25
+  - name: Susan Rubio
+    title: Senator
+    party: D
+    district: 22
+  - name: Henry Stern
+    title: Senator
+    party: D
+    district: 27
+  cosponsors: 19
+  parties:
+    D: 21
+    R: 9
+  bipartisan: true
+  topics:
+  - Sexual imagery and exploitation
+  - Children and teens
+  - Criminal justice
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 926, Statutes of 2024.
+  last_action_date: '2024-09-29'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1831
+- number: AB1836
+  title: 'Use of likeness: digital replica.'
+  summary: An act to amend Section 3344.1 of the Civil Code, relating to intellectual
+    property.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
+  last_action_date: '2024-09-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1836
+- number: AB2013
+  title: 'Generative artificial intelligence: training data transparency.'
+  summary: An act to add Title 15.2 (commencing with Section 3110) to Part 4 of Division
+    3 of the Civil Code, relating to artificial intelligence.
+  authors:
+  - name: Jacqui Irwin
+    title: Assemblymember
+    party: D
+    district: 42
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
+  - Copyright and creative work
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 817, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2013
+- number: AB2355
+  title: 'Political Reform Act of 1974: political advertisements: artificial intelligence.'
+  summary: An act to amend Sections 84504, 84504.1, 84504.2, 84504.3, 84054.4, and
+    84504.5 of, and to add Section 84514 to, the Government Code, relating to the
+    Political Reform Act of 1974.
+  authors:
+  - name: Sabrina Cervantes
+    title: Assemblymember
+    party: D
+    district: 58
+  - name: Wendy Carrillo
+    title: Assemblymember
+    party: D
+    district: 52
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Elections
+  - Consumer protection
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 260, Statutes of 2024.
+  last_action_date: '2024-09-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2355
+- number: AB2512
+  title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
+  summary: An act to amend Section 2871 of the Public Utilities Code, relating to
+    telecommunications.
+  authors:
+  - name: Jim Patterson
+    title: Assemblymember
+    party: R
+    district: 8
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Telecommunications
+  stage: 1
+  ended: true
+  last_action: Re-referred to Com. on C. & C.
+  last_action_date: '2024-02-27'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2512
+- number: AB2602
+  title: 'Contracts against public policy: personal or professional services: digital
+    replicas.'
+  summary: An act to add Section 927 to the Labor Code, relating to employment.
+  authors:
+  - name: Isaac Bryan
+    title: Assemblymember
+    party: D
+    district: 55
+  - name: Laura Friedman
+    title: Assemblymember
+    party: D
+    district: 44
+  - name: Ash Kalra
+    title: Assemblymember
+    party: D
+    district: 25
+  - name: Matt Haney
+    title: Assemblymember
+    party: D
+    district: 17
+  cosponsors: 2
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Jobs and workers
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 259, Statutes of 2024.
+  last_action_date: '2024-09-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2602
+- number: AB2652
+  title: 'State Department of Education: artificial intelligence working group.'
+  summary: An act to add Section 33328.5 to the Education Code, relating to the State
+    Department of Education.
+  authors:
+  - name: Al Muratsuchi
+    title: Assemblymember
+    party: D
+    district: 66
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Education
+  stage: 1
+  ended: true
+  last_action: 'In committee: Held under submission.'
+  last_action_date: '2024-05-16'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2652
+- number: AB2655
+  title: Defending Democracy from Deepfake Deception Act of 2024.
+  summary: An act to amend Section 35 of the Code of Civil Procedure, and to add Chapter
+    7 (commencing with Section 20510) to Division 20 of the Elections Code, relating
+    to elections.
+  authors:
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  - name: Gail Pellerin
+    title: Assemblymember
+    party: D
+    district: 28
+  - name: Sabrina Cervantes
+    title: Assemblymember
+    party: D
+    district: 58
+  cosponsors: 1
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Elections
+  - Liability and courts
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 261, Statutes of 2024.
+  last_action_date: '2024-09-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2655
+- number: AB2811
+  title: 'Attorneys: court filings: artificial intelligence.'
+  summary: An act to add Section 6068.1 to the Business and Professions Code, relating
+    to artificial intelligence.
+  authors:
+  - name: Josh Lowenthal
+    title: Assemblymember
+    party: D
+    district: 69
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
+  stage: 1
+  ended: true
+  last_action: 'In committee: Set, first hearing. Hearing canceled at the request
+    of author.'
+  last_action_date: '2024-04-01'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2811
+- number: AB2839
+  title: 'Elections: deceptive media in advertisements.'
+  summary: An act to amend Section 35 of the Code of Civil Procedure, and to add Section
+    20012 to the Elections Code, relating to elections, and declaring the urgency
+    thereof, to take effect immediately.
+  authors:
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  - name: Gail Pellerin
+    title: Assemblymember
+    party: D
+    district: 28
+  - name: Sabrina Cervantes
+    title: Assemblymember
+    party: D
+    district: 58
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  - name: Bill Dodd
+    title: Senator
+    party: D
+    district: 3
+  cosponsors: 7
+  parties:
+    D: 12
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Elections
+  - Liability and courts
+  - Consumer protection
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 262, Statutes of 2024.
+  last_action_date: '2024-09-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2839
+- number: AB2876
+  title: 'Pupil instruction: media literacy: artificial intelligence literacy: curriculum
+    frameworks: instructional materials.'
+  summary: An act to amend Section 33548 of the Education Code, relating to pupil
+    instruction.
+  authors:
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Education
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 927, Statutes of 2024.
+  last_action_date: '2024-09-29'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2876
+- number: AB2877
+  title: 'California Consumer Privacy Act of 2018: artificial intelligence: training.'
+  summary: An act to amend Sections 1798.99.90, 1798.121, 1798.130, 1798.140, 1798.145,
+    1798.185, and 1798.199.40 of, and to add Section 1798.199.41 to, the Civil Code,
+    relating to privacy.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Privacy and surveillance
+  - Consumer protection
+  stage: 3
+  ended: true
+  last_action: 'In committee: Held under submission.'
+  last_action_date: '2024-08-15'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2877
+- number: AB2885
+  title: Artificial intelligence.
+  summary: An act to amend Section 22675 of the Business and Professions Code, to
+    amend Section 75002 of the Education Code, and to amend Sections 11546.45.5, 11547.5,
+    and 53083.1 of the Government Code, relating to artificial intelligence.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  - name: Tom Umberg
+    title: Senator
+    party: D
+    district: 34
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 843, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2885
+- number: AB2905
+  title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
+  summary: An act to amend Section 2874 of the Public Utilities Code, relating to
+    telecommunications.
+  authors:
+  - name: Jim Patterson
+    title: Assemblymember
+    party: R
+    district: 8
+  - name: Evan Low
+    title: Assemblymember
+    party: D
+    district: 26
+  cosponsors: 0
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Telecommunications
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 316, Statutes of 2024.
+  last_action_date: '2024-09-20'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2905
+- number: AB2930
+  title: Automated decision systems.
+  summary: An act to add Chapter 25 (commencing with Section 22756) to Division 8
+    of the Business and Professions Code, relating to artificial intelligence.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  stage: 4
+  ended: true
+  last_action: Ordered to inactive file at the request of Senator Umberg.
+  last_action_date: '2024-08-31'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2930
+- number: AB3030
+  title: 'Health care services: artificial intelligence.'
+  summary: An act to add Chapter 2.13 (commencing with Section 1339.75) to Division
+    2 of the Health and Safety Code, relating to health care services.
+  authors:
+  - name: Lisa Calderon
+    title: Assemblymember
+    party: D
+    district: 56
+  - name: Susan Rubio
+    title: Senator
+    party: D
+    district: 22
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Health care
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State - Chapter 848, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3030
+- number: AB3050
+  title: Artificial intelligence.
+  summary: An act to add Section 11547.6 to the Government Code, relating to state
+    government.
+  authors:
+  - name: Evan Low
+    title: Assemblymember
+    party: D
+    district: 26
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  stage: 1
+  ended: true
+  last_action: Referred to Coms. on P. & C.P. and JUD.
+  last_action_date: '2024-03-21'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3050
+- number: AB3058
+  title: 'California Unconditional Benefit Program: employment replaced by automation
+    or artificial intelligence: pilot program.'
+  summary: An act to add and repeal Part 5 (commencing with Section 4800) of Division
+    1 of the Unemployment Insurance Code, relating to benefits.
+  authors:
+  - name: Evan Low
+    title: Assemblymember
+    party: D
+    district: 26
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  stage: 1
+  ended: true
+  last_action: 'In committee: Set, first hearing. Hearing canceled at the request
+    of author.'
+  last_action_date: '2024-04-08'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3058
+- number: AB3095
+  title: Artificial intelligence.
+  summary: An act relating to technology.
+  authors:
+  - name: Marie Waldron
+    title: Assemblymember
+    party: R
+    district: 75
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  stage: 0
+  ended: true
+  last_action: From printer. May be heard in committee March 18.
+  last_action_date: '2024-02-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3095
+- number: AB3204
+  title: Data Digesters Registration Act.
+  summary: An act to add Title 1.81.8 (commencing with Section 1798.321) to Part 4
+    of Division 3 of the Civil Code, relating to data digesters.
+  authors:
+  - name: Rebecca Bauer-Kahan
+    title: Assemblymember
+    party: D
+    district: 16
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  stage: 1
+  ended: true
+  last_action: 'In committee: Held under submission.'
+  last_action_date: '2024-05-16'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3204
+- number: AB3211
+  title: California Digital Content Provenance Standards.
+  summary: An act to add Chapter 41 (commencing with Section 22949.90) to Division
+    8 of the Business and Professions Code, relating to artificial intelligence.
+  authors:
+  - name: Buffy Wicks
+    title: Assemblymember
+    party: D
+    district: 14
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
+  stage: 4
+  ended: true
+  last_action: Ordered to inactive file at the request of Senator Gonzalez.
+  last_action_date: '2024-08-31'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3211
+- number: SB313
+  title: 'Department of Technology: Office of Artificial Intelligence: state agency
+    public interface: use of AI.'
+  summary: An act to add Chapter 5.9 (commencing with Section 11549.80) to Part 1
+    of Division 3 of Title 2 of, the Government Code, relating to state government.
+  authors:
+  - name: Bill Dodd
+    title: Senator
+    party: D
+    district: 3
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Government use of AI
+  stage: 1
+  ended: true
+  last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
+  last_action_date: '2024-02-01'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB313
+- number: SB892
+  title: 'Public contracts: automated decision systems: procurement standards.'
+  summary: An act to add Section 12100.1 to the Public Contract Code, relating to
+    public contracts.
+  authors:
+  - name: Steve Padilla
+    title: Senator
+    party: D
+    district: 18
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Government use of AI
+  stage: 7
+  ended: true
+  last_action: In Senate. Consideration of Governor's veto pending.
+  last_action_date: '2024-09-20'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB892
+- number: SB893
+  title: California Artificial Intelligence Research Hub.
+  summary: An act to add Chapter 5.1 (commencing with Section 11530) to Part 1 of
+    Division 3 of Title 2 of the Government Code, relating to artificial intelligence.
+  authors:
+  - name: Steve Padilla
+    title: Senator
+    party: D
+    district: 18
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Research and innovation
+  stage: 3
+  ended: true
+  last_action: 'August 15 hearing: Held in committee and under submission.'
+  last_action_date: '2024-08-15'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB893
+- number: SB896
+  title: Generative Artificial Intelligence Accountability Act.
+  summary: An act to add Chapter 5.9 (commencing with Section 11549.63) to Part 1
+    of Division 3 of Title 2 of the Government Code, relating to artificial intelligence.
+  authors:
+  - name: Bill Dodd
+    title: Senator
+    party: D
+    district: 3
+  - name: Evan Low
+    title: Assemblymember
+    party: D
+    district: 26
+  - name: Devon Mathis
+    title: Assemblymember
+    party: R
+    district: 33
+  - name: Akilah Weber Pierson
+    title: Assemblymember
+    party: D
+    district: 79
+  cosponsors: 1
+  parties:
+    D: 4
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 928, Statutes of 2024.
+  last_action_date: '2024-09-29'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB896
+- number: SB926
+  title: 'Crimes: distribution of intimate images.'
+  summary: An act to amend Section 647 of the Penal Code, relating to crimes.
+  authors:
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  - name: Aisha Wahab
+    title: Senator
+    party: D
+    district: 10
+  - name: Diane Dixon
+    title: Assemblymember
+    party: R
+    district: 72
+  - name: Pilar Schiavo
+    title: Assemblymember
+    party: D
+    district: 40
+  - name: Akilah Weber Pierson
+    title: Assemblymember
+    party: D
+    district: 79
+  cosponsors: 1
+  parties:
+    D: 4
+    R: 2
+  bipartisan: true
+  topics:
+  - Sexual imagery and exploitation
+  - Criminal justice
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 289, Statutes of 2024.
+  last_action_date: '2024-09-19'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB926
+- number: SB942
+  title: California AI Transparency Act.
+  summary: An act to add Chapter 25 (commencing with Section 22757) to Division 8
+    of the Business and Professions Code, relating to consumer protection.
+  authors:
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
+  - Consumer protection
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 291, Statutes of 2024.
+  last_action_date: '2024-09-19'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB942
+- number: SB970
+  title: Artificial intelligence technology.
+  summary: An act to add Chapter 22.7 (commencing with Section 22650) to Division
+    8 of the Business and Professions Code, to amend Section 3344 of the Civil Code,
+    to add Article 2.5 (commencing with Section 1425) to Chapter 1 of Division 11
+    of the Evidence Code, and to add Chapter 9 (commencing with Section 540) to Title
+    13 of Part 1 of the Penal Code, relating to artificial intelligence technology.
+  authors:
+  - name: Angelique Ashby
+    title: Senator
+    party: D
+    district: 8
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
+  stage: 1
+  ended: true
+  last_action: 'May 16 hearing: Held in committee and under submission.'
+  last_action_date: '2024-05-16'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB970
+- number: SB981
+  title: Sexually explicit digital images.
+  summary: An act to add Chapter 22.7 (commencing with Section 22670) to Division
+    8 of the Business and Professions Code, relating to social media platforms.
+  authors:
+  - name: Aisha Wahab
+    title: Senator
+    party: D
+    district: 10
+  - name: Akilah Weber Pierson
+    title: Assemblymember
+    party: D
+    district: 79
+  cosponsors: 1
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - Sexual imagery and exploitation
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 292, Statutes of 2024.
+  last_action_date: '2024-09-19'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB981
+- number: SB1047
+  title: Safe and Secure Innovation for Frontier Artificial Intelligence Models Act.
+  summary: An act to add Chapter 22.6 (commencing with Section 22602) to Division
+    8 of the Business and Professions Code, and to add Sections 11547.6 and 11547.6.1
+    to the Government Code, relating to artificial intelligence.
+  authors:
+  - name: Scott Wiener
+    title: Senator
+    party: D
+    district: 11
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Research and innovation
+  stage: 7
+  ended: true
+  last_action: In Senate. Consideration of Governor's veto pending.
+  last_action_date: '2024-09-29'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1047
+- number: SB1120
+  title: 'Health care coverage: utilization review.'
+  summary: An act to amend Section 1367.01 of the Health and Safety Code, and to amend
+    Section 10123.135 of the Insurance Code, relating to health care coverage.
+  authors:
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Health care
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 879, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1120
+- number: SB1154
+  title: California Preventing Algorithmic Collusion Act of 2024.
+  summary: An act to add Chapter 8 (commencing with Section 17370) to Part 2 of Division
+    7 of the Business and Professions Code, relating to business regulations.
+  authors:
+  - name: Melissa Hurtado
+    title: Senator
+    party: D
+    district: 16
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: Set for hearing April 23.
+  last_action_date: '2024-04-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1154
+- number: SB1235
+  title: 'Public postsecondary education: Artificial Intelligence and Deepfake Working
+    Group.'
+  summary: An act to add Chapter 8 (commencing with Section 99500) to Part 65 of Division
+    14 of Title 3 of the Education Code, relating to public postsecondary education.
+  authors:
+  - name: Lena Gonzalez
+    title: Senator
+    party: D
+    district: 33
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Education
+  stage: 1
+  ended: true
+  last_action: April 24 set for first hearing canceled at the request of author.
+  last_action_date: '2024-04-24'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1235
+- number: SB1288
+  title: 'Public schools: artificial intelligence working group.'
+  summary: An act to add and repeal Section 33328.5 of the Education Code, relating
+    to public schools.
+  authors:
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  - name: Al Muratsuchi
+    title: Assemblymember
+    party: D
+    district: 66
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  cosponsors: 1
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Education
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 893, Statutes of 2024.
+  last_action_date: '2024-09-28'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1288

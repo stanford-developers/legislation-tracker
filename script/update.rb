@@ -3,8 +3,14 @@
 
 # Refreshes the bill data for each tracker from the LegiScan API.
 #
-#   ruby script/update.rb              # every tracker
-#   ruby script/update.rb california   # just one
+#   ruby script/update.rb                  # the current sessions
+#   ruby script/update.rb california-2025  # one tracker, current or past
+#   ruby script/update.rb --force ...      # skip the once-a-week limit
+#
+# LegiScan caps the account's total requests, so each tracker refreshes at
+# most once every 7 days (last runs are kept in .legiscan-cache/runs.json);
+# asking sooner skips it. Past sessions are finished, so a bare run leaves
+# them alone: name one to refresh it.
 #
 # Each tracker's settings (which legislature and session, what counts as an AI
 # bill, hand corrections, how that legislature words each step) live in
@@ -51,7 +57,19 @@ abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY."
 
 class TrackerError < StandardError; end
 
+# Topic tags found automatically, shared by every tracker: topic name =>
+# regexes matched against each bill's title, summary and LegiScan subjects.
+# Hand tags in _data/<tracker>/topics.yml are added on top of these.
+TOPIC_RULES = YAML.load_file(File.join(ROOT, "script", "topics.yml"))
+                  .to_h { |name, sources| [name, Regexp.new(Array(sources).join("|"), Regexp::IGNORECASE)] }
+
+WEEK = 7
+RUNS_FILE = File.join(CACHE_DIR, "runs.json")
+FORCE = !ARGV.delete("--force").nil?
+$requests = 0
+
 def api(op, params = {})
+  $requests += 1
   uri = URI(API)
   uri.query = URI.encode_www_form({ key: KEY, op: op }.merge(params))
   response = Net::HTTP.get_response(uri)
@@ -140,7 +158,16 @@ def update(name)
   end
   data_dir = File.join(ROOT, "_data", name)
   output = File.join(data_dir, "bills.yml")
-  puts "== #{settings["name"]}"
+  puts "== #{name}"
+
+  runs = File.exist?(RUNS_FILE) ? JSON.parse(File.read(RUNS_FILE)) : {}
+  last = runs[name] && Date.parse(runs[name])
+  if last && !FORCE && Date.today < last + WEEK
+    puts "Skipped: refreshed #{last}; next refresh allowed #{last + WEEK}. (--force overrides.)"
+    return
+  end
+  FileUtils.mkdir_p(CACHE_DIR)
+  File.write(RUNS_FILE, JSON.pretty_generate(runs.merge(name => Date.today.to_s)))
 
   year = Integer(settings.fetch("session"))
   session = api("getSessionList", state: settings.fetch("state"))["sessions"].find do |s|
@@ -155,7 +182,7 @@ def update(name)
   loop do
     result = api("getSearchRaw", id: session["session_id"], query: settings.fetch("search").squeeze(" ").strip,
                                  page: page)["searchresult"]
-    result["results"].each { |r| candidates[r["bill_id"]] = r["change_hash"] }
+    Array(result["results"]).each { |r| candidates[r["bill_id"]] = r["change_hash"] }
     break if page >= result.dig("summary", "page_total").to_i
 
     page += 1
@@ -212,11 +239,24 @@ def update(name)
                       "district" => s["district"].to_s[/\d+/].to_i }.compact
                   end
 
+    # Everyone who signed on — authors, coauthors and cosponsors — by party.
+    # A bill is bipartisan when both a Democrat and a Republican are on it.
+    signers = bill.fetch("sponsors", []).select { |s| s["committee_sponsor"].to_i.zero? }
+    parties = signers.map { |s| s["party"].to_s }.reject(&:empty?).tally
+    title = bill["title"].to_s.strip
+    summary = bill["description"].to_s.strip
+    subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
+    topics = TOPIC_RULES.select { |_, rule| rule.match?("#{title} #{summary} #{subjects.join(" ")}") }.keys
+
     bills << {
       "number" => number,
-      "title" => bill["title"].to_s.strip,
-      "summary" => bill["description"].to_s.strip,
+      "title" => title,
+      "summary" => summary,
       "authors" => authors.empty? ? nil : authors,
+      "cosponsors" => [signers.size - authors.size, 0].max,
+      "parties" => parties.empty? ? nil : parties.sort_by { |p, n| [-n, p] }.to_h,
+      "bipartisan" => parties.key?("D") && parties.key?("R"),
+      "topics" => topics.empty? ? nil : topics,
       "stage" => stage,
       # Below the executive's desk, a bill that stopped moving is dead once
       # the session has ended, or earlier if the record says so.
@@ -250,14 +290,14 @@ def update(name)
   puts "Wrote #{bills.size} bills to _data/#{name}/bills.yml."
   puts "  furthest stage reached: #{counts.sort.map { |s, n| "#{s}=#{n}" }.join(', ')}"
 
-  # Topic tags are kept by hand, so a refresh never touches them. Flag tags
-  # whose bill number matches nothing — usually a typo — and untagged bills.
+  # Hand tags are never touched by a refresh. Flag hand tags whose bill number
+  # matches nothing (usually a typo), and bills with no topic of either kind.
   numbers = bills.map { |b| b["number"] }
   topics = File.exist?(File.join(data_dir, "topics.yml")) ? (YAML.load_file(File.join(data_dir, "topics.yml")) || {}) : {}
   stray = topics.keys.map(&:to_s) - numbers
-  untagged = numbers - topics.keys.map(&:to_s)
+  untagged = bills.reject { |b| b["topics"] }.map { |b| b["number"] } - topics.keys.map(&:to_s)
   puts "\n_data/#{name}/topics.yml tags bills that aren't in the set: #{stray.join(', ')}" unless stray.empty?
-  puts "\n#{untagged.size} bills have no topic yet: #{untagged.join(', ')}" unless untagged.empty?
+  puts "\n#{untagged.size} bills match no topic in script/topics.yml and have no hand tag: #{untagged.join(', ')}" unless untagged.empty?
 
   # Hometowns ("D-Menlo Park") are kept by hand where a tracker has them;
   # without one a member shows their state or district.
@@ -275,7 +315,8 @@ def update(name)
   review.sort.each { |line| puts "  #{line}" }
 end
 
-names = ARGV.empty? ? Dir[File.join(TRACKER_DIR, "*.yml")].map { |f| File.basename(f, ".yml") }.sort : ARGV
+current = Dir[File.join(TRACKER_DIR, "*.yml")].sort.reject { |f| YAML.load_file(f).key?("base") }
+names = ARGV.empty? ? current.map { |f| File.basename(f, ".yml") } : ARGV
 failed = false
 names.each do |name|
   abort "No tracker named #{name}; see script/trackers/." unless File.exist?(File.join(TRACKER_DIR, "#{name}.yml"))
@@ -287,4 +328,5 @@ names.each do |name|
   end
   puts
 end
+puts "LegiScan requests this run: #{$requests}."
 exit 1 if failed

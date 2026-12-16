@@ -7,6 +7,6 @@ base: federal
 session: 2025
 
 # Added from the search's title misses: NO FAKES (digital replicas), deepfake
-# exploitation, the AGI steering committee, automated governance.
-include: [HB2794, HB8915, SB1367, SB4591, HB2564, SB2604, SB5648]
+# exploitation, the AGI steering committee, automated governance, AI robocalls (QUIET Act).
+include: [HB2794, HB8915, SB1367, SB4591, HB2564, SB2604, SB5648, HB1027, SB3354]
 exclude: []

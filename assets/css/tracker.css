@@ -13,6 +13,11 @@
   --nav-ink: #4a4a4a;
   --switch-track: #b9b3aa;
   --switch-knob: #ffffff;
+  /* Party colors, used only beside a party letter (D, R) so they never stand
+     in for the cardinal of the Sankey bands. */
+  --dem: #35609f;
+  --rep: #b3473c;
+  --other-party: #a39d93;
 
 
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
@@ -36,6 +41,9 @@
   --nav-ink: #bdb5a8;
   --switch-track: #5c564d;
   --switch-knob: #ece7dd;
+  --dem: #8eaee3;
+  --rep: #e39a8f;
+  --other-party: #6f685e;
 
 }
 
@@ -490,24 +498,34 @@ code {
   margin-top: 1.5rem;
 }
 
-@media (max-width: 600px) {
-  .leg-table th:nth-child(4),
-  .leg-table td:nth-child(4) {
-    display: none;
-  }
+
+/* ---------- Session pages: way back and session switcher ---------- */
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.25rem;
+  margin: 0 0 1.1rem;
+  font-size: 0.88rem;
 }
 
-/* ---------- Session switcher and past sessions ---------- */
+.crumbs-up {
+  color: var(--ink-soft);
+}
+
+.crumbs-up::before {
+  content: "\2190\00a0";
+}
 
 .session-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0 0 1rem;
+  gap: 0.35rem;
 }
 
 .session-nav a {
-  padding: 0.25rem 0.75rem;
+  padding: 0.2rem 0.7rem;
   border: 1px solid var(--rule);
   border-radius: 999px;
   color: var(--ink-soft);
@@ -526,8 +544,303 @@ code {
   color: var(--paper);
 }
 
-.home-past {
-  margin: 1.5rem 0 0;
+/* ---------- Session chooser ---------- */
+
+/* Every row's bar shares one scale, so a session's bar length is its bill
+   count; the segments say how far those bills got. */
+.sess-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.sess-key li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.sess-swatch {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 2px;
+}
+
+.sess-signed { background: var(--cardinal); }
+.sess-vetoed { background: var(--ink); }
+.sess-passed { background: color-mix(in srgb, var(--cardinal) 45%, var(--paper)); }
+.sess-stalled { background: var(--rule); }
+
+:root[data-theme="dark"] .sess-stalled { background: #4a443c; }
+
+.sess-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.sess-row {
+  border-bottom: 1px solid var(--rule);
+}
+
+.sess-link {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  grid-template-areas:
+    "name bar"
+    "years facts";
+  column-gap: 2rem;
+  row-gap: 0.55rem;
+  align-items: center;
+  padding: 1.6rem 0.25rem;
+  color: var(--ink);
+}
+
+.sess-link:hover {
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--paper-alt);
+}
+
+.sess-link:hover .sess-name {
+  color: var(--cardinal);
+}
+
+.sess-name {
+  grid-area: name;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-variant-numeric: lining-nums;
+}
+
+.sess-years {
+  grid-area: years;
+  align-self: start;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.sess-bar {
+  grid-area: bar;
+  display: flex;
+  height: 1.6rem;
+  border-radius: 2px;
+  overflow: hidden;
+  gap: 2px;
+}
+
+.sess-bar > span {
+  min-width: 3px;
+}
+
+.sess-facts {
+  grid-area: facts;
+  align-self: start;
   color: var(--ink-soft);
   font-size: 0.92rem;
+  max-width: var(--measure);
+}
+
+.sess-facts strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* The ChatGPT note hangs under its session like a margin annotation. */
+.sess-note {
+  margin: -0.6rem 0 1.4rem calc(11rem + 2rem + 0.25rem);
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--cardinal);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  .sess-link {
+    grid-template-columns: 1fr;
+    grid-template-areas: "name" "years" "bar" "facts";
+    row-gap: 0.4rem;
+  }
+  .sess-note {
+    margin-left: 0.25rem;
+  }
+}
+
+/* ---------- Home: the two ways in ---------- */
+
+.home-card {
+  gap: 0.35rem;
+  padding: 1.6rem 1.7rem 1.4rem;
+}
+
+.home-card-name {
+  font-size: 2rem;
+}
+
+.home-spark {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  height: 8.5rem;
+  margin: 1.1rem 0 0.4rem;
+  padding-top: 1.2rem;
+}
+
+.home-spark-col {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  text-align: center;
+}
+
+.home-spark-bar {
+  display: block;
+  min-height: 2px;
+  background: var(--cardinal);
+  border-radius: 2px 2px 0 0;
+}
+
+.home-spark-n {
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.2rem;
+}
+
+.home-spark-label {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  border-top: 1px solid var(--ink-soft);
+  padding-top: 0.3rem;
+  white-space: nowrap;
+}
+
+.home-card-go {
+  margin-top: 0.6rem;
+  color: var(--cardinal);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+/* ---------- Filters, bipartisan readout, sponsors column ---------- */
+
+.leg-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 0 0 1.25rem;
+}
+
+.leg-filters .leg-topic-bar {
+  margin: 0;
+}
+
+.leg-sponsor-filter {
+  display: inline-flex;
+  align-self: flex-start;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.leg-sponsor-filter[hidden] {
+  display: none;
+}
+
+.leg-seg {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+
+.leg-seg:hover {
+  color: var(--ink);
+}
+
+.leg-seg[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.leg-more {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--cardinal);
+  background: none;
+  border: 0;
+  padding: 0.3rem 0.4rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.leg-bip {
+  margin: 0 0 2rem;
+  max-width: var(--measure);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.leg-spons {
+  min-width: 7.5rem;
+  white-space: nowrap;
+}
+
+.leg-split {
+  display: flex;
+  width: 6rem;
+  height: 0.45rem;
+  gap: 1px;
+  border-radius: 1px;
+  overflow: hidden;
+  margin: 0.45rem 0 0.25rem;
+}
+
+.leg-d { background: var(--dem); }
+.leg-r { background: var(--rep); }
+.leg-o { background: var(--other-party); }
+
+.leg-split-text {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.leg-bip-mark {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: var(--ink);
+  border: 1px solid var(--ink-soft);
+  border-radius: 3px;
+  padding: 0 0.35rem;
+}
+
+@media (max-width: 600px) {
+  .leg-table th:nth-child(5),
+  .leg-table td:nth-child(5) {
+    display: none;
+  }
 }

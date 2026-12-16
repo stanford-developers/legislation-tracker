@@ -1,0 +1,10 @@
+# 117th Congress, 2021–2022 (archived). Inherits everything from federal.yml
+# except what's set here. To refresh:
+#
+#   ruby script/update.rb federal-117
+
+base: federal
+session: 2021
+
+include: []
+exclude: []

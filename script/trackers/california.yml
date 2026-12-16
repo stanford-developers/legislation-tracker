@@ -22,7 +22,9 @@ titles: { Assembly: Assemblymember, Senate: Senator }
 search: >-
   "artificial intelligence" OR "machine learning" OR "automated decision" OR
   "generative" OR "large language model" OR "frontier model" OR "deepfake" OR
-  "digital replica" OR "chatbot" OR "algorithm" OR "algorithmic"
+  "digital replica" OR "chatbot" OR "deceptive media" OR
+  "artificial voice" OR "computer-generated" OR "content provenance" OR
+  "digitally altered" OR "algorithm" OR "algorithmic"
 
 # Ruby regular expressions, case-insensitive. Bills the search found that
 # match none are printed by the script, so you can add any that belong.
@@ -39,6 +41,11 @@ title_patterns:
   - digital replica
   - synthetic (media|content|image)
   - chatbot
+  - deceptive media
+  - artificial voice
+  - computer-generated
+  - provenance
+  - digitally altered
 
 # Hand curation, by bill number as LegiScan writes it ("AB1018", "SB53").
 # `include` adds bills the filters missed, including constitutional amendments

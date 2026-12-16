@@ -1,30 +1,35 @@
 ---
 layout: default
 ---
+{%- comment -%}
+  Two ways in, California or Congress. Each card's little chart is the
+  number of AI bills in each session since 2021–2022, oldest on the left.
+{%- endcomment -%}
 <div class="wrap page">
   <h1 class="page-title">AI Legislation Tracker</h1>
-  <p class="page-standfirst">Artificial intelligence bills moving through the California Legislature and the U.S. Congress.</p>
+  <p class="page-standfirst">Artificial intelligence bills in the California Legislature and the U.S. Congress, from the session ChatGPT came out in to today.</p>
   <div class="home-cards">
-    {%- assign keys = "california,federal" | split: "," %}
-    {%- for key in keys %}
-    {%- assign d = site.data[key].bills %}
-    <a class="home-card" href="{{ '/' | append: key | append: '/' | relative_url }}">
-      <span class="home-card-name">{% if key == "california" %}California{% else %}Federal{% endif %}</span>
-      {%- if d %}
-      <span class="home-card-count">{{ d.bills.size }}</span>
-      <span class="home-card-note">bills, {{ d.years }} session</span>
-      {%- else %}
-      <span class="home-card-note">No bills yet{% if key == "federal" %}: the 120th Congress convenes January 3, 2027{% endif %}.</span>
-      {%- endif %}
+    {%- assign groups = "california,federal" | split: "," %}
+    {%- for g in groups %}
+    {%- assign sessions = site.sessions[g] %}
+    {%- assign most = 1 %}{% assign total = 0 %}
+    {%- for s in sessions %}{% assign d = site.data[s.key].bills %}{% if d %}{% assign total = total | plus: d.bills.size %}{% if d.bills.size > most %}{% assign most = d.bills.size %}{% endif %}{% endif %}{% endfor %}
+    <a class="home-card" href="{{ '/' | append: g | append: '/' | relative_url }}">
+      <span class="home-card-name">{% if g == "california" %}California{% else %}Federal{% endif %}</span>
+      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}U.S. Congress{% endif %}: {{ total }} bills across {{ sessions.size }} sessions</span>
+      <span class="home-spark" aria-hidden="true">
+        {%- for s in sessions reversed %}
+        {%- assign d = site.data[s.key].bills %}
+        {%- assign n = 0 %}{% if d %}{% assign n = d.bills.size %}{% endif %}
+        <span class="home-spark-col">
+          <span class="home-spark-n">{{ n }}</span>
+          <span class="home-spark-bar" style="height: {{ n | times: 100.0 | divided_by: most }}%"></span>
+          <span class="home-spark-label">{% if s.years %}{{ s.label | split: " " | first }}{% else %}{{ s.label | slice: 0, 4 }}–{{ s.label | slice: 7, 2 }}{% endif %}</span>
+        </span>
+        {%- endfor %}
+      </span>
+      <span class="home-card-go">Choose a session</span>
     </a>
     {%- endfor %}
   </div>
-  <p class="home-past">Past sessions:
-    {%- for key in keys %}
-    {%- for s in site.sessions[key] offset: 1 %}
-    {%- assign pd = site.data[s.key].bills %}
-    <a href="{{ s.url | relative_url }}">{% if key == "california" %}California{% else %}Federal{% endif %}, {{ s.label }}</a>{% if pd %} ({{ pd.bills.size }} bills){% endif %}{% unless forloop.parentloop.last and forloop.last %} ·{% endunless %}
-    {%- endfor %}
-    {%- endfor %}
-  </p>
 </div>

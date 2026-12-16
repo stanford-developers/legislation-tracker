@@ -17,14 +17,16 @@
 {%- assign stages = "Introduced|In committee, first house|On the floor, first house|In committee, second house|On the floor, second house|" | append: desk | append: "|Signed|Vetoed" | split: "|" -%}
 <div class="wrap page">
   {%- assign sessions = site.sessions[include.group] %}
-  {%- if sessions.size > 1 %}
-  <nav class="session-nav" aria-label="Session">
-    {%- for s in sessions %}
-    <a href="{{ s.url | relative_url }}"{% if s.key == include.key %} aria-current="page"{% endif %}>{{ s.label }}</a>
-    {%- endfor %}
+  <nav class="crumbs" aria-label="Session">
+    <a class="crumbs-up" href="{{ '/' | append: include.group | append: '/' | relative_url }}">All {{ include.name }} sessions</a>
+    <span class="session-nav">
+      {%- for s in sessions %}
+      <a href="{{ s.url | relative_url }}"{% if s.key == include.key %} aria-current="page"{% endif %}>{{ s.label }}</a>
+      {%- endfor %}
+    </span>
   </nav>
-  {%- endif %}
-  <h1 class="page-title">AI bills: {{ include.name }}</h1>
+  {%- assign current = sessions | where: "key", include.key | first %}
+  <h1 class="page-title">{% if include.group == "federal" %}{{ current.label }}{% else %}{{ include.name }} {{ current.label }}{% endif %}</h1>
   <p class="page-standfirst">
     {%- if data %}
     How far each of the {{ data.bills.size }} artificial intelligence bills in the
@@ -35,7 +37,15 @@
   </p>
 
   {%- if data %}
-  <div class="leg-topic-bar" id="leg-topic-bar" role="group" aria-label="Filter by topic" hidden></div>
+  <div class="leg-filters">
+    <div class="leg-sponsor-filter" id="leg-sponsor-filter" role="group" aria-label="Filter by sponsors" hidden>
+      <button type="button" class="leg-seg" data-value="" aria-pressed="true">All bills</button>
+      <button type="button" class="leg-seg" data-value="both" aria-pressed="false">Bipartisan</button>
+      <button type="button" class="leg-seg" data-value="one" aria-pressed="false">One party</button>
+    </div>
+    <div class="leg-topic-bar" id="leg-topic-bar" role="group" aria-label="Filter by topic" hidden></div>
+  </div>
+  <p class="leg-bip" id="leg-bip" aria-live="polite" hidden></p>
   <figure class="leg-figure">
     <div class="leg-chart" id="leg-chart" data-executive="{{ include.executive }}" role="img" aria-label="Sankey diagram of how many AI bills reached each stage of the legislative process. The table below lists every bill."></div>
   </figure>
@@ -48,7 +58,7 @@
   <div class="leg-table-wrap">
     <table class="leg-table">
       <thead>
-        <tr><th scope="col">Bill</th><th scope="col">Subject</th><th scope="col">Furthest step</th><th scope="col">Last action</th></tr>
+        <tr><th scope="col">Bill</th><th scope="col">Subject</th><th scope="col">Sponsors</th><th scope="col">Furthest step</th><th scope="col">Last action</th></tr>
       </thead>
       <tbody id="leg-rows">
         {%- for bill in data.bills %}
@@ -58,7 +68,15 @@
             {%- for a in bill.authors %}
             {%- assign city = towns[a.name] %}
             <span class="leg-author">{{ a.title }} {{ a.name | escape }} ({{ a.party }}{% if city %}-{{ city | escape }}{% elsif a.state %}-{{ a.state }}{% else %}, District {{ a.district }}{% endif %})</span>
-            {%- endfor %}</td>
+            {%- endfor %}
+            {%- if bill.cosponsors > 0 %}<span class="leg-author">and {{ bill.cosponsors }} {% if include.group == "california" %}coauthor{% else %}cosponsor{% endif %}{% if bill.cosponsors != 1 %}s{% endif %}</span>{% endif %}</td>
+          {%- assign d = bill.parties.D | default: 0 %}{% assign r = bill.parties.R | default: 0 %}
+          {%- assign others = 0 %}{% for p in bill.parties %}{% unless p[0] == "D" or p[0] == "R" %}{% assign others = others | plus: p[1] %}{% endunless %}{% endfor %}
+          <td class="leg-spons">
+            <span class="leg-split" aria-hidden="true">{% if d > 0 %}<span class="leg-d" style="flex: {{ d }}"></span>{% endif %}{% if r > 0 %}<span class="leg-r" style="flex: {{ r }}"></span>{% endif %}{% if others > 0 %}<span class="leg-o" style="flex: {{ others }}"></span>{% endif %}</span>
+            <span class="leg-split-text">{% if d > 0 %}{{ d }} D{% endif %}{% if d > 0 and r > 0 %}, {% endif %}{% if r > 0 %}{{ r }} R{% endif %}{% if others > 0 %}, {{ others }} other{% endif %}</span>
+            {%- if bill.bipartisan %}<span class="leg-bip-mark">Bipartisan</span>{% endif %}
+          </td>
           <td>{{ stages[bill.stage] }}</td>
           <td class="leg-last">{{ bill.last_action | escape }}{% if bill.last_action_date %}<span class="leg-date">{{ bill.last_action_date | date: "%b %-d, %Y" }}</span>{% endif %}</td>
         </tr>

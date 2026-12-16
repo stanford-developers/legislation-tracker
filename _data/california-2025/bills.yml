@@ -14,6 +14,12 @@ bills:
     title: Assemblymember
     party: D
     district: 6
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 672, Statutes of 2025.
@@ -28,6 +34,13 @@ bills:
     title: Assemblymember
     party: D
     district: 11
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Chatbots and companions
+  - Transparency and labeling
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -42,6 +55,12 @@ bills:
     title: Assemblymember
     party: D
     district: 16
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Copyright and creative work
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -64,6 +83,12 @@ bills:
     title: Senator
     party: D
     district: 39
+  cosponsors: 6
+  parties:
+    D: 9
+  bipartisan: false
+  topics:
+  - Health care
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 615, Statutes of 2025.
@@ -82,6 +107,14 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Elections
+  - Consumer protection
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 333, Statutes of 2026.
@@ -99,6 +132,14 @@ bills:
     title: Assemblymember
     party: D
     district: 23
+  cosponsors: 8
+  parties:
+    D: 8
+    R: 2
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Sexual imagery and exploitation
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 673, Statutes of 2025.
@@ -113,6 +154,13 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 497, Statutes of 2025.
@@ -132,6 +180,12 @@ bills:
     title: Senator
     party: D
     district: 13
+  cosponsors: 1
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 674, Statutes of 2025.
@@ -149,6 +203,12 @@ bills:
     title: Senator
     party: D
     district: 5
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Cybersecurity and infrastructure
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 285, Statutes of 2025.
@@ -169,6 +229,12 @@ bills:
     title: Senator
     party: D
     district: 18
+  cosponsors: 4
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 4
   ended: true
   last_action: Read second time. Ordered to third reading.
@@ -183,6 +249,12 @@ bills:
     title: Assemblymember
     party: D
     district: 16
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Children and teens
   stage: 7
   ended: true
   last_action: Consideration of Governor's veto stricken from file.
@@ -209,6 +281,12 @@ bills:
     title: Senator
     party: D
     district: 11
+  cosponsors: 0
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Audits and oversight
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 178, Statutes of 2026.
@@ -223,6 +301,12 @@ bills:
     title: Assemblymember
     party: D
     district: 51
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Chatbots and companions
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 733, Statutes of 2026.
@@ -237,6 +321,12 @@ bills:
     title: Assemblymember
     party: R
     district: 72
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 116, Statutes of 2026.
@@ -251,6 +341,12 @@ bills:
     title: Assemblymember
     party: D
     district: 44
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -266,6 +362,12 @@ bills:
     title: Assemblymember
     party: D
     district: 18
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Health care
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 854, Statutes of 2026.
@@ -280,6 +382,12 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Chatbots and companions
   stage: 3
   ended: true
   last_action: 'In committee: Set, final hearing. Hearing canceled at the request
@@ -303,6 +411,13 @@ bills:
     title: Senator
     party: D
     district: 18
+  cosponsors: 1
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Padilla.
@@ -317,6 +432,13 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 572, Statutes of 2026.
@@ -359,6 +481,12 @@ bills:
     title: Senator
     party: D
     district: 28
+  cosponsors: 21
+  parties:
+    D: 29
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -373,6 +501,13 @@ bills:
     title: Assemblymember
     party: D
     district: 69
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Privacy and surveillance
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -389,6 +524,13 @@ bills:
     title: Assemblymember
     party: D
     district: 49
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Education
+  - Government use of AI
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 855, Statutes of 2026.
@@ -407,6 +549,12 @@ bills:
     title: Assemblymember
     party: R
     district: 70
+  cosponsors: 0
+  parties:
+    R: 2
+  bipartisan: false
+  topics:
+  - Government use of AI
   stage: 3
   ended: true
   last_action: 'In committee: Set, final hearing. Hearing canceled at the request
@@ -422,6 +570,13 @@ bills:
     title: Assemblymember
     party: D
     district: 26
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Education
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -438,6 +593,12 @@ bills:
     title: Assemblymember
     party: D
     district: 16
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Education
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 305, Statutes of 2026.
@@ -452,6 +613,12 @@ bills:
     title: Assemblymember
     party: D
     district: 40
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -467,6 +634,12 @@ bills:
     title: Assemblymember
     party: D
     district: 20
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Health care
   stage: 7
   ended: true
   last_action: Vetoed by Governor.
@@ -485,6 +658,13 @@ bills:
     title: Assemblymember
     party: R
     district: 7
+  cosponsors: 0
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Small business
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -500,6 +680,12 @@ bills:
     title: Assemblymember
     party: D
     district: 24
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -515,6 +701,13 @@ bills:
     title: Assemblymember
     party: D
     district: 73
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Transparency and labeling
   stage: 7
   ended: true
   last_action: Vetoed by Governor.
@@ -529,6 +722,12 @@ bills:
     title: Assemblymember
     party: D
     district: 14
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 856, Statutes of 2026.
@@ -551,6 +750,13 @@ bills:
     title: Assemblymember
     party: D
     district: 57
+  cosponsors: 0
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 7
   ended: true
   last_action: Veto sustained.
@@ -568,6 +774,12 @@ bills:
     title: Senator
     party: D
     district: 8
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 7
   ended: true
   last_action: Veto sustained.
@@ -601,6 +813,12 @@ bills:
     title: Assemblymember
     party: D
     district: 69
+  cosponsors: 1
+  parties:
+    D: 7
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -617,6 +835,12 @@ bills:
     title: Senator
     party: D
     district: 11
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Frontier models and safety
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 138, Statutes of 2025.
@@ -631,6 +855,12 @@ bills:
     title: Senator
     party: D
     district: 5
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Liability and courts
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -657,6 +887,12 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 3
+  parties:
+    D: 7
+  bipartisan: false
+  topics:
+  - Chatbots and companions
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 677, Statutes of 2025.
@@ -671,6 +907,12 @@ bills:
     title: Senator
     party: D
     district: 16
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 4
   ended: true
   last_action: Motion to reconsider made by Assembly Member Bauer-Kahan.
@@ -685,6 +927,12 @@ bills:
     title: Senator
     party: D
     district: 18
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Chatbots and companions
   stage: 4
   ended: true
   last_action: Ordered to inactive file on request of Assembly Member Aguiar-Curry.
@@ -699,6 +947,12 @@ bills:
     title: Senator
     party: D
     district: 28
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Jobs and workers
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -714,6 +968,12 @@ bills:
     title: Senator
     party: D
     district: 10
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -728,6 +988,12 @@ bills:
     title: Senator
     party: D
     district: 3
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -742,6 +1008,13 @@ bills:
     title: Senator
     party: D
     district: 13
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Privacy and surveillance
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -792,6 +1065,12 @@ bills:
     title: Assemblymember
     party: D
     district: 11
+  cosponsors: 2
+  parties:
+    D: 12
+  bipartisan: false
+  topics:
+  - Health care
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 857, Statutes of 2026.
@@ -810,6 +1089,12 @@ bills:
     title: Assemblymember
     party: D
     district: 44
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Criminal justice
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 587, Statutes of 2025.
@@ -829,6 +1114,13 @@ bills:
     title: Assemblymember
     party: R
     district: 33
+  cosponsors: 0
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Liability and courts
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 858, Statutes of 2026.
@@ -843,6 +1135,12 @@ bills:
     title: Senator
     party: D
     district: 18
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Health care
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -865,6 +1163,12 @@ bills:
     title: Assemblymember
     party: D
     district: 69
+  cosponsors: 0
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Audits and oversight
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 179, Statutes of 2026.
@@ -879,6 +1183,13 @@ bills:
     title: Senator
     party: D
     district: 5
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Cybersecurity and infrastructure
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -921,6 +1232,14 @@ bills:
     title: Assemblymember
     party: D
     district: 40
+  cosponsors: 3
+  parties:
+    D: 9
+    R: 2
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 189, Statutes of 2026.
@@ -947,6 +1266,12 @@ bills:
     title: Assemblymember
     party: D
     district: 28
+  cosponsors: 1
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Health care
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -969,6 +1294,13 @@ bills:
     title: Assemblymember
     party: D
     district: 78
+  cosponsors: 1
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Jobs and workers
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 859, Statutes of 2026.
@@ -991,6 +1323,13 @@ bills:
     title: Assemblymember
     party: D
     district: 69
+  cosponsors: 0
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 860, Statutes of 2026.
@@ -1007,6 +1346,12 @@ bills:
     title: Senator
     party: D
     district: 13
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 861, Statutes of 2026.
@@ -1022,6 +1367,14 @@ bills:
     title: Senator
     party: D
     district: 5
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Frontier models and safety
+  - Jobs and workers
+  - Energy and data centers
   stage: 2
   ended: true
   last_action: Ordered to inactive file on request of Senator McNerney.
@@ -1037,6 +1390,14 @@ bills:
     title: Senator
     party: D
     district: 8
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Copyright and creative work
+  - Consumer protection
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 246, Statutes of 2026.
@@ -1051,6 +1412,12 @@ bills:
     title: Senator
     party: D
     district: 3
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Agentic AI
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1066,6 +1433,12 @@ bills:
     title: Senator
     party: D
     district: 8
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 862, Statutes of 2026.
@@ -1101,6 +1474,14 @@ bills:
     title: Assemblymember
     party: R
     district: 71
+  cosponsors: 3
+  parties:
+    D: 8
+    R: 1
+  bipartisan: true
+  topics:
+  - Children and teens
+  - Chatbots and companions
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 190, Statutes of 2026.
@@ -1116,6 +1497,10 @@ bills:
     title: Senator
     party: D
     district: 13
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
   stage: 1
   ended: true
   last_action: 'May 14 hearing: Held in committee and under submission.'
@@ -1139,6 +1524,15 @@ bills:
     title: Assemblymember
     party: D
     district: 69
+  cosponsors: 0
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Health care
+  - Copyright and creative work
+  - Consumer protection
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1167,6 +1561,14 @@ bills:
     title: Assemblymember
     party: D
     district: 51
+  cosponsors: 5
+  parties:
+    D: 7
+    R: 2
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Transparency and labeling
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 863, Statutes of 2026.
@@ -1181,6 +1583,13 @@ bills:
     title: Senator
     party: D
     district: 3
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Government use of AI
   stage: 1
   ended: true
   last_action: 'May 14 hearing: Held in committee and under submission.'

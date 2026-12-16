@@ -1,0 +1,1119 @@
+# Federal AI bills, from LegiScan. Generated — do not edit by hand.
+# Settings: script/trackers/federal-117.yml. To refresh: ruby script/update.rb federal-117
+---
+session: 117th Congress
+years: 2021–2022
+session_ended: true
+fetched: '2026-12-16'
+bills:
+- number: HB2154
+  title: Protecting Americans from Dangerous Algorithms Act
+  summary: To amend section 230(c) of the Communications Act of 1934 to prevent immunity
+    for interactive computer services for certain claims, and for other purposes.
+  authors:
+  - name: Tom Malinowski
+    title: Representative
+    party: D
+    state: NJ
+    district: 7
+  cosponsors: 37
+  parties:
+    D: 38
+  bipartisan: false
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Communications and Technology.
+  last_action_date: '2021-03-24'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/2154/all-info
+- number: HB2438
+  title: Justice in Forensic Algorithms Act of 2021
+  summary: To prohibit the use of trade secrets privileges to prevent defense access
+    to evidence in criminal proceedings, provide for the establishment of Computational
+    Forensic Algorithm Testing Standards and a Computational Forensic Algorithm Testing
+    Program, and for other purposes.
+  authors:
+  - name: Mark Takano
+    title: Representative
+    party: D
+    state: CA
+    district: 41
+  cosponsors: 1
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Liability and courts
+  - Criminal justice
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
+  last_action_date: '2021-10-19'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/2438/all-info
+- number: HB2989
+  title: Financial Transparency Act of 2021
+  summary: To amend securities and banking laws to make the information reported to
+    financial regulatory agencies electronically searchable, to further enable the
+    development of RegTech and Artificial Intelligence applications, to put the United
+    States on a path towards building a comprehensive Standard Business Reporting
+    program to ultimately harmonize and reduce the private sector’s regulatory compliance
+    burden, while enhancing transparency and accountability, and for other purposes.
+  authors:
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Transparency and labeling
+  - Financial services
+  stage: 3
+  ended: true
+  last_action: Received in the Senate and Read twice and referred to the Committee
+    on Banking, Housing, and Urban Affairs.
+  last_action_date: '2021-10-26'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/2989/all-info
+- number: HB3611
+  title: Algorithmic Justice and Online Platform Transparency Act
+  summary: To prohibit the discriminatory use of personal information by online platforms
+    in any algorithmic process, to require transparency in the use of algorithmic
+    processes and content moderation, and for other purposes.
+  authors:
+  - name: Doris Matsui
+    title: Representative
+    party: D
+    state: CA
+    district: 6
+  cosponsors: 11
+  parties:
+    D: 12
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Transparency and labeling
+  - Privacy and surveillance
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
+  last_action_date: '2021-05-31'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/3611/all-info
+- number: HB3723
+  title: AI for Consumer Product Safety Act Blockchain Innovation Act Digital Taxonomy
+    Act
+  summary: To direct the Consumer Product Safety Commission to establish a pilot program
+    to explore the use of artificial intelligence in support of the mission of the
+    Commission and direct the Secretary of Commerce and the Federal Trade Commission
+    to study and report on the use of blockchain technology and digital tokens, respectively.
+  authors:
+  - name: Jerry McNerney
+    title: Representative
+    party: D
+    state: CA
+    district: 9
+  cosponsors: 5
+  parties:
+    R: 4
+    D: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  - Consumer protection
+  stage: 3
+  ended: true
+  last_action: Received in the Senate and Read twice and referred to the Committee
+    on Commerce, Science, and Transportation.
+  last_action_date: '2021-06-24'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/3723/all-info
+- number: HB3844
+  title: Fellowships and Traineeships for Early-Career AI Researchers Act
+  summary: To support fellowships and traineeships for early-career artificial intelligence
+    researchers, and for other purposes.
+  authors:
+  - name: Jay Obernolte
+    title: Representative
+    party: R
+    state: CA
+    district: 23
+  cosponsors: 4
+  parties:
+    R: 3
+    D: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Science, Space, and Technology.
+  last_action_date: '2021-06-11'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/3844/all-info
+- number: HB4468
+  title: AI for Agency Impact Act Artificial Intelligence for Agency Impact Act
+  summary: To amend chapter 3 of title 5, United States Code, to require Executive
+    agencies to establish and implement an AI strategy, objectives, and metrics plan
+    for trustworthy artificial intelligence adoption to better achieve the missions
+    of such agencies to serve the people of the United States, and for other purposes.
+  authors:
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Government use of AI
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Oversight and Reform.
+  last_action_date: '2021-07-16'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/4468/all-info
+- number: HB4469
+  title: AI in Counterterrorism Oversight Enhancement Act
+  summary: To amend the Intelligence Reform and Terrorism Prevention Act of 2004 to
+    strengthen the ability of the Privacy and Civil Liberties Oversight Board to provide
+    meaningful oversight and governance related to the use of artificial intelligence
+    technologies for counterterrorism purposes, and for other purposes.
+  authors:
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
+  cosponsors: 3
+  parties:
+    D: 3
+    R: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - National security
+  - Privacy and surveillance
+  stage: 1
+  ended: true
+  last_action: Committee Consideration and Mark-up Session Held.
+  last_action_date: '2021-07-20'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/4469/all-info
+- number: HB4521
+  title: United States Innovation and Competition Act of 2021 Cyber Response and Recovery   Act
+    Federal Rotational Cyber   Workforce Program Act of 2021 Facilitating Federal
+    Employee   Reskilling Act Meeting the   China Challenge Act of 2021 Trade Act
+    of 2021 Merger Filing Fee Modernization Act of 2021 Safeguarding American Innovation
+    Act National Risk Management Act of 2021 No TikTok on Government Devices Act American
+    Security Drone Act of 2021 Make PPE in America Act National Aeronautics and Space   Administration
+    Authorization Act of 2021 Strategic   Competition Act of 2021 Countering Chinese
+    Communist   Party Malign Influence Act Build America, Buy America   Act Space
+    Preservation and   Conjunction Emergency Act of 2021 Taiwan Fellowship Act BuyAmerican.gov
+    Act of 2021 Advancing American AI Act Promoting   United States International
+    Leadership in 5G Act of 2021 Securing   America's Future Act Aeronautics Innovation
+    Act National   Strategy to Ensure American Leadership Act of 2021 Improving Minority
+    Participation And Careers in Telecommunications Act Bioeconomy   Research and
+    Development Act of 2021 Sister City   Transparency Act Shark Fin   Sales Elimination
+    Act of 2021 Combating   Sexual Harassment in Science Act of 2021 Supporting   Early-Career
+    Researchers Act Advancing IoT   for Precision Agriculture Act of 2021 Endless   Frontier
+    Act
+  summary: To provide for a coordinated Federal research initiative to ensure continued
+    United States leadership in engineering biology.
+  authors:
+  - name: Eddie Johnson
+    title: Representative
+    party: D
+    state: TX
+    district: 30
+  cosponsors: 101
+  parties:
+    D: 101
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Cybersecurity and infrastructure
+  - Sexual imagery and exploitation
+  - Jobs and workers
+  - National security
+  - Research and innovation
+  - Transparency and labeling
+  - Telecommunications
+  - Transportation
+  stage: 4
+  ended: true
+  last_action: Message on Senate action sent to the House.
+  last_action_date: '2022-05-05'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/4521/all-info
+- number: HB4985
+  title: Digital Defense Leadership Act
+  summary: To implement certain recommendations of the National Security Commission
+    on Artificial Intelligence.
+  authors:
+  - name: Filemon Vela
+    title: Representative
+    party: D
+    state: TX
+    district: 34
+  cosponsors: 2
+  parties:
+    D: 2
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Water Resources and Environment.
+  last_action_date: '2021-08-09'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/4985/all-info
+- number: HB5148
+  title: United States–Israel Artificial Intelligence Center Act
+  summary: To establish the United States-Israel Artificial Intelligence Center to
+    improve artificial intelligence research and development cooperation.
+  authors:
+  - name: Jake Auchincloss
+    title: Representative
+    party: D
+    state: MA
+    district: 4
+  cosponsors: 7
+  parties:
+    D: 6
+    R: 2
+  bipartisan: true
+  topics:
+  - Research and innovation
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Middle East, North Africa and Global
+    Counterterrorism.
+  last_action_date: '2021-10-12'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/5148/all-info
+- number: HB5467
+  title: Healthy Technology Act of 2021
+  summary: To amend the Federal Food, Drug, and Cosmetic Act to clarify that artificial
+    intelligence and machine learning technologies can qualify as a practitioner eligible
+    to prescribe drugs if authorized by the State involved and approved, cleared,
+    or authorized by the Food and Drug Administration, and for other purposes.
+  authors:
+  - name: David Schweikert
+    title: Representative
+    party: R
+    state: AZ
+    district: 6
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Health care
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Health.
+  last_action_date: '2021-10-01'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/5467/all-info
+- number: HB5921
+  title: Filter Bubble Transparency Act
+  summary: To require that internet platforms give users the option to engage with
+    a platform without being manipulated by algorithms driven by user-specific data.
+  authors:
+  - name: Ken Buck
+    title: Representative
+    party: R
+    state: CO
+    district: 4
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Transparency and labeling
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
+  last_action_date: '2021-11-10'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/5921/all-info
+- number: HB6553
+  title: AI JOBS Act of 2022 Artificial Intelligence Job Opportunities and Background
+    Summary Act of 2022
+  summary: To promote a 21st century artificial intelligence workforce.
+  authors:
+  - name: Darren Soto
+    title: Representative
+    party: D
+    state: FL
+    district: 9
+  cosponsors: 4
+  parties:
+    D: 5
+  bipartisan: false
+  topics:
+  - Jobs and workers
+  stage: 3
+  ended: true
+  last_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  last_action_date: '2022-04-05'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/6553/all-info
+- number: HB6580
+  title: Algorithmic Accountability Act of 2022
+  summary: To direct the Federal Trade Commission to require impact assessments of
+    automated decision systems and augmented critical decision processes, and for
+    other purposes.
+  authors:
+  - name: Yvette Clarke
+    title: Representative
+    party: D
+    state: NY
+    district: 9
+  cosponsors: 39
+  parties:
+    D: 40
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
+  last_action_date: '2022-02-04'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/6580/all-info
+- number: HB7296
+  title: GOOD AI Act of 2022 Government Ownership and Oversight of Data in Artificial
+    Intelligence Act of 2022
+  summary: To establish the Artificial Intelligence Hygiene Working Group, and for
+    other purposes.
+  authors:
+  - name: Brenda Lawrence
+    title: Representative
+    party: D
+    state: MI
+    district: 14
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Oversight and Reform.
+  last_action_date: '2022-03-30'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/7296/all-info
+- number: HB7683
+  title: AI Training Act Artificial Intelligence Training for the Acquisition Workforce
+    Act
+  summary: To require the Director of the Office of Management and Budget to establish
+    or otherwise provide an artificial intelligence training program for the acquisition
+    workforce, and for other purposes.
+  authors:
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Government use of AI
+  stage: 1
+  ended: true
+  last_action: Ordered to be Reported (Amended) by Voice Vote.
+  last_action_date: '2022-05-11'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/7683/all-info
+- number: HB7776
+  title: Water Resources Development Act of 2022 Intragovernmental Cybersecurity and
+    Counterintelligence Information Sharing Act Daniel Anderl Judicial Security and
+    Privacy Act of 2022 FedRAMP Authorization Act Burma Unified through Rigorous Military
+    Accountability Act of 2022 Financial Data Transparency Act of 2022 Global Health
+    Security and International Pandemic Prevention, Preparedness and Response Act
+    of 2022 Global Catastrophic Risk Management Act of 2022 DHS Joint Task Forces
+    Reauthorization Act of 2022 Access to Congressionally Mandated Reports Act Iran
+    Nuclear Weapons Capability and Terrorism Monitoring Act of 2022 FENTANYL Results
+    Act Otto Warmbier Countering North Korean Censorship and Surveillance Act of 2022
+    Fighting Emerging Narcotics Through Additional Nations to Yield Lasting Results
+    Act BURMA Act of 2022 United States-Ecuador Partnership Act of 2022 Transnational
+    Criminal Investigative Unit Stipend Act Strategic EV Management Act of 2022 Diplomatic
+    Support and Security Act of 2022 Secure Embassy Construction and Counterterrorism
+    Act of 2022 Military to Mariners Act of 2022 Department of State Authorization
+    Act of 2022 Don Young Coast Guard Authorization Act of 2022 Commission on Reform
+    and Modernization of the Department of State Act Technological Hazards Preparedness
+    and Training Act of 2022 Intelligence Authorization Act for Fiscal Year 2023 Advancing
+    American AI Act Ukraine Invasion War Crimes Deterrence and Accountability Act
+    Taiwan Fellowship Act Securing Inspector General Independence Act of 2022 PLUM
+    Act of 2022 Military Construction Authorization Act for Fiscal Year 2023 United
+    States-Taiwan Public Health Protection Act Periodically Listing Updates to Management
+    Act of 2022 Performance Enhancement Reform Act Taiwan Enhanced Resilience Act
+    Integrity Committee Transparency Act of 2022 21st Century Assistive Technology
+    Act
+  summary: To provide for improvements to the rivers and harbors of the United States,
+    to provide for the conservation and development of water and related resources,
+    and for other purposes.
+  authors:
+  - name: Peter DeFazio
+    title: Representative
+    party: D
+    state: OR
+    district: 4
+  cosponsors: 3
+  parties:
+    D: 2
+    R: 2
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - Audits and oversight
+  - Cybersecurity and infrastructure
+  - Health care
+  - National security
+  - Energy and data centers
+  - Transparency and labeling
+  - Privacy and surveillance
+  - Financial services
+  - Criminal justice
+  stage: 6
+  ended: true
+  last_action: 'Became Public Law No: 117-263.'
+  last_action_date: '2022-12-23'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/7776/all-info
+- number: HB7811
+  title: AI for National Security Act
+  summary: To make certain improvements to the enterprise-wide procurement of cyber
+    data products and services by the Department of Defense, and for other purposes.
+  authors:
+  - name: Jay Obernolte
+    title: Representative
+    party: R
+    state: CA
+    district: 23
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Cybersecurity and infrastructure
+  - Government use of AI
+  - National security
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Armed Services.
+  last_action_date: '2022-05-18'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/7811/all-info
+- number: HB7900
+  title: National Defense Authorization Act for Fiscal Year 2023 Ensuring Diversity
+    in Community Banking Act AI in Counterterrorism Oversight Enhancement Act Rights
+    for the Transportation Security Administration Workforce Act of 2022 Integrity
+    Committee Transparency Act of 2022 Securing Inspector General Independence Act
+    of 2022 Secure And Fair Enforcement Banking Act of 2022 PLUM Act of 2022 Periodically
+    Listing Updates to Management Act of 2022 Wild Olympics Wilderness and Wild and
+    Scenic Rivers Act Rim of the Valley Corridor Preservation Act San Gabriel Mountains
+    Foothills and Rivers Protection Act Central Coast Heritage Protection Act Northwest
+    California Wilderness, Recreation, and Working Forests Act Colorado Wilderness
+    Act of 2020 Global Health Security Act of 2022 BURMA Act of 2022 Burma Unified
+    through Rigorous Military Accountability Act of 2022 District of Columbia National
+    Guard Home Rule Act Libya Stabilization Act Taiwan Peace and Stability Act Protecting
+    America’s Wilderness Act FedRAMP Authorization Act Don Young Coast Guard Authorization
+    Act of 2022 Rights for the TSA Workforce Act of 2022
+  summary: To authorize appropriations for fiscal year 2023 for military activities
+    of the Department of Defense and for military construction, to prescribe military
+    personnel strengths for such fiscal year, and for other purposes.
+  authors:
+  - name: Adam Smith
+    title: Representative
+    party: D
+    state: WA
+    district: 9
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Jobs and workers
+  - Health care
+  - National security
+  - Transparency and labeling
+  - Financial services
+  - Transportation
+  stage: 4
+  ended: true
+  last_action: 'Measure laid before Senate by unanimous consent. (consideration: CR
+    S6063-6466)'
+  last_action_date: '2022-10-11'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/7900/all-info
+- number: HB8160
+  title: Political BIAS Emails Act of 2022 Political Bias In Algorithm Sorting Emails
+    Act of 2022
+  summary: To prohibit providers of email services from using filtering algorithms
+    to flag emails from political campaigns that consumers have elected to receive
+    as spam.
+  authors:
+  - name: Debbie Lesko
+    title: Representative
+    party: R
+    state: AZ
+    district: 8
+  cosponsors: 36
+  parties:
+    R: 37
+  bipartisan: false
+  topics:
+  - Elections
+  - Automated decisions and bias
+  - Consumer protection
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Energy and Commerce.
+  last_action_date: '2022-06-21'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/8160/all-info
+- number: HB9508
+  title: ANTI-SOCIAL CCP Act Averting the National Threat of Internet Surveillance,
+    Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist
+    Party Act
+  summary: To protect Americans from the threat posed by certain foreign adversaries
+    using current or potential future social media companies that those foreign adversaries
+    control to surveil Americans, learn sensitive data about Americans, or spread
+    influence campaigns, propaganda, and censorship.
+  authors:
+  - name: Mike Gallagher
+    title: Representative
+    party: R
+    state: WI
+    district: 8
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Elections
+  - Automated decisions and bias
+  - National security
+  - Privacy and surveillance
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on Foreign Affairs.
+  last_action_date: '2022-12-13'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/9508/all-info
+- number: HB9631
+  title: Preventing Deepfakes of Intimate Images Act
+  summary: To prohibit the disclosure of intimate digital depictions, and for other
+    purposes.
+  authors:
+  - name: Joseph Morelle
+    title: Representative
+    party: D
+    state: NY
+    district: 25
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Sexual imagery and exploitation
+  - Transparency and labeling
+  stage: 1
+  ended: true
+  last_action: Referred to the House Committee on the Judiciary.
+  last_action_date: '2022-12-20'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/9631/all-info
+- number: HB9678
+  title: Earth Act of 2022
+  summary: To ensure 100 percent renewable electricity, zero emission vehicles, and
+    regenerative agriculture by 2030 to address global warming caused by human activity.
+  authors:
+  - name: Adriano Espaillat
+    title: Representative
+    party: D
+    state: NY
+    district: 13
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Energy and data centers
+  - Transportation
+  stage: 1
+  ended: true
+  last_action: Referred to the Committee on Agriculture, and in addition to the Committees
+    on Ways and Means, and Energy and Commerce, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  last_action_date: '2022-12-22'
+  url: https://www.congress.gov/bill/117th-congress/house-bill/9678/all-info
+- number: SB1257
+  title: AI Scholarship-for-Service Act
+  summary: A bill to establish a Federal artificial intelligence scholarship-for-service
+    program.
+  authors:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Education
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2021-04-20'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/1257/all-info
+- number: SB1353
+  title: Advancing American AI Act
+  summary: A bill to promote United States values and fulfill agency missions through
+    the use of innovative applied artificial intelligence technologies, and for other
+    purposes.
+  authors:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  stage: 2
+  ended: true
+  last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+    No. 669.
+  last_action_date: '2022-12-19'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/1353/all-info
+- number: SB1705
+  title: AICT Act of 2021 Artificial Intelligence Capabilities and Transparency Act
+    of 2021
+  summary: A bill to establish a coordinated Federal initiative to accelerate the
+    research, development, procurement, fielding, and sustainment of artificial intelligence
+    for the economic and national security interests of the United States, and for
+    other purposes.
+  authors:
+  - name: Martin Heinrich
+    title: Senator
+    party: D
+    state: NM
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  - National security
+  - Research and innovation
+  - Transparency and labeling
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Armed Services.
+  last_action_date: '2021-05-19'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/1705/all-info
+- number: SB1776
+  title: Artificial Intelligence for the Military Act of 2021
+  summary: A bill to implement recommendations relating to military training on emerging
+    technologies.
+  authors:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - National security
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Armed Services.
+  last_action_date: '2021-05-20'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/1776/all-info
+- number: SB1896
+  title: Algorithmic Justice and Online Platform Transparency Act
+  summary: A bill to prohibit the discriminatory use of personal information by online
+    platforms in any algorithmic process, to require transparency in the use of algorithmic
+    processes and content moderation, and for other purposes.
+  authors:
+  - name: Edward Markey
+    title: Senator
+    party: D
+    state: MA
+    district: 0
+  cosponsors: 3
+  parties:
+    D: 4
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  - Transparency and labeling
+  - Privacy and surveillance
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2021-05-27'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/1896/all-info
+- number: SB2024
+  title: Filter Bubble Transparency Act
+  summary: A bill to require that internet platforms give users the option to engage
+    with a platform without being manipulated by algorithms driven by user-specific
+    data.
+  authors:
+  - name: John Thune
+    title: Senator
+    party: R
+    state: SD
+    district: 0
+  cosponsors: 8
+  parties:
+    R: 5
+    D: 4
+  bipartisan: true
+  topics:
+  - Transparency and labeling
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2021-06-10'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/2024/all-info
+- number: SB2120
+  title: United States–Israel Artificial Intelligence Center Act
+  summary: A bill to establish the United States-Israel Artificial Intelligence Center
+    to improve artificial intelligence research and development cooperation.
+  authors:
+  - name: Marco Rubio
+    title: Senator
+    party: R
+    state: FL
+    district: 0
+  cosponsors: 8
+  parties:
+    D: 5
+    R: 4
+  bipartisan: true
+  topics:
+  - Research and innovation
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Foreign Relations.
+  last_action_date: '2021-06-17'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/2120/all-info
+- number: SB2551
+  title: AI Training Act Artificial Intelligence Training for the Acquisition Workforce
+    Act
+  summary: A bill to require the Director of the Office of Management and Budget to
+    establish or otherwise provide an artificial intelligence training program for
+    the acquisition workforce, and for other purposes.
+  authors:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Jobs and workers
+  - Government use of AI
+  stage: 6
+  ended: true
+  last_action: 'Became Public Law No: 117-207.'
+  last_action_date: '2022-10-17'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/2551/all-info
+- number: SB2559
+  title: Deepfake Task Force Act
+  summary: A bill to establish the National Deepfake and Digital Provenance Task Force,
+    and for other purposes.
+  authors:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
+  cosponsors: 5
+  parties:
+    D: 5
+    R: 1
+  bipartisan: true
+  topics:
+  - Deepfakes and digital replicas
+  - Transparency and labeling
+  stage: 2
+  ended: true
+  last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+    No. 382.
+  last_action_date: '2022-05-24'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/2559/all-info
+- number: SB2904
+  title: Department of Defense Artificial Intelligence Metrics Act of 2021
+  summary: A bill to require the Secretary of Defense to establish performance objectives
+    and accompanying metrics for the incorporation of artificial intelligence and
+    digital readiness into Department of Defense platforms, processes, and operations,
+    and for other purposes.
+  authors:
+  - name: Mike Rounds
+    title: Senator
+    party: R
+    state: SD
+    district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - National security
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Armed Services.
+  last_action_date: '2021-09-30'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/2904/all-info
+- number: SB3029
+  title: Protecting Americans from Dangerous Algorithms Act
+  summary: A bill to amend section 230(c) of the Communications Act of 1934 to remove
+    immunity for providers of interactive computer services for certain claims, and
+    for other purposes.
+  authors:
+  - name: Ben Lujan
+    title: Senator
+    party: D
+    state: NM
+    district: 0
+  cosponsors: 2
+  parties:
+    D: 3
+  bipartisan: false
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2021-10-20'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/3029/all-info
+- number: SB3035
+  title: GOOD AI Act of 2021 Government Ownership and Oversight of Data in Artificial
+    Intelligence Act of 2021
+  summary: A bill to establish the Artificial Intelligence Hygiene Working Group,
+    and for other purposes.
+  authors:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Government use of AI
+  stage: 2
+  ended: true
+  last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+    No. 283.
+  last_action_date: '2022-02-28'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/3035/all-info
+- number: SB3175
+  title: Advancing American Artificial Intelligence Innovation Act of 2021
+  summary: A bill to authorize the Secretary of Defense to carry out a pilot program
+    on establishing data libraries for training artificial intelligence models, and
+    for other purposes.
+  authors:
+  - name: Jacky Rosen
+    title: Senator
+    party: D
+    state: NV
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Frontier models and safety
+  - National security
+  - Research and innovation
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Armed Services.
+  last_action_date: '2021-11-04'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/3175/all-info
+- number: SB3572
+  title: Algorithmic Accountability Act of 2022
+  summary: A bill to direct the Federal Trade Commission to require impact assessments
+    of automated decision systems and augmented critical decision processes, and for
+    other purposes.
+  authors:
+  - name: Ron Wyden
+    title: Senator
+    party: D
+    state: OR
+    district: 0
+  cosponsors: 9
+  parties:
+    D: 10
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2022-02-03'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/3572/all-info
+- number: SB3608
+  title: Social Media NUDGE Act Nudging Users to Drive Good Experiences on Social
+    Media Act
+  summary: A bill to require the Federal Trade Commission to identify content-agnostic
+    platform interventions to reduce the harm of algorithmic amplification and social
+    media addiction on covered platforms, and for other purposes.
+  authors:
+  - name: Amy Klobuchar
+    title: Senator
+    party: D
+    state: MN
+    district: 0
+  cosponsors: 1
+  parties:
+    D: 1
+    R: 1
+  bipartisan: true
+  topics:
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2022-02-09'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/3608/all-info
+- number: SB4295
+  title: Financial Data Transparency Act of 2022
+  summary: A bill to amend securities and banking laws to make the information reported
+    to financial regulatory agencies electronically searchable, to further enable
+    the development of regulatory technologies and artificial intelligence applications,
+    to put the United States on a path towards building a comprehensive Standard Business
+    Reporting program to ultimately harmonize and reduce the private sector's regulatory
+    compliance burden, while enhancing transparency and accountability, and for other
+    purposes.
+  authors:
+  - name: Mark Warner
+    title: Senator
+    party: D
+    state: VA
+    district: 0
+  cosponsors: 3
+  parties:
+    R: 3
+    D: 1
+  bipartisan: true
+  topics:
+  - Audits and oversight
+  - Transparency and labeling
+  - Financial services
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+    Affairs.
+  last_action_date: '2022-05-24'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/4295/all-info
+- number: SB4409
+  title: Political BIAS Emails Act of 2022 Political Bias In Algorithm Sorting Emails
+    Act of 2022
+  summary: A bill to prohibit providers of email services from using filtering algorithms
+    to flag emails from political campaigns that consumers have elected to receive
+    as spam.
+  authors:
+  - name: John Thune
+    title: Senator
+    party: R
+    state: SD
+    district: 0
+  cosponsors: 28
+  parties:
+    R: 29
+  bipartisan: false
+  topics:
+  - Elections
+  - Automated decisions and bias
+  - Consumer protection
+  stage: 1
+  ended: true
+  last_action: 'Read twice and referred to the Committee on Commerce, Science, and
+    Transportation. (Sponsor introductory remarks on measure: CR S2969-2970)'
+  last_action_date: '2022-06-15'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/4409/all-info
+- number: SB5245
+  title: ANTI-SOCIAL CCP Act Averting the National Threat of Internet Surveillance,
+    Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist
+    Party Act
+  summary: A bill to protect Americans from the threat posed by certain foreign adversaries
+    using current or potential future social media companies that those foreign adversaries
+    control to surveil Americans, learn sensitive data about Americans, or spread
+    influence campaigns, propaganda, and censorship.
+  authors:
+  - name: Marco Rubio
+    title: Senator
+    party: R
+    state: FL
+    district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Elections
+  - Automated decisions and bias
+  - National security
+  - Privacy and surveillance
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+    Affairs.
+  last_action_date: '2022-12-13'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/5245/all-info
+- number: SB5351
+  title: Stopping Unlawful Negative Machine Impacts through National Evaluation Act
+  summary: A bill to clarify the applicability of civil rights law to algorithmic
+    decisions, and for other purposes.
+  authors:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
+  cosponsors: 0
+  parties:
+    R: 1
+  bipartisan: false
+  topics:
+  - Automated decisions and bias
+  stage: 1
+  ended: true
+  last_action: Read twice and referred to the Committee on Commerce, Science, and
+    Transportation.
+  last_action_date: '2022-12-21'
+  url: https://www.congress.gov/bill/117th-congress/senate-bill/5351/all-info

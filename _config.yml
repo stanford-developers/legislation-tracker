@@ -18,12 +18,18 @@ exclude:
   - .bundle
   - .legiscan-cache
 
-# Each tracker's sessions, newest first, for the session switcher on its pages
-# and the home page. `key` is the folder under _data/ and script/trackers/.
+# Each tracker's sessions, newest first. They feed the session chooser at
+# /california/ and /federal/, the session switcher on each session's page,
+# and the home page. `key` is the folder under _data/ and script/trackers/;
+# `chatgpt` marks the session ChatGPT came out in (November 30, 2022).
 sessions:
   california:
-    - { key: california, label: "2027–2028", url: /california/ }
+    - { key: california, label: "2027–2028", url: /california/2027-2028/ }
     - { key: california-2025, label: "2025–2026", url: /california/2025-2026/ }
+    - { key: california-2023, label: "2023–2024", url: /california/2023-2024/ }
+    - { key: california-2021, label: "2021–2022", url: /california/2021-2022/, chatgpt: "ChatGPT came out on November 30, 2022, the day this session ended." }
   federal:
-    - { key: federal, label: "120th Congress", url: /federal/ }
-    - { key: federal-119, label: "119th Congress", url: /federal/119th/ }
+    - { key: federal, label: "120th Congress", years: "2027–2028", url: /federal/120th/ }
+    - { key: federal-119, label: "119th Congress", years: "2025–2026", url: /federal/119th/ }
+    - { key: federal-118, label: "118th Congress", years: "2023–2024", url: /federal/118th/ }
+    - { key: federal-117, label: "117th Congress", years: "2021–2022", url: /federal/117th/, chatgpt: "ChatGPT came out on November 30, 2022, five weeks before this Congress ended." }

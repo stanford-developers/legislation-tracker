@@ -1,0 +1,12 @@
+# 118th Congress, 2023–2024 (archived). Inherits everything from federal.yml
+# except what's set here. To refresh:
+#
+#   ruby script/update.rb federal-118
+
+base: federal
+session: 2023
+
+# Added from the search's title misses: automated governance, deepfake
+# exploitation, NO FAKES (digital replicas), content provenance, AI robocalls.
+include: [HB6886, SB1865, HB7567, HB9551, SB4875, SB2222, SB3504, HB7123]
+exclude: []

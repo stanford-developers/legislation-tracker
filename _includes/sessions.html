@@ -1,0 +1,63 @@
+{%- comment -%}
+  A tracker's session chooser (/california/, /federal/).
+
+    {% include sessions.html group="california" name="California"
+       legislature="California Legislature" %}
+
+  One row per session listed under `sessions` in _config.yml, newest first.
+  Each row's bar is drawn to one scale across the tracker's sessions, so its
+  length is the session's bill count, split by how far the bills got.
+{%- endcomment -%}
+{%- assign sessions = site.sessions[include.group] -%}
+{%- assign most = 1 -%}
+{%- for s in sessions -%}
+  {%- assign d = site.data[s.key].bills -%}
+  {%- if d and d.bills.size > most %}{% assign most = d.bills.size %}{% endif -%}
+{%- endfor -%}
+<div class="wrap page">
+  <h1 class="page-title">{{ include.name }}</h1>
+  <p class="page-standfirst">Artificial intelligence bills in the {{ include.legislature }}, session by session. Choose a session to see how far each bill got and who sponsored it.</p>
+
+  <ul class="sess-key" aria-label="Bar colors">
+    <li><span class="sess-swatch sess-signed"></span>Became law</li>
+    <li><span class="sess-swatch sess-vetoed"></span>Vetoed</li>
+    <li><span class="sess-swatch sess-passed"></span>Passed one house</li>
+    <li><span class="sess-swatch sess-stalled"></span>Didn't leave the first house</li>
+  </ul>
+
+  <ol class="sess-list">
+    {%- for s in sessions %}
+    {%- assign d = site.data[s.key].bills %}
+    <li class="sess-row{% if s.chatgpt %} has-note{% endif %}">
+      <a class="sess-link" href="{{ s.url | relative_url }}">
+        <span class="sess-name">{{ s.label }}</span>
+        {%- if s.years %}<span class="sess-years">{{ s.years }}</span>{% endif %}
+        {%- if d %}
+        {%- assign total = d.bills.size %}
+        {%- assign signed = d.bills | where: "stage", 6 | size %}
+        {%- assign vetoed = d.bills | where: "stage", 7 | size %}
+        {%- assign passed = d.bills | where_exp: "b", "b.stage >= 3" | where_exp: "b", "b.stage <= 5" | size %}
+        {%- assign stalled = total | minus: signed | minus: vetoed | minus: passed %}
+        {%- assign bip = d.bills | where: "bipartisan", true | size %}
+        {%- assign width = total | times: 100.0 | divided_by: most %}
+        <span class="sess-bar" style="width: max({{ width }}%, 6px)" aria-hidden="true">
+          {%- if signed > 0 %}<span class="sess-signed" style="flex: {{ signed }}"></span>{% endif %}
+          {%- if vetoed > 0 %}<span class="sess-vetoed" style="flex: {{ vetoed }}"></span>{% endif %}
+          {%- if passed > 0 %}<span class="sess-passed" style="flex: {{ passed }}"></span>{% endif %}
+          {%- if stalled > 0 %}<span class="sess-stalled" style="flex: {{ stalled }}"></span>{% endif %}
+        </span>
+        <span class="sess-facts">
+          <strong>{{ total }} {% if total == 1 %}bill{% else %}bills{% endif %}</strong>{% if signed > 0 %}, {{ signed }} became law{% endif %}{% if vetoed > 0 %}, {{ vetoed }} vetoed{% endif %}{% if passed > 0 %}, {{ passed }} passed one house without becoming law{% endif %}.
+          {% if bip == 0 %}None{% else %}{{ bip | times: 100 | divided_by: total }}%{% endif %} had sponsors from both parties{% unless d.session_ended %}; the session is still under way{% endunless %}.
+        </span>
+        {%- else %}
+        <span class="sess-facts">No bills yet. The {{ s.label }} convenes January 3, 2027.</span>
+        {%- endif %}
+      </a>
+      {%- if s.chatgpt %}
+      <p class="sess-note">{{ s.chatgpt }}</p>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ol>
+</div>

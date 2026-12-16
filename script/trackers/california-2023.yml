@@ -1,0 +1,15 @@
+# California 2023–2024 session (archived). Inherits everything from
+# california.yml except what's set here. To refresh:
+#
+#   ruby script/update.rb california-2023
+
+base: california
+session: 2023
+
+# Bill numbers restart each session, so the current session's curation
+# doesn't carry over.
+# Added from the search's title misses: AI-generated personal information,
+# AI child sexual abuse material, AI in utilization review, training-data
+# registry, sexually explicit deepfakes.
+include: [AB1008, AB1831, SB1120, AB3204, SB926, SB981]
+exclude: []

@@ -11,9 +11,11 @@
  * 0 introduced … 5 on the executive's desk, 6 signed, 7 vetoed. The chart's
  * data-executive attribute names the executive ("Governor", "President").
  *
- * Topic tags are hand-kept in _data/<tracker>/topics.yml and embedded beside
- * the bills. Choosing a topic redraws the diagram for that topic's bills
- * alone; a bill with several topics counts under each.
+ * Each bill carries the topics script/update.rb found for it (rules in
+ * script/topics.yml); hand tags from _data/<tracker>/topics.yml, embedded
+ * beside the bills, are added on top. Choosing a topic, or bipartisan or
+ * one-party bills, redraws the diagram for those bills alone; a bill with
+ * several topics counts under each.
  *
  * Colors come from CSS classes, so the light/dark toggle restyles the chart
  * without a redraw.
@@ -29,9 +31,14 @@
   var allBills = data.bills || [];
   var topicsEl = document.getElementById("leg-topics");
   var topicMap = topicsEl ? JSON.parse(topicsEl.textContent) || {} : {};
-  allBills.forEach(function (b) { b.topics = topicMap[b.number] || []; });
+  allBills.forEach(function (b) {
+    var tags = (b.topics || []).slice();
+    (topicMap[b.number] || []).forEach(function (t) { if (tags.indexOf(t) === -1) tags.push(t); });
+    b.topics = tags;
+  });
   var bills = allBills;
   var topic = null;
+  var sponsors = "";   // "", "both" (bipartisan) or "one" (one party)
   var SVG = "http://www.w3.org/2000/svg";
   var EXEC = chart.getAttribute("data-executive") || "Governor";
 
@@ -340,6 +347,9 @@
     b.topics.forEach(function (t) { tally[t] = (tally[t] || 0) + 1; });
   });
   var topicNames = Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a] || a.localeCompare(b); });
+  // The most common topics show at once; the rest wait behind a toggle.
+  var TOPICS_SHOWN = 10;
+  var showAllTopics = false;
 
   function chip(label, value, n) {
     var btn = document.createElement("button");
@@ -360,16 +370,86 @@
     topicBar.hidden = false;
     topicBar.textContent = "";
     topicBar.appendChild(chip("All topics", null, allBills.length));
-    topicNames.forEach(function (t) { topicBar.appendChild(chip(t, t, tally[t])); });
+    var hidden = topicNames.length - TOPICS_SHOWN;
+    topicNames.forEach(function (t, i) {
+      // Keep the chosen topic visible even when the list is folded.
+      if (showAllTopics || i < TOPICS_SHOWN || t === topic || hidden <= 2) topicBar.appendChild(chip(t, t, tally[t]));
+    });
+    if (hidden > 2) {
+      var more = document.createElement("button");
+      more.type = "button";
+      more.className = "leg-more";
+      more.setAttribute("aria-expanded", String(showAllTopics));
+      more.textContent = showAllTopics ? "Fewer topics" : "More topics (" + hidden + ")";
+      more.addEventListener("click", function () {
+        showAllTopics = !showAllTopics;
+        renderTopics();
+        topicBar.querySelector(".leg-more").focus();
+      });
+      topicBar.appendChild(more);
+    }
+  }
+
+  /* ---------- Sponsors: bipartisan or one party ---------- */
+
+  function bipartisan(b) { return !!b.bipartisan; }
+  function matchesSponsors(b) {
+    return !sponsors || (sponsors === "both" ? bipartisan(b) : !bipartisan(b));
+  }
+  function matchesTopic(b) { return !topic || b.topics.indexOf(topic) !== -1; }
+
+  var sponsorBar = document.getElementById("leg-sponsor-filter");
+  var bipLine = document.getElementById("leg-bip");
+  var hasParties = allBills.some(function (b) { return b.parties; });
+  if (sponsorBar && hasParties) {
+    sponsorBar.hidden = false;
+    Array.prototype.forEach.call(sponsorBar.querySelectorAll("button"), function (btn) {
+      btn.addEventListener("click", function () {
+        sponsors = btn.getAttribute("data-value");
+        Array.prototype.forEach.call(sponsorBar.querySelectorAll("button"), function (other) {
+          other.setAttribute("aria-pressed", String(other === btn));
+        });
+        refilter();
+      });
+    });
+  }
+
+  function pct(n, d) { return Math.round(100 * n / d) + "%"; }
+
+  // How many of the bills in view (the chosen topic, or all) had sponsors
+  // from both parties, and how that changes among bills that got somewhere.
+  function renderBipartisan() {
+    if (!bipLine || !hasParties) return;
+    var pool = allBills.filter(matchesTopic);
+    if (!pool.length) { bipLine.hidden = true; return; }
+    var both = pool.filter(bipartisan).length;
+    var moved = pool.filter(function (b) { return b.stage >= 3; });
+    var movedBoth = moved.filter(bipartisan).length;
+    var line = both + " of " + plural(pool.length) + (topic ? " on " + topic.toLowerCase() : "") +
+      " (" + pct(both, pool.length) + ") had sponsors from both parties.";
+    if (moved.length) {
+      line += " Of the " + plural(moved.length) + " that passed at least one house, " +
+        (movedBoth === moved.length ? (moved.length === 1 ? "it was" : "all were")
+          : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".";
+    } else {
+      line += " None has passed a house yet.";
+    }
+    bipLine.textContent = line;
+    bipLine.hidden = false;
   }
 
   function setTopic(t) {
     topic = t;
-    bills = t ? allBills.filter(function (b) { return b.topics.indexOf(t) !== -1; }) : allBills;
+    refilter();
+  }
+
+  function refilter() {
+    bills = allBills.filter(function (b) { return matchesTopic(b) && matchesSponsors(b); });
     selected = null;
     build();
     draw();
     renderTopics();
+    renderBipartisan();
     filterRows();
   }
 
@@ -383,14 +463,15 @@
     var shown = 0;
     rows.forEach(function (r) {
       var b = byNumber[r.getAttribute("data-number")];
-      var show = (!topic || b.topics.indexOf(topic) !== -1) && (!selected || selected.test(b));
+      var show = matchesTopic(b) && matchesSponsors(b) && (!selected || selected.test(b));
       r.hidden = !show;
       if (show) shown++;
     });
     var parts = [];
     if (topic) parts.push(topic);
+    if (sponsors) parts.push(sponsors === "both" ? "Bipartisan" : "One party");
     if (selected) parts.push(selected.name);
-    title.textContent = parts.length ? parts.concat(plural(shown)).join(" · ") : allTitle;
+    title.textContent = parts.length ? parts.join(", ") + ": " + plural(shown) : allTitle;
     clear.hidden = !selected;
   }
 
@@ -410,6 +491,7 @@
   build();
   draw();
   renderTopics();
+  renderBipartisan();
   var last = chart.clientWidth;
   window.addEventListener("resize", function () {
     if (chart.clientWidth !== last) {

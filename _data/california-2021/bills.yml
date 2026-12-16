@@ -1,0 +1,56 @@
+# California AI bills, from LegiScan. Generated — do not edit by hand.
+# Settings: script/trackers/california-2021.yml. To refresh: ruby script/update.rb california-2021
+---
+session: 2021-2022 Session
+years: 2021–2022
+session_ended: true
+fetched: '2026-12-16'
+bills:
+- number: AB1651
+  title: 'Worker rights: Workplace Technology Accountability Act.'
+  summary: An act to amend Sections 12930 and 14203 of the Government Code, and to
+    amend Section 90.5 of, and to add Part 5.6 (commencing with Section 1520) to Division
+    2 of, the Labor Code, relating to employment.
+  authors:
+  - name: Ash Kalra
+    title: Assemblymember
+    party: D
+    district: 27
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Audits and oversight
+  - Jobs and workers
+  stage: 1
+  ended: true
+  last_action: 'From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 5.
+    Noes 2.) (April 20). Re-referred to Com. on P. & C.P.'
+  last_action_date: '2022-04-21'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1651
+- number: SB1216
+  title: 'Secretary of Government Operations: deepfakes.'
+  summary: An act to add and repeal Section 11547.5 of the Government Code, relating
+    to technology.
+  authors:
+  - name: Lena Gonzalez
+    title: Senator
+    party: D
+    district: 33
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 24
+  cosponsors: 0
+  parties:
+    D: 2
+  bipartisan: false
+  topics:
+  - Deepfakes and digital replicas
+  - Government use of AI
+  stage: 6
+  ended: true
+  last_action: Chaptered by Secretary of State. Chapter 885, Statutes of 2022.
+  last_action_date: '2022-09-30'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1216

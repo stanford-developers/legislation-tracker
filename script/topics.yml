@@ -1,0 +1,266 @@
+# Topics tagged automatically on every tracker by script/update.rb.
+#
+#   Topic name:
+#     - regex
+#     - another regex
+#
+# Each regex (Ruby, case-insensitive) is matched against a bill's title, its
+# summary, and LegiScan's subject terms (Congress only, e.g. "Health",
+# "Armed forces and national security"). A bill gets every topic with a match.
+# California summaries name the codes they amend ("Health and Safety Code"),
+# so patterns skip those with (?! ... code).
+#
+# Hand tags in _data/<tracker>/topics.yml are added on top of these, for
+# anything the rules can't see. After editing, rerun the script; it lists bills
+# that matched no topic.
+
+Frontier models and safety:
+  - frontier
+  - foundation models?
+  - catastrophic
+  - covered models?
+  - AI safety
+  - safety (and security )?(standards|protocols?|frameworks?)
+  - superintelligen
+  - artificial general intelligence
+  - \bAGI\b
+  - large developers?
+  - artificial intelligence models
+
+Agentic AI:
+  - agentic
+  - AI agents?
+  - autonomous agents?
+
+Audits and oversight:
+  - audit
+  - independent verification
+  - human oversight
+  - assessments?
+  - governance
+  - accountab
+
+Cybersecurity and infrastructure:
+  - cyber
+  - critical infrastructure
+  - hack
+
+Deepfakes and digital replicas:
+  - deep ?fakes?
+  - digital (replica|forger)
+  - synthetic (media|content|images?|performers?|voices?)
+  - digitally altered
+  - (deceptive|manipulated|materially deceptive) (media|audio|video|content)
+  - likeness
+  - voice clon
+  - impersonat
+  - NO FAKES
+
+Sexual imagery and exploitation:
+  - intimate (image|visual|depiction)
+  - sexual
+  - child sexual abuse
+  - \bCSAM\b
+  - sextortion
+  - pornograph
+  - exploitation
+
+Children and teens:
+  - \bminors?\b
+  - \bchild(ren)?(?!'s toy)
+  - \bkids?\b
+  - \byouth
+  - \bteens?\b
+  - age (verification|assurance)
+  - \btoys?\b
+
+Chatbots and companions:
+  - chat ?bots?
+  - companion
+  - conversational
+  - \bbots?\b
+
+Elections:
+  - election(?!s code)
+  - campaign
+  - political (ad|advertis|communication)
+  - \bvot(e|er|ing)\b
+  - ballot
+
+Automated decisions and bias:
+  - automated decision
+  - algorithmic
+  - discriminat
+  - civil rights
+  - \bbias
+  - high-risk
+  - consequential decisions?
+
+Jobs and workers:
+  - employ(?!ment of)
+  - \bworkers?\b
+  - workplace
+  - labor(?! code)
+  - \bjobs?\b
+  - hiring
+  - displacement
+  - workforce
+  - Labor and employment
+
+Health care:
+  - health(?! and safety code)
+  - medical
+  - patients?
+  - prior authorization
+  - clinical
+  - hospitals?
+  - medicare
+  - medicaid
+  - physicians?
+  - nurs(e|ing)
+  - mental
+
+Education:
+  - pupils?
+  - schools?
+  - students?
+  - education(?! code)
+  - literacy
+  - colleges?
+  - universit(y|ies)
+  - curricul
+  - teachers?
+
+Government use of AI:
+  - (state|federal|executive) agenc
+  - procurement
+  - public (sector|services?|benefits)
+  - government (use|operations|services|efficiency)
+  - Office of Management and Budget
+  - chief (AI|artificial intelligence) officer
+  - Government operations and politics
+
+National security:
+  - national (security|defense)
+  - department of defense
+  - defense (authorization|department|industrial|production)
+  - military
+  - armed forces
+  - intelligence (community|authorization)
+  - China|Chinese|\bPRC\b|People's Republic
+  - foreign adversar
+  - export control
+  - Armed forces and national security
+  - Intelligence Authorization
+
+Chips and compute:
+  - compute\b|computing
+  - semiconductor
+  - \bchips?\b
+  - \bGPUs?\b
+  - supercomput
+  - research resource
+  - \bNAIRR\b
+  - cloud
+
+Research and innovation:
+  - research(?! resource)
+  - innovation
+  - National Science Foundation
+  - \bNIST\b|National Institute of Standards
+  - testbed
+
+Energy and data centers:
+  - data cent(er|re)s?
+  - \bgrid\b
+  - energy
+  - electric
+  - power usage
+  - water resources
+
+Transparency and labeling:
+  - disclos
+  - watermark
+  - provenance
+  - \blabel
+  - transparen
+  - notice
+
+Privacy and surveillance:
+  - privacy
+  - personal (information|data)
+  - data brokers?
+  - biometric
+  - surveillance
+  - facial recognition
+  - tracking
+
+Copyright and creative work:
+  - copyright
+  - intellectual property
+  - creators?
+  - artists?
+  - performers?
+  - music
+  - training data
+  - entertainment
+
+Liability and courts:
+  - liabilit
+  - \bdefenses\b
+  - civil (action|procedure|proceedings)
+  - right of action
+  - \btort
+  - attorneys?
+  - \bcourts?\b
+  - litigation
+  - evidence
+
+Financial services:
+  - financ(e|ial)
+  - \bbank
+  - \bcredit
+  - securities
+  - insur(ance|er)(?! code)
+  - lending
+  - mortgage
+  - \btax(es|ation)?\b
+
+Small business:
+  - small business
+  - \bSBA\b
+  - main street
+
+Criminal justice:
+  - \bcrim(e|es|inal)\b
+  - law enforcement
+  - police|policing
+  - penal(?! code)
+  - prosecut
+  - sentenc
+  - Crime and law enforcement
+
+Consumer protection:
+  - consumer
+  - pricing
+  - advertis
+  - fraud
+  - scams?
+  - unfair or deceptive
+
+Telecommunications:
+  - robocall
+  - Federal Communications
+  - \bFCC\b
+  - broadband
+  - telecom
+
+Transportation:
+  - autonomous vehicle
+  - self-driving
+  - driv(er|ing)
+  - vehicles?
+  - aviation
+  - drones?
+  - unmanned
+  - transportation
