@@ -21,8 +21,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Oversight/Governance
   stage: 1
   ended: true
   last_action: 'From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 5.
@@ -47,8 +47,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Government use of AI
+  - Deepfake
+  - Government Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 885, Statutes of 2022.

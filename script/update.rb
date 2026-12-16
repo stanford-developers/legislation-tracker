@@ -6,6 +6,7 @@
 #   ruby script/update.rb                  # the current sessions
 #   ruby script/update.rb california-2025  # one tracker, current or past
 #   ruby script/update.rb --force ...      # skip the once-a-week limit
+#   ruby script/update.rb --retag          # redo topics only, from the cache
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
 # most once every 7 days (last runs are kept in .legiscan-cache/runs.json);
@@ -52,8 +53,11 @@ if File.exist?(ENV_FILE)
   end
 end
 
+# --retag reapplies script/topics.yml to the bills already fetched, reading
+# the cached records: no LegiScan requests, no key, no weekly limit.
+RETAG = !ARGV.delete("--retag").nil?
 KEY = ENV.fetch("LEGISCAN_API_KEY", "").strip
-abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY." if KEY.empty?
+abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY." if KEY.empty? && !RETAG
 
 class TrackerError < StandardError; end
 
@@ -148,6 +152,46 @@ def stage_of(bill, act, holding)
 end
 
 # --- One tracker -----------------------------------------------------------
+
+def topics_for(bill)
+  subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
+  text = "#{bill["title"].to_s.strip} #{bill["description"].to_s.strip} #{subjects.join(" ")}"
+  TOPIC_RULES.select { |_, rule| rule.match?(text) }.keys
+end
+
+def retag(names)
+  cached = {}
+  Dir[File.join(CACHE_DIR, "*.json")].each do |f|
+    next if File.basename(f) == "runs.json"
+
+    b = JSON.parse(File.read(f))
+    cached[[b["state"], b.dig("session", "year_start"), b["bill_number"]]] = b
+  end
+  names.each do |name|
+    settings = YAML.load_file(File.join(TRACKER_DIR, "#{name}.yml"))
+    settings = YAML.load_file(File.join(TRACKER_DIR, "#{settings["base"]}.yml")).merge(settings) if settings["base"]
+    path = File.join(ROOT, "_data", name, "bills.yml")
+    next puts("#{name}: no bills yet") unless File.exist?(path)
+
+    header = File.readlines(path).take_while { |l| l.start_with?("#") }.join
+    data = YAML.load_file(path)
+    missing = 0
+    data["bills"].each do |b|
+      record = cached[[settings["state"], Integer(settings["session"]), b["number"]]]
+      next missing += 1 unless record
+
+      topics = topics_for(record)
+      if topics.empty? then b.delete("topics") else b["topics"] = topics end
+    end
+    File.write(path, header + data.to_yaml)
+    hand_path = File.join(ROOT, "_data", name, "topics.yml")
+    hand = File.exist?(hand_path) ? (YAML.load_file(hand_path) || {}) : {}
+    unknown = hand.values.flatten.uniq - TOPIC_RULES.keys
+    puts "  #{name}/topics.yml uses tags that aren't in script/topics.yml: #{unknown.join(', ')}" unless unknown.empty?
+    untagged = data["bills"].count { |b| !b["topics"] }
+    puts "#{name}: retagged #{data["bills"].size - missing} bills#{", #{missing} not in the cache (left as they were)" if missing.positive?}; #{untagged} match no topic."
+  end
+end
 
 def update(name)
   settings = YAML.load_file(File.join(TRACKER_DIR, "#{name}.yml"))
@@ -245,8 +289,7 @@ def update(name)
     parties = signers.map { |s| s["party"].to_s }.reject(&:empty?).tally
     title = bill["title"].to_s.strip
     summary = bill["description"].to_s.strip
-    subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
-    topics = TOPIC_RULES.select { |_, rule| rule.match?("#{title} #{summary} #{subjects.join(" ")}") }.keys
+    topics = topics_for(bill)
 
     bills << {
       "number" => number,
@@ -317,6 +360,10 @@ end
 
 current = Dir[File.join(TRACKER_DIR, "*.yml")].sort.reject { |f| YAML.load_file(f).key?("base") }
 names = ARGV.empty? ? current.map { |f| File.basename(f, ".yml") } : ARGV
+if RETAG
+  retag(ARGV.empty? ? Dir[File.join(TRACKER_DIR, "*.yml")].map { |f| File.basename(f, ".yml") }.sort : ARGV)
+  exit
+end
 failed = false
 names.each do |name|
   abort "No tracker named #{name}; see script/trackers/." unless File.exist?(File.join(TRACKER_DIR, "#{name}.yml"))

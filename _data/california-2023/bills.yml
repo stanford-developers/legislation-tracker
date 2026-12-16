@@ -24,7 +24,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 800, Statutes of 2023.
@@ -44,7 +44,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   ended: true
   last_action: 'From committee: Filed with the Chief Clerk pursuant to Joint Rule
@@ -64,8 +64,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Privacy and surveillance
-  - Consumer protection
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 802, Statutes of 2024.
@@ -85,7 +84,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Private Sector Use
+  - Provenance
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -146,9 +146,8 @@ bills:
     R: 9
   bipartisan: true
   topics:
-  - Sexual imagery and exploitation
-  - Children and teens
-  - Criminal justice
+  - Child Pornography
+  - Criminal Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 926, Statutes of 2024.
@@ -168,8 +167,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
+  - Deepfake
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
@@ -189,8 +187,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
-  - Copyright and creative work
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 817, Statutes of 2024.
@@ -216,7 +213,7 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Consumer protection
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 260, Statutes of 2024.
@@ -236,7 +233,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Telecommunications
+  - Deepfake
+  - Energy
   stage: 1
   ended: true
   last_action: Re-referred to Com. on C. & C.
@@ -268,8 +266,8 @@ bills:
     D: 6
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Jobs and workers
+  - Deepfake
+  - Effect on Labor/Employment
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 259, Statutes of 2024.
@@ -289,7 +287,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Studies
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -318,9 +317,9 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Deepfake
   - Elections
-  - Liability and courts
+  - Judicial Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 261, Statutes of 2024.
@@ -340,7 +339,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Judicial Use
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -378,10 +377,10 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Deepfake
   - Elections
-  - Liability and courts
-  - Consumer protection
+  - Judicial Use
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 262, Statutes of 2024.
@@ -402,7 +401,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Education/Training
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 927, Statutes of 2024.
@@ -423,8 +423,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Privacy and surveillance
-  - Consumer protection
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -472,7 +471,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Telecommunications
+  - Deepfake
+  - Energy
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 316, Statutes of 2024.
@@ -492,7 +492,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Umberg.
@@ -516,7 +516,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
+  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 848, Statutes of 2024.
@@ -555,7 +556,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -597,6 +598,8 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2024-05-16'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3204
+  topics:
+  - Oversight/Governance
 - number: AB3211
   title: California Digital Content Provenance Standards.
   summary: An act to add Chapter 41 (commencing with Section 22949.90) to Division
@@ -611,7 +614,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Oversight/Governance
+  - Provenance
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Gonzalez.
@@ -632,7 +636,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -652,8 +656,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
+  - Responsible Use
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -673,7 +678,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Research and innovation
+  - Studies
   stage: 3
   ended: true
   last_action: 'August 15 hearing: Held in committee and under submission.'
@@ -706,7 +711,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
+  - Oversight/Governance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 928, Statutes of 2024.
@@ -742,8 +747,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Sexual imagery and exploitation
-  - Criminal justice
+  - Criminal Use
+  - Deepfake
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 289, Statutes of 2024.
@@ -763,8 +768,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 291, Statutes of 2024.
@@ -787,7 +792,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Criminal Use
+  - Judicial Use
   stage: 1
   ended: true
   last_action: 'May 16 hearing: Held in committee and under submission.'
@@ -812,7 +818,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Sexual imagery and exploitation
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 292, Statutes of 2024.
@@ -833,8 +839,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Research and innovation
+  - Oversight/Governance
+  - Responsible Use
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -854,7 +860,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
+  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 879, Statutes of 2024.
@@ -874,7 +881,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Set for hearing April 23.
@@ -895,8 +903,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Education
+  - Deepfake
+  - Education Use
+  - Studies
   stage: 1
   ended: true
   last_action: April 24 set for first hearing canceled at the request of author.
@@ -924,7 +933,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Studies
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 893, Statutes of 2024.

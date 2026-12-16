@@ -21,8 +21,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Health care
-  - Research and innovation
+  - Health Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -47,7 +46,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-01-07'
@@ -73,6 +72,8 @@ bills:
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-01-13'
   url: https://www.congress.gov/bill/119th-congress/house-bill/334/all-info
+  topics:
+  - Oversight/Governance
 - number: HB633
   title: TAKE IT DOWN Act Tools to Address Known Exploitation by Immobilizing Technological
     Deepfakes On Websites and Networks Act
@@ -90,8 +91,8 @@ bills:
     D: 11
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Sexual imagery and exploitation
+  - Deepfake
+  - Private Sector Use
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 59.
   last_action_date: '2025-04-28'
@@ -115,10 +116,8 @@ bills:
     R: 5
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
-  - Criminal justice
-  - Telecommunications
+  - Deepfake
+  - Notification
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H519)
   last_action_date: '2025-02-06'
@@ -138,9 +137,9 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Sexual imagery and exploitation
-  - Children and teens
-  - Criminal justice
+  - Child Pornography
+  - Criminal Use
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-02-13'
@@ -161,7 +160,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Audits and oversight
+  - Oversight/Governance
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-02-27'
@@ -183,9 +183,11 @@ bills:
     D: 5
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Financial services
-  - Consumer protection
+  - Criminal Use
+  - Deepfake
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-02-27'
@@ -207,8 +209,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - National security
+  - Government Use
+  - Impact Assessment
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Homeland Security and Governmental Affairs.
@@ -233,8 +235,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
-  - Consumer protection
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
+  - Studies
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -255,8 +259,8 @@ bills:
     D: 18
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Consumer protection
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-03-03'
@@ -280,10 +284,10 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - National security
-  - Financial services
-  - Criminal justice
-  - Consumer protection
+  - Criminal Use
+  - Government Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 615.
   last_action_date: '2026-06-24'
@@ -305,7 +309,7 @@ bills:
     R: 9
   bipartisan: true
   topics:
-  - Chips and compute
+  - Studies
   stage: 3
   last_action: Motion to reconsider laid on the table Agreed to without objection.
   last_action_date: '2026-12-14'
@@ -326,9 +330,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Sexual imagery and exploitation
-  - Criminal justice
+  - Criminal Use
+  - Deepfake
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-01'
@@ -369,8 +373,7 @@ bills:
     R: 5
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
+  - Deepfake
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -390,8 +393,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Education
-  - Research and innovation
+  - Education/Training
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committees on Education and Workforce, Small Business, and Energy
@@ -416,10 +418,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Government use of AI
-  - National security
-  - Chips and compute
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -440,8 +439,9 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Whistleblowers
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2025-05-15'
@@ -463,8 +463,9 @@ bills:
     R: 41
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Criminal justice
+  - Criminal Use
+  - Deepfake
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-05-21'
@@ -487,7 +488,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transportation
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Referred to the Subcommittee on Railroads, Pipelines, and Hazardous
     Materials.
@@ -510,8 +512,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
-  - Small business
+  - Oversight/Governance
+  - Private Sector Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -534,8 +536,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Government use of AI
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-06-05'
@@ -557,7 +559,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-06-06'
@@ -578,7 +580,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Intelligence (Permanent Select).
   last_action_date: '2025-06-11'
@@ -599,8 +601,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Government use of AI
-  - National security
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-06-25'
@@ -622,7 +623,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Referred to the House Committee on Agriculture.
   last_action_date: '2025-07-07'
@@ -643,8 +644,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Criminal justice
+  - Criminal Use
+  - Deepfake
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-07-23'
@@ -664,7 +666,7 @@ bills:
     D: 46
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on the Judiciary, and Education and Workforce, for a period to
@@ -688,8 +690,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Financial services
+  - Private Sector Use
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 619.
   last_action_date: '2026-06-24'
@@ -712,9 +713,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Privacy and surveillance
-  - Financial services
-  - Consumer protection
+  - Appropriations
+  - Criminal Use
+  - Taxes
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2025-08-15'
@@ -733,9 +734,6 @@ bills:
   parties:
     D: 6
   bipartisan: false
-  topics:
-  - National security
-  - Chips and compute
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-08-22'
@@ -757,8 +755,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Health care
-  - Research and innovation
+  - Appropriations
+  - Health Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-08-26'
@@ -779,7 +778,8 @@ bills:
     D: 3
   bipartisan: true
   topics:
-  - Energy and data centers
+  - Energy
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-09-09'
@@ -801,7 +801,7 @@ bills:
   bipartisan: true
   topics:
   - Elections
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2025-09-10'
@@ -823,7 +823,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committees on Energy and Commerce, and Science, Space, and Technology, for a period
@@ -846,7 +846,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-09-11'
@@ -870,9 +870,8 @@ bills:
     R: 5
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Government use of AI
-  - Chips and compute
+  - Government Use
+  - Impact Assessment
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -896,8 +895,7 @@ bills:
     D: 14
   bipartisan: true
   topics:
-  - Education
-  - Research and innovation
+  - Education Use
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 33 - 0.'
@@ -920,9 +918,10 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Education
+  - Education Use
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee in the Nature of a Substitute
     (Amended) by Voice Vote.
@@ -945,8 +944,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2025-12-19'
@@ -967,9 +965,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Education
-  - National security
-  - Research and innovation
+  - Education Use
+  - Government Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-09-18'
@@ -989,8 +987,9 @@ bills:
     D: 34
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Automated decisions and bias
+  - Impact Assessment
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-09-19'
@@ -1011,7 +1010,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
+  - Education Use
+  - Education/Training
   stage: 3
   last_action: Motion to reconsider laid on the table Agreed to without objection.
   last_action_date: '2026-12-14'
@@ -1033,7 +1033,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -1056,7 +1056,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -1080,9 +1080,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Chips and compute
-  - Research and innovation
-  - Financial services
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-10-31'
@@ -1103,8 +1102,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
-  - Energy and data centers
+  - Energy
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-11-07'
@@ -1125,8 +1124,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Health care
-  - Education
+  - Education Use
+  - Education/Training
+  - Health Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-18'
@@ -1147,7 +1147,9 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Education/Training
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-11-19'
@@ -1168,7 +1170,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Health care
+  - Appropriations
+  - Health Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -1191,9 +1194,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Children and teens
-  - Automated decisions and bias
-  - Transparency and labeling
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -1215,8 +1218,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Liability and courts
+  - Oversight/Governance
+  - Private Right of Action
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-21'
@@ -1237,8 +1241,6 @@ bills:
     D: 5
     R: 4
   bipartisan: true
-  topics:
-  - National security
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 47 - 0.'
   last_action_date: '2026-01-21'
@@ -1259,7 +1261,8 @@ bills:
     R: 3
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Energy and Commerce, for a period to be subsequently
@@ -1283,9 +1286,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Financial services
-  - Criminal justice
-  - Consumer protection
+  - Criminal Use
+  - Government Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-11-25'
@@ -1307,10 +1311,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - Deepfakes and digital replicas
-  - Privacy and surveillance
-  - Liability and courts
+  - Criminal Use
+  - Cybersecurity
+  - Deepfake
+  - Private Right of Action
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-12-01'
@@ -1330,7 +1334,7 @@ bills:
     D: 30
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -1355,7 +1359,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -1379,8 +1383,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on House Administration, and Oversight and Government Reform,
@@ -1405,7 +1410,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -1428,9 +1433,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Transparency and labeling
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -1452,7 +1457,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Energy and data centers
+  - Energy
+  - Oversight/Governance
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 44 - 0.'
   last_action_date: '2026-07-21'
@@ -1474,9 +1480,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
-  - Jobs and workers
-  - National security
+  - Cybersecurity
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-12-09'
@@ -1498,8 +1504,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
-  - Transparency and labeling
+  - Government Use
+  - Notification
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-12-10'
@@ -1520,8 +1527,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Government use of AI
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2025-12-10'
@@ -1542,8 +1549,9 @@ bills:
     D: 11
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Education
+  - Appropriations
+  - Education Use
+  - Effect on Labor/Employment
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -1569,7 +1577,8 @@ bills:
     D: 5
   bipartisan: true
   topics:
-  - Automated decisions and bias
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 42 - 2.'
@@ -1592,8 +1601,7 @@ bills:
     D: 17
   bipartisan: false
   topics:
-  - Chips and compute
-  - Financial services
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-12-18'
@@ -1615,8 +1623,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - National security
+  - Government Use
+  - Impact Assessment
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2025-12-18'
@@ -1636,8 +1644,8 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Chips and compute
-  - Financial services
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 37 - 7.'
@@ -1659,8 +1667,7 @@ bills:
     R: 11
   bipartisan: false
   topics:
-  - Audits and oversight
-  - National security
+  - Impact Assessment
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 45 - 0.'
   last_action_date: '2026-03-26'
@@ -1682,8 +1689,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Health care
-  - Privacy and surveillance
+  - Health Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-14'
@@ -1704,7 +1711,8 @@ bills:
     D: 17
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Appropriations
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-01-15'
@@ -1727,8 +1735,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Education Use
   - Elections
-  - Education
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-20'
@@ -1752,8 +1760,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
-  - Research and innovation
+  - Education Use
+  - Education/Training
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-01-20'
@@ -1776,9 +1785,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Transparency and labeling
-  - Copyright and creative work
+  - Notification
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-01-22'
@@ -1798,8 +1806,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-22'
@@ -1820,7 +1827,8 @@ bills:
     R: 3
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Oversight and Government Reform, for a period to be subsequently
@@ -1844,7 +1852,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Telecommunications
+  - Studies
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 37 - 0.'
   last_action_date: '2026-09-16'
@@ -1866,7 +1874,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-02-09'
@@ -1887,8 +1895,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Financial services
+  - Education/Training
+  - Effect on Labor/Employment
+  - Private Sector Use
+  - Taxes
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-13'
@@ -1909,9 +1919,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
-  - Energy and data centers
-  - Financial services
+  - Energy
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-20'
@@ -1933,11 +1942,11 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
-  - Jobs and workers
-  - Education
-  - Research and innovation
-  - Energy and data centers
+  - Appropriations
+  - Cybersecurity
+  - Education Use
+  - Effect on Labor/Employment
+  - Energy
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-02-26'
@@ -1957,8 +1966,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-02-25'
@@ -1984,9 +1993,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Education
+  - Education Use
+  - Responsible Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -2009,7 +2017,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Telecommunications
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-04'
@@ -2030,9 +2038,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Deepfakes and digital replicas
-  - Consumer protection
+  - Criminal Use
+  - Deepfake
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on the Judiciary, Science, Space, and Technology, and Foreign Affairs,
@@ -2057,9 +2065,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Education
-  - Research and innovation
-  - Financial services
+  - Education Use
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-05'
@@ -2082,8 +2090,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-12'
@@ -2108,6 +2115,9 @@ bills:
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-17'
   url: https://www.congress.gov/bill/119th-congress/house-bill/7968/all-info
+  topics:
+  - Private Sector Use
+  - Studies
 - number: HB7985
   title: CHATBOT Act Curbing Harmful AI Tools By Offering Transparency Act
   summary: To prohibit the marketing, advertising, or provision of professional services
@@ -2123,9 +2133,10 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Chatbots and companions
-  - Transparency and labeling
-  - Consumer protection
+  - Appropriations
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-18'
@@ -2147,8 +2158,10 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Research and innovation
-  - Liability and courts
+  - Judicial Use
+  - Oversight/Governance
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -2175,6 +2188,9 @@ bills:
     the jurisdiction of the committee concerned.
   last_action_date: '2026-03-20'
   url: https://www.congress.gov/bill/119th-congress/house-bill/8031/all-info
+  topics:
+  - Oversight/Governance
+  - Responsible Use
 - number: HB8094
   title: AI Foundation Model Transparency Act of 2026
   summary: To direct the Federal Trade Commission to establish requirements for making
@@ -2192,9 +2208,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Transparency and labeling
-  - Copyright and creative work
+  - Notification
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-26'
@@ -2214,7 +2229,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on the Judiciary, for a period to be subsequently determined by
@@ -2239,8 +2254,7 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
+  - Government Use
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.'
   last_action_date: '2026-04-22'
@@ -2261,7 +2275,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Deepfake
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-04-16'
@@ -2283,8 +2297,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H3000-3001)
   last_action_date: '2026-04-21'
@@ -2309,9 +2322,10 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -2335,9 +2349,10 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Health care
-  - Energy and data centers
-  - Transparency and labeling
+  - Energy
+  - Health Use
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-04-23'
@@ -2381,7 +2396,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-04-27'
@@ -2403,10 +2419,11 @@ bills:
     D: 3
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Transparency and labeling
-  - Criminal justice
+  - Criminal Use
+  - Government Use
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -2431,7 +2448,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Small business
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Small Business.
   last_action_date: '2026-05-04'
@@ -2451,7 +2468,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Education/Training
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15.'
   last_action_date: '2026-07-21'
@@ -2473,8 +2491,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
-  - Research and innovation
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-05-14'
@@ -2496,7 +2514,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Small Business and Entrepreneurship.
@@ -2520,8 +2538,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Consumer protection
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -2544,8 +2563,7 @@ bills:
     R: 8
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
+  - Deepfake
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-05-20'
@@ -2567,9 +2585,9 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Automated decisions and bias
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Oversight and Government Reform, for a period to be subsequently
@@ -2597,9 +2615,10 @@ bills:
     D: 23
   bipartisan: false
   topics:
-  - Health care
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Health Use
+  - Oversight/Governance
+  - Studies
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Energy and Commerce, for a period to be subsequently
@@ -2622,8 +2641,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Liability and courts
+  - Effect on Labor/Employment
+  - Private Right of Action
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-06-11'
@@ -2644,9 +2663,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Health care
-  - Privacy and surveillance
+  - Health Use
+  - Impact Assessment
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-06-11'
@@ -2668,8 +2686,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-11'
@@ -2710,7 +2728,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: Ordered to be Reported in the Nature of a Substitute (Amended) by Voice
     Vote.
@@ -2734,7 +2752,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 35 - 0.'
@@ -2758,7 +2776,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -2781,10 +2800,8 @@ bills:
     D: 3
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Chips and compute
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Impact Assessment
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Energy and Natural Resources.
@@ -2807,9 +2824,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Government use of AI
-  - Research and innovation
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 0.'
   last_action_date: '2026-06-25'
@@ -2830,7 +2846,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-06-18'
@@ -2853,7 +2869,7 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 29 - 0.'
@@ -2874,9 +2890,9 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H4134)
   last_action_date: '2026-06-23'
@@ -2896,9 +2912,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Jobs and workers
-  - Research and innovation
+  - Effect on Labor/Employment
+  - Impact Assessment
+  - Studies
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 782.
   last_action_date: '2026-11-18'
@@ -2919,7 +2935,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-06-24'
@@ -2941,9 +2958,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Research and innovation
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-24'
@@ -2963,7 +2980,7 @@ bills:
     D: 21
   bipartisan: false
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Foreign Affairs, for a period to be subsequently determined by
@@ -2990,6 +3007,8 @@ bills:
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-06-25'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9477/all-info
+  topics:
+  - Private Sector Use
 - number: HB9501
   title: AI Tax Integrity Act of 2026
   summary: To require the Comptroller General to submit a report to the appropriate
@@ -3007,8 +3026,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Financial services
-  - Consumer protection
+  - Appropriations
+  - Criminal Use
+  - Taxes
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 701.
   last_action_date: '2026-09-08'
@@ -3072,7 +3092,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency and labeling
+  - Notification
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-02'
@@ -3092,8 +3112,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Chatbots and companions
-  - Privacy and surveillance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
@@ -3115,9 +3134,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Health care
-  - Research and innovation
+  - Health Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
@@ -3138,7 +3155,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Government use of AI
+  - Deepfake
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 24 - 19.'
   last_action_date: '2026-07-22'
@@ -3160,7 +3179,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Agriculture.
   last_action_date: '2026-07-14'
@@ -3183,6 +3202,8 @@ bills:
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-07-15'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9715/all-info
+  topics:
+  - Judicial Use
 - number: HB9729
   title: Human Authority over Autonomous Weapons Act of 2026
   summary: To amend title 10, United States Code, to direct the Secretary of Defense
@@ -3201,7 +3222,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Appropriations
+  - Government Use
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-07-16'
@@ -3223,7 +3246,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -3245,8 +3268,6 @@ bills:
   parties:
     R: 1
   bipartisan: false
-  topics:
-  - Chatbots and companions
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-16'
@@ -3268,9 +3289,10 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Health care
-  - National security
-  - Research and innovation
+  - Government Use
+  - Health Use
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-07-29'
@@ -3290,7 +3312,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Education/Training
+  - Effect on Labor/Employment
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-07-23'
@@ -3311,8 +3334,8 @@ bills:
     R: 11
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -3334,7 +3357,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-07-24'
@@ -3358,9 +3381,9 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Government use of AI
-  - Transparency and labeling
-  - Consumer protection
+  - Government Use
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-07-23'
@@ -3382,8 +3405,8 @@ bills:
     R: 6
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Transparency and labeling
+  - Notification
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -3405,7 +3428,7 @@ bills:
     D: 10
   bipartisan: false
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Referred to the House Committee on Natural Resources.
   last_action_date: '2026-07-23'
@@ -3427,7 +3450,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-07-27'
@@ -3450,9 +3473,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
+  - Criminal Use
   - Elections
-  - Government use of AI
-  - Consumer protection
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-07-30'
@@ -3473,7 +3496,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Deepfake
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-08-03'
@@ -3494,7 +3517,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Research and innovation
+  - Education Use
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-08-03'
@@ -3514,8 +3537,8 @@ bills:
     D: 6
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Financial services
+  - Effect on Labor/Employment
+  - Taxes
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Ways and Means, for a period to be subsequently determined
@@ -3538,8 +3561,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Transparency and labeling
+  - Housing
+  - Notification
+  - Responsible Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-08-17'
@@ -3559,8 +3583,8 @@ bills:
     D: 11
   bipartisan: false
   topics:
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-08-24'
@@ -3579,8 +3603,6 @@ bills:
   parties:
     R: 1
   bipartisan: false
-  topics:
-  - Frontier models and safety
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 26 - 21.'
   last_action_date: '2026-09-16'
@@ -3603,8 +3625,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Research and innovation
+  - RSI
+  - Impact Assessment
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-08-27'
@@ -3626,8 +3649,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
-  - Liability and courts
+  - Government Use
+  - Private Right of Action
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-08-31'
@@ -3650,9 +3673,10 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Health care
-  - Financial services
+  - Effect on Labor/Employment
+  - Health Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -3677,7 +3701,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
+  - Appropriations
+  - Education Use
+  - Education/Training
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2026-09-08'
@@ -3704,6 +3730,8 @@ bills:
     provisions as fall within the jurisdiction of the committee concerned.
   last_action_date: '2026-09-14'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10362/all-info
+  topics:
+  - Oversight/Governance
 - number: HB10370
   title: Ailani Myers Accelerating Innovation in Medicine to Cure Kids with Cancer
     Act
@@ -3722,9 +3750,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Health care
-  - Research and innovation
+  - Health Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-09-14'
@@ -3745,8 +3771,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
-  - Transparency and labeling
+  - Government Use
+  - Notification
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-29'
@@ -3769,8 +3795,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - National security
+  - Government Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-23'
@@ -3792,7 +3819,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-09-17'
@@ -3818,8 +3845,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - National security
-  - Privacy and surveillance
+  - Government Use
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Intelligence (Permanent Select), for a period to be subsequently
@@ -3845,9 +3871,10 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Education
-  - Privacy and surveillance
+  - Education Use
+  - Education/Training
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on Science, Space, and Technology, and Ways and Means, for a
@@ -3874,8 +3901,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - National security
+  - Cybersecurity
+  - Government Use
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-22'
@@ -3895,8 +3922,9 @@ bills:
     D: 14
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Government use of AI
+  - AGI/ASI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-09-24'
@@ -3936,8 +3964,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Transparency and labeling
+  - Effect on Labor/Employment
+  - Notification
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -3962,7 +3990,7 @@ bills:
     D: 3
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-25'
@@ -3984,8 +4012,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
-  - National security
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-10-01'
@@ -4006,8 +4033,10 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Appropriations
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -4031,8 +4060,10 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
-  - National security
+  - Cybersecurity
+  - Government Use
+  - Oversight/Governance
+  - Studies
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-10-07'
@@ -4076,11 +4107,11 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Audits and oversight
   - Elections
-  - Government use of AI
-  - Transparency and labeling
-  - Consumer protection
+  - Government Use
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-10-15'
@@ -4101,8 +4132,7 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Government use of AI
-  - Consumer protection
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-10-19'
@@ -4124,8 +4154,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - Research and innovation
+  - Cybersecurity
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-10-22'
@@ -4146,7 +4176,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
+  - Impact Assessment
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-10-29'
@@ -4167,7 +4197,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Intelligence (Permanent Select), for a period to be subsequently
@@ -4204,8 +4234,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - National security
+  - Cybersecurity
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-17'
@@ -4228,8 +4257,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Transparency and labeling
+  - Impact Assessment
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2026-11-17'
@@ -4254,8 +4284,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - National security
+  - Cybersecurity
+  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-18'
@@ -4279,9 +4309,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Cybersecurity and infrastructure
-  - Government use of AI
+  - Cybersecurity
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Referred to the Committee on Homeland Security, and in addition to
     the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -4305,9 +4335,11 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Research and innovation
-  - Transparency and labeling
+  - RSI
+  - Notification
+  - Oversight/Governance
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-11-24'
@@ -4326,7 +4358,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -4371,7 +4403,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-12-09'
@@ -4399,7 +4432,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2026-12-09'
@@ -4420,7 +4453,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Liability and courts
+  - Private Right of Action
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-12-09'
@@ -4443,8 +4476,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Health care
+  - Deepfake
+  - Health Use
+  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-12-10'
@@ -4471,8 +4505,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committee on Science, Space, and Technology, for a period to be subsequently determined
@@ -4497,8 +4531,8 @@ bills:
     R: 11
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Sexual imagery and exploitation
+  - Deepfake
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 119-12.'
@@ -4522,10 +4556,11 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Transparency and labeling
-  - Criminal justice
-  - Consumer protection
+  - Government Use
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-01-23'
@@ -4547,8 +4582,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
-  - Criminal justice
+  - Criminal Use
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-01-29'
@@ -4571,7 +4606,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4593,7 +4628,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4615,7 +4650,8 @@ bills:
     R: 8
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -4639,7 +4675,7 @@ bills:
   bipartisan: true
   topics:
   - Elections
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-03-31'
@@ -4663,7 +4699,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: Committee on Health, Education, Labor, and Pensions. Hearings held.
   last_action_date: '2026-03-19'
@@ -4688,9 +4724,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - Jobs and workers
-  - Research and innovation
+  - Cybersecurity
+  - Effect on Labor/Employment
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4713,8 +4749,7 @@ bills:
     R: 7
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
+  - Deepfake
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -4757,9 +4792,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
-  - Copyright and creative work
+  - Deepfake
+  - Notification
+  - Provenance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4781,7 +4816,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Health care
+  - Appropriations
+  - Health Use
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2025-04-09'
@@ -4805,7 +4841,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4826,8 +4862,6 @@ bills:
     D: 2
     R: 2
   bipartisan: true
-  topics:
-  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4851,8 +4885,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
+  - Education Use
   - Elections
-  - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4874,10 +4908,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Government use of AI
-  - National security
-  - Chips and compute
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -4898,8 +4929,9 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Whistleblowers
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -4923,8 +4955,9 @@ bills:
     I: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Criminal justice
+  - Criminal Use
+  - Deepfake
+  - Government Use
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2026-01-13'
@@ -4944,8 +4977,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Research and innovation
-  - Liability and courts
+  - Private Right of Action
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -4968,9 +5002,11 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Financial services
-  - Consumer protection
+  - Criminal Use
+  - Deepfake
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -4992,8 +5028,9 @@ bills:
     D: 8
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Automated decisions and bias
+  - Impact Assessment
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5015,8 +5052,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Government use of AI
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -5057,14 +5093,14 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Children and teens
-  - Automated decisions and bias
-  - National security
-  - Research and innovation
-  - Energy and data centers
-  - Liability and courts
-  - Criminal justice
+  - Appropriations
+  - Energy
+  - Government Use
+  - Health Use
+  - Housing
+  - Oversight/Governance
+  - Private Right of Action
+  - Responsible Use
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2025-11-12'
@@ -5087,7 +5123,8 @@ bills:
   bipartisan: true
   topics:
   - Elections
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-07-17'
@@ -5109,10 +5146,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Sexual imagery and exploitation
-  - Privacy and surveillance
-  - Liability and courts
+  - Appropriations
+  - Oversight/Governance
+  - Private Right of Action
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-07-21'
@@ -5137,9 +5173,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Sexual imagery and exploitation
-  - Children and teens
-  - Research and innovation
+  - Child Pornography
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5163,9 +5198,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Transparency and labeling
-  - Copyright and creative work
+  - Notification
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-07-24'
@@ -5186,8 +5220,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Financial services
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -5210,8 +5243,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
+  - AGI/ASI
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-07-31'
@@ -5236,9 +5269,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
-  - Jobs and workers
-  - National security
+  - Cybersecurity
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-07-31'
@@ -5261,7 +5294,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5282,8 +5316,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5307,7 +5340,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Education
+  - Education Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5334,6 +5368,8 @@ bills:
     Transportation.
   last_action_date: '2025-09-10'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/2750/all-info
+  topics:
+  - Oversight/Governance
 - number: SB2766
   title: Consumer Safety Technology Act Digital Taxonomy Act Blockchain Innovation
     Act AI for Consumer Product Safety Act
@@ -5354,8 +5390,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
-  - Consumer protection
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5383,6 +5421,8 @@ bills:
     CR S6836-6838)'
   last_action_date: '2025-09-29'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/2937/all-info
+  topics:
+  - Oversight/Governance
 - number: SB2938
   title: Artificial Intelligence Risk Evaluation Act of 2025
   summary: A bill to require the Secretary of Energy to establish the Advanced Artificial
@@ -5399,7 +5439,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Committee on Homeland Security and Governmental Affairs. Hearings held.
   last_action_date: '2026-09-30'
@@ -5420,7 +5460,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5443,10 +5483,11 @@ bills:
     R: 7
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Transparency and labeling
-  - Criminal justice
+  - Criminal Use
+  - Government Use
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 406.
@@ -5467,9 +5508,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Education
-  - Research and innovation
-  - Privacy and surveillance
+  - Education Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5491,7 +5530,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5515,9 +5554,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Chips and compute
-  - Research and innovation
-  - Financial services
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -5540,8 +5578,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Liability and courts
+  - Oversight/Governance
+  - Private Right of Action
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5564,7 +5603,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Select Committee on Intelligence.
   last_action_date: '2025-11-19'
@@ -5586,9 +5625,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Chips and compute
-  - Energy and data centers
+  - Energy
+  - Impact Assessment
   stage: 1
   last_action: 'Committee on Energy and Natural Resources Subcommittee on Energy.
     Hearings held. With printed Hearing: S.Hrg. 119-366.'
@@ -5609,7 +5647,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5631,8 +5669,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Education
+  - Appropriations
+  - Education Use
+  - Effect on Labor/Employment
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5655,7 +5694,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -5679,8 +5718,9 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Research and innovation
+  - Education/Training
+  - Effect on Labor/Employment
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -5705,10 +5745,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
-  - Criminal justice
-  - Telecommunications
+  - Deepfake
+  - Notification
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5729,7 +5767,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5752,8 +5790,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Government use of AI
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -5775,9 +5813,9 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Education
-  - National security
-  - Research and innovation
+  - Education Use
+  - Government Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-12-11'
@@ -5798,7 +5836,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Consumer protection
+  - Criminal Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5824,6 +5862,8 @@ bills:
     Transportation.
   last_action_date: '2025-12-17'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/3557/all-info
+  topics:
+  - Oversight/Governance
 - number: SB3563
   title: A bill to require the Secretary of Defense assess and, as appropriate, implement
     open technical standards for digital content provenance, and for other purposes.
@@ -5842,8 +5882,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
-  - Transparency and labeling
+  - Appropriations
+  - Government Use
+  - Oversight/Governance
+  - Provenance
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-12-18'
@@ -5865,7 +5907,7 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
   last_action_date: '2026-01-07'
@@ -5886,7 +5928,8 @@ bills:
     D: 7
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Appropriations
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -5909,7 +5952,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5932,9 +5975,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Transparency and labeling
-  - Copyright and creative work
+  - Notification
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-02-10'
@@ -5956,7 +5998,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -5980,7 +6022,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Star Print ordered on the bill.
   last_action_date: '2026-03-19'
@@ -6001,8 +6045,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
-  - Research and innovation
+  - Education Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6024,9 +6067,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Deepfakes and digital replicas
-  - Consumer protection
+  - Criminal Use
+  - Deepfake
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6050,8 +6093,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Research and innovation
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6073,7 +6115,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6094,7 +6137,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-03-17'
@@ -6116,8 +6159,10 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Liability and courts
+  - Judicial Use
+  - Oversight/Governance
+  - Responsible Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -6137,9 +6182,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Privacy and surveillance
+  - Private Sector Use
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 753.
@@ -6161,7 +6204,7 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6187,6 +6230,9 @@ bills:
     Transportation.
   last_action_date: '2026-03-26'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/4216/all-info
+  topics:
+  - Oversight/Governance
+  - Responsible Use
 - number: SB4402
   title: A bill to require a report on the use of artificial intelligence with respect
     to access to unminimized information collected pursuant to the Foreign Intelligence
@@ -6205,8 +6251,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - National security
-  - Privacy and surveillance
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-04-27'
@@ -6229,9 +6274,9 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
-  - Health care
+  - Health Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 754.
@@ -6253,7 +6298,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
+  - Education Use
+  - Education/Training
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6276,7 +6322,7 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Chips and compute
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6300,8 +6346,9 @@ bills:
     R: 6
   bipartisan: true
   topics:
-  - Automated decisions and bias
-  - Financial services
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -6324,8 +6371,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Transparency and labeling
+  - Effect on Labor/Employment
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -6348,8 +6396,7 @@ bills:
     R: 8
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
+  - Deepfake
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 446.
@@ -6372,7 +6419,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Agriculture, Nutrition,
     and Forestry.
@@ -6393,8 +6440,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - National security
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-02'
@@ -6416,10 +6463,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Sexual imagery and exploitation
-  - Children and teens
-  - Chatbots and companions
-  - Criminal justice
+  - Criminal Use
+  - Government Use
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-06-03'
@@ -6442,7 +6488,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-04'
@@ -6464,7 +6510,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - National security
+  - Government Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-06-08'
@@ -6489,9 +6536,10 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Health care
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Health Use
+  - Oversight/Governance
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Environment and Public
     Works.
@@ -6514,8 +6562,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Transparency and labeling
+  - Effect on Labor/Employment
+  - Notification
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -6538,9 +6586,10 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Research and innovation
-  - Transparency and labeling
-  - Financial services
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -6562,8 +6611,8 @@ bills:
     R: 4
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Government use of AI
+  - Government Use
+  - Impact Assessment
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -6586,8 +6635,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Energy and data centers
+  - Energy
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Energy and Natural Resources.
   last_action_date: '2026-06-11'
@@ -6610,9 +6659,10 @@ bills:
     I: 1
   bipartisan: false
   topics:
+  - Criminal Use
   - Elections
-  - Government use of AI
-  - Consumer protection
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2026-06-11'
@@ -6632,7 +6682,8 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Financial services
+  - Appropriations
+  - Taxes
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-06-18'
@@ -6653,8 +6704,9 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -6679,10 +6731,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Children and teens
-  - Privacy and surveillance
-  - Consumer protection
+  - Audit
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6704,7 +6755,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency and labeling
+  - Notification
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6726,8 +6777,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Chatbots and companions
-  - Health care
+  - Health Use
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -6750,8 +6801,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Children and teens
-  - Education
+  - Education Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -6775,7 +6826,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research and innovation
+  - Oversight/Governance
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6799,8 +6851,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
-  - Research and innovation
+  - Education Use
+  - Studies
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6822,9 +6874,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Agentic AI
-  - Automated decisions and bias
-  - Consumer protection
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6846,10 +6897,11 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Energy and data centers
-  - Transparency and labeling
-  - Financial services
+  - Energy
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Taxes
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-07-21'
@@ -6870,8 +6922,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Education
+  - Appropriations
+  - Education Use
+  - Effect on Labor/Employment
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-07-21'
@@ -6893,9 +6946,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Sexual imagery and exploitation
-  - Government use of AI
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -6917,8 +6968,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - National security
-  - Privacy and surveillance
+  - Government Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6940,8 +6991,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -6962,9 +7013,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Chatbots and companions
-  - Transparency and labeling
-  - Consumer protection
+  - Notification
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -6988,9 +7038,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Criminal Use
   - Elections
-  - Government use of AI
-  - Consumer protection
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2026-07-27'
@@ -7011,8 +7061,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7034,7 +7083,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Children and teens
+  - Responsible Use
+  - Studies
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2026-12-11'
@@ -7054,7 +7104,8 @@ bills:
     R: 5
   bipartisan: false
   topics:
-  - Education
+  - Education Use
+  - Education/Training
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -7077,12 +7128,12 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Children and teens
+  - Criminal Use
   - Elections
-  - Government use of AI
-  - Transparency and labeling
-  - Liability and courts
-  - Consumer protection
+  - Government Use
+  - Judicial Use
+  - Notification
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-04'
@@ -7104,9 +7155,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
-  - Financial services
+  - Government Use
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -7130,8 +7180,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
-  - Research and innovation
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-06'
@@ -7152,7 +7201,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-08-06'
@@ -7174,7 +7223,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Financial services
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -7195,8 +7245,6 @@ bills:
     D: 1
     R: 1
   bipartisan: true
-  topics:
-  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Foreign Relations.
   last_action_date: '2026-08-07'
@@ -7236,7 +7284,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency and labeling
+  - Notification
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7258,8 +7306,9 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Government use of AI
+  - AGI/ASI
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7280,7 +7329,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Financial services
+  - Appropriations
+  - Taxes
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-09-24'
@@ -7300,7 +7350,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
+  - Cybersecurity
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7321,7 +7371,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
+  - Responsible Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7343,7 +7394,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-09-29'
@@ -7365,9 +7416,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Government use of AI
-  - Transparency and labeling
+  - Government Use
+  - Notification
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -7390,7 +7441,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-09-30'
@@ -7413,8 +7464,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency and labeling
-  - Financial services
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -7435,8 +7487,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - National security
+  - Government Use
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-11-30'
@@ -7458,7 +7510,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7479,7 +7533,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Liability and courts
+  - Private Right of Action
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-12-09'
@@ -7500,7 +7554,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Energy and data centers
+  - Energy
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7529,7 +7583,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Select Committee on Intelligence.
   last_action_date: '2026-12-10'
@@ -7551,8 +7605,6 @@ bills:
   parties:
     R: 2
   bipartisan: false
-  topics:
-  - Frontier models and safety
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7599,9 +7651,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Education
-  - Research and innovation
+  - Education Use
+  - Effect on Labor/Employment
+  - Oversight/Governance
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -7624,8 +7676,6 @@ bills:
   parties:
     R: 1
   bipartisan: false
-  topics:
-  - National security
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -7650,8 +7700,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
+  - Government Use
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.

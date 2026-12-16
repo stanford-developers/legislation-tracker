@@ -1,32 +1,33 @@
-# Topic tags for the bills on /california/, kept by hand. A LegiScan refresh
+# Hand topic tags for the bills on /california/2027-2028/. A LegiScan refresh
 # never touches this file. One line per bill, its number written the way
 # LegiScan writes it (no space: "AB1018", not "AB 1018"), then its topics:
 #
-#   AB1018: [Automated decisions, Employment]
-#   SB53: [Frontier models]
+#   AB1018: [Responsible Use, Effect on Labor/Employment]
+#   SB53: [Oversight/Governance]
 #
-# Spell a topic the same way every time: each distinct spelling becomes its
-# own filter button. script/update.rb lists any number here that
-# matches no bill, and any bill without a topic.
+# These are added on top of the automatic topics from script/topics.yml. Use
+# only the topic names defined there, spelled exactly the same, so every
+# session shares one set of filter buttons. script/update.rb --retag lists
+# any tag that isn't one of them.
 
-AB1: [Catastrophic risk, IVOs, Reporting, Whistleblowers]
-AB13: [Privacy, Reporting]
+AB1: [Oversight/Governance, IVOs, Whistleblowers]
+AB13: [Responsible Use, Oversight/Governance]
 AB21: [IVOs]
-AB24: [Liability]
-AB25: [Labor]
-AB26: [Liability]
-AB30: [Compute]
-AB44: [Labor]
-AB78: [Privacy]
-AB79: [Reporting]
-ACA1: [Labor, Personhood]
-SB6: [Liability]
-SB8: [Agentic AI, Reporting]
+AB24: [Private Right of Action]
+AB25: [Effect on Labor/Employment]
+AB26: [Private Right of Action]
+AB30: [Government Use]
+AB44: [Effect on Labor/Employment]
+AB78: [Responsible Use]
+AB79: [Oversight/Governance]
+ACA1: [Effect on Labor/Employment, Personhood]
+SB6: [Private Right of Action]
+SB8: [Private Sector Use, Oversight/Governance]
 SB11: [RSI]
 SB13: [IVOs]
-SB21: [Reporting]
+SB21: [Oversight/Governance]
 SB25: [Cybersecurity]
-SB27: [Compute, Reporting]
+SB27: [Oversight/Governance]
 SB28: [Whistleblowers]
 SB29: [Personhood]
-SB30: [Privacy]
+SB30: [Responsible Use]

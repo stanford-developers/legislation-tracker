@@ -28,7 +28,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Frontier models and safety
+  - Oversight/Governance
+  - Responsible Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -48,7 +49,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Education
+  - Education Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -67,7 +68,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
+  - Audit
+  - Impact Assessment
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -87,7 +89,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Judicial Use
+  - Private Right of Action
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -115,7 +119,7 @@ bills:
     D: 6
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -134,7 +138,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Criminal justice
+  - Criminal Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -158,8 +162,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Education
-  - Chips and compute
+  - Education Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -178,7 +181,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -205,8 +208,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Privacy and surveillance
-  - Consumer protection
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 11.
@@ -226,7 +228,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 11.
@@ -266,8 +268,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
-  - Criminal justice
+  - Criminal Use
+  - Private Right of Action
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -287,8 +289,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Agentic AI
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -311,10 +311,11 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Research and innovation
-  - Transparency and labeling
-  - Financial services
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
+  - Taxes
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -334,8 +335,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Audits and oversight
+  - IVOs
+  - Oversight/Governance
+  - Responsible Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -360,6 +362,9 @@ bills:
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB21
+  topics:
+  - Private Sector Use
+  - Responsible Use
 - number: SB25
   title: 'Cybersecurity: critical infrastructure.'
   summary: An act relating to cybersecurity.
@@ -373,7 +378,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
+  - Cybersecurity
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -395,8 +400,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Research and innovation
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -415,13 +421,13 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Frontier models and safety
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB28
+  topics:
+  - Whistleblowers
 - number: SB29
   title: Personhood.
   summary: An act to add Part 1.1 (commencing with Section 42) of Division 1 of the
@@ -440,6 +446,8 @@ bills:
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB29
+  topics:
+  - Personhood
 - number: SB30
   title: 'Consumer privacy: personal information: training artificial intelligence
     systems.'
@@ -454,8 +462,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Privacy and surveillance
-  - Consumer protection
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.

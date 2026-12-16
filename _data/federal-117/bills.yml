@@ -42,8 +42,10 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Liability and courts
-  - Criminal justice
+  - Criminal Use
+  - Government Use
+  - Judicial Use
+  - Oversight/Governance
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
@@ -69,9 +71,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Transparency and labeling
-  - Financial services
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -94,9 +96,9 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Transparency and labeling
-  - Privacy and surveillance
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -121,8 +123,10 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Research and innovation
-  - Consumer protection
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
+  - Studies
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -145,7 +149,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Education/Training
+  - Studies
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -168,7 +173,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -192,9 +198,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - National security
-  - Privacy and surveillance
+  - Government Use
+  - Oversight/Governance
   stage: 1
   ended: true
   last_action: Committee Consideration and Mark-up Session Held.
@@ -232,15 +237,13 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Cybersecurity and infrastructure
-  - Sexual imagery and exploitation
-  - Jobs and workers
-  - National security
-  - Research and innovation
-  - Transparency and labeling
-  - Telecommunications
-  - Transportation
+  - Criminal Use
+  - Cybersecurity
+  - Education/Training
+  - Effect on Labor/Employment
+  - Notification
+  - Oversight/Governance
+  - Studies
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -262,7 +265,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
+  - Oversight/Governance
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Water Resources and Environment.
@@ -284,7 +288,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Middle East, North Africa and Global
@@ -308,7 +312,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Health.
@@ -330,7 +334,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency and labeling
+  - Notification
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -351,7 +356,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 3
   ended: true
   last_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
@@ -373,8 +378,9 @@ bills:
     D: 40
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Automated decisions and bias
+  - Impact Assessment
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -397,7 +403,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
+  - Studies
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -421,8 +429,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Government use of AI
+  - Education/Training
+  - Effect on Labor/Employment
+  - Government Use
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -468,16 +477,17 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - Audits and oversight
-  - Cybersecurity and infrastructure
-  - Health care
-  - National security
-  - Energy and data centers
-  - Transparency and labeling
-  - Privacy and surveillance
-  - Financial services
-  - Criminal justice
+  - Criminal Use
+  - Cybersecurity
+  - Education/Training
+  - Energy
+  - Government Use
+  - Health Use
+  - Judicial Use
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
+  - Studies
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -499,9 +509,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity and infrastructure
-  - Government use of AI
-  - National security
+  - Cybersecurity
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -536,13 +545,13 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Jobs and workers
-  - Health care
-  - National security
-  - Transparency and labeling
-  - Financial services
-  - Transportation
+  - Appropriations
+  - Effect on Labor/Employment
+  - Government Use
+  - Health Use
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 4
   ended: true
   last_action: 'Measure laid before Senate by unanimous consent. (consideration: CR
@@ -567,8 +576,8 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Automated decisions and bias
-  - Consumer protection
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -595,9 +604,8 @@ bills:
   bipartisan: true
   topics:
   - Elections
-  - Automated decisions and bias
-  - National security
-  - Privacy and surveillance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -618,9 +626,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Sexual imagery and exploitation
-  - Transparency and labeling
+  - Deepfake
+  - Notification
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -641,8 +648,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Energy and data centers
-  - Transportation
+  - Energy
   stage: 1
   ended: true
   last_action: Referred to the Committee on Agriculture, and in addition to the Committees
@@ -667,7 +673,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education
+  - Education Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -691,7 +697,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -717,10 +723,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
-  - National security
-  - Research and innovation
-  - Transparency and labeling
+  - Government Use
+  - Notification
+  - Studies
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -742,7 +747,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - National security
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -764,9 +769,9 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Transparency and labeling
-  - Privacy and surveillance
+  - Notification
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -790,7 +795,8 @@ bills:
     D: 4
   bipartisan: true
   topics:
-  - Transparency and labeling
+  - Notification
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -813,7 +819,7 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Research and innovation
+  - Studies
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Foreign Relations.
@@ -837,8 +843,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Jobs and workers
-  - Government use of AI
+  - Education/Training
+  - Effect on Labor/Employment
+  - Government Use
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-207.'
@@ -860,8 +867,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
+  - Deepfake
+  - Oversight/Governance
+  - Provenance
+  - Studies
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -885,7 +894,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - National security
+  - Government Use
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -929,7 +939,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government use of AI
+  - Government Use
+  - Oversight/Governance
+  - Studies
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -953,9 +965,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Frontier models and safety
-  - National security
-  - Research and innovation
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -977,8 +987,9 @@ bills:
     D: 10
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Automated decisions and bias
+  - Impact Assessment
+  - Oversight/Governance
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -1003,7 +1014,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Automated decisions and bias
+  - Oversight/Governance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -1031,9 +1044,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Transparency and labeling
-  - Financial services
+  - Notification
+  - Oversight/Governance
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -1058,8 +1071,8 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Automated decisions and bias
-  - Consumer protection
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: 'Read twice and referred to the Committee on Commerce, Science, and
@@ -1086,9 +1099,8 @@ bills:
   bipartisan: false
   topics:
   - Elections
-  - Automated decisions and bias
-  - National security
-  - Privacy and surveillance
+  - Private Sector Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -1110,7 +1122,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and

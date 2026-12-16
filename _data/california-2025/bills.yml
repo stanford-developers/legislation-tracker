@@ -19,7 +19,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Private Right of Action
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 672, Statutes of 2025.
@@ -39,8 +39,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Chatbots and companions
-  - Transparency and labeling
+  - Notification
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -59,8 +58,6 @@ bills:
   parties:
     D: 2
   bipartisan: false
-  topics:
-  - Copyright and creative work
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -88,7 +85,7 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 615, Statutes of 2025.
@@ -112,9 +109,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Deepfake
   - Elections
-  - Consumer protection
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 333, Statutes of 2026.
@@ -138,8 +135,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Deepfakes and digital replicas
-  - Sexual imagery and exploitation
+  - Deepfake
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 673, Statutes of 2025.
@@ -159,8 +155,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
+  - Deepfake
+  - Housing
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 497, Statutes of 2025.
@@ -185,7 +182,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 674, Statutes of 2025.
@@ -208,7 +205,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Cybersecurity and infrastructure
+  - Cybersecurity
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 285, Statutes of 2025.
@@ -234,7 +231,7 @@ bills:
     D: 6
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 4
   ended: true
   last_action: Read second time. Ordered to third reading.
@@ -254,7 +251,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Children and teens
+  - Responsible Use
   stage: 7
   ended: true
   last_action: Consideration of Governor's veto stricken from file.
@@ -286,7 +283,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Audits and oversight
+  - Audit
+  - Oversight/Governance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 178, Statutes of 2026.
@@ -306,7 +304,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Chatbots and companions
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 733, Statutes of 2026.
@@ -326,7 +324,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Judicial Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 116, Statutes of 2026.
@@ -346,7 +344,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -367,7 +365,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 854, Statutes of 2026.
@@ -387,7 +385,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Chatbots and companions
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: 'In committee: Set, final hearing. Hearing canceled at the request
@@ -416,8 +414,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
+  - Responsible Use
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Padilla.
@@ -437,8 +435,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Transparency and labeling
+  - Deepfake
+  - Housing
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 572, Statutes of 2026.
@@ -486,7 +485,7 @@ bills:
     D: 29
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -506,8 +505,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Privacy and surveillance
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -529,8 +527,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Education
-  - Government use of AI
+  - Education Use
+  - Government Use
+  - Oversight/Governance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 855, Statutes of 2026.
@@ -554,7 +553,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Government use of AI
+  - Government Use
   stage: 3
   ended: true
   last_action: 'In committee: Set, final hearing. Hearing canceled at the request
@@ -575,8 +574,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Education
+  - Education Use
+  - Education/Training
+  - Effect on Labor/Employment
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -598,7 +598,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Education
+  - Education Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 305, Statutes of 2026.
@@ -618,7 +618,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -639,7 +639,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 7
   ended: true
   last_action: Vetoed by Governor.
@@ -664,7 +664,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Small business
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -685,7 +685,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
+  - Government Use
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -706,8 +706,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Transparency and labeling
+  - Effect on Labor/Employment
+  - Government Use
+  - Notification
   stage: 7
   ended: true
   last_action: Vetoed by Governor.
@@ -727,7 +728,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Notification
+  - Provenance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 856, Statutes of 2026.
@@ -755,8 +757,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 7
   ended: true
   last_action: Veto sustained.
@@ -779,7 +781,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Criminal Use
+  - Judicial Use
   stage: 7
   ended: true
   last_action: Veto sustained.
@@ -818,7 +821,8 @@ bills:
     D: 7
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Housing
+  - Responsible Use
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -840,7 +844,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Frontier models and safety
+  - Oversight/Governance
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 138, Statutes of 2025.
@@ -860,7 +865,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Liability and courts
+  - Judicial Use
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -892,7 +897,7 @@ bills:
     D: 7
   bipartisan: false
   topics:
-  - Chatbots and companions
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 677, Statutes of 2025.
@@ -912,7 +917,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Oversight/Governance
+  - Responsible Use
   stage: 4
   ended: true
   last_action: Motion to reconsider made by Assembly Member Bauer-Kahan.
@@ -932,7 +938,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Chatbots and companions
+  - Private Sector Use
   stage: 4
   ended: true
   last_action: Ordered to inactive file on request of Assembly Member Aguiar-Curry.
@@ -952,7 +958,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Jobs and workers
+  - Effect on Labor/Employment
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -973,7 +979,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Responsible Use
   stage: 3
   ended: true
   last_action: 'August 29 hearing: Held in committee and under submission.'
@@ -993,7 +999,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
+  - Government Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -1013,8 +1020,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Privacy and surveillance
+  - Responsible Use
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -1070,7 +1076,7 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 857, Statutes of 2026.
@@ -1094,7 +1100,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Criminal justice
+  - Criminal Use
+  - Government Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 587, Statutes of 2025.
@@ -1120,7 +1127,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Liability and courts
+  - Judicial Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 858, Statutes of 2026.
@@ -1140,7 +1147,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
+  - Studies
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -1168,7 +1176,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Audits and oversight
+  - IVOs
+  - Oversight/Governance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 179, Statutes of 2026.
@@ -1188,8 +1197,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Audits and oversight
-  - Cybersecurity and infrastructure
+  - Cybersecurity
+  - Oversight/Governance
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1238,8 +1247,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Oversight/Governance
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 189, Statutes of 2026.
@@ -1271,7 +1280,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Health care
+  - Health Use
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -1299,8 +1308,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Jobs and workers
+  - Effect on Labor/Employment
+  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 859, Statutes of 2026.
@@ -1328,8 +1337,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Jobs and workers
-  - Transparency and labeling
+  - Effect on Labor/Employment
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 860, Statutes of 2026.
@@ -1351,7 +1360,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency and labeling
+  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 861, Statutes of 2026.
@@ -1372,9 +1381,10 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Frontier models and safety
-  - Jobs and workers
-  - Energy and data centers
+  - Effect on Labor/Employment
+  - Energy
+  - Oversight/Governance
+  - Responsible Use
   stage: 2
   ended: true
   last_action: Ordered to inactive file on request of Senator McNerney.
@@ -1395,9 +1405,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Copyright and creative work
-  - Consumer protection
+  - Deepfake
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 246, Statutes of 2026.
@@ -1416,8 +1425,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Agentic AI
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1438,7 +1445,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
+  - Criminal Use
+  - Deepfake
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 862, Statutes of 2026.
@@ -1480,8 +1488,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Children and teens
-  - Chatbots and companions
+  - Private Sector Use
+  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 190, Statutes of 2026.
@@ -1529,10 +1537,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Deepfakes and digital replicas
-  - Health care
-  - Copyright and creative work
-  - Consumer protection
+  - Deepfake
+  - Health Use
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1567,8 +1574,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Audits and oversight
-  - Transparency and labeling
+  - Notification
+  - Oversight/Governance
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 863, Statutes of 2026.
@@ -1588,8 +1595,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Automated decisions and bias
-  - Government use of AI
+  - Government Use
+  - Responsible Use
   stage: 1
   ended: true
   last_action: 'May 14 hearing: Held in committee and under submission.'
