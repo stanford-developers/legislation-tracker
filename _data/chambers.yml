@@ -43,12 +43,12 @@ federal:
 
 federal-119:
   - { name: House, seats: { D: 215, R: 220 }, majority: R }
-  - { name: Senate, seats: { D: 45, I: 2, R: 53 }, majority: R, note: "Both independents caucus with Democrats." }
+  - { name: Senate, seats: { D: 45, I: 2, R: 53 }, majority: R, note: "Both independents caucused with Democrats." }
 
 federal-118:
   - { name: House, seats: { D: 213, R: 222 }, majority: R }
-  - { name: Senate, seats: { D: 48, I: 3, R: 49 }, majority: D, note: "All three independents caucus with Democrats, giving them a 51–49 majority." }
+  - { name: Senate, seats: { D: 48, I: 3, R: 49 }, majority: D, note: "All three independents caucused with Democrats, giving them a 51–49 majority." }
 
 federal-117:
   - { name: House, seats: { D: 222, R: 213 }, majority: D }
-  - { name: Senate, seats: { D: 48, I: 2, R: 50 }, majority: D, note: "Split 50–50 with the two independents. Vice President Harris broke ties for Democrats." }
+  - { name: Senate, seats: { D: 48, I: 2, R: 50 }, majority: D, note: "Both independents caucused with Democrats, and Vice President Harris served as tiebreaker." }
