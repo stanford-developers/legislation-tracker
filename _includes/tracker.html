@@ -74,7 +74,8 @@
           {%- assign d = bill.parties.D | default: 0 %}{% assign r = bill.parties.R | default: 0 %}
           {%- assign others = 0 %}{% for p in bill.parties %}{% unless p[0] == "D" or p[0] == "R" %}{% assign others = others | plus: p[1] %}{% endunless %}{% endfor %}
           <td class="leg-spons">
-            <span class="leg-split" aria-hidden="true">{% if d > 0 %}<span class="leg-d" style="flex: {{ d }}"></span>{% endif %}{% if r > 0 %}<span class="leg-r" style="flex: {{ r }}"></span>{% endif %}{% if others > 0 %}<span class="leg-o" style="flex: {{ others }}"></span>{% endif %}</span>
+            {%- comment %} One mark per person who signed on, Democrats first. {% endcomment %}
+            <span class="leg-people" aria-hidden="true">{% if d > 0 %}{% for i in (1..d) %}<i class="leg-d"></i>{% endfor %}{% endif %}{% if r > 0 %}{% for i in (1..r) %}<i class="leg-r"></i>{% endfor %}{% endif %}{% if others > 0 %}{% for i in (1..others) %}<i class="leg-o"></i>{% endfor %}{% endif %}</span>
             <span class="leg-split-text">{% if d > 0 %}{{ d }} D{% endif %}{% if d > 0 and r > 0 %}, {% endif %}{% if r > 0 %}{{ r }} R{% endif %}{% if others > 0 %}, {{ others }} other{% endif %}</span>
             {%- if bill.bipartisan %}<span class="leg-bip-mark">Bipartisan</span>{% endif %}
           </td>
