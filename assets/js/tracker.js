@@ -523,7 +523,7 @@
       if (movedBoth) {
         parts.push("Of the " + plural(moved.length) + " that passed at least one chamber, " +
           (movedBoth === moved.length ? (moved.length === 1 ? "it was" : "all were")
-            : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".");
+            : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + " bipartisan.");
       }
     }
     // One sentence per line, so a statistic never breaks across two lines
