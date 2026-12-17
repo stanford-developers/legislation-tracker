@@ -53,7 +53,7 @@
         <span class="sess-facts">
           <strong>{{ total }} {% if total == 1 %}bill{% else %}bills{% endif %}</strong>{% if passed > 0 %}, {{ passed }} passed one chamber without becoming law{% endif %}{% if vetoed > 0 %}, {{ vetoed }} vetoed{% endif %}{% if signed > 0 %}, {{ signed }} became law{% endif %}.
           {%- if bip > 0 %} {{ bip | times: 100 | divided_by: total }}% had sponsors from both parties.{% endif %}
-          {%- unless d.session_ended %} The session is still under way.{% endunless %}
+          {%- unless d.session_ended %} Session ongoing.{% endunless %}
         </span>
         {%- else %}
         <span class="sess-facts">No bills yet. The {{ s.label }} convenes January 3, 2027.</span>

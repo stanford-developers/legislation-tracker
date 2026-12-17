@@ -40,8 +40,8 @@ california-2021:
   - { name: Senate, seats: { D: 31, R: 9 }, majority: D }
 
 federal:
-  - { name: House, seats: { D: 260, R: 175 }, majority: D, note: "Elected in November 2026. Takes office January 3, 2027." }
-  - { name: Senate, seats: { D: 54, I: 2, R: 44 }, caucus: D, majority: D, note: "Both independents caucus with Democrats, for a 56–44 majority. Takes office January 3, 2027." }
+  - { name: House, seats: { D: 260, R: 175 }, majority: D, note: "Elected in November 2026. Convenes January 3, 2027." }
+  - { name: Senate, seats: { D: 54, I: 2, R: 44 }, caucus: D, majority: D, note: "Both independents caucus with Democrats, for a 56–44 majority. Convenes January 3, 2027." }
 
 federal-119:
   - { name: House, seats: { D: 215, R: 220 }, majority: R }

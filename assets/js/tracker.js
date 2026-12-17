@@ -494,7 +494,7 @@
             : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".");
       }
     }
-    if (!data.session_ended) parts.push("The session is still under way.");
+    if (!data.session_ended) parts.push("Session ongoing.");
     if (!parts.length) { bipLine.hidden = true; return; }
     var line = parts.join(" ");
     bipLine.textContent = line;
