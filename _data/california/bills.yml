@@ -4,7 +4,7 @@
 session: 2027-2028 Regular Session
 years: 2027–2028
 session_ended: false
-fetched: '2026-12-16'
+fetched: '2026-12-17'
 bills:
 - number: AB1
   title: AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.
@@ -24,6 +24,11 @@ bills:
     party: D
     district: 18
   cosponsors: 1
+  cosponsor_list:
+  - name: Robert Rivas
+    title: Assemblymember
+    party: D
+    district: 29
   parties:
     D: 3
   bipartisan: false
@@ -35,11 +40,6 @@ bills:
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1
-  cosponsor_list:
-  - name: Robert Rivas
-    title: Assemblymember
-    party: D
-    district: 29
 - number: AB13
   title: 'Pupil instruction: artificial intelligence.'
   summary: An act to amend Section 33328.5 of the Education Code, relating to pupil
@@ -120,16 +120,6 @@ bills:
     party: D
     district: 57
   cosponsors: 3
-  parties:
-    D: 6
-  bipartisan: false
-  topics:
-  - Effect on Labor/Employment
-  stage: 0
-  ended: false
-  last_action: From printer. May be heard in committee January 7.
-  last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB25
   cosponsor_list:
   - name: Matt Haney
     title: Assemblymember
@@ -143,6 +133,16 @@ bills:
     title: Assemblymember
     party: D
     district: 20
+  parties:
+    D: 6
+  bipartisan: false
+  topics:
+  - Effect on Labor/Employment
+  stage: 0
+  ended: false
+  last_action: From printer. May be heard in committee January 7.
+  last_action_date: '2026-12-08'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB25
 - number: AB26
   title: 'Crimes: parties to a crime.'
   summary: An act to add Section 34 to the Penal Code, relating to crimes.
@@ -222,6 +222,11 @@ bills:
     party: D
     district: 5
   cosponsors: 1
+  cosponsor_list:
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
   parties:
     D: 4
   bipartisan: false
@@ -232,11 +237,6 @@ bills:
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB78
-  cosponsor_list:
-  - name: Liz Ortega
-    title: Assemblymember
-    party: D
-    district: 20
 - number: AB79
   title: 'Department of Technology: high-risk automated decision systems: inventory.'
   summary: An act to amend Section 11546.45.5 of the Government Code, relating to
@@ -257,6 +257,25 @@ bills:
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
+- number: AB98
+  title: 'Financial institutions: artificial intelligence.'
+  summary: An act relating to financial institutions.
+  authors:
+  - name: Rick Zbur
+    title: Assemblymember
+    party: D
+    district: 51
+  cosponsors: 0
+  parties:
+    D: 1
+  bipartisan: false
+  topics:
+  - Private Sector Use
+  stage: 0
+  ended: false
+  last_action: Introduced. To print.
+  last_action_date: '2026-12-16'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
 - number: ACA1
   title: 'State government: legislation: artificial intelligence.'
   summary: A resolution to propose to the people of the State of California an amendment
@@ -380,14 +399,14 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Private Sector Use
+  - Responsible Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB21
-  topics:
-  - Private Sector Use
-  - Responsible Use
 - number: SB25
   title: 'Cybersecurity: critical infrastructure.'
   summary: An act relating to cybersecurity.
@@ -397,6 +416,11 @@ bills:
     party: D
     district: 3
   cosponsors: 1
+  cosponsor_list:
+  - name: Melissa Hurtado
+    title: Senator
+    party: D
+    district: 16
   parties:
     D: 2
   bipartisan: false
@@ -407,11 +431,6 @@ bills:
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB25
-  cosponsor_list:
-  - name: Melissa Hurtado
-    title: Senator
-    party: D
-    district: 16
 - number: SB27
   title: 'Very large frontier developers: research and development reports.'
   summary: An act to amend Section 22757.11 of, and to add Sections 22757.20, 22757.21,
@@ -449,13 +468,13 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Whistleblowers
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB28
-  topics:
-  - Whistleblowers
 - number: SB29
   title: Personhood.
   summary: An act to add Part 1.1 (commencing with Section 42) of Division 1 of the
@@ -469,13 +488,13 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Personhood
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB29
-  topics:
-  - Personhood
 - number: SB30
   title: 'Consumer privacy: personal information: training artificial intelligence
     systems.'
