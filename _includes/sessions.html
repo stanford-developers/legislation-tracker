@@ -65,6 +65,7 @@
           {%- unless d.session_ended %} Session ongoing.{% endunless %}
         </span>
         {%- else %}
+        <span class="sess-bar sess-bar-future" aria-hidden="true"></span>
         <span class="sess-facts">No bills yet. The {{ s.label }} convenes January 3, 2027.</span>
         {%- endif %}
       </a>

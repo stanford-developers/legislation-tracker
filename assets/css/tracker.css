@@ -6,6 +6,9 @@
   --ink: #1b1a18;
   --ink-soft: #5c5850;
   --rule: #e3dfd7;
+  /* Bills that went no further than introduction: a shade darker than the
+     rules so a bar's biggest segment still reads as data, not an empty track. */
+  --stalled: #d2cbbf;
   --cardinal: #8c1515;
   --cardinal-deep: #5e0e0e;
   --cardinal-tint: #f2e6e6;
@@ -35,6 +38,7 @@
   --ink: #ece7dd;
   --ink-soft: #a49c8e;
   --rule: #332e28;
+  --stalled: #4a443c;
   --cardinal: #e39494;
   --cardinal-deep: #f0bcbc;
   --cardinal-tint: #33241f;
@@ -284,12 +288,32 @@ code {
   padding: 1.5rem 1.6rem;
   border: 1px solid var(--rule);
   border-radius: 6px;
-  background: var(--paper-alt);
+  background: var(--paper);
   color: var(--ink);
 }
 
-/* The card itself isn't a link: its name, each column and the footer link
-   are, so there's no card-wide hover. */
+/* The name's link stretches over the whole card, so a click anywhere opens
+   the session chooser; the columns and the footer link sit above it. */
+.home-card {
+  position: relative;
+}
+
+.home-card-name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.home-spark-col,
+.home-card-go {
+  position: relative;
+  z-index: 1;
+}
+
+.home-card:hover {
+  border-color: var(--cardinal);
+}
 
 .home-card-name {
   font-family: var(--font-display);
@@ -437,11 +461,12 @@ code {
   stroke-width: 1.5;
 }
 
-/* Topic buttons, one row above the chart that wraps on narrow screens. */
+/* Topic checkboxes, one row above the chart that wraps on narrow screens. */
 .leg-topic-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  align-items: center;
+  gap: 0.5rem 1.4rem;
   margin: 0 0 1.75rem;
 }
 
@@ -452,14 +477,12 @@ code {
   gap: 0.45rem;
   font-size: 0.85rem;
   color: var(--ink);
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  padding: 0.3rem 0.8rem 0.3rem 0.6rem;
+  padding: 0.15rem 0;
   cursor: pointer;
   user-select: none;
 }
 
-.leg-chip:hover {
+.leg-chip:hover .leg-chip-box {
   border-color: var(--cardinal);
 }
 
@@ -482,11 +505,6 @@ code {
   background: var(--paper);
 }
 
-.leg-chip:has(.leg-chip-input:checked) {
-  border-color: var(--cardinal);
-  background: var(--cardinal-tint);
-}
-
 .leg-chip-input:checked + .leg-chip-box {
   border-color: var(--cardinal);
   background: var(--cardinal)
@@ -500,7 +518,8 @@ code {
 
 .leg-chip:has(.leg-chip-input:focus-visible) {
   outline: 2px solid var(--cardinal);
-  outline-offset: 2px;
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .leg-chip-count {
@@ -703,9 +722,7 @@ code {
 .sess-signed { background: var(--cardinal); }
 .sess-vetoed { background: var(--ink); }
 .sess-passed { background: color-mix(in srgb, var(--cardinal) 45%, var(--paper)); }
-.sess-stalled { background: var(--rule); }
-
-:root[data-theme="dark"] .sess-stalled { background: #4a443c; }
+.sess-stalled { background: var(--stalled); }
 
 .sess-list {
   list-style: none;
@@ -783,6 +800,13 @@ code {
   min-width: 3px;
 }
 
+/* A session that hasn't started: an empty outline, like the home page's. */
+.sess-bar-future {
+  width: 6rem;
+  border: 1px dashed var(--ink-soft);
+  opacity: 0.6;
+}
+
 .sess-facts {
   grid-area: facts;
   align-self: start;
@@ -807,7 +831,7 @@ code {
 
 .sess-chamber {
   margin: 0;
-  --dot: 5px;
+  --dot: 4px;
 }
 
 .sess-chamber figcaption {
@@ -881,22 +905,53 @@ code {
   padding: 1.6rem 1.7rem 1.4rem;
 }
 
+.home-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.home-card-head .home-card-note {
+  display: block;
+  margin-top: 0.2rem;
+}
+
 .home-card-name {
   font-size: 2rem;
   color: var(--ink);
   align-self: flex-start;
 }
 
-.home-card-name:hover {
+/* One height for both maps' boxes so the two cards' charts line up. */
+.home-card-map {
+  flex: none;
+  height: 84px;
+}
+
+.home-card-map .sketch-map {
+  display: block;
+  height: 84px;
+  margin: 0;
+}
+
+.home-card-map .sketch-map-wide {
+  height: 64px;
+}
+
+
+.home-card-name:hover,
+.home-card:hover .home-card-name {
   color: var(--cardinal);
+  text-decoration: none;
 }
 
 .home-spark {
   display: flex;
   align-items: flex-end;
   gap: 0.6rem;
-  height: 8.5rem;
-  margin: 1.1rem 0 0.4rem;
+  height: 10.5rem;
+  margin: 1.4rem 0 0.4rem;
   padding-top: 1.2rem;
 }
 
@@ -933,6 +988,26 @@ code {
   min-height: 2px;
   background: var(--cardinal);
   border-radius: 2px 2px 0 0;
+}
+
+.home-spark-future .home-spark-bar,
+.home-spark-col.home-spark-future:hover .home-spark-bar {
+  height: 1.5rem;
+  background: none;
+  border: 1px dashed var(--ink-soft);
+  border-bottom: 0;
+  opacity: 0.6;
+}
+
+.home-spark-future .home-spark-n {
+  color: var(--ink-soft);
+  font-weight: 400;
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+.home-spark-col.home-spark-future:hover .home-spark-n {
+  color: var(--ink);
 }
 
 .home-spark-n {
@@ -1000,8 +1075,8 @@ code {
 }
 
 .leg-seg[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--cardinal-tint);
+  color: var(--cardinal-deep);
 }
 
 /* Shown once two or more topics are chosen. */
@@ -1031,8 +1106,8 @@ code {
 }
 
 .leg-match-btn[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--cardinal-tint);
+  color: var(--cardinal-deep);
 }
 
 .leg-more {

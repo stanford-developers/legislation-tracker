@@ -353,8 +353,8 @@
   var TOPICS_SHOWN = 10;
   var showAllTopics = false;
 
-  // Each topic is a real checkbox, styled as a pill with a box inside it,
-  // so it reads (and works, by keyboard and screen reader) as multi-select.
+  // Each topic is a real checkbox with a drawn box beside its name, so it
+  // reads (and works, by keyboard and screen reader) as multi-select.
   function chip(t, n) {
     var label = document.createElement("label");
     label.className = "leg-chip";

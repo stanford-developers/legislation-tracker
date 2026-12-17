@@ -20,18 +20,36 @@ layout: default
     {%- assign chooser = '/' | append: g | append: '/' | relative_url %}
     {%- capture gname %}{% if g == "california" %}California{% else %}Federal{% endif %}{% endcapture %}
     <div class="home-card">
-      <a class="home-card-name" href="{{ chooser }}">{{ gname }}</a>
-      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills, {{ laws }} law{% if laws != 1 %}s{% endif %}</span>
-      {%- comment %} Each column links straight to its session. {% endcomment %}
+      <div class="home-card-head">
+        <div>
+          <a class="home-card-name" href="{{ chooser }}">{{ gname }}</a>
+          <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills, {{ laws }} law{% if laws != 1 %}s{% endif %}</span>
+        </div>
+        <span class="home-card-map">{% if g == "california" %}{% include maps/california.svg %}{% else %}{% include maps/united-states.svg %}{% endif %}</span>
+      </div>
+      {%- comment %}
+        Each column links straight to its session; anywhere else in the card
+        opens the tracker's session chooser. A session with no data yet is a
+        dashed outline rather than a bar of zero.
+      {% endcomment %}
       <span class="home-spark">
         {%- for s in sessions reversed %}
         {%- assign d = site.data[s.key].bills %}
-        {%- assign n = 0 %}{% if d %}{% assign n = d.bills.size %}{% endif %}
+        {%- capture short %}{% if s.years %}{{ s.label | split: " " | first }}{% else %}{{ s.label | slice: 0, 4 }}–{{ s.label | slice: 7, 2 }}{% endif %}{% endcapture %}
+        {%- if d %}
+        {%- assign n = d.bills.size %}
         <a class="home-spark-col" href="{{ s.url | relative_url }}" aria-label="{{ gname }} {{ s.label }}: {{ n }} bills">
           <span class="home-spark-n" aria-hidden="true">{{ n }}</span>
           <span class="home-spark-bar" style="height: {{ n | times: 100.0 | divided_by: most }}%" aria-hidden="true"></span>
-          <span class="home-spark-label" aria-hidden="true">{% if s.years %}{{ s.label | split: " " | first }}{% else %}{{ s.label | slice: 0, 4 }}–{{ s.label | slice: 7, 2 }}{% endif %}</span>
+          <span class="home-spark-label" aria-hidden="true">{{ short }}</span>
         </a>
+        {%- else %}
+        <a class="home-spark-col home-spark-future" href="{{ s.url | relative_url }}" aria-label="{{ gname }} {{ s.label }}: not started yet">
+          <span class="home-spark-n" aria-hidden="true">{% if g == "federal" %}Starts Jan&nbsp;3{% else %}Not started{% endif %}</span>
+          <span class="home-spark-bar" aria-hidden="true"></span>
+          <span class="home-spark-label" aria-hidden="true">{{ short }}</span>
+        </a>
+        {%- endif %}
         {%- endfor %}
       </span>
       <a class="home-card-go" href="{{ chooser }}">All {{ gname }} sessions</a>
