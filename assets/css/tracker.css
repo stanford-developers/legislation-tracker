@@ -372,24 +372,61 @@ code {
 }
 
 .leg-chip {
-  font: inherit;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   font-size: 0.85rem;
   color: var(--ink);
-  background: none;
   border: 1px solid var(--rule);
   border-radius: 999px;
-  padding: 0.3rem 0.8rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.6rem;
   cursor: pointer;
+  user-select: none;
 }
 
 .leg-chip:hover {
   border-color: var(--cardinal);
 }
 
-.leg-chip[aria-pressed="true"] {
-  background: var(--cardinal);
+/* The real checkbox stays in the page for keyboards and screen readers;
+   .leg-chip-box is what's seen. */
+.leg-chip-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.leg-chip-box {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 1.5px solid var(--ink-soft);
+  border-radius: 3px;
+  background: var(--paper);
+}
+
+.leg-chip:has(.leg-chip-input:checked) {
   border-color: var(--cardinal);
-  color: var(--paper);
+  background: var(--cardinal-tint);
+}
+
+.leg-chip-input:checked + .leg-chip-box {
+  border-color: var(--cardinal);
+  background: var(--cardinal)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 100% no-repeat;
+}
+
+:root[data-theme="dark"] .leg-chip-input:checked + .leg-chip-box {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%2314120f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.leg-chip:has(.leg-chip-input:focus-visible) {
+  outline: 2px solid var(--cardinal);
+  outline-offset: 2px;
 }
 
 .leg-chip-count {

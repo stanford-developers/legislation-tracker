@@ -353,30 +353,38 @@
   var TOPICS_SHOWN = 10;
   var showAllTopics = false;
 
-  function chip(label, value, n) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "leg-chip";
-    btn.setAttribute("aria-pressed", String(value ? chosen.indexOf(value) !== -1 : !chosen.length));
-    btn.setAttribute("data-topic", value || "");
-    btn.appendChild(document.createTextNode(label + " "));
+  // Each topic is a real checkbox, styled as a pill with a box inside it,
+  // so it reads (and works, by keyboard and screen reader) as multi-select.
+  function chip(t, n) {
+    var label = document.createElement("label");
+    label.className = "leg-chip";
+    var box = document.createElement("input");
+    box.type = "checkbox";
+    box.className = "leg-chip-input";
+    box.checked = chosen.indexOf(t) !== -1;
+    box.setAttribute("data-topic", t);
+    box.addEventListener("change", function () { toggleTopic(t); });
+    var mark = document.createElement("span");
+    mark.className = "leg-chip-box";
+    mark.setAttribute("aria-hidden", "true");
     var c = document.createElement("span");
     c.className = "leg-chip-count";
     c.textContent = n;
-    btn.appendChild(c);
-    btn.addEventListener("click", function () { toggleTopic(value); });
-    return btn;
+    label.appendChild(box);
+    label.appendChild(mark);
+    label.appendChild(document.createTextNode(t + " "));
+    label.appendChild(c);
+    return label;
   }
 
   function renderTopics() {
     if (!topicBar || !topicNames.length) return;
     topicBar.hidden = false;
     topicBar.textContent = "";
-    topicBar.appendChild(chip("All topics", null, allBills.length));
     var hidden = topicNames.length - TOPICS_SHOWN;
     topicNames.forEach(function (t, i) {
       // Keep the chosen topic visible even when the list is folded.
-      if (showAllTopics || i < TOPICS_SHOWN || chosen.indexOf(t) !== -1 || hidden <= 2) topicBar.appendChild(chip(t, t, tally[t]));
+      if (showAllTopics || i < TOPICS_SHOWN || chosen.indexOf(t) !== -1 || hidden <= 2) topicBar.appendChild(chip(t, tally[t]));
     });
     // With two or more topics chosen, say how they combine.
     if (chosen.length > 1) {
@@ -398,6 +406,18 @@
         mode.appendChild(b);
       });
       topicBar.appendChild(mode);
+    }
+    if (chosen.length) {
+      var clearTopics = document.createElement("button");
+      clearTopics.type = "button";
+      clearTopics.className = "leg-more";
+      clearTopics.textContent = "Clear topics";
+      clearTopics.addEventListener("click", function () {
+        toggleTopic(null);
+        var first = topicBar.querySelector(".leg-chip-input");
+        if (first) first.focus();
+      });
+      topicBar.appendChild(clearTopics);
     }
     if (hidden > 2) {
       var more = document.createElement("button");
@@ -481,13 +501,13 @@
     bipLine.hidden = false;
   }
 
-  // Clicking a topic adds or removes it; "All topics" clears the choice.
+  // Ticking a topic adds or removes it; "Clear topics" (null) empties the choice.
   function toggleTopic(t) {
     if (!t) chosen = [];
     else if (chosen.indexOf(t) === -1) chosen.push(t);
     else chosen.splice(chosen.indexOf(t), 1);
     refilter();
-    var again = topicBar.querySelector('.leg-chip[data-topic="' + (t || "").replace(/"/g, '\\"') + '"]');
+    var again = t && topicBar.querySelector('.leg-chip-input[data-topic="' + t.replace(/"/g, '\\"') + '"]');
     if (again) again.focus();
   }
 
