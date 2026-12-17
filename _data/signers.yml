@@ -1,0 +1,11 @@
+# Who signs bills into law, by tracker, so a signed bill can show the
+# signature of whoever held office on the day it became law (its
+# last_action_date). Signatures are public domain, from Wikimedia Commons,
+# in assets/signatures/. Dates are quoted so they compare as text with
+# last_action_date; `to` is the first day out of office.
+federal:
+  - { name: Donald J. Trump, from: "2017-01-20", to: "2021-01-20", image: trump.svg }
+  - { name: Joe Biden, from: "2021-01-20", to: "2025-01-20", image: biden.svg }
+  - { name: Donald J. Trump, from: "2025-01-20", to: "2029-01-20", image: trump.svg }
+california:
+  - { name: Gavin Newsom, from: "2019-01-07", to: "2027-01-04", image: newsom.svg }

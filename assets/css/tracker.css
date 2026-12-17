@@ -208,6 +208,60 @@ code {
   border-bottom: 1px solid var(--rule);
 }
 
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.page-head .page-standfirst {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+/* A sketched outline of the place. */
+.sketch-map {
+  flex: none;
+  height: 118px;
+  width: auto;
+  margin-top: -2rem; /* rise beside the title rather than push it down */
+  overflow: visible;
+}
+
+.sketch-line,
+.sketch-ghost {
+  fill: none;
+  stroke: var(--cardinal);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sketch-line { stroke-width: 1.5; }
+.sketch-ghost { stroke-width: 0.8; opacity: 0.5; }
+
+@media (max-width: 600px) {
+  .sketch-map { height: 76px; }
+  .sketch-map { margin-top: 0; }
+  .sketch-map-wide { height: 52px; }
+}
+
+/* The signature of whoever signed a bill into law, under "Signed". */
+.leg-sig {
+  display: block;
+  width: 88px;
+  height: 40px;
+  margin-top: 0.35rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+:root[data-theme="dark"] .leg-sig { filter: invert(0.9); }
+
 .empty-state {
   max-width: var(--measure);
   color: var(--ink-soft);

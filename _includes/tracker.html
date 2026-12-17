@@ -69,7 +69,12 @@
             <span class="leg-split-text">{% if d > 0 %}{{ d }} D{% endif %}{% if d > 0 and r > 0 %}, {% endif %}{% if r > 0 %}{{ r }} R{% endif %}{% if others > 0 %}, {{ others }} other{% endif %}</span>
             {%- if bill.bipartisan %}<span class="leg-bip-mark">Bipartisan</span>{% endif %}
           </td>
-          <td>{{ stages[bill.stage] }}</td>
+          <td>{{ stages[bill.stage] }}
+            {%- if bill.stage == 6 and bill.last_action_date %}
+            {%- assign signer = nil %}
+            {%- for s in site.data.signers[include.group] %}{% if bill.last_action_date >= s.from and bill.last_action_date < s.to %}{% assign signer = s %}{% endif %}{% endfor %}
+            {%- if signer %}<img class="leg-sig" src="{{ '/assets/signatures/' | append: signer.image | relative_url }}" alt="Signed by {{ signer.name }}" title="{{ signer.name }}" width="88" height="40" loading="lazy">{% endif %}
+            {%- endif %}</td>
           <td class="leg-last">{{ bill.last_action | escape }}{% if bill.last_action_date %}<span class="leg-date">{{ bill.last_action_date | date: "%b %-d, %Y" }}</span>{% endif %}</td>
         </tr>
         {%- endfor %}

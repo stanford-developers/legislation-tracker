@@ -2,14 +2,16 @@
   A tracker's session chooser (/california/, /federal/).
 
     {% include sessions.html group="california" name="California"
-       legislature="California Legislature" %}
+       legislature="California Legislature" map="california" %}
 
   One row per session listed under `sessions` in _config.yml, newest first.
   Each row's bar is drawn to one scale across the tracker's sessions, so its
   length is the session's bill count, split by how far the bills got and
   building left to right toward becoming law. Under it, one dot per seat in
   each chamber (_data/chambers.yml) shows which party held it; seats whose
-  races haven't been called are grey outlines.
+  races haven't been called are grey outlines. `map` names a sketched outline
+  in _includes/maps/, drawn on the right of the title; those files come
+  from the us-atlas map data, simplified and given a hand-drawn wobble.
 {%- endcomment -%}
 {%- assign sessions = site.sessions[include.group] -%}
 {%- assign most = 1 -%}
@@ -18,8 +20,15 @@
   {%- if d and d.bills.size > most %}{% assign most = d.bills.size %}{% endif -%}
 {%- endfor -%}
 <div class="wrap page">
-  <h1 class="page-title">{{ include.name }}</h1>
-  <p class="page-standfirst">Artificial intelligence bills in the {{ include.legislature }}.</p>
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">{{ include.name }}</h1>
+      <p class="page-standfirst">Artificial intelligence bills in the {{ include.legislature }}.</p>
+    </div>
+    {%- if include.map %}
+    {% include maps/{{ include.map }}.svg %}
+    {%- endif %}
+  </div>
 
   <ul class="sess-key" aria-label="Bar colors">
     <li><span class="sess-swatch sess-stalled"></span>Introduced</li>
@@ -72,7 +81,34 @@
             {% for p in c.seats %}{% if p[1] > 0 %}{% unless forloop.first %}, {% endunless %}{{ p[1] }} {{ p[0] }}{% endif %}{% endfor %}
           </figcaption>
           <span class="sess-seats" style="grid-template-rows: repeat({{ rows }}, var(--dot))" aria-hidden="true">
-            {%- for p in c.seats %}{% assign cls = "leg-o" %}{% if p[0] == "D" %}{% assign cls = "leg-d" %}{% elsif p[0] == "R" %}{% assign cls = "leg-r" %}{% elsif p[0] == "uncalled" %}{% assign cls = "leg-u" %}{% elsif p[0] == "I" and c.caucus == "D" %}{% assign cls = "leg-id" %}{% endif %}{% for i in (1..p[1]) %}<i class="{{ cls }}"></i>{% endfor %}{% endfor -%}
+            {%- comment %}
+              The first party listed (Democrats) fills columns from the left
+              and the last (Republicans) from the right, each from the bottom
+              of a column up. Whatever is left, at the top where the two meet,
+              goes to the parties in between (independents, uncalled seats),
+              in the order listed, so they sit together on top.
+            {% endcomment %}
+            {%- assign d = 0 %}{% assign r = 0 %}
+            {%- assign mids = "" %}{% assign upto = 0 %}
+            {%- for p in c.seats %}{% assign cls = "leg-o" %}{% if p[0] == "D" %}{% assign cls = "leg-d" %}{% elsif p[0] == "R" %}{% assign cls = "leg-r" %}{% elsif p[0] == "uncalled" %}{% assign cls = "leg-u" %}{% elsif p[0] == "I" and c.caucus == "D" %}{% assign cls = "leg-id" %}{% endif %}
+              {%- if forloop.first %}{% assign firstcls = cls %}{% assign d = p[1] %}{% elsif forloop.last %}{% assign lastcls = cls %}{% assign r = p[1] %}{% else %}{% assign upto = upto | plus: p[1] %}{% capture mids %}{{ mids }}{{ upto }}:{{ cls }} {% endcapture %}{% endif %}
+            {%- endfor %}
+            {%- assign mids = mids | split: " " %}
+            {%- assign cd = d | divided_by: rows %}{% assign dd = d | modulo: rows %}{% assign top_d = rows | minus: dd %}
+            {%- assign cells = seats | minus: 1 %}{% assign lastcol = cells | divided_by: rows %}{% assign rest = seats | minus: d %}{% assign k = 0 %}
+            {%- for g in (0..cells) %}
+              {%- assign col = g | divided_by: rows %}{% assign y = g | modulo: rows %}
+              {%- assign height = rows %}{% if col == lastcol %}{% assign height = col | times: rows | times: -1 | plus: seats %}{% endif %}
+              {%- if col < cd or col == cd and y >= top_d %}<i class="{{ firstcls }}"></i>{% continue %}{% endif %}
+              {%- comment %} Its place in the Republicans' order: free seats in the columns to its right, then those below it. {% endcomment %}
+              {%- if col == cd %}{% assign lowest = top_d | minus: 1 %}{% else %}{% assign lowest = height | minus: 1 %}{% endif %}
+              {%- assign through = col | minus: cd | times: rows | plus: top_d %}
+              {%- if col == lastcol and col > cd %}{% assign through = through | minus: rows | plus: height %}{% endif %}
+              {%- assign nth = rest | minus: through | plus: lowest | minus: y %}
+              {%- if nth < r %}<i class="{{ lastcls }}"></i>{% continue %}{% endif %}
+              {%- for m in mids %}{% assign mm = m | split: ":" %}{% assign limit = mm[0] | plus: 0 %}{% if k < limit %}<i class="{{ mm[1] }}"></i>{% break %}{% endif %}{% endfor %}
+              {%- assign k = k | plus: 1 %}
+            {%- endfor -%}
           </span>
           {%- if c.note %}<span class="sess-chamber-note">{{ c.note }}</span>{% endif %}
         </figure>
