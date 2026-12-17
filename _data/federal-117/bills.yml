@@ -25,6 +25,192 @@ bills:
   last_action: Referred to the Subcommittee on Communications and Technology.
   last_action_date: '2021-03-24'
   url: https://www.congress.gov/bill/117th-congress/house-bill/2154/all-info
+  cosponsor_list:
+  - name: Anna Eshoo
+    title: Representative
+    party: D
+    state: CA
+    district: 18
+  - name: Sara Jacobs
+    title: Representative
+    party: D
+    state: CA
+    district: 51
+  - name: Joseph Neguse
+    title: Representative
+    party: D
+    state: CO
+    district: 2
+  - name: Debbie Wasserman Schultz
+    title: Representative
+    party: D
+    state: FL
+    district: 23
+  - name: Dean Phillips
+    title: Representative
+    party: D
+    state: MN
+    district: 3
+  - name: Barbara Lee
+    title: Representative
+    party: D
+    state: CA
+    district: 13
+  - name: Sean Casten
+    title: Representative
+    party: D
+    state: IL
+    district: 6
+  - name: Haley Stevens
+    title: Representative
+    party: D
+    state: MI
+    district: 11
+  - name: Peter Welch
+    title: Representative
+    party: D
+    state: VT
+    district: 0
+  - name: Mark DeSaulnier
+    title: Representative
+    party: D
+    state: CA
+    district: 11
+  - name: Theodore Deutch
+    title: Representative
+    party: D
+    state: FL
+    district: 21
+  - name: Jason Crow
+    title: Representative
+    party: D
+    state: CO
+    district: 6
+  - name: Suzan DelBene
+    title: Representative
+    party: D
+    state: WA
+    district: 1
+  - name: Norma Torres
+    title: Representative
+    party: D
+    state: CA
+    district: 35
+  - name: Kim Schrier
+    title: Representative
+    party: D
+    state: WA
+    district: 8
+  - name: Mike Levin
+    title: Representative
+    party: D
+    state: CA
+    district: 49
+  - name: Andy Levin
+    title: Representative
+    party: D
+    state: MI
+    district: 9
+  - name: Kathy Manning
+    title: Representative
+    party: D
+    state: NC
+    district: 6
+  - name: Thomas Suozzi
+    title: Representative
+    party: D
+    state: NY
+    district: 3
+  - name: Dina Titus
+    title: Representative
+    party: D
+    state: NV
+    district: 1
+  - name: David Trone
+    title: Representative
+    party: D
+    state: MD
+    district: 6
+  - name: Seth Moulton
+    title: Representative
+    party: D
+    state: MA
+    district: 6
+  - name: Andre Carson
+    title: Representative
+    party: D
+    state: IN
+    district: 7
+  - name: David Cicilline
+    title: Representative
+    party: D
+    state: RI
+    district: 1
+  - name: Katie Porter
+    title: Representative
+    party: D
+    state: CA
+    district: 45
+  - name: Elaine Luria
+    title: Representative
+    party: D
+    state: VA
+    district: 2
+  - name: Jamie Raskin
+    title: Representative
+    party: D
+    state: MD
+    district: 8
+  - name: Mary Gay Scanlon
+    title: Representative
+    party: D
+    state: PA
+    district: 5
+  - name: Yvette Clarke
+    title: Representative
+    party: D
+    state: NY
+    district: 9
+  - name: Jahana Hayes
+    title: Representative
+    party: D
+    state: CT
+    district: 5
+  - name: Doris Matsui
+    title: Representative
+    party: D
+    state: CA
+    district: 6
+  - name: Abigail Spanberger
+    title: Representative
+    party: D
+    state: VA
+    district: 7
+  - name: Alan Lowenthal
+    title: Representative
+    party: D
+    state: CA
+    district: 47
+  - name: Steve Cohen
+    title: Representative
+    party: D
+    state: TN
+    district: 9
+  - name: Cori Bush
+    title: Representative
+    party: D
+    state: MO
+    district: 1
+  - name: Mondaire Jones
+    title: Representative
+    party: D
+    state: NY
+    district: 17
+  - name: Nanette Barragan
+    title: Representative
+    party: D
+    state: CA
+    district: 44
 - number: HB2438
   title: Justice in Forensic Algorithms Act of 2021
   summary: To prohibit the use of trade secrets privileges to prevent defense access
@@ -51,6 +237,12 @@ bills:
   last_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
   last_action_date: '2021-10-19'
   url: https://www.congress.gov/bill/117th-congress/house-bill/2438/all-info
+  cosponsor_list:
+  - name: Dwight Evans
+    title: Representative
+    party: D
+    state: PA
+    district: 2
 - number: HB2989
   title: Financial Transparency Act of 2021
   summary: To amend securities and banking laws to make the information reported to
@@ -80,6 +272,12 @@ bills:
     on Banking, Housing, and Urban Affairs.
   last_action_date: '2021-10-26'
   url: https://www.congress.gov/bill/117th-congress/house-bill/2989/all-info
+  cosponsor_list:
+  - name: Patrick McHenry
+    title: Representative
+    party: R
+    state: NC
+    district: 10
 - number: HB3611
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: To prohibit the discriminatory use of personal information by online platforms
@@ -104,6 +302,62 @@ bills:
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
   last_action_date: '2021-05-31'
   url: https://www.congress.gov/bill/117th-congress/house-bill/3611/all-info
+  cosponsor_list:
+  - name: Theodore Deutch
+    title: Representative
+    party: D
+    state: FL
+    district: 21
+  - name: Rashida Tlaib
+    title: Representative
+    party: D
+    state: MI
+    district: 13
+  - name: Kweisi Mfume
+    title: Representative
+    party: D
+    state: MD
+    district: 7
+  - name: Mark DeSaulnier
+    title: Representative
+    party: D
+    state: CA
+    district: 11
+  - name: Pramila Jayapal
+    title: Representative
+    party: D
+    state: WA
+    district: 7
+  - name: Mary Gay Scanlon
+    title: Representative
+    party: D
+    state: PA
+    district: 5
+  - name: Anna Eshoo
+    title: Representative
+    party: D
+    state: CA
+    district: 18
+  - name: Yvette Clarke
+    title: Representative
+    party: D
+    state: NY
+    district: 9
+  - name: Steve Cohen
+    title: Representative
+    party: D
+    state: TN
+    district: 9
+  - name: Jamie Raskin
+    title: Representative
+    party: D
+    state: MD
+    district: 8
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
 - number: HB3723
   title: AI for Consumer Product Safety Act
   summary: To direct the Consumer Product Safety Commission to establish a pilot program
@@ -132,6 +386,32 @@ bills:
     on Commerce, Science, and Transportation.
   last_action_date: '2021-06-24'
   url: https://www.congress.gov/bill/117th-congress/house-bill/3723/all-info
+  cosponsor_list:
+  - name: Michael Burgess
+    title: Representative
+    party: R
+    state: TX
+    district: 26
+  - name: Darren Soto
+    title: Representative
+    party: D
+    state: FL
+    district: 9
+  - name: Brett Guthrie
+    title: Representative
+    party: R
+    state: KY
+    district: 2
+  - name: Warren Davidson
+    title: Representative
+    party: R
+    state: OH
+    district: 8
+  - name: Nicholas Taylor
+    title: Representative
+    party: R
+    state: TX
+    district: 3
 - number: HB3844
   title: Fellowships and Traineeships for Early-Career AI Researchers Act
   summary: To support fellowships and traineeships for early-career artificial intelligence
@@ -155,6 +435,27 @@ bills:
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2021-06-11'
   url: https://www.congress.gov/bill/117th-congress/house-bill/3844/all-info
+  cosponsor_list:
+  - name: Jerry McNerney
+    title: Representative
+    party: D
+    state: CA
+    district: 9
+  - name: Frank Lucas
+    title: Representative
+    party: R
+    state: OK
+    district: 3
+  - name: Eddie Johnson
+    title: Representative
+    party: D
+    state: TX
+    district: 30
+  - name: Anthony Gonzalez
+    title: Representative
+    party: R
+    state: OH
+    district: 16
 - number: HB4468
   title: AI for Agency Impact Act
   summary: To amend chapter 3 of title 5, United States Code, to require Executive
@@ -204,6 +505,22 @@ bills:
   last_action: Committee Consideration and Mark-up Session Held.
   last_action_date: '2021-07-20'
   url: https://www.congress.gov/bill/117th-congress/house-bill/4469/all-info
+  cosponsor_list:
+  - name: Stephen Lynch
+    title: Representative
+    party: D
+    state: MA
+    district: 8
+  - name: Jamie Raskin
+    title: Representative
+    party: D
+    state: MD
+    district: 8
+  - name: Warren Davidson
+    title: Representative
+    party: R
+    state: OH
+    district: 8
 - number: HB4521
   title: United States Innovation and Competition Act of 2021
   summary: To provide for a coordinated Federal research initiative to ensure continued
@@ -234,6 +551,512 @@ bills:
   url: https://www.congress.gov/bill/117th-congress/house-bill/4521/all-info
   includes:
   - Advancing American AI Act
+  cosponsor_list:
+  - name: Frank Lucas
+    title: Representative
+    party: R
+    state: OK
+    district: 3
+  - name: John Garamendi
+    title: Representative
+    party: D
+    state: CA
+    district: 3
+  - name: Richard Neal
+    title: Representative
+    party: D
+    state: MA
+    district: 1
+  - name: Jerrold Nadler
+    title: Representative
+    party: D
+    state: NY
+    district: 10
+  - name: Maxine Waters
+    title: Representative
+    party: D
+    state: CA
+    district: 43
+  - name: Carolyn Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 12
+  - name: Robert Scott
+    title: Representative
+    party: D
+    state: VA
+    district: 3
+  - name: Raul Grijalva
+    title: Representative
+    party: D
+    state: AZ
+    district: 3
+  - name: Bennie Thompson
+    title: Representative
+    party: D
+    state: MS
+    district: 2
+  - name: Gregory Meeks
+    title: Representative
+    party: D
+    state: NY
+    district: 5
+  - name: Paul Tonko
+    title: Representative
+    party: D
+    state: NY
+    district: 20
+  - name: Brad Sherman
+    title: Representative
+    party: D
+    state: CA
+    district: 30
+  - name: Daniel Kildee
+    title: Representative
+    party: D
+    state: MI
+    district: 5
+  - name: Lucy McBath
+    title: Representative
+    party: D
+    state: GA
+    district: 6
+  - name: Sanford Bishop
+    title: Representative
+    party: D
+    state: GA
+    district: 2
+  - name: Val Demings
+    title: Representative
+    party: D
+    state: FL
+    district: 10
+  - name: Deborah Ross
+    title: Representative
+    party: D
+    state: NC
+    district: 2
+  - name: Greg Stanton
+    title: Representative
+    party: D
+    state: AZ
+    district: 9
+  - name: Bill Foster
+    title: Representative
+    party: D
+    state: IL
+    district: 11
+  - name: Joyce Beatty
+    title: Representative
+    party: D
+    state: OH
+    district: 3
+  - name: Jerry McNerney
+    title: Representative
+    party: D
+    state: CA
+    district: 9
+  - name: Teresa Fernandez
+    title: Representative
+    party: D
+    state: NM
+    district: 3
+  - name: Gregorio Sablan
+    title: Representative
+    party: D
+    state: MP
+    district: 0
+  - name: Kweisi Mfume
+    title: Representative
+    party: D
+    state: MD
+    district: 7
+  - name: Debbie Dingell
+    title: Representative
+    party: D
+    state: MI
+    district: 12
+  - name: Sean Maloney
+    title: Representative
+    party: D
+    state: NY
+    district: 18
+  - name: Frank Mrvan
+    title: Representative
+    party: D
+    state: IN
+    district: 1
+  - name: Frederica Wilson
+    title: Representative
+    party: D
+    state: FL
+    district: 24
+  - name: Lloyd Doggett
+    title: Representative
+    party: D
+    state: TX
+    district: 35
+  - name: Earl Blumenauer
+    title: Representative
+    party: D
+    state: OR
+    district: 3
+  - name: Henry Cuellar
+    title: Representative
+    party: D
+    state: TX
+    district: 28
+  - name: Kathleen Rice
+    title: Representative
+    party: D
+    state: NY
+    district: 4
+  - name: Jared Huffman
+    title: Representative
+    party: D
+    state: CA
+    district: 2
+  - name: Marie Newman
+    title: Representative
+    party: D
+    state: IL
+    district: 3
+  - name: Joe Courtney
+    title: Representative
+    party: D
+    state: CT
+    district: 2
+  - name: Bill Pascrell
+    title: Representative
+    party: D
+    state: NJ
+    district: 9
+  - name: Joseph Morelle
+    title: Representative
+    party: D
+    state: NY
+    district: 25
+  - name: Theodore Deutch
+    title: Representative
+    party: D
+    state: FL
+    district: 21
+  - name: Michael Doyle
+    title: Representative
+    party: D
+    state: PA
+    district: 14
+  - name: Stephen Lynch
+    title: Representative
+    party: D
+    state: MA
+    district: 8
+  - name: Ro Khanna
+    title: Representative
+    party: D
+    state: CA
+    district: 17
+  - name: Jesus Garcia
+    title: Representative
+    party: D
+    state: IL
+    district: 4
+  - name: Suzanne Bonamici
+    title: Representative
+    party: D
+    state: OR
+    district: 1
+  - name: Lisa Rochester
+    title: Representative
+    party: D
+    state: DE
+    district: 0
+  - name: Emanuel Cleaver
+    title: Representative
+    party: D
+    state: MO
+    district: 5
+  - name: Cindy Axne
+    title: Representative
+    party: D
+    state: IA
+    district: 3
+  - name: Brenda Lawrence
+    title: Representative
+    party: D
+    state: MI
+    district: 14
+  - name: Angela Craig
+    title: Representative
+    party: D
+    state: MN
+    district: 2
+  - name: Sean Casten
+    title: Representative
+    party: D
+    state: IL
+    district: 6
+  - name: G. Butterfield
+    title: Representative
+    party: D
+    state: NC
+    district: 1
+  - name: Ed Perlmutter
+    title: Representative
+    party: D
+    state: CO
+    district: 7
+  - name: James Langevin
+    title: Representative
+    party: D
+    state: RI
+    district: 2
+  - name: Donald McEachin
+    title: Representative
+    party: D
+    state: VA
+    district: 4
+  - name: Dwight Evans
+    title: Representative
+    party: D
+    state: PA
+    district: 2
+  - name: Bobby Rush
+    title: Representative
+    party: D
+    state: IL
+    district: 1
+  - name: Dina Titus
+    title: Representative
+    party: D
+    state: NV
+    district: 1
+  - name: Melanie Stansbury
+    title: Representative
+    party: D
+    state: NM
+    district: 1
+  - name: Pete Aguilar
+    title: Representative
+    party: D
+    state: CA
+    district: 31
+  - name: Al Green
+    title: Representative
+    party: D
+    state: TX
+    district: 9
+  - name: Rosa DeLauro
+    title: Representative
+    party: D
+    state: CT
+    district: 3
+  - name: Doris Matsui
+    title: Representative
+    party: D
+    state: CA
+    district: 6
+  - name: Haley Stevens
+    title: Representative
+    party: D
+    state: MI
+    district: 11
+  - name: Steven Horsford
+    title: Representative
+    party: D
+    state: NV
+    district: 4
+  - name: Ami Bera
+    title: Representative
+    party: D
+    state: CA
+    district: 7
+  - name: Ann Kuster
+    title: Representative
+    party: D
+    state: NH
+    district: 2
+  - name: Diana DeGette
+    title: Representative
+    party: D
+    state: CO
+    district: 1
+  - name: John Larson
+    title: Representative
+    party: D
+    state: CT
+    district: 1
+  - name: Jim Costa
+    title: Representative
+    party: D
+    state: CA
+    district: 16
+  - name: Lucille Roybal-Allard
+    title: Representative
+    party: D
+    state: CA
+    district: 40
+  - name: Betty McCollum
+    title: Representative
+    party: D
+    state: MN
+    district: 4
+  - name: Katherine Clark
+    title: Representative
+    party: D
+    state: MA
+    district: 5
+  - name: Albio Sires
+    title: Representative
+    party: D
+    state: NJ
+    district: 8
+  - name: Danny Davis
+    title: Representative
+    party: D
+    state: IL
+    district: 7
+  - name: Julia Brownley
+    title: Representative
+    party: D
+    state: CA
+    district: 26
+  - name: Robin Kelly
+    title: Representative
+    party: D
+    state: IL
+    district: 2
+  - name: Ruben Gallego
+    title: Representative
+    party: D
+    state: AZ
+    district: 7
+  - name: Anna Eshoo
+    title: Representative
+    party: D
+    state: CA
+    district: 18
+  - name: Donald Payne
+    title: Representative
+    party: D
+    state: NJ
+    district: 10
+  - name: Steny Hoyer
+    title: Representative
+    party: D
+    state: MD
+    district: 5
+  - name: Carolyn Bourdeaux
+    title: Representative
+    party: D
+    state: GA
+    district: 7
+  - name: Andre Carson
+    title: Representative
+    party: D
+    state: IN
+    district: 7
+  - name: Hakeem Jeffries
+    title: Representative
+    party: D
+    state: NY
+    district: 8
+  - name: Norma Torres
+    title: Representative
+    party: D
+    state: CA
+    district: 35
+  - name: Don Beyer
+    title: Representative
+    party: D
+    state: VA
+    district: 8
+  - name: Madeleine Dean
+    title: Representative
+    party: D
+    state: PA
+    district: 4
+  - name: Tom O'Halleran
+    title: Representative
+    party: D
+    state: AZ
+    district: 1
+  - name: Andy Kim
+    title: Representative
+    party: D
+    state: NJ
+    district: 3
+  - name: Ritchie Torres
+    title: Representative
+    party: D
+    state: NY
+    district: 15
+  - name: Mike Thompson
+    title: Representative
+    party: D
+    state: CA
+    district: 5
+  - name: Alma Adams
+    title: Representative
+    party: D
+    state: NC
+    district: 12
+  - name: Rick Larsen
+    title: Representative
+    party: D
+    state: WA
+    district: 2
+  - name: Derek Kilmer
+    title: Representative
+    party: D
+    state: WA
+    district: 6
+  - name: Veronica Escobar
+    title: Representative
+    party: D
+    state: TX
+    district: 16
+  - name: Colin Allred
+    title: Representative
+    party: D
+    state: TX
+    district: 32
+  - name: Matthew Cartwright
+    title: Representative
+    party: D
+    state: PA
+    district: 17
+  - name: Eric Swalwell
+    title: Representative
+    party: D
+    state: CA
+    district: 15
+  - name: Rebecca Sherrill
+    title: Representative
+    party: D
+    state: NJ
+    district: 11
+  - name: Henry Johnson
+    title: Representative
+    party: D
+    state: GA
+    district: 4
+  - name: Nydia Velazquez
+    title: Representative
+    party: D
+    state: NY
+    district: 7
+  - name: Al Lawson
+    title: Representative
+    party: D
+    state: FL
+    district: 5
+  - name: Terri Sewell
+    title: Representative
+    party: D
+    state: AL
+    district: 7
 - number: HB4985
   title: Digital Defense Leadership Act
   summary: To implement certain recommendations of the National Security Commission
@@ -257,6 +1080,17 @@ bills:
   last_action: Referred to the Subcommittee on Water Resources and Environment.
   last_action_date: '2021-08-09'
   url: https://www.congress.gov/bill/117th-congress/house-bill/4985/all-info
+  cosponsor_list:
+  - name: Brian Fitzpatrick
+    title: Representative
+    party: R
+    state: PA
+    district: 8
+  - name: Scott Peters
+    title: Representative
+    party: D
+    state: CA
+    district: 52
 - number: HB5148
   title: United States–Israel Artificial Intelligence Center Act
   summary: To establish the United States-Israel Artificial Intelligence Center to
@@ -280,6 +1114,42 @@ bills:
     Counterterrorism.
   last_action_date: '2021-10-12'
   url: https://www.congress.gov/bill/117th-congress/house-bill/5148/all-info
+  cosponsor_list:
+  - name: Anthony Gonzalez
+    title: Representative
+    party: R
+    state: OH
+    district: 16
+  - name: Dean Phillips
+    title: Representative
+    party: D
+    state: MN
+    district: 3
+  - name: Michael Waltz
+    title: Representative
+    party: R
+    state: FL
+    district: 6
+  - name: Grace Meng
+    title: Representative
+    party: D
+    state: NY
+    district: 6
+  - name: Susan Wild
+    title: Representative
+    party: D
+    state: PA
+    district: 7
+  - name: Kathleen Rice
+    title: Representative
+    party: D
+    state: NY
+    district: 4
+  - name: Tony Cardenas
+    title: Representative
+    party: D
+    state: CA
+    district: 29
 - number: HB5467
   title: Healthy Technology Act of 2021
   summary: To amend the Federal Food, Drug, and Cosmetic Act to clarify that artificial
@@ -326,6 +1196,22 @@ bills:
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
   last_action_date: '2021-11-10'
   url: https://www.congress.gov/bill/117th-congress/house-bill/5921/all-info
+  cosponsor_list:
+  - name: David Cicilline
+    title: Representative
+    party: D
+    state: RI
+    district: 1
+  - name: Burgess Owens
+    title: Representative
+    party: R
+    state: UT
+    district: 4
+  - name: Lori Trahan
+    title: Representative
+    party: D
+    state: MA
+    district: 3
 - number: HB6553
   title: AI JOBS Act of 2022
   summary: To promote a 21st century artificial intelligence workforce.
@@ -346,6 +1232,27 @@ bills:
   last_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
   last_action_date: '2022-04-05'
   url: https://www.congress.gov/bill/117th-congress/house-bill/6553/all-info
+  cosponsor_list:
+  - name: Raja Krishnamoorthi
+    title: Representative
+    party: D
+    state: IL
+    district: 8
+  - name: Lisa Rochester
+    title: Representative
+    party: D
+    state: DE
+    district: 0
+  - name: Paul Tonko
+    title: Representative
+    party: D
+    state: NY
+    district: 20
+  - name: Christopher Pappas
+    title: Representative
+    party: D
+    state: NH
+    district: 1
 - number: HB6580
   title: Algorithmic Accountability Act of 2022
   summary: To direct the Federal Trade Commission to require impact assessments of
@@ -370,6 +1277,202 @@ bills:
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
   last_action_date: '2022-02-04'
   url: https://www.congress.gov/bill/117th-congress/house-bill/6580/all-info
+  cosponsor_list:
+  - name: Bonnie Coleman
+    title: Representative
+    party: D
+    state: NJ
+    district: 12
+  - name: Eleanor Norton
+    title: Representative
+    party: D
+    state: DC
+    district: 0
+  - name: Adriano Espaillat
+    title: Representative
+    party: D
+    state: NY
+    district: 13
+  - name: Raul Grijalva
+    title: Representative
+    party: D
+    state: AZ
+    district: 3
+  - name: James McGovern
+    title: Representative
+    party: D
+    state: MA
+    district: 2
+  - name: Frederica Wilson
+    title: Representative
+    party: D
+    state: FL
+    district: 24
+  - name: Gwen Moore
+    title: Representative
+    party: D
+    state: WI
+    district: 4
+  - name: Stacey Plaskett
+    title: Representative
+    party: D
+    state: VI
+    district: 0
+  - name: Ayanna Pressley
+    title: Representative
+    party: D
+    state: MA
+    district: 7
+  - name: Donald Payne
+    title: Representative
+    party: D
+    state: NJ
+    district: 10
+  - name: G. Butterfield
+    title: Representative
+    party: D
+    state: NC
+    district: 1
+  - name: Marc Veasey
+    title: Representative
+    party: D
+    state: TX
+    district: 33
+  - name: Karen Bass
+    title: Representative
+    party: D
+    state: CA
+    district: 37
+  - name: Alma Adams
+    title: Representative
+    party: D
+    state: NC
+    district: 12
+  - name: Robin Kelly
+    title: Representative
+    party: D
+    state: IL
+    district: 2
+  - name: Steve Cohen
+    title: Representative
+    party: D
+    state: TN
+    district: 9
+  - name: Ilhan Omar
+    title: Representative
+    party: D
+    state: MN
+    district: 5
+  - name: Ro Khanna
+    title: Representative
+    party: D
+    state: CA
+    district: 17
+  - name: David Trone
+    title: Representative
+    party: D
+    state: MD
+    district: 6
+  - name: Rick Larsen
+    title: Representative
+    party: D
+    state: WA
+    district: 2
+  - name: Jerry McNerney
+    title: Representative
+    party: D
+    state: CA
+    district: 9
+  - name: Lori Trahan
+    title: Representative
+    party: D
+    state: MA
+    district: 3
+  - name: Jamaal Bowman
+    title: Representative
+    party: D
+    state: NY
+    district: 16
+  - name: Mondaire Jones
+    title: Representative
+    party: D
+    state: NY
+    district: 17
+  - name: Sheila Jackson-Lee
+    title: Representative
+    party: D
+    state: TX
+    district: 18
+  - name: Brenda Lawrence
+    title: Representative
+    party: D
+    state: MI
+    district: 14
+  - name: Sean Casten
+    title: Representative
+    party: D
+    state: IL
+    district: 6
+  - name: Andre Carson
+    title: Representative
+    party: D
+    state: IN
+    district: 7
+  - name: Dwight Evans
+    title: Representative
+    party: D
+    state: PA
+    district: 2
+  - name: Emanuel Cleaver
+    title: Representative
+    party: D
+    state: MO
+    district: 5
+  - name: Jared Huffman
+    title: Representative
+    party: D
+    state: CA
+    district: 2
+  - name: Pramila Jayapal
+    title: Representative
+    party: D
+    state: WA
+    district: 7
+  - name: Mark DeSaulnier
+    title: Representative
+    party: D
+    state: CA
+    district: 11
+  - name: Mary Gay Scanlon
+    title: Representative
+    party: D
+    state: PA
+    district: 5
+  - name: Cori Bush
+    title: Representative
+    party: D
+    state: MO
+    district: 1
+  - name: Anna Eshoo
+    title: Representative
+    party: D
+    state: CA
+    district: 18
+  - name: Janice Schakowsky
+    title: Representative
+    party: D
+    state: IL
+    district: 9
+  - name: Nanette Barragan
+    title: Representative
+    party: D
+    state: CA
+    district: 44
+  - name: Sara Jacobs
+    title: Representative
+    party: D
+    state: CA
+    district: 51
 - number: HB7296
   title: GOOD AI Act of 2022
   summary: To establish the Artificial Intelligence Hygiene Working Group, and for
@@ -394,6 +1497,12 @@ bills:
   last_action: Referred to the House Committee on Oversight and Reform.
   last_action_date: '2022-03-30'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7296/all-info
+  cosponsor_list:
+  - name: Anthony Gonzalez
+    title: Representative
+    party: R
+    state: OH
+    district: 16
 - number: HB7683
   title: AI Training Act
   summary: To require the Director of the Office of Management and Budget to establish
@@ -419,6 +1528,12 @@ bills:
   last_action: Ordered to be Reported (Amended) by Voice Vote.
   last_action_date: '2022-05-11'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7683/all-info
+  cosponsor_list:
+  - name: James Comer
+    title: Representative
+    party: R
+    state: KY
+    district: 1
 - number: HB7776
   title: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
   summary: To provide for improvements to the rivers and harbors of the United States,
@@ -454,6 +1569,22 @@ bills:
   url: https://www.congress.gov/bill/117th-congress/house-bill/7776/all-info
   includes:
   - Advancing American AI Act
+  cosponsor_list:
+  - name: Sam Graves
+    title: Representative
+    party: R
+    state: MO
+    district: 6
+  - name: Grace Napolitano
+    title: Representative
+    party: D
+    state: CA
+    district: 32
+  - name: David Rouzer
+    title: Representative
+    party: R
+    state: NC
+    district: 7
 - number: HB7811
   title: AI for National Security Act
   summary: To make certain improvements to the enterprise-wide procurement of cyber
@@ -477,6 +1608,12 @@ bills:
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2022-05-18'
   url: https://www.congress.gov/bill/117th-congress/house-bill/7811/all-info
+  cosponsor_list:
+  - name: Jimmy Panetta
+    title: Representative
+    party: D
+    state: CA
+    district: 20
 - number: HB7900
   title: National Defense Authorization Act for Fiscal Year 2023
   summary: To authorize appropriations for fiscal year 2023 for military activities
@@ -532,6 +1669,187 @@ bills:
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2022-06-21'
   url: https://www.congress.gov/bill/117th-congress/house-bill/8160/all-info
+  cosponsor_list:
+  - name: Kevin McCarthy
+    title: Representative
+    party: R
+    state: CA
+    district: 23
+  - name: Elise Stefanik
+    title: Representative
+    party: R
+    state: NY
+    district: 21
+  - name: Tom Emmer
+    title: Representative
+    party: R
+    state: MN
+    district: 6
+  - name: Steve Scalise
+    title: Representative
+    party: R
+    state: LA
+    district: 1
+  - name: Gus Bilirakis
+    title: Representative
+    party: R
+    state: FL
+    district: 12
+  - name: Drew Ferguson
+    title: Representative
+    party: R
+    state: GA
+    district: 3
+  - name: Cathy McMorris Rodgers
+    title: Representative
+    party: R
+    state: WA
+    district: 5
+  - name: Michael Burgess
+    title: Representative
+    party: R
+    state: TX
+    district: 26
+  - name: Mike Carey
+    title: Representative
+    party: R
+    state: OH
+    district: 15
+  - name: Adrian Smith
+    title: Representative
+    party: R
+    state: NE
+    district: 3
+  - name: August Pfluger
+    title: Representative
+    party: R
+    state: TX
+    district: 11
+  - name: Darrell Issa
+    title: Representative
+    party: R
+    state: CA
+    district: 49
+  - name: Elizabeth Van Duyne
+    title: Representative
+    party: R
+    state: TX
+    district: 24
+  - name: Randy Weber
+    title: Representative
+    party: R
+    state: TX
+    district: 14
+  - name: Carlos Gimenez
+    title: Representative
+    party: R
+    state: FL
+    district: 28
+  - name: Clay Higgins
+    title: Representative
+    party: R
+    state: LA
+    district: 3
+  - name: Dan Meuser
+    title: Representative
+    party: R
+    state: PA
+    district: 9
+  - name: John Joyce
+    title: Representative
+    party: R
+    state: PA
+    district: 13
+  - name: Jeff Duncan
+    title: Representative
+    party: R
+    state: SC
+    district: 3
+  - name: Neal Dunn
+    title: Representative
+    party: R
+    state: FL
+    district: 2
+  - name: Bill Posey
+    title: Representative
+    party: R
+    state: FL
+    district: 8
+  - name: Vern Buchanan
+    title: Representative
+    party: R
+    state: FL
+    district: 16
+  - name: Joe Wilson
+    title: Representative
+    party: R
+    state: SC
+    district: 2
+  - name: Guy Reschenthaler
+    title: Representative
+    party: R
+    state: PA
+    district: 37
+  - name: Yvette Herrell
+    title: Representative
+    party: R
+    state: NM
+    district: 2
+  - name: Rick Allen
+    title: Representative
+    party: R
+    state: GA
+    district: 12
+  - name: Greg Steube
+    title: Representative
+    party: R
+    state: FL
+    district: 17
+  - name: French Hill
+    title: Representative
+    party: R
+    state: AR
+    district: 2
+  - name: Larry Bucshon
+    title: Representative
+    party: R
+    state: IN
+    district: 8
+  - name: Ralph Norman
+    title: Representative
+    party: R
+    state: SC
+    district: 5
+  - name: Eric Crawford
+    title: Representative
+    party: R
+    state: AR
+    district: 1
+  - name: Michelle Fischbach
+    title: Representative
+    party: R
+    state: MN
+    district: 7
+  - name: Brian Babin
+    title: Representative
+    party: R
+    state: TX
+    district: 36
+  - name: Patrick Fallon
+    title: Representative
+    party: R
+    state: TX
+    district: 4
+  - name: Jim Banks
+    title: Representative
+    party: R
+    state: IN
+    district: 3
+  - name: Randy Feenstra
+    title: Representative
+    party: R
+    state: IA
+    district: 4
 - number: HB9508
   title: ANTI-SOCIAL CCP Act
   summary: To protect Americans from the threat posed by certain foreign adversaries
@@ -558,6 +1876,12 @@ bills:
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2022-12-13'
   url: https://www.congress.gov/bill/117th-congress/house-bill/9508/all-info
+  cosponsor_list:
+  - name: Raja Krishnamoorthi
+    title: Representative
+    party: D
+    state: IL
+    district: 8
 - number: HB9631
   title: Preventing Deepfakes of Intimate Images Act
   summary: To prohibit the disclosure of intimate digital depictions, and for other
@@ -627,6 +1951,12 @@ bills:
     Transportation.
   last_action_date: '2021-04-20'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1257/all-info
+  cosponsor_list:
+  - name: John Thune
+    title: Senator
+    party: R
+    state: SD
+    district: 0
 - number: SB1353
   title: Advancing American AI Act
   summary: A bill to promote United States values and fulfill agency missions through
@@ -651,6 +1981,12 @@ bills:
     No. 669.
   last_action_date: '2022-12-19'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1353/all-info
+  cosponsor_list:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
@@ -677,6 +2013,12 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2021-05-19'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1705/all-info
+  cosponsor_list:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
 - number: SB1776
   title: Artificial Intelligence for the Military Act of 2021
   summary: A bill to implement recommendations relating to military training on emerging
@@ -699,6 +2041,12 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2021-05-20'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1776/all-info
+  cosponsor_list:
+  - name: Martin Heinrich
+    title: Senator
+    party: D
+    state: NM
+    district: 0
 - number: SB1896
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: A bill to prohibit the discriminatory use of personal information by online
@@ -724,6 +2072,22 @@ bills:
     Transportation.
   last_action_date: '2021-05-27'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/1896/all-info
+  cosponsor_list:
+  - name: Sheldon Whitehouse
+    title: Senator
+    party: D
+    state: RI
+    district: 0
+  - name: Elizabeth Warren
+    title: Senator
+    party: D
+    state: MA
+    district: 0
+  - name: Cory Booker
+    title: Senator
+    party: D
+    state: NJ
+    district: 0
 - number: SB2024
   title: Filter Bubble Transparency Act
   summary: A bill to require that internet platforms give users the option to engage
@@ -749,6 +2113,47 @@ bills:
     Transportation.
   last_action_date: '2021-06-10'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2024/all-info
+  cosponsor_list:
+  - name: Richard Blumenthal
+    title: Senator
+    party: D
+    state: CT
+    district: 0
+  - name: Jerry Moran
+    title: Senator
+    party: R
+    state: KS
+    district: 0
+  - name: Marsha Blackburn
+    title: Senator
+    party: R
+    state: TN
+    district: 0
+  - name: Mark Warner
+    title: Senator
+    party: D
+    state: VA
+    district: 0
+  - name: Brian Schatz
+    title: Senator
+    party: D
+    state: HI
+    district: 0
+  - name: Susan Collins
+    title: Senator
+    party: R
+    state: ME
+    district: 0
+  - name: Amy Klobuchar
+    title: Senator
+    party: D
+    state: MN
+    district: 0
+  - name: Cynthia Lummis
+    title: Senator
+    party: R
+    state: WY
+    district: 0
 - number: SB2120
   title: United States–Israel Artificial Intelligence Center Act
   summary: A bill to establish the United States-Israel Artificial Intelligence Center
@@ -771,6 +2176,47 @@ bills:
   last_action: Read twice and referred to the Committee on Foreign Relations.
   last_action_date: '2021-06-17'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2120/all-info
+  cosponsor_list:
+  - name: Maria Cantwell
+    title: Senator
+    party: D
+    state: WA
+    district: 0
+  - name: Jacky Rosen
+    title: Senator
+    party: D
+    state: NV
+    district: 0
+  - name: Marsha Blackburn
+    title: Senator
+    party: R
+    state: TN
+    district: 0
+  - name: John Hickenlooper
+    title: Senator
+    party: D
+    state: CO
+    district: 0
+  - name: Susan Collins
+    title: Senator
+    party: R
+    state: ME
+    district: 0
+  - name: Mike Crapo
+    title: Senator
+    party: R
+    state: ID
+    district: 0
+  - name: Margaret Hassan
+    title: Senator
+    party: D
+    state: NH
+    district: 0
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
 - number: SB2551
   title: AI Training Act
   summary: A bill to require the Director of the Office of Management and Budget to
@@ -796,6 +2242,12 @@ bills:
   last_action: 'Became Public Law No: 117-207.'
   last_action_date: '2022-10-17'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2551/all-info
+  cosponsor_list:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
 - number: SB2559
   title: Deepfake Task Force Act
   summary: A bill to establish the National Deepfake and Digital Provenance Task Force,
@@ -822,6 +2274,32 @@ bills:
     No. 382.
   last_action_date: '2022-05-24'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2559/all-info
+  cosponsor_list:
+  - name: Gary Peters
+    title: Senator
+    party: D
+    state: MI
+    district: 0
+  - name: Jacky Rosen
+    title: Senator
+    party: D
+    state: NV
+    district: 0
+  - name: Margaret Hassan
+    title: Senator
+    party: D
+    state: NH
+    district: 0
+  - name: Raphael Warnock
+    title: Senator
+    party: D
+    state: GA
+    district: 0
+  - name: Debbie Stabenow
+    title: Senator
+    party: D
+    state: MI
+    district: 0
 - number: SB2904
   title: Department of Defense Artificial Intelligence Metrics Act of 2021
   summary: A bill to require the Secretary of Defense to establish performance objectives
@@ -867,6 +2345,17 @@ bills:
     Transportation.
   last_action_date: '2021-10-20'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3029/all-info
+  cosponsor_list:
+  - name: Sheldon Whitehouse
+    title: Senator
+    party: D
+    state: RI
+    district: 0
+  - name: Mark Kelly
+    title: Senator
+    party: D
+    state: AZ
+    district: 0
 - number: SB3035
   title: GOOD AI Act of 2021
   summary: A bill to establish the Artificial Intelligence Hygiene Working Group,
@@ -892,6 +2381,12 @@ bills:
     No. 283.
   last_action_date: '2022-02-28'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3035/all-info
+  cosponsor_list:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
 - number: SB3175
   title: Advancing American Artificial Intelligence Innovation Act of 2021
   summary: A bill to authorize the Secretary of Defense to carry out a pilot program
@@ -915,6 +2410,12 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2021-11-04'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3175/all-info
+  cosponsor_list:
+  - name: Rob Portman
+    title: Senator
+    party: R
+    state: OH
+    district: 0
 - number: SB3572
   title: Algorithmic Accountability Act of 2022
   summary: A bill to direct the Federal Trade Commission to require impact assessments
@@ -940,6 +2441,52 @@ bills:
     Transportation.
   last_action_date: '2022-02-03'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3572/all-info
+  cosponsor_list:
+  - name: Cory Booker
+    title: Senator
+    party: D
+    state: NJ
+    district: 0
+  - name: Brian Schatz
+    title: Senator
+    party: D
+    state: HI
+    district: 0
+  - name: Mazie Hirono
+    title: Senator
+    party: D
+    state: HI
+    district: 0
+  - name: Martin Heinrich
+    title: Senator
+    party: D
+    state: NM
+    district: 0
+  - name: Ben Lujan
+    title: Senator
+    party: D
+    state: NM
+    district: 0
+  - name: Tammy Baldwin
+    title: Senator
+    party: D
+    state: WI
+    district: 0
+  - name: Robert Casey
+    title: Senator
+    party: D
+    state: PA
+    district: 0
+  - name: Sheldon Whitehouse
+    title: Senator
+    party: D
+    state: RI
+    district: 0
+  - name: Elizabeth Warren
+    title: Senator
+    party: D
+    state: MA
+    district: 0
 - number: SB3608
   title: Social Media NUDGE Act
   summary: A bill to require the Federal Trade Commission to identify content-agnostic
@@ -966,6 +2513,12 @@ bills:
     Transportation.
   last_action_date: '2022-02-09'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/3608/all-info
+  cosponsor_list:
+  - name: Cynthia Lummis
+    title: Senator
+    party: R
+    state: WY
+    district: 0
 - number: SB4295
   title: Financial Data Transparency Act of 2022
   summary: A bill to amend securities and banking laws to make the information reported
@@ -996,6 +2549,22 @@ bills:
     Affairs.
   last_action_date: '2022-05-24'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/4295/all-info
+  cosponsor_list:
+  - name: Mike Crapo
+    title: Senator
+    party: R
+    state: ID
+    district: 0
+  - name: Chuck Grassley
+    title: Senator
+    party: R
+    state: IA
+    district: 0
+  - name: Tim Scott
+    title: Senator
+    party: R
+    state: SC
+    district: 0
 - number: SB4409
   title: Political BIAS Emails Act of 2022
   summary: A bill to prohibit providers of email services from using filtering algorithms
@@ -1021,6 +2590,147 @@ bills:
     Transportation. (Sponsor introductory remarks on measure: CR S2969-2970)'
   last_action_date: '2022-06-15'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/4409/all-info
+  cosponsor_list:
+  - name: Mitch McConnell
+    title: Senator
+    party: R
+    state: KY
+    district: 0
+  - name: John Barrasso
+    title: Senator
+    party: R
+    state: WY
+    district: 0
+  - name: Roy Blunt
+    title: Senator
+    party: R
+    state: MO
+    district: 0
+  - name: Joni Ernst
+    title: Senator
+    party: R
+    state: IA
+    district: 0
+  - name: Rick Scott
+    title: Senator
+    party: R
+    state: FL
+    district: 0
+  - name: Steve Daines
+    title: Senator
+    party: R
+    state: MT
+    district: 0
+  - name: Tom Cotton
+    title: Senator
+    party: R
+    state: AR
+    district: 0
+  - name: Roger Marshall
+    title: Senator
+    party: R
+    state: KS
+    district: 0
+  - name: Kevin Cramer
+    title: Senator
+    party: R
+    state: ND
+    district: 0
+  - name: Mike Crapo
+    title: Senator
+    party: R
+    state: ID
+    district: 0
+  - name: Cynthia Lummis
+    title: Senator
+    party: R
+    state: WY
+    district: 0
+  - name: James Lankford
+    title: Senator
+    party: R
+    state: OK
+    district: 0
+  - name: Marco Rubio
+    title: Senator
+    party: R
+    state: FL
+    district: 0
+  - name: Marsha Blackburn
+    title: Senator
+    party: R
+    state: TN
+    district: 0
+  - name: John Boozman
+    title: Senator
+    party: R
+    state: AR
+    district: 0
+  - name: Roger Wicker
+    title: Senator
+    party: R
+    state: MS
+    district: 0
+  - name: Josh Hawley
+    title: Senator
+    party: R
+    state: MO
+    district: 0
+  - name: James Risch
+    title: Senator
+    party: R
+    state: ID
+    district: 0
+  - name: Shelley Capito
+    title: Senator
+    party: R
+    state: WV
+    district: 0
+  - name: Mike Braun
+    title: Senator
+    party: R
+    state: IN
+    district: 0
+  - name: Tommy Tuberville
+    title: Senator
+    party: R
+    state: AL
+    district: 0
+  - name: Jerry Moran
+    title: Senator
+    party: R
+    state: KS
+    district: 0
+  - name: Deb Fischer
+    title: Senator
+    party: R
+    state: NE
+    district: 0
+  - name: Tim Scott
+    title: Senator
+    party: R
+    state: SC
+    district: 0
+  - name: Chuck Grassley
+    title: Senator
+    party: R
+    state: IA
+    district: 0
+  - name: Dan Sullivan
+    title: Senator
+    party: R
+    state: AK
+    district: 0
+  - name: John Kennedy
+    title: Senator
+    party: R
+    state: LA
+    district: 0
+  - name: John Hoeven
+    title: Senator
+    party: R
+    state: ND
+    district: 0
 - number: SB5245
   title: ANTI-SOCIAL CCP Act
   summary: A bill to protect Americans from the threat posed by certain foreign adversaries

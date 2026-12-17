@@ -58,9 +58,15 @@
           <td>{{ bill.title | escape }}
             {%- if bill.includes %}<span class="leg-includes">Includes the {{ bill.includes | join: ", the " | escape }}</span>{% endif %}
             {%- for a in bill.authors %}
-            <span class="leg-author">{{ a.title }} {{ a.name | escape }} ({{ a.party }}{% if a.state %}-{{ a.state }}{% else %}, District {{ a.district }}{% endif %})</span>
+            <span class="leg-author">{{ a.title }} {{ a.name | escape }} ({{ a.party }}{% if a.state %}-{{ a.state }}{% else %}-{{ a.district }}{% endif %})</span>
             {%- endfor %}
-            {%- if bill.cosponsors > 0 %}<span class="leg-author">and {{ bill.cosponsors }} {% if include.group == "california" %}coauthor{% else %}cosponsor{% endif %}{% if bill.cosponsors != 1 %}s{% endif %}</span>{% endif %}</td>
+            {%- if bill.cosponsors > 0 %}
+            {%- capture others %}and {{ bill.cosponsors }} {% if include.group == "california" %}coauthor{% else %}cosponsor{% endif %}{% if bill.cosponsors != 1 %}s{% endif %}{% endcapture %}
+            {%- if bill.cosponsor_list %}
+            <details class="leg-cosponsors"><summary>{{ others }}</summary><ul>
+              {%- for a in bill.cosponsor_list %}<li>{{ a.title }} {{ a.name | escape }} ({{ a.party }}{% if a.state %}-{{ a.state }}{% else %}-{{ a.district }}{% endif %})</li>{% endfor %}</ul></details>
+            {%- else %}<span class="leg-author">{{ others }}</span>{% endif %}
+            {%- endif %}</td>
           {%- assign d = bill.parties.D | default: 0 %}{% assign r = bill.parties.R | default: 0 %}
           {%- assign others = 0 %}{% for p in bill.parties %}{% unless p[0] == "D" or p[0] == "R" %}{% assign others = others | plus: p[1] %}{% endunless %}{% endfor %}
           <td class="leg-spons">

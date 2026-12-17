@@ -35,6 +35,11 @@ bills:
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1
+  cosponsor_list:
+  - name: Robert Rivas
+    title: Assemblymember
+    party: D
+    district: 29
 - number: AB13
   title: 'Pupil instruction: artificial intelligence.'
   summary: An act to amend Section 33328.5 of the Education Code, relating to pupil
@@ -125,6 +130,19 @@ bills:
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB25
+  cosponsor_list:
+  - name: Matt Haney
+    title: Assemblymember
+    party: D
+    district: 17
+  - name: Alex Lee
+    title: Assemblymember
+    party: D
+    district: 24
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
 - number: AB26
   title: 'Crimes: parties to a crime.'
   summary: An act to add Section 34 to the Penal Code, relating to crimes.
@@ -214,6 +232,11 @@ bills:
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB78
+  cosponsor_list:
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
 - number: AB79
   title: 'Department of Technology: high-risk automated decision systems: inventory.'
   summary: An act to amend Section 11546.45.5 of the Government Code, relating to
@@ -384,6 +407,11 @@ bills:
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB25
+  cosponsor_list:
+  - name: Melissa Hurtado
+    title: Senator
+    party: D
+    district: 16
 - number: SB27
   title: 'Very large frontier developers: research and development reports.'
   summary: An act to amend Section 22757.11 of, and to add Sections 22757.20, 22757.21,

@@ -208,6 +208,24 @@ def topics_for(bill)
   TOPIC_RULES.select { |_, rule| rule.match?(text) }.keys
 end
 
+# A bill's people who aren't committees, as [authors, everyone else]. Authors
+# are LegiScan type 1 and principal coauthors type 3, in the order the bill
+# lists them; the rest are ordinary coauthors and cosponsors (type 2).
+def people(bill, titles, lower)
+  person = lambda do |s|
+    chamber = s["role"] == "Sen" ? "Senate" : lower
+    { "name" => s["name"], "title" => titles[chamber], "party" => s["party"],
+      # Congress districts read "HD-CA-23"; California's "SD-018".
+      "state" => s["district"].to_s[/\A[HS]D-([A-Z]{2})\b/, 1],
+      "district" => s["district"].to_s[/\d+/].to_i }.compact
+  end
+  bill.fetch("sponsors", [])
+      .select { |s| s["committee_sponsor"].to_i.zero? }
+      .sort_by { |s| s["sponsor_order"].to_i }
+      .partition { |s| [1, 3].include?(s["sponsor_type_id"].to_i) }
+      .map { |group| group.map(&person) }
+end
+
 def retag(names)
   cached = {}
   Dir[File.join(CACHE_DIR, "*.json")].each do |f|
@@ -236,6 +254,8 @@ def retag(names)
       if topics.empty? then b.delete("topics") else b["topics"] = topics end
       b["title"], includes = display_title(record["title"], ai, overrides[b["number"]])
       if includes.empty? then b.delete("includes") else b["includes"] = includes end
+      others = people(record, settings.fetch("titles"), settings.fetch("lower_chamber"))[1]
+      if others.empty? then b.delete("cosponsor_list") else b["cosponsor_list"] = others end
     end
     File.write(path, header + data.to_yaml)
     hand_path = File.join(ROOT, "_data", name, "topics.yml")
@@ -324,18 +344,7 @@ def update(name)
 
     stage = stage_of(bill, act, holding)
     last = bill.fetch("history", []).last || {}
-    # Authors (LegiScan type 1) and principal coauthors (type 3), in the order
-    # the bill lists them; ordinary cosponsors (type 2) are left out.
-    authors = bill.fetch("sponsors", [])
-                  .select { |s| [1, 3].include?(s["sponsor_type_id"].to_i) && s["committee_sponsor"].to_i.zero? }
-                  .sort_by { |s| s["sponsor_order"].to_i }
-                  .map do |s|
-                    chamber = s["role"] == "Sen" ? "Senate" : lower
-                    { "name" => s["name"], "title" => titles[chamber], "party" => s["party"],
-                      # Congress districts read "HD-CA-23"; California's "SD-018".
-                      "state" => s["district"].to_s[/\A[HS]D-([A-Z]{2})\b/, 1],
-                      "district" => s["district"].to_s[/\d+/].to_i }.compact
-                  end
+    authors, others = people(bill, titles, lower)
 
     # Everyone who signed on — authors, coauthors and cosponsors — by party.
     # A bill is bipartisan when both a Democrat and a Republican are on it.
@@ -352,6 +361,7 @@ def update(name)
       "summary" => summary,
       "authors" => authors.empty? ? nil : authors,
       "cosponsors" => [signers.size - authors.size, 0].max,
+      "cosponsor_list" => others.empty? ? nil : others,
       "parties" => parties.empty? ? nil : parties.sort_by { |p, n| [-n, p] }.to_h,
       "bipartisan" => parties.key?("D") && parties.key?("R"),
       "topics" => topics.empty? ? nil : topics,

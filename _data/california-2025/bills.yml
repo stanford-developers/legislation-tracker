@@ -45,6 +45,11 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2025-08-29'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB410
+  cosponsor_list:
+  - name: Mia Bonta
+    title: Assemblymember
+    party: D
+    district: 18
 - number: AB412
   title: 'Generative artificial intelligence: training data: copyrighted materials.'
   summary: An act to add Title 15.3 (commencing with Section 3115) to Part 4 of Division
@@ -63,6 +68,11 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2026-08-13'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB412
+  cosponsor_list:
+  - name: Ash Kalra
+    title: Assemblymember
+    party: D
+    district: 25
 - number: AB489
   title: 'Health care professions: deceptive terms or letters: artificial intelligence.'
   summary: An act to add Chapter 15.5 (commencing with Section 4999.8) to Division
@@ -91,6 +101,31 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 615, Statutes of 2025.
   last_action_date: '2025-10-11'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB489
+  cosponsor_list:
+  - name: Dawn Addis
+    title: Assemblymember
+    party: D
+    district: 30
+  - name: Jasmeet Bains
+    title: Assemblymember
+    party: D
+    district: 35
+  - name: Marc Berman
+    title: Assemblymember
+    party: D
+    district: 23
+  - name: Josh Lowenthal
+    title: Assemblymember
+    party: D
+    district: 69
+  - name: Gail Pellerin
+    title: Assemblymember
+    party: D
+    district: 28
+  - name: Lori Wilson
+    title: Assemblymember
+    party: D
+    district: 11
 - number: AB502
   title: 'Elections: deceptive media in advertisements.'
   summary: An act to amend Section 20012 of the Elections Code, relating to elections,
@@ -141,6 +176,39 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 673, Statutes of 2025.
   last_action_date: '2025-10-13'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB621
+  cosponsor_list:
+  - name: Juan Alanis
+    title: Assemblymember
+    party: R
+    district: 22
+  - name: Isaac Bryan
+    title: Assemblymember
+    party: D
+    district: 55
+  - name: Diane Dixon
+    title: Assemblymember
+    party: R
+    district: 72
+  - name: Jacqui Irwin
+    title: Assemblymember
+    party: D
+    district: 42
+  - name: Josh Lowenthal
+    title: Assemblymember
+    party: D
+    district: 69
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
+  - name: Gail Pellerin
+    title: Assemblymember
+    party: D
+    district: 28
+  - name: Buffy Wicks
+    title: Assemblymember
+    party: D
+    district: 14
 - number: AB723
   title: 'Real estate: digitally altered images: disclosure.'
   summary: An act to add Section 10140.8 to the Business and Professions Code, relating
@@ -188,6 +256,11 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 674, Statutes of 2025.
   last_action_date: '2025-10-13'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB853
+  cosponsor_list:
+  - name: Rick Zbur
+    title: Assemblymember
+    party: D
+    district: 51
 - number: AB979
   title: 'California Cybersecurity Integration Center: artificial intelligence.'
   summary: An act to amend Section 8586.5 of the Government Code, relating to technology.
@@ -237,6 +310,23 @@ bills:
   last_action: Read second time. Ordered to third reading.
   last_action_date: '2026-08-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1018
+  cosponsor_list:
+  - name: Cecilia Aguiar-Curry
+    title: Assemblymember
+    party: D
+    district: 4
+  - name: Isaac Bryan
+    title: Assemblymember
+    party: D
+    district: 55
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
+  - name: Chris Ward
+    title: Assemblymember
+    party: D
+    district: 78
 - number: AB1064
   title: Leading Ethical AI Development (LEAD) for Kids Act.
   summary: An act to add Chapter 25.1 (commencing with Section 22757.20) to Division
@@ -257,6 +347,11 @@ bills:
   last_action: Consideration of Governor's veto stricken from file.
   last_action_date: '2026-01-22'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1064
+  cosponsor_list:
+  - name: Gail Pellerin
+    title: Assemblymember
+    party: D
+    district: 28
 - number: AB1405
   title: 'Artificial intelligence: auditors: registration.'
   summary: An act to add Chapter 5.9.5 (commencing with Section 11549.80) to Part
@@ -421,6 +516,11 @@ bills:
   last_action: Ordered to inactive file at the request of Senator Padilla.
   last_action_date: '2026-08-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2023
+  cosponsor_list:
+  - name: Josh Lowenthal
+    title: Assemblymember
+    party: D
+    district: 69
 - number: AB2025
   title: 'Tenancy: digitally altered images: disclosure.'
   summary: An act to amend Section 10140.8 of the Business and Professions Code, and
@@ -491,6 +591,91 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2026-05-14'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2027
+  cosponsor_list:
+  - name: Dawn Addis
+    title: Assemblymember
+    party: D
+    district: 30
+  - name: Patrick Ahrens
+    title: Assemblymember
+    party: D
+    district: 26
+  - name: Joaquin Arambula
+    title: Assemblymember
+    party: D
+    district: 31
+  - name: Tasha Boerner Horvath
+    title: Assemblymember
+    party: D
+    district: 77
+  - name: Celeste Rodriguez
+    title: Assemblymember
+    party: D
+    district: 43
+  - name: Damon Connolly
+    title: Assemblymember
+    party: D
+    district: 12
+  - name: Robert Garcia
+    title: Assemblymember
+    party: D
+    district: 50
+  - name: Matt Haney
+    title: Assemblymember
+    party: D
+    district: 17
+  - name: John Harabedian
+    title: Assemblymember
+    party: D
+    district: 41
+  - name: Gregg Hart
+    title: Assemblymember
+    party: D
+    district: 37
+  - name: Corey Jackson
+    title: Assemblymember
+    party: D
+    district: 60
+  - name: Ash Kalra
+    title: Assemblymember
+    party: D
+    district: 25
+  - name: Alex Lee
+    title: Assemblymember
+    party: D
+    district: 24
+  - name: Josh Lowenthal
+    title: Assemblymember
+    party: D
+    district: 69
+  - name: Mark Gonzalez
+    title: Assemblymember
+    party: D
+    district: 54
+  - name: Liz Ortega
+    title: Assemblymember
+    party: D
+    district: 20
+  - name: Sharon Quirk-Silva
+    title: Assemblymember
+    party: D
+    district: 67
+  - name: Chris Rogers
+    title: Assemblymember
+    party: D
+    district: 2
+  - name: Pilar Schiavo
+    title: Assemblymember
+    party: D
+    district: 40
+  - name: LaShae Sharp-Collins
+    title: Assemblymember
+    party: D
+    district: 79
+  - name: Rick Zbur
+    title: Assemblymember
+    party: D
+    district: 51
 - number: AB2169
   title: 'Social media platforms: artificial intelligence models.'
   summary: An act to add Chapter 22.2.10 (commencing with Section 22589.10) to Division
@@ -604,6 +789,19 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 305, Statutes of 2026.
   last_action_date: '2026-09-18'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2504
+  cosponsor_list:
+  - name: Michelle Rodriguez
+    title: Assemblymember
+    party: D
+    district: 53
+  - name: Cottie Petrie-Norris
+    title: Assemblymember
+    party: D
+    district: 73
+  - name: LaShae Sharp-Collins
+    title: Assemblymember
+    party: D
+    district: 79
 - number: AB2545
   title: 'Report: labor force impact: artificial intelligence.'
   summary: An act to add and repeal Section 9620 of the Unemployment Insurance Code,
@@ -735,6 +933,11 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 856, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2713
+  cosponsor_list:
+  - name: Cecilia Aguiar-Curry
+    title: Assemblymember
+    party: D
+    district: 4
 - number: SB7
   title: 'Employment: automated decision systems.'
   summary: An act to add Part 5.5.5 (commencing with Section 1520) to Division 2 of
@@ -828,6 +1031,11 @@ bills:
   last_action: 'August 29 hearing: Held in committee and under submission.'
   last_action_date: '2025-08-29'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB52
+  cosponsor_list:
+  - name: Jesse Arreguin
+    title: Senator
+    party: D
+    district: 7
 - number: SB53
   title: 'Artificial intelligence models: large developers.'
   summary: An act to add Chapter 25.1 (commencing with Section 22757.10) to Division
@@ -851,6 +1059,11 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 138, Statutes of 2025.
   last_action_date: '2025-09-29'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB53
+  cosponsor_list:
+  - name: Susan Rubio
+    title: Senator
+    party: D
+    district: 22
 - number: SB69
   title: 'Artificial intelligence program: Attorney General.'
   summary: An act to add Section 12525.6 to the Government Code, relating to artificial
@@ -903,6 +1116,19 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 677, Statutes of 2025.
   last_action_date: '2025-10-13'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB243
+  cosponsor_list:
+  - name: Susan Rubio
+    title: Senator
+    party: D
+    district: 22
+  - name: Henry Stern
+    title: Senator
+    party: D
+    district: 27
+  - name: Akilah Weber Pierson
+    title: Senator
+    party: D
+    district: 39
 - number: SB295
   title: California Preventing Algorithmic Collusion Act of 2025.
   summary: An act to add Chapter 8 (commencing with Section 17370) to Part 2 of Division
@@ -924,6 +1150,11 @@ bills:
   last_action: Motion to reconsider made by Assembly Member Bauer-Kahan.
   last_action_date: '2025-09-13'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB295
+  cosponsor_list:
+  - name: Dave Cortese
+    title: Senator
+    party: D
+    district: 15
 - number: SB300
   title: Companion chatbots.
   summary: An act to amend Section 22602 of the Business and Professions Code, relating
@@ -1082,6 +1313,15 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 857, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB503
+  cosponsor_list:
+  - name: Laura Richardson
+    title: Senator
+    party: D
+    district: 35
+  - name: Lola Smallwood-Cuevas
+    title: Senator
+    party: D
+    district: 28
 - number: SB524
   title: 'Law enforcement agencies: artificial intelligence.'
   summary: An act to add Section 13663 to the Penal Code, relating to law enforcement
@@ -1254,6 +1494,19 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 189, Statutes of 2026.
   last_action_date: '2026-09-10'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB867
+  cosponsor_list:
+  - name: Bob Archuleta
+    title: Senator
+    party: D
+    district: 30
+  - name: Jerry McNerney
+    title: Senator
+    party: D
+    district: 5
+  - name: Rosilicie Ochoa Bogh
+    title: Senator
+    party: R
+    district: 23
 - number: SB903
   title: 'Mental health professionals: artificial intelligence.'
   summary: An act to add Chapter 13.6 (commencing with Section 4989.80) to Division
@@ -1286,6 +1539,11 @@ bills:
   last_action: In Senate. Consideration of Governor's veto pending.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB903
+  cosponsor_list:
+  - name: Susan Rubio
+    title: Senator
+    party: D
+    district: 22
 - number: SB947
   title: 'Employment: automated decision systems.'
   summary: An act to add Part 5.5.5 (commencing with Section 1520) to Division 2 of
@@ -1315,6 +1573,11 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 859, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB947
+  cosponsor_list:
+  - name: Eloise Reyes
+    title: Senator
+    party: D
+    district: 29
 - number: SB951
   title: 'Employment: technological displacement: notice.'
   summary: An act to amend Sections 1400.5 and 1401 of, and to add and repeal Section
@@ -1412,6 +1675,11 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 246, Statutes of 2026.
   last_action_date: '2026-09-16'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1050
+  cosponsor_list:
+  - name: Akilah Weber Pierson
+    title: Senator
+    party: D
+    district: 39
 - number: SB1106
   title: Agentic artificial intelligence.
   summary: An act to amend Section 3110 of the Civil Code, and to amend Sections 11546.45.5,
@@ -1495,6 +1763,19 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 190, Statutes of 2026.
   last_action_date: '2026-09-10'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1119
+  cosponsor_list:
+  - name: Jesse Arreguin
+    title: Senator
+    party: D
+    district: 7
+  - name: Dave Cortese
+    title: Senator
+    party: D
+    district: 15
+  - name: Aisha Wahab
+    title: Senator
+    party: D
+    district: 10
 - number: SB1142
   title: Digital Dignity Act.
   summary: An act to add Chapter 22.6.1 (commencing with Section 22650) to Division
@@ -1581,6 +1862,27 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 863, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1159
+  cosponsor_list:
+  - name: Benjamin Allen
+    title: Senator
+    party: D
+    district: 24
+  - name: Josh Becker
+    title: Senator
+    party: D
+    district: 13
+  - name: Brian Jones
+    title: Senator
+    party: R
+    district: 40
+  - name: Rosilicie Ochoa Bogh
+    title: Senator
+    party: R
+    district: 23
+  - name: Akilah Weber Pierson
+    title: Senator
+    party: D
+    district: 39
 - number: SB1248
   title: 'State agencies: automated decision systems.'
   summary: An act to add Chapter 6 (commencing with Section 12898) to Part 2.5 of
