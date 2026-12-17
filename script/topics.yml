@@ -81,6 +81,7 @@ Deepfake:
   - synthetic (media|content|images?|performers?|voices?)
   - digitally altered
   - (deceptive|manipulated|materially deceptive) (media|audio|video|content)
+  - deceptive (AI|artificial intelligence)
   - false depictions?
   - forged images?
   - computer-generated

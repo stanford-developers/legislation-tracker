@@ -13,9 +13,10 @@
  *
  * Each bill carries the topics script/update.rb found for it (rules in
  * script/topics.yml); hand tags from _data/<tracker>/topics.yml, embedded
- * beside the bills, are added on top. Choosing a topic, or bipartisan or
- * one-party bills, redraws the diagram for those bills alone; a bill with
- * several topics counts under each.
+ * beside the bills, are added on top. Topics overlap, so several can be
+ * chosen at once, matching bills with any of them (or, switched, all of
+ * them). Choosing topics, or bipartisan or one-party bills, redraws the
+ * diagram for those bills alone.
  *
  * Colors come from CSS classes, so the light/dark toggle restyles the chart
  * without a redraw.
@@ -37,7 +38,8 @@
     b.topics = tags;
   });
   var bills = allBills;
-  var topic = null;
+  var chosen = [];     // topics picked, in the order picked
+  var matchAll = false; // false: a bill needs any chosen topic; true: all of them
   var sponsors = "";   // "", "both" (bipartisan) or "one" (one party)
   var SVG = "http://www.w3.org/2000/svg";
   var EXEC = chart.getAttribute("data-executive") || "Governor";
@@ -355,13 +357,14 @@
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "leg-chip";
-    btn.setAttribute("aria-pressed", String(value === topic));
+    btn.setAttribute("aria-pressed", String(value ? chosen.indexOf(value) !== -1 : !chosen.length));
+    btn.setAttribute("data-topic", value || "");
     btn.appendChild(document.createTextNode(label + " "));
     var c = document.createElement("span");
     c.className = "leg-chip-count";
     c.textContent = n;
     btn.appendChild(c);
-    btn.addEventListener("click", function () { setTopic(value); });
+    btn.addEventListener("click", function () { toggleTopic(value); });
     return btn;
   }
 
@@ -373,8 +376,29 @@
     var hidden = topicNames.length - TOPICS_SHOWN;
     topicNames.forEach(function (t, i) {
       // Keep the chosen topic visible even when the list is folded.
-      if (showAllTopics || i < TOPICS_SHOWN || t === topic || hidden <= 2) topicBar.appendChild(chip(t, t, tally[t]));
+      if (showAllTopics || i < TOPICS_SHOWN || chosen.indexOf(t) !== -1 || hidden <= 2) topicBar.appendChild(chip(t, t, tally[t]));
     });
+    // With two or more topics chosen, say how they combine.
+    if (chosen.length > 1) {
+      var mode = document.createElement("span");
+      mode.className = "leg-match";
+      mode.setAttribute("role", "group");
+      mode.setAttribute("aria-label", "How chosen topics combine");
+      [["Any of these", false], ["All of these", true]].forEach(function (m) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "leg-match-btn";
+        b.textContent = m[0];
+        b.setAttribute("aria-pressed", String(matchAll === m[1]));
+        b.addEventListener("click", function () {
+          matchAll = m[1];
+          refilter();
+          topicBar.querySelector('.leg-match-btn[aria-pressed="true"]').focus();
+        });
+        mode.appendChild(b);
+      });
+      topicBar.appendChild(mode);
+    }
     if (hidden > 2) {
       var more = document.createElement("button");
       more.type = "button";
@@ -396,7 +420,17 @@
   function matchesSponsors(b) {
     return !sponsors || (sponsors === "both" ? bipartisan(b) : !bipartisan(b));
   }
-  function matchesTopic(b) { return !topic || b.topics.indexOf(topic) !== -1; }
+  function matchesTopic(b) {
+    if (!chosen.length) return true;
+    var has = function (t) { return b.topics.indexOf(t) !== -1; };
+    return matchAll ? chosen.every(has) : chosen.some(has);
+  }
+
+  // "Deepfake", "Deepfake or Elections", "Deepfake, Elections and Studies".
+  function topicPhrase() {
+    var word = matchAll ? " and " : " or ";
+    return chosen.length < 3 ? chosen.join(word) : chosen.slice(0, -1).join(", ") + word + chosen[chosen.length - 1];
+  }
 
   var sponsorBar = document.getElementById("leg-sponsor-filter");
   var bipLine = document.getElementById("leg-bip");
@@ -421,14 +455,18 @@
   function renderBipartisan() {
     if (!bipLine || !hasParties) return;
     var pool = allBills.filter(matchesTopic);
-    if (!pool.length) { bipLine.hidden = true; return; }
+    if (!pool.length) {
+      bipLine.textContent = "No bills have all of these topics. Choose \u201cAny of these\u201d to see bills with at least one.";
+      bipLine.hidden = false;
+      return;
+    }
     var both = pool.filter(bipartisan).length;
     var moved = pool.filter(function (b) { return b.stage >= 3; });
     var movedBoth = moved.filter(bipartisan).length;
     // Only what happened: no sentence for a count of zero.
     var parts = [];
     if (both) {
-      parts.push(both + " of " + plural(pool.length) + (topic ? " tagged " + topic : "") +
+      parts.push(both + " of " + plural(pool.length) + (chosen.length ? " tagged " + topicPhrase() : "") +
         " (" + pct(both, pool.length) + ") had sponsors from both parties.");
       if (movedBoth) {
         parts.push("Of the " + plural(moved.length) + " that passed at least one chamber, " +
@@ -443,9 +481,14 @@
     bipLine.hidden = false;
   }
 
-  function setTopic(t) {
-    topic = t;
+  // Clicking a topic adds or removes it; "All topics" clears the choice.
+  function toggleTopic(t) {
+    if (!t) chosen = [];
+    else if (chosen.indexOf(t) === -1) chosen.push(t);
+    else chosen.splice(chosen.indexOf(t), 1);
     refilter();
+    var again = topicBar.querySelector('.leg-chip[data-topic="' + (t || "").replace(/"/g, '\\"') + '"]');
+    if (again) again.focus();
   }
 
   function refilter() {
@@ -473,7 +516,7 @@
       if (show) shown++;
     });
     var parts = [];
-    if (topic) parts.push(topic);
+    if (chosen.length) parts.push(topicPhrase());
     if (sponsors) parts.push(sponsors === "both" ? "Bipartisan" : "One party");
     if (selected) parts.push(selected.name);
     title.textContent = parts.length ? parts.join(", ") + ": " + plural(shown) : allTitle;

@@ -893,6 +893,37 @@ code {
   color: var(--paper);
 }
 
+/* Shown once two or more topics are chosen. */
+.leg-match {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 0.4rem;
+  padding: 2px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+}
+
+.leg-match-btn {
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  cursor: pointer;
+}
+
+.leg-match-btn:hover {
+  color: var(--ink);
+}
+
+.leg-match-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
 .leg-more {
   font: inherit;
   font-size: 0.85rem;

@@ -789,6 +789,7 @@ bills:
     R: 4
   bipartisan: true
   topics:
+  - Deepfake
   - Elections
   - Government Use
   stage: 1
@@ -2300,6 +2301,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
+  - Deepfake
   - Notification
   - Oversight/Governance
   - Private Sector Use
@@ -2514,6 +2516,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
+  - Deepfake
   - Oversight/Governance
   - Private Sector Use
   - Studies
@@ -4641,6 +4644,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
+  - Deepfake
   - Elections
   - Government Use
   stage: 1
