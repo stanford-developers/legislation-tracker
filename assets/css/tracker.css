@@ -975,6 +975,10 @@ code {
 }
 
 .home-spark-col:hover .home-spark-bar {
+  background: color-mix(in srgb, var(--cardinal) 50%, var(--paper));
+}
+
+.home-spark-col:hover .home-spark-law {
   background: var(--cardinal-deep);
 }
 
@@ -982,12 +986,29 @@ code {
   color: var(--ink);
 }
 
+/* All of a session's bills in a light cardinal; the ones that became law
+   cap the top of the bar in solid cardinal. The card's "N laws" is set in
+   the same cardinal, which is the only key the chart needs. */
 .home-spark-bar {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   transition: background 0.12s;
   min-height: 2px;
-  background: var(--cardinal);
+  background: color-mix(in srgb, var(--cardinal) 32%, var(--paper));
   border-radius: 2px 2px 0 0;
+  overflow: hidden;
+}
+
+.home-spark-law {
+  display: block;
+  min-height: 2px;
+  background: var(--cardinal);
+}
+
+.home-law-word {
+  color: var(--cardinal);
+  font-weight: 600;
 }
 
 .home-spark-future .home-spark-bar,

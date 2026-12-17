@@ -3,7 +3,8 @@ layout: default
 ---
 {%- comment -%}
   Two ways in, Congress or California. Each card's little chart is the
-  number of AI bills in each session since 2021–2022, oldest on the left;
+  number of AI bills in each session since 2021–2022, oldest on the left,
+  with the ones that became law in solid cardinal on top;
   click a column to open that session, or the name for all its sessions.
   A law is a bill that reached stage 6, signed (see script/update.rb).
 {%- endcomment -%}
@@ -23,7 +24,7 @@ layout: default
       <div class="home-card-head">
         <div>
           <a class="home-card-name" href="{{ chooser }}">{{ gname }}</a>
-          <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills, {{ laws }} law{% if laws != 1 %}s{% endif %}</span>
+          <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills, <span class="home-law-word">{{ laws }} law{% if laws != 1 %}s{% endif %}</span></span>
         </div>
         <span class="home-card-map">{% if g == "california" %}{% include maps/california.svg %}{% else %}{% include maps/united-states.svg %}{% endif %}</span>
       </div>
@@ -38,9 +39,12 @@ layout: default
         {%- capture short %}{% if s.years %}{{ s.label | split: " " | first }}{% else %}{{ s.label | slice: 0, 4 }}–{{ s.label | slice: 7, 2 }}{% endif %}{% endcapture %}
         {%- if d %}
         {%- assign n = d.bills.size %}
-        <a class="home-spark-col" href="{{ s.url | relative_url }}" aria-label="{{ gname }} {{ s.label }}: {{ n }} bills">
+        {%- assign signed = d.bills | where: "stage", 6 | size %}
+        <a class="home-spark-col" href="{{ s.url | relative_url }}" aria-label="{{ gname }} {{ s.label }}: {{ n }} bills, {{ signed }} became law">
           <span class="home-spark-n" aria-hidden="true">{{ n }}</span>
-          <span class="home-spark-bar" style="height: {{ n | times: 100.0 | divided_by: most }}%" aria-hidden="true"></span>
+          <span class="home-spark-bar" style="height: {{ n | times: 100.0 | divided_by: most }}%" aria-hidden="true">
+            {%- if signed > 0 %}<span class="home-spark-law" style="height: {{ signed | times: 100.0 | divided_by: n }}%"></span>{% endif -%}
+          </span>
           <span class="home-spark-label" aria-hidden="true">{{ short }}</span>
         </a>
         {%- else %}
