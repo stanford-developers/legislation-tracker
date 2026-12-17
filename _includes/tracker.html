@@ -49,11 +49,11 @@
   <div class="leg-table-wrap">
     <table class="leg-table">
       <thead>
-        <tr><th scope="col">Bill</th><th scope="col">Subject</th><th scope="col">Sponsors</th><th scope="col">Furthest step</th><th scope="col">Last action</th></tr>
+        <tr><th scope="col">Bill</th><th scope="col">Subject</th><th scope="col">Sponsors</th><th scope="col">Furthest step</th><th scope="col" class="leg-sortable" id="leg-sort-date">Last action</th></tr>
       </thead>
       <tbody id="leg-rows">
         {%- for bill in data.bills %}
-        <tr data-number="{{ bill.number }}">
+        <tr data-number="{{ bill.number }}" data-date="{{ bill.last_action_date }}">
           <td class="leg-num"><a href="{{ bill.url }}" target="_blank" rel="noopener">{{ bill.number }}</a></td>
           <td>{{ bill.title | escape }}
             {%- if bill.includes %}<span class="leg-includes">Includes the {{ bill.includes | join: ", the " | escape }}</span>{% endif %}

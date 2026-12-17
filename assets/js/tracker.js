@@ -326,6 +326,38 @@
   var byNumber = {};
   allBills.forEach(function (b) { byNumber[b.number] = b; });
 
+  // The "Last action" header sorts by date: newest first, then oldest first,
+  // then back to the original order. Undated bills always sit at the bottom.
+  var sortHead = document.getElementById("leg-sort-date");
+  if (sortHead) {
+    var tbody = document.getElementById("leg-rows");
+    var original = rows.slice();
+    var order = "none"; // "none", "descending" or "ascending"
+    var sortBtn = document.createElement("button");
+    sortBtn.type = "button";
+    sortBtn.className = "leg-sort";
+    sortBtn.innerHTML = sortHead.innerHTML + '<span class="leg-sort-arrow" aria-hidden="true"></span>';
+    sortHead.innerHTML = "";
+    sortHead.appendChild(sortBtn);
+    sortBtn.addEventListener("click", function () {
+      order = order === "none" ? "descending" : order === "descending" ? "ascending" : "none";
+      var sorted = original.slice();
+      if (order !== "none") {
+        var dir = order === "descending" ? -1 : 1;
+        sorted.sort(function (a, b) {
+          var da = a.getAttribute("data-date"), db = b.getAttribute("data-date");
+          if (!da || !db) return (da ? 0 : 1) - (db ? 0 : 1);
+          return da < db ? -dir : da > db ? dir : 0;
+        });
+      }
+      sorted.forEach(function (r) { tbody.appendChild(r); });
+      sortHead.setAttribute("aria-sort", order);
+      sortBtn.title = order === "none" ? "Sort by date, newest first"
+        : order === "descending" ? "Sort by date, oldest first" : "Restore original order";
+    });
+    sortBtn.title = "Sort by date, newest first";
+  }
+
   // Each bill's topics as small tags under its subject.
   rows.forEach(function (r) {
     var b = byNumber[r.getAttribute("data-number")];
@@ -494,10 +526,20 @@
             : movedBoth + " (" + pct(movedBoth, moved.length) + ") " + (movedBoth === 1 ? "was" : "were")) + ".");
       }
     }
-    if (!data.session_ended) parts.push("Session ongoing.");
+    // One sentence per line, so a statistic never breaks across two lines
+    // mid-phrase; "Session ongoing." rides on the end of the last one.
+    if (!data.session_ended) {
+      if (parts.length) parts[parts.length - 1] += " Session ongoing.";
+      else parts.push("Session ongoing.");
+    }
     if (!parts.length) { bipLine.hidden = true; return; }
-    var line = parts.join(" ");
-    bipLine.textContent = line;
+    bipLine.textContent = "";
+    parts.forEach(function (p) {
+      var span = document.createElement("span");
+      span.className = "leg-bip-line";
+      span.textContent = p;
+      bipLine.appendChild(span);
+    });
     bipLine.hidden = false;
   }
 
