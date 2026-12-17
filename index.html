@@ -5,6 +5,7 @@ layout: default
   Two ways in, Congress or California. Each card's little chart is the
   number of AI bills in each session since 2021–2022, oldest on the left;
   click a column to open that session, or the name for all its sessions.
+  A law is a bill that reached stage 6, signed (see script/update.rb).
 {%- endcomment -%}
 <div class="wrap page">
   <h1 class="page-title">AI Legislation Tracker</h1>
@@ -14,12 +15,13 @@ layout: default
     {%- for g in groups %}
     {%- assign sessions = site.sessions[g] %}
     {%- assign most = 1 %}{% assign total = 0 %}
-    {%- for s in sessions %}{% assign d = site.data[s.key].bills %}{% if d %}{% assign total = total | plus: d.bills.size %}{% if d.bills.size > most %}{% assign most = d.bills.size %}{% endif %}{% endif %}{% endfor %}
+    {%- assign laws = 0 %}
+    {%- for s in sessions %}{% assign d = site.data[s.key].bills %}{% if d %}{% assign total = total | plus: d.bills.size %}{% if d.bills.size > most %}{% assign most = d.bills.size %}{% endif %}{% assign signed = d.bills | where: "stage", 6 %}{% assign laws = laws | plus: signed.size %}{% endif %}{% endfor %}
     {%- assign chooser = '/' | append: g | append: '/' | relative_url %}
     {%- capture gname %}{% if g == "california" %}California{% else %}Federal{% endif %}{% endcapture %}
     <div class="home-card">
       <a class="home-card-name" href="{{ chooser }}">{{ gname }}</a>
-      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills across {{ sessions.size }} sessions</span>
+      <span class="home-card-note">{% if g == "california" %}California Legislature{% else %}United States Congress{% endif %}: {{ total }} bills, {{ laws }} law{% if laws != 1 %}s{% endif %}</span>
       {%- comment %} Each column links straight to its session. {% endcomment %}
       <span class="home-spark">
         {%- for s in sessions reversed %}

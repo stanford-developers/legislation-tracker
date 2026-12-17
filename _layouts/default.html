@@ -22,7 +22,10 @@
 <body>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <div class="brand-block">
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <a class="byline" href="{{ site.lab_url }}">{{ site.lab }}</a>
+      </div>
       <nav class="tabs" aria-label="Trackers">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/federal/' | relative_url }}"{% if page.tracker == 'federal' %} aria-current="page"{% endif %}>Federal</a>
