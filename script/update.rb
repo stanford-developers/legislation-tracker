@@ -397,15 +397,6 @@ def update(name)
   puts "\n_data/#{name}/topics.yml tags bills that aren't in the set: #{stray.join(', ')}" unless stray.empty?
   puts "\n#{untagged.size} bills match no topic in script/topics.yml and have no hand tag: #{untagged.join(', ')}" unless untagged.empty?
 
-  # Hometowns ("D-Menlo Park") are kept by hand where a tracker has them;
-  # without one a member shows their state or district.
-  towns_path = File.join(data_dir, "legislators.yml")
-  if File.exist?(towns_path)
-    towns = YAML.load_file(towns_path) || {}
-    missing = bills.flat_map { |b| Array(b["authors"]).map { |a| a["name"] } }.uniq - towns.keys
-    puts "\nNo hometown in _data/#{name}/legislators.yml for: #{missing.join(', ')}" unless missing.empty?
-  end
-
   return if review.empty?
 
   puts "\nThe search also found these, whose titles don't match. Add any that"
