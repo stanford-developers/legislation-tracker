@@ -23,8 +23,6 @@ bills:
   parties:
     D: 3
   bipartisan: false
-  topics:
-  - Responsible Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 800, Statutes of 2023.
@@ -48,8 +46,6 @@ bills:
   parties:
     D: 2
   bipartisan: false
-  topics:
-  - Responsible Use
   stage: 1
   ended: true
   last_action: 'From committee: Filed with the Chief Clerk pursuant to Joint Rule
@@ -74,7 +70,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Private Sector Use
+  - Privacy
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 802, Statutes of 2024.
@@ -93,9 +89,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Private Sector Use
-  - Provenance
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -156,8 +149,7 @@ bills:
     R: 9
   bipartisan: true
   topics:
-  - Child Pornography
-  - Criminal Use
+  - Child Safety
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 926, Statutes of 2024.
@@ -254,7 +246,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfake
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
@@ -273,8 +265,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Notification
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 817, Statutes of 2024.
@@ -298,9 +288,6 @@ bills:
   parties:
     D: 2
   bipartisan: false
-  topics:
-  - Elections
-  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 260, Statutes of 2024.
@@ -320,7 +307,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Deepfake
+  - Deepfakes
   - Energy
   stage: 1
   ended: true
@@ -353,8 +340,8 @@ bills:
     D: 6
   bipartisan: false
   topics:
-  - Deepfake
-  - Effect on Labor/Employment
+  - Labor
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 259, Statutes of 2024.
@@ -383,8 +370,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Education Use
-  - Studies
+  - Education
   stage: 1
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -413,9 +399,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Deepfake
-  - Elections
-  - Judicial Use
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 261, Statutes of 2024.
@@ -439,8 +423,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Judicial Use
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -478,10 +460,7 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Deepfake
-  - Elections
-  - Judicial Use
-  - Private Sector Use
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 262, Statutes of 2024.
@@ -531,8 +510,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Education Use
-  - Education/Training
+  - Education
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 927, Statutes of 2024.
@@ -558,7 +536,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Private Sector Use
+  - Privacy
   stage: 3
   ended: true
   last_action: 'In committee: Held under submission.'
@@ -606,7 +584,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfake
+  - Deepfakes
   - Energy
   stage: 6
   ended: true
@@ -626,8 +604,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Responsible Use
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Umberg.
@@ -651,8 +627,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Health Use
-  - Responsible Use
+  - Healthcare
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 848, Statutes of 2024.
@@ -691,7 +666,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Effect on Labor/Employment
+  - Labor
   stage: 1
   ended: true
   last_action: 'In committee: Set, first hearing. Hearing canceled at the request
@@ -750,7 +725,6 @@ bills:
   bipartisan: false
   topics:
   - Oversight/Governance
-  - Provenance
   stage: 4
   ended: true
   last_action: Ordered to inactive file at the request of Senator Gonzalez.
@@ -770,8 +744,6 @@ bills:
   parties:
     D: 2
   bipartisan: false
-  topics:
-  - Government Use
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -796,9 +768,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Government Use
   - Oversight/Governance
-  - Responsible Use
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -826,8 +796,6 @@ bills:
   parties:
     D: 3
   bipartisan: false
-  topics:
-  - Studies
   stage: 3
   ended: true
   last_action: 'August 15 hearing: Held in committee and under submission.'
@@ -910,8 +878,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Criminal Use
-  - Deepfake
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 289, Statutes of 2024.
@@ -935,9 +902,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Notification
-  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 291, Statutes of 2024.
@@ -959,9 +923,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Criminal Use
-  - Judicial Use
   stage: 1
   ended: true
   last_action: 'May 16 hearing: Held in committee and under submission.'
@@ -985,8 +946,6 @@ bills:
     D: 2
     R: 1
   bipartisan: true
-  topics:
-  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 292, Statutes of 2024.
@@ -1012,8 +971,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Oversight/Governance
-  - Responsible Use
+  - Catastrophic Risk
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -1046,8 +1004,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Health Use
-  - Responsible Use
+  - Healthcare
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 879, Statutes of 2024.
@@ -1073,7 +1030,6 @@ bills:
   bipartisan: false
   topics:
   - Oversight/Governance
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Set for hearing April 23.
@@ -1103,9 +1059,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfake
-  - Education Use
-  - Studies
+  - Deepfakes
+  - Education
   stage: 1
   ended: true
   last_action: April 24 set for first hearing canceled at the request of author.
@@ -1133,8 +1088,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Education Use
-  - Studies
+  - Education
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 893, Statutes of 2024.

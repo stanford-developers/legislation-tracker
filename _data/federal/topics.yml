@@ -2,7 +2,7 @@
 # this file. One line per bill, its number written the way LegiScan writes it
 # (no space: "HB1234", "SB5"), then its topics:
 #
-#   HB1234: [Liability, Reporting]
+#   HB1234: [Liability, Privacy]
 #
 # Spell a topic the same way every time: each distinct spelling becomes its
 # own filter button. script/update.rb lists any number here that matches no

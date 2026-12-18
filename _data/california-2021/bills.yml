@@ -21,7 +21,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Effect on Labor/Employment
+  - Labor
   - Oversight/Governance
   stage: 1
   ended: true
@@ -47,8 +47,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Deepfake
-  - Government Use
+  - Deepfakes
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 885, Statutes of 2022.

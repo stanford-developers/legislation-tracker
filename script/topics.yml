@@ -1,7 +1,5 @@
-# Topics tagged automatically on every tracker by script/update.rb. They follow
-# the categories of NCSL's artificial intelligence legislation database, plus
-# four of the lab's own: AGI/ASI, RSI (recursive self-improvement), IVOs
-# (independent verification organizations) and Whistleblowers.
+# Topics tagged automatically on every tracker by script/update.rb, the lab's
+# own categories:
 #
 #   Topic name:
 #     - regex
@@ -13,20 +11,107 @@
 # California summaries name the codes they amend ("Health and Safety Code"),
 # so some patterns skip those with (?! ... code).
 #
-# These are keyword rules, so they approximate NCSL's hand coding. Hand tags in
+# These are keyword rules, so they're approximate. Hand tags in
 # _data/<tracker>/topics.yml are added on top, for anything they can't see;
 # spell a hand tag exactly like a topic here to merge them. After editing,
 # retag from the cached bills without calling LegiScan:
 #
 #   ruby script/update.rb --retag
 
-AGI/ASI:
+Agentic AI:
+  - agentic
+  - \bAI agents?\b
+  - artificial intelligence agents?
+  - autonomous (AI )?agents?
+
+Catastrophic Risk:
+  - catastroph
+  - critical (harms?|risks?)
+  - mass casualt
+  - weapons of mass destruction
+  - (chemical|biological|radiological|nuclear) weapons?
+  - \bCBRN\b
+  - bioweapon
+  - existential
+  - loss of (human )?control
+  - frontier (AI|artificial intelligence|models?|developers?)
   - artificial general intelligence
   - \bAGI\b
   - superintelligen
-  - artificial superintelligence
   - \bASI\b
-  - human-level
+
+Compute:
+  - compute\b
+  - computing (power|resources|capacity|clusters?)
+  - computational (power|resources)
+  - supercomput
+  - cloud computing
+  - \bGPUs?\b
+  - semiconductor
+  - \bchips?\b
+  - floating-point operations
+  - \bFLOPS?\b
+
+Cybersecurity:
+  - cyber
+  - critical infrastructure
+  - \bhack
+
+IVOs:
+  - independent verification
+  - verification organizations?
+  - \bIVOs?\b
+  - third-party (audit|verif|assess)
+
+Labor:
+  - employ(?!ment of)
+  - \bworkers?\b
+  - workplace
+  - labor(?! code)
+  - \bjobs?\b
+  - hiring
+  - displacement
+  - workforce
+  - Labor and employment
+
+Liability:
+  - liab(le|ilit)
+  - right of action
+  - civil action
+  - damages
+  - injunctive relief
+  - \btort
+  - parties to a crime
+
+Privacy:
+  - privacy
+  - personal (information|data)
+  - consumer data
+  - biometric
+  - surveillance
+  - facial recognition
+  - data brokers?
+  - worker data
+
+Personhood:
+  - personhood
+  - legal (person|status|personality)
+
+Oversight/Governance:
+  - oversight
+  - governance
+  - regulat
+  - commission
+  - task force
+  - council
+  - registr
+  - licens
+  - standards
+  - accountab
+  - \baudit
+  - (impact|risk) assessment
+  - safety review
+  - large developers?
 
 RSI:
   - recursive(ly)? self-improv
@@ -35,47 +120,14 @@ RSI:
   - automated (AI )?research
   - self-replicat
 
-IVOs:
-  - independent verification
-  - verification organizations?
-  - \bIVOs?\b
-  - third-party (audit|verif|assess)
-
 Whistleblowers:
   - whistle ?blow
 
-Appropriations:
-  - appropriat
-  - budget act
-  - \bfunding\b
-  - \bgrants?\b
-  - \bfund\b
+Data Centers:
+  - data cent(er|re)s?
+  - hyperscale
 
-Audit:
-  - \baudit
-  - auditors?
-
-Child Pornography:
-  - child (sexual abuse|pornograph|exploitation)
-  - sexual exploitation of (a )?child
-  - \bCSAM\b
-  - obscene matter
-
-Criminal Use:
-  - \bcrim(e|es|inal)\b
-  - penal code
-  - \bfraud
-  - \bscams?\b
-  - extortion
-  - harass
-  - stalking
-
-Cybersecurity:
-  - cyber
-  - critical infrastructure
-  - \bhack
-
-Deepfake:
+Deepfakes:
   - deep ?fakes?
   - digital (replica|forger)
   - synthetic (media|content|images?|performers?|voices?)
@@ -92,75 +144,18 @@ Deepfake:
   - NO FAKES
   - intimate (image|visual|depiction)
 
-Education Use:
-  - pupils?
-  - \bschools?\b
-  - students?
-  - classroom
-  - teachers?
-  - K-12
-  - colleges?
-  - universit(y|ies)
-  - postsecondary
-  - education(?! code| and training|al opportunit)
+Child Safety:
+  - \bminors?\b
+  - \bchild(ren)?\b
+  - \bkids?\b
+  - \byouth
+  - \bteen(s|agers?)?\b
+  - \bCSAM\b
+  - obscene matter
+  - age (verification|assurance)
+  - parental (consent|controls?)
 
-Education/Training:
-  - literacy
-  - workforce (development|training|readiness)
-  - training (program|grant)s?
-  - \bskills\b
-  - apprentice
-  - curricul
-  - computer science
-  - \bSTEM\b
-  - education and training
-  - fellowship
-
-Effect on Labor/Employment:
-  - employ(?!ment of)
-  - \bworkers?\b
-  - workplace
-  - labor(?! code)
-  - \bjobs?\b
-  - hiring
-  - displacement
-  - workforce
-  - Labor and employment
-
-Elections:
-  - election(?!s code)
-  - campaign
-  - political (ad|advertis|communication)
-  - \bvot(e|er|ing)\b
-  - ballot
-
-Energy:
-  - energy
-  - data cent(er|re)s?
-  - \bgrid\b
-  - electric
-  - power usage
-  - utilit(y|ies)
-  - \bwater\b
-
-Government Use:
-  - (state|federal|local|executive) agenc
-  - government(al)? (use|operations|services|entit|efficiency)
-  - procurement
-  - public (sector|services?|benefits|employees?|contracts)
-  - Office of Management and Budget
-  - chief (AI|artificial intelligence) officer
-  - law enforcement
-  - \bpolice
-  - department of (defense|veterans|homeland)
-  - national (security|defense)
-  - military
-  - armed forces
-  - intelligence (community|authorization)
-  - Government operations and politics
-  - Armed forces and national security
-
-Health Use:
+Healthcare:
   - health(?! and safety code)
   - medical
   - patients?
@@ -176,116 +171,38 @@ Health Use:
   - \bdrugs?\b
   - pharma
 
-Housing:
-  - housing
-  - tenan(t|cy)
-  - \brental
-  - landlord
-  - real estate
-  - dwelling
+Education:
+  - pupils?
+  - \bschools?\b
+  - students?
+  - classroom
+  - teachers?
+  - K-12
+  - colleges?
+  - universit(y|ies)
+  - postsecondary
+  - education(?! code|al opportunit)
+  - literacy
+  - curricul
+  - computer science
+  - \bSTEM\b
+  - apprentice
 
-Impact Assessment:
-  - impact assessment
-  - risk assessment
-  - assessments?
+Energy:
+  - energy
+  - \bgrid\b
+  - electric
+  - power usage
+  - utilit(y|ies)
 
-Judicial Use:
-  - \bcourts?\b
-  - judicial
-  - \bjudges?\b
-  - attorneys?
-  - State Bar
-  - evidence
-  - arbitrat
-  - civil procedure
-  - litigation
-
-Notification:
-  - disclos
-  - \bnotice
-  - notif
-  - \blabel
-  - watermark
-  - transparen
-
-Oversight/Governance:
-  - oversight
-  - governance
-  - regulat
-  - commission
-  - task force
-  - council
-  - registr
-  - licens
-  - standards
-  - accountab
-  - frontier
-  - catastrophic
-  - large developers?
-  - independent verification
-
-Personhood:
-  - personhood
-  - legal (person|status|personality)
-
-Private Right of Action:
-  - right of action
-  - civil action
-  - liabilit
-  - damages
-  - injunctive relief
-  - \bdefenses\b
-  - \btort
-
-Private Sector Use:
-  - private sector
-  - businesses
-  - employers?
-  - developers?
-  - deployers?
-  - compan(y|ies)
-  - commercial
-  - consumers?
-  - platforms?
-  - operators?
-  - insur(er|ance)(?! code)
-  - financ(e|ial)
-  - \bbank
-  - \bcredit
-  - chat ?bots?
-  - companion
-  - small business
-  - advertis
-  - pricing
-  - retail
-
-Provenance:
-  - provenance
-  - watermark
-  - content (credentials|origin|authenticity)
-  - latent disclosure
-  - detection tools?
-
-Responsible Use:
-  - responsib
-  - ethic
-  - trustworth
-  - safe and secure
-  - \bsafety\b
-  - \bbias
-  - discriminat
-  - civil rights
-  - high-risk
-  - automated decision
-  - algorithmic
-
-Studies:
-  - stud(y|ies)
-  - working group
-  - task force
-  - report to (the )?(legislature|congress)
-  - research
-
-Taxes:
-  - \btax(es|ation)?\b
-  - tax credit
+Defense:
+  - national (security|defense)
+  - department of (defense|war)
+  - \bmilitary\b
+  - armed forces
+  - \bPentagon\b
+  - intelligence (community|authorization)
+  - defense (authorization|production|industrial|contractors?|department)
+  - \bNDAA\b
+  - autonomous weapons?
+  - weapons? systems?

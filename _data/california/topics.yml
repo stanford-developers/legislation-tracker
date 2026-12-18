@@ -2,7 +2,7 @@
 # never touches this file. One line per bill, its number written the way
 # LegiScan writes it (no space: "AB1018", not "AB 1018"), then its topics:
 #
-#   AB1018: [Responsible Use, Effect on Labor/Employment]
+#   AB1018: [Privacy, Labor]
 #   SB53: [Oversight/Governance]
 #
 # These are added on top of the automatic topics from script/topics.yml. Use
@@ -11,18 +11,18 @@
 # any tag that isn't one of them.
 
 AB1: [Oversight/Governance, IVOs, Whistleblowers]
-AB13: [Responsible Use, Oversight/Governance]
+AB13: [Oversight/Governance]
 AB21: [IVOs]
-AB24: [Private Right of Action]
-AB25: [Effect on Labor/Employment]
-AB26: [Private Right of Action]
-AB30: [Government Use]
-AB44: [Effect on Labor/Employment]
-AB78: [Responsible Use]
+AB24: [Liability]
+AB25: [Labor]
+AB26: [Liability]
+AB30: [Compute]
+AB44: [Labor]
+AB78: [Privacy]
 AB79: [Oversight/Governance]
-ACA1: [Effect on Labor/Employment, Personhood]
-SB6: [Private Right of Action]
-SB8: [Private Sector Use, Oversight/Governance]
+ACA1: [Labor, Personhood]
+SB6: [Liability]
+SB8: [Agentic AI, Oversight/Governance]
 SB11: [RSI]
 SB13: [IVOs]
 SB21: [Oversight/Governance]
@@ -30,4 +30,4 @@ SB25: [Cybersecurity]
 SB27: [Oversight/Governance]
 SB28: [Whistleblowers]
 SB29: [Personhood]
-SB30: [Responsible Use]
+SB30: [Privacy]

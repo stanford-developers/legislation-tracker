@@ -228,9 +228,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Criminal Use
-  - Government Use
-  - Judicial Use
   - Oversight/Governance
   stage: 1
   ended: true
@@ -263,9 +260,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Notification
   - Oversight/Governance
-  - Private Sector Use
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -294,9 +289,7 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Notification
-  - Private Sector Use
-  - Responsible Use
+  - Privacy
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -377,9 +370,6 @@ bills:
   bipartisan: true
   topics:
   - Oversight/Governance
-  - Private Sector Use
-  - Responsible Use
-  - Studies
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -427,9 +417,6 @@ bills:
     R: 3
     D: 2
   bipartisan: true
-  topics:
-  - Education/Training
-  - Studies
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -472,9 +459,6 @@ bills:
   parties:
     D: 1
   bipartisan: false
-  topics:
-  - Government Use
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -498,8 +482,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
+  - Privacy
   - Oversight/Governance
+  - Defense
   stage: 1
   ended: true
   last_action: Committee Consideration and Mark-up Session Held.
@@ -537,13 +522,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Criminal Use
   - Cybersecurity
-  - Education/Training
-  - Effect on Labor/Employment
-  - Notification
-  - Oversight/Governance
-  - Studies
+  - Labor
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -1073,8 +1053,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
   - Oversight/Governance
+  - Defense
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Water Resources and Environment.
@@ -1106,8 +1086,6 @@ bills:
     D: 6
     R: 2
   bipartisan: true
-  topics:
-  - Studies
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Middle East, North Africa and Global
@@ -1167,7 +1145,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Health Use
+  - Healthcare
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Health.
@@ -1188,9 +1166,6 @@ bills:
     D: 2
     R: 2
   bipartisan: true
-  topics:
-  - Notification
-  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -1226,7 +1201,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Effect on Labor/Employment
+  - Labor
   stage: 3
   ended: true
   last_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
@@ -1269,9 +1244,7 @@ bills:
     D: 40
   bipartisan: false
   topics:
-  - Impact Assessment
   - Oversight/Governance
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -1489,9 +1462,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
   - Oversight/Governance
-  - Studies
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -1520,9 +1491,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education/Training
-  - Effect on Labor/Employment
-  - Government Use
+  - Labor
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -1551,17 +1520,12 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Criminal Use
+  - Catastrophic Risk
   - Cybersecurity
-  - Education/Training
-  - Energy
-  - Government Use
-  - Health Use
-  - Judicial Use
-  - Notification
+  - Privacy
   - Oversight/Governance
-  - Private Sector Use
-  - Studies
+  - Healthcare
+  - Defense
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -1602,7 +1566,7 @@ bills:
   bipartisan: true
   topics:
   - Cybersecurity
-  - Government Use
+  - Defense
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -1630,13 +1594,10 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Appropriations
-  - Effect on Labor/Employment
-  - Government Use
-  - Health Use
-  - Notification
+  - Labor
   - Oversight/Governance
-  - Private Sector Use
+  - Healthcare
+  - Defense
   stage: 4
   ended: true
   last_action: 'Measure laid before Senate by unanimous consent. (consideration: CR
@@ -1660,10 +1621,6 @@ bills:
   parties:
     R: 37
   bipartisan: false
-  topics:
-  - Elections
-  - Private Sector Use
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -1868,9 +1825,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Elections
-  - Private Sector Use
-  - Responsible Use
+  - Privacy
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -1897,8 +1852,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfake
-  - Notification
+  - Deepfakes
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -1944,7 +1898,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education Use
+  - Education
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -1973,8 +1927,6 @@ bills:
     D: 1
     R: 1
   bipartisan: true
-  topics:
-  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2005,9 +1957,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
-  - Notification
-  - Studies
+  - Defense
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2035,7 +1985,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
+  - Defense
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2063,9 +2013,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Notification
-  - Private Sector Use
-  - Responsible Use
+  - Privacy
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2104,9 +2052,6 @@ bills:
     R: 5
     D: 4
   bipartisan: true
-  topics:
-  - Notification
-  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2169,8 +2114,6 @@ bills:
     D: 5
     R: 4
   bipartisan: true
-  topics:
-  - Studies
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Foreign Relations.
@@ -2234,9 +2177,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Education/Training
-  - Effect on Labor/Employment
-  - Government Use
+  - Labor
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-207.'
@@ -2264,10 +2205,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Deepfake
   - Oversight/Governance
-  - Provenance
-  - Studies
+  - Deepfakes
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2317,8 +2256,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Government Use
-  - Private Sector Use
+  - Defense
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2372,9 +2310,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
   - Oversight/Governance
-  - Studies
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2404,7 +2340,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
+  - Defense
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2432,9 +2368,7 @@ bills:
     D: 10
   bipartisan: false
   topics:
-  - Impact Assessment
   - Oversight/Governance
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2505,8 +2439,6 @@ bills:
   bipartisan: true
   topics:
   - Oversight/Governance
-  - Private Sector Use
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2540,9 +2472,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Notification
   - Oversight/Governance
-  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -2580,10 +2510,6 @@ bills:
   parties:
     R: 29
   bipartisan: false
-  topics:
-  - Elections
-  - Private Sector Use
-  - Responsible Use
   stage: 1
   ended: true
   last_action: 'Read twice and referred to the Committee on Commerce, Science, and
@@ -2748,9 +2674,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Elections
-  - Private Sector Use
-  - Responsible Use
+  - Privacy
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -2771,8 +2695,6 @@ bills:
   parties:
     R: 1
   bipartisan: false
-  topics:
-  - Responsible Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
