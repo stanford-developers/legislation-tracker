@@ -1,0 +1,1587 @@
+# Official summaries of the federal-119 bills, whose keywords tag a bill its
+# title and summary leave with no topic. Fetched by script/update.rb (see
+# "Official summaries" there); don't edit by hand.
+---
+HB193:
+  hash: 1b9302d63f90f857ccf3d27fbf876614
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-01-03'
+  text: |-
+    Maintaining Innovation and Safe Technologies Act
+
+    This bill requires the Centers for Medicare & Medicaid Services (CMS) to issue guidance on payment requirements for certain remote monitoring devices (e.g., glucose monitors) under Medicare medical services. Specifically, the CMS must issue guidance on payment requirements for devices that use artificial intelligence components and that transmit information to health care providers.
+HB238:
+  hash: e89d97e5508ea5150d5ecdf35e67a278
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-01-07'
+  text: |-
+    Healthy Technology Act of 2025
+
+    This bill establishes that artificial intelligence (AI) or machine learning technology may be eligible to prescribe drugs.
+
+    Currently, certain drugs may be dispensed only upon a prescription provided by a practitioner licensed by law to administer the drug. Under this bill, an AI or machine learning technology may qualify as such a prescribing practitioner if the technology is (1) authorized by state law to prescribe the drug involved; and (2) approved, cleared, or authorized under certain federal provisions pertaining to medical devices and products.
+HB334:
+  hash: fd7a1c7b7403fb1db769d765bfca73fa
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-01-13'
+  text: |-
+    This bill provides statutory authority for the application of certain technical and procedural standards to systems that transmit artificial or prerecorded telephone messages generated using artificial intelligence.
+
+    Specifically, the standards require (1) that such messages clearly identify and state the telephone number or address of the individual or entity initiating the call, and (2) that any system making such phone calls release a recipient’s telephone line within five seconds of notification that the recipient has ended the call. Such standards are prescribed and implemented by the Federal Communications Commission (FCC) and apply under current law to any system used to transmit an artificial or prerecorded voice message by telephone.
+
+    The bill also permits the FCC to apply the standards to other technologies used to transmit artificial and prerecorded telephone messages as it deems appropriate.
+HB633:
+  hash: 85374f2ff77b7cf73f230ba117842640
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-01-22'
+  text: |-
+    Tools to Address Known Exploitation by Immobilizing Technological Deepfakes On Websites and Networks Act or the TAKE IT DOWN Act
+
+    This bill generally prohibits the nonconsensual online publication of intimate visual depictions of individuals, both authentic and computer-generated, and requires certain online platforms to promptly remove such depictions upon receiving notice of their existence.
+
+    Specifically, the bill prohibits the online publication of intimate visual depictions of
+
+    Violators are subject to mandatory restitution and criminal penalties, including prison, a fine, or both. Threats to publish intimate visual depictions of a subject are similarly prohibited under the bill and subject to criminal penalties.
+
+    Separately, covered platforms must establish a process through which subjects of intimate visual depictions may notify the platform of the existence of, and request removal of, an intimate visual depiction including the subject that was published without the subject’s consent. Covered platforms must remove such depictions within 48 hours of notification. Under the bill, covered platforms are defined as public websites, online services, or applications that primarily provide a forum for user-generated content.
+HB1027:
+  hash: aefd125112952e04bcf0bcc628b87740
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-02-05'
+  text: |-
+    Quashing Unwanted and Interruptive Electronic Telecommunications Act or the QUIET Act
+
+    This bill establishes a disclosure requirement for robocalls that use artificial intelligence (AI) to emulate a human being and increases forfeiture and fine amounts for certain violations of the Telephone Consumer Protection Act (TCPA). (The TCPA prohibits certain telemarketing calls made without the recipient’s consent and using specified automated technologies.)
+
+    Specifically, any robocall that uses AI to emulate a human being must include a disclosure at the beginning of the message indicating that AI is being used. Under the bill, robocalls are defined as calls made or text messages sent (1) using automatic dialing technology, or (2) using an artificially generated message or an artificial or prerecorded voice. Calls or texts that are made or sent using equipment that requires substantial human intervention are excluded.
+
+    Further, the bill doubles the maximum forfeiture penalty and criminal fine that may be imposed for certain violations of the TCPA involving the use of AI to impersonate an individual or entity with the intent to defraud, cause harm, or wrongfully obtain anything of value. This provision applies to violations that occur after the bill’s enactment.
+HB1283:
+  hash: f7945c4a77cea3bb99f3bddf32359190
+  checked: '2026-12-18'
+HB1694:
+  hash: a837f8d613d388b6eacfb5d02b2a2cc4
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-02-27'
+  text: |-
+    Artificial Intelligence Accountability Act or the AI Accountability Act
+
+    This bill requires the National Telecommunications and Information Administration (NTIA) to study and report on accountability measures for artificial intelligence (AI) systems. Under the bill, accountability measures are mechanisms designed to assure that a system is trustworthy, including audits, assessments, and certifications.
+
+    Specifically, the NTIA must study, solicit stakeholder feedback about, and report to Congress on the incorporation of accountability measures into AI systems used by communications technologies (such as telecommunications networks and social media platforms) and the ways in which AI accountability measures reduce risks related to AI systems (e.g., cybersecurity risks), among other topics.
+
+    The NTIA must also solicit stakeholder feedback and report to Congress on (1) information that should be available to individuals, communities, and businesses that interact with, are affected by, or study AI systems; and (2) methods for making that information available.
+HB1734:
+  hash: cdc7c4ae453bbe3cefaad30c08d5ce1a
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-02-27'
+  text: |-
+    Preventing Deep Fake Scams Act
+
+    This bill establishes the Task Force on Artificial Intelligence in the Financial Services Sector. Members include representatives from the Department of the Treasury, the Federal Reserve Board, the Federal Deposit Insurance Corporation, and the National Credit Union Administration. The task force must report on (1) how banks and credit unions prevent fraud that utilizes artificial intelligence, (2) best practices for financial institutions to protect their customers, and (3) related legislative and regulatory recommendations.
+HB1736:
+  hash: a0d74c953bf892721b41dd8fa4a860e9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2025-11-12'
+  text: |-
+    Generative AI Terrorism Risk Assessment Act
+
+    This bill requires the Department of Homeland Security (DHS) to periodically provide Congress with an assessment of threats to the United States posed by the use of generative artificial intelligence (AI) for terrorism. Generative AI is defined as the class of AI models that emulate the structure and characteristics of input data to generate derived synthetic content, including images, videos, audio, text, and other digital content.
+
+    The bill also (1) requires DHS to review and disseminate related information gathered by state and major urban area fusion centers and the National Network of Fusion Centers, and (2) requires other federal agencies to share related information with DHS. (A fusion center is a collaborative effort of two or more federal, state, local, or tribal government agencies that combines resources, expertise, or information with the goal of maximizing the ability of such agencies to detect, prevent, investigate, apprehend, and respond to criminal or terrorist activity.)
+HB1770:
+  hash: 0a5a427ddb56688285af1d6379dabb36
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-03-03'
+  text: |-
+    Consumer Safety Technology Act
+
+    This bill (1) establishes a pilot program to explore the use of artificial intelligence to support the Consumer Product Safety Commission (CPSC), and (2) requires reports related to blockchain technology and digital tokens.
+
+    Specifically, the CPSC must consult with relevant stakeholders, such as data scientists and product manufacturers, and use artificial intelligence for a least one of the following purposes: (1) tracking trends in injuries involving consumer products, (2) identifying consumer product hazards, (3) monitoring the sale of recalled consumer products, or (4) identifying consumer products that do not meet specified importation requirements related to product safety.
+
+    The bill also requires (1) the Department of Commerce to report on existing and emerging uses of blockchain technology for consumer protection, and (2) the Federal Trade Commission to report on its efforts to prevent unfair or deceptive practices relating to digital tokens.
+HB1788:
+  hash: 3f23cd52071c31d87b2f52fec59e20be
+  checked: '2026-12-18'
+HB2152:
+  hash: ffa03bc9fd09aeafe3d4b9ac3b6659e1
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2026-06-24'
+  text: |-
+    Artificial Intelligence Practices, Logistics, Actions, and Necessities Act or the AI PLAN Act
+
+    This bill requires the Department of the Treasury, the Department of Homeland Security (DHS), and the Department of Commerce to submit a report on the risks posed by the use of artificial intelligence in the commission of financial crimes by adversarial actors.
+
+    The report must
+
+    Risks that must be considered by the report include deepfakes, voice cloning, foreign election interference, synthetic identities, false flags that disrupt market operations, AI-supported social engineering, and general digital fraud.
+
+    After submission of this report, Treasury, DHS, and Commerce must make recommendations for legislation and best practices for businesses and government entities to address these risks.
+HB2385:
+  hash: 63e3d99050efedbd4fb9a97b11f67ffd
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Ordered to be Reported, House
+  date: '2026-06-25'
+  text: |-
+    The following analysis is based on draft bill text that was made available by the House of Representatives.
+
+    Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026
+
+    This bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).
+
+    Specifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.
+
+    Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.
+
+    NSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.
+
+    NSF is also authorized to select a nongovernment organization to operate the NAIRR. (NSF began soliciting proposals for entities to fill this role in September 2025.)
+
+    Further, the bill permits certain federal agencies to participate in and provide resources to the NAIRR and the NSF network of national AI research institutes.
+HB2564:
+  hash: 40c1d1d69c8ef08d882de90596069e35
+  checked: '2026-12-18'
+HB2770:
+  hash: ec622e995d5e04bfeb9e21c4b9bd33a7
+  checked: '2026-12-18'
+HB2794:
+  hash: c6a5bed0373fbc37e2e5d05820d320c9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-04-09'
+  text: |-
+    Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2025 or the NO FAKES Act of 2025
+
+    This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.
+
+    Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2) for a product or service requiring authorization to avoid liability under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.
+
+    Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties. The bill exempts specified uses from liability, such as categories of conduct likely to involve protected speech under the First Amendment (e.g., news reporting, sports broadcasts, and satire).
+
+    The bill establishes a notice-and-takedown process for unauthorized digital replicas. The bill establishes penalties related to false or deceptive notice.
+
+    The bill expressly preempts state laws related to digital replicas except for causes of action under state statutes or common law in existence as of January 2, 2025.
+HB3210:
+  hash: 6d55a06bea04f8699496ed5685978f40
+  checked: '2026-12-18'
+HB3434:
+  hash: 822101afb831a7076731862a4dfe5875
+  checked: '2026-12-18'
+HB3460:
+  hash: dd8d4e5398d047f77d59ecdc402645d1
+  checked: '2026-12-18'
+HB3562:
+  hash: f5775755bc263649e98c66b57141ce76
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-05-21'
+  text: |-
+    Disrupt Explicit Forged Images And Non-Consensual Edits Act of 2025 or the DEFIANCE Act of 2025
+
+    This bill expands civil remedies for the nonconsensual disclosure of intimate images (i.e., nonconsensual pornography). The bill also establishes a new federal civil action for nonconsensual conduct involving intimate digital forgeries (i.e., deepfakes). The term intimate digital forgery means any intimate visual depiction of an identifiable individual created using software, machine learning, artificial intelligence, or other computer-generated or technological means that looks authentic.
+
+    With respect to the nonconsensual disclosure of intimate images, current law allows an identifiable individual to recover civil remedies, including litigation costs, damages, and injunctive relief. This bill increases the available damages by allowing the individual to recover punitive damages and by including, as part of actual damages, profits of the defendant that are attributable to the conduct at issue.
+
+    The bill also allows an identifiable individual who is the subject of an intimate digital forgery to file a federal civil action against anyone who knowingly discloses, produces or possesses with intent to disclose, or solicits and receives the intimate digital forgery without the individual's consent. Under the bill, the identifiable individual may recover the same expanded civil remedies that are available for the nonconsensual disclosure of intimate images.
+
+    Finally, the bill establishes a 10-year statute of limitations for filing civil actions involving nonconsensual intimate digital forgeries or nonconsensual disclosure of intimate images. The statute begins to run when the individual discovers the violation or turns 18, whichever is later.
+HB3647:
+  hash: a37fcb323181efa1dcaa7597d07fc50f
+  checked: '2026-12-18'
+HB3679:
+  hash: 9ca0f1cf90d9a233dbc9c5ced51d214e
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-06-03'
+  text: |-
+    Small Business Artificial Intelligence Advancement Act
+
+    This bill directs the National Institute of Standards and Technology (NIST) to develop or identify resources for small businesses to address concerns relating to the use of artificial intelligence (AI). Resources must be generally applicable, technology neutral, and based on relevant voluntary international standards, among other requirements.
+
+    NIST must coordinate with the Small Business Administration with respect to the distribution of these resources. NIST must also review and update the resources at least biennially.
+HB3775:
+  hash: 7ab64691657bad44d521265e670b4a35
+  checked: '2026-12-18'
+HB3807:
+  hash: e80cefc9776dcee792fee1ce74938030
+  checked: '2026-12-18'
+HB3919:
+  hash: 343dcda42923e718d9cf5db6a82e0269
+  checked: '2026-12-18'
+HB4142:
+  hash: 8b188c9cba95945d2be78b858795bae3
+  checked: '2026-12-18'
+HB4296:
+  hash: 6cc0370fd44f94693c68d8510bdf7b16
+  checked: '2026-12-18'
+HB4628:
+  hash: ea0e570cc2ec114b2ccaca1dd8afcd25
+  checked: '2026-12-18'
+HB4640:
+  hash: 9d27eb180cae7374687173884d5dd63c
+  checked: '2026-12-18'
+HB4801:
+  hash: b339766184571cc55780d1cf847a823c
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2026-06-24'
+  text: |-
+    Unleashing AI Innovation in Financial Services Act
+
+    This bill allows regulated financial entities to test artificial intelligence (AI) projects under waived or modified regulations upon the approval of an application by the appropriate federal financial regulatory agency. These agencies must establish AI innovation labs to enable such projects.
+
+    Under the bill, regulated entities may engage in AI test projects associated with financial products, services, or activities. Regulated entities must apply to the appropriate agency with a description and proposed duration of the AI test project, propose an alternative compliance strategy, and explain how the AI test project serves the public interest and does not present certain risks.
+
+    The alternative compliance strategy must include several elements, such as (1) identifying a regulation issued by an agency that the regulated entity requests to be waived or modified and (2) proposing an alternative method of compliance with the regulation's underlying statute. Upon approval, the agency may only enforce such a regulation according to the agreement.
+
+    The bill also provides for agency review of such applications, establishes procedures for entities that are subject to regulation by multiple agencies, and allows agencies to file for injunctive relief if an AI test project presents certain risks or dangers.
+HB4974:
+  hash: 303db01dd4bfae50cf72622e77b30340
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-08-15'
+  text: |-
+    Digital Evaluation for Tax Enforcement and Compliance Tracking Act of 2025 or the DETECT Act of 2025
+
+    This bill directs the Government Accountability Office to submit a report to Congress within 180 days from the date of enactment on the potential of artificial intelligence to assist the Internal Revenue Service in detecting tax fraud.
+HB5022:
+  hash: 328562313fb219410b704f1b7170f4d1
+  checked: '2026-12-18'
+HB5045:
+  hash: b8a0e2ed04e9f8d9ebc1ced984142acd
+  checked: '2026-12-18'
+HB5227:
+  hash: d5dc16f1217cb0175e998e791e3529fa
+  checked: '2026-12-18'
+HB5272:
+  hash: 191ccb1ec937d37ff12dc5202c94f9f3
+  checked: '2026-12-18'
+HB5288:
+  hash: 3407f031ee2bce972d7db719dd481c9e
+  checked: '2026-12-18'
+HB5315:
+  hash: e4492af6045b98c2f2e6ab65cecd622d
+  checked: '2026-12-18'
+HB5332:
+  hash: c9bc455b6de3bb0d5c7a4df13930a250
+  checked: '2026-12-18'
+HB5351:
+  hash: e8e8389807b98b3dcb2b96bc16d9f791
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-09-15'
+  text: |-
+    NSF AI Education Act of 2025
+
+    This bill establishes, or authorizes the National Science Foundation (NSF) to establish, various scholarship, fellowship, and grant programs to promote education and professional development related to artificial intelligence (AI).
+
+    The bill authorizes NSF to award scholarships and fellowships to college students focusing their studies on AI. NSF may also support AI-related professional development fellowships for (1) students and faculty, (2) K-12 teachers and school professionals, and (3) industry professionals seeking short-term appointments to teach AI.
+
+    NSF must also establish up to eight centers of AI excellence at community colleges or area career and technical education schools. Designated centers must develop best practices for AI research and education, integrating AI into the classroom, and facilitating partnerships with the private sector, among other topics. This program must be administered in coordination with the Department of Commerce Regional Technology and Innovation Hubs program.
+
+    NSF may make merit-based grants to eligible entities, including institutions of higher education and nonprofit organizations, for research on AI teaching models, integration of AI in the classroom, and AI’s impact on educational outcomes for students through grade 12. Awards must be used to (1) prepare K-12 teachers to integrate AI into their classrooms; and (2) research, test, and implement AI-related instructional materials, teaching models, and professional development for teachers.
+
+    Finally, NSF may establish a pilot program through which regional cohorts will provide AI-related peer support, mentoring, and research experiences to K-12 teachers and school leaders.
+HB5360:
+  hash: d54244168432739feb37dac393fea818
+  checked: '2026-12-18'
+HB5388:
+  hash: c907c3dd36845784ea22956fa31a208e
+  checked: '2026-12-18'
+HB5466:
+  hash: 12cda3d5912ea34f3808e2acf81e78eb
+  checked: '2026-12-18'
+HB5511:
+  hash: 7785047d8de664a3308e2e71648d91f5
+  checked: '2026-12-18'
+HB5584:
+  hash: 192b05ea54ca172285f0fe63a36f43b5
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-09-26'
+  text: |-
+    Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI Act
+
+    This bill authorizes the National Science Foundation to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.
+HB5764:
+  hash: a7322740493354f285a7b97572fde3d0
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2025-12-12'
+  text: |-
+    AI for Main Street Act
+
+    This bill requires Small Business Development Centers to assist small businesses in evaluating artificial intelligence, including by providing best practices for using artificial intelligence and guidance about using artificial intelligence to plan for unexpected circumstances.
+HB5784:
+  hash: 21112710b98028c1b3936034784f1f4f
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2025-12-12'
+  text: |-
+    Artificial Intelligence Wisdom for Innovative Small Enterprises Act or the AI–WISE Act
+
+    This bill requires the Small Business Administration (SBA) to establish and maintain educational resources and modules on artificial intelligence tools.
+
+    These resources and modules for small businesses must include information about how artificial intelligence models work and how to identify, evaluate, and manage the risks of artificial intelligence. The resources and modules must be published on an existing SBA learning platform.
+
+    The SBA also must establish an advisory working group to advise the SBA about relevant information for inclusion in the resources and modules.
+HB5885:
+  hash: 782c50ed2e6a9a47376bcf9597a370d9
+  checked: '2026-12-18'
+HB5927:
+  hash: 639596196caa4edff422ee784498ae8f
+  checked: '2026-12-18'
+HB6077:
+  hash: 450e6cfa7802e1e351144a25385d1135
+  checked: '2026-12-18'
+HB6159:
+  hash: f0a030030a6701bee40059160ee4e38e
+  checked: '2026-12-18'
+HB6197:
+  hash: 138cc4f9fa54d9a2836fc52de3fd1c6b
+  checked: '2026-12-18'
+HB6253:
+  hash: 78f83af0f591226288319deabf7c4e03
+  checked: '2026-12-18'
+HB6266:
+  hash: 816cbd78896f06cec2ddceac918e6646
+  checked: '2026-12-18'
+HB6275:
+  hash: 8445ced8c7652ca20af8a874b9f8e454
+  checked: '2026-12-18'
+HB6304:
+  hash: 1148dc66d26181fe910d1cdef13fa2be
+  checked: '2026-12-18'
+HB6306:
+  hash: 01512aae78ae729e98d140039ccd4d2f
+  checked: '2026-12-18'
+HB6334:
+  hash: 519dcd920a3b2cb77bfc646cfc3f173a
+  checked: '2026-12-18'
+HB6356:
+  hash: ea7f32603a315300fdfa194fa04a29bb
+  checked: '2026-12-18'
+HB6361:
+  hash: a2fdb21d33f6b7a23916220cbb9103cc
+  checked: '2026-12-18'
+HB6371:
+  hash: b7a70740070dd523d44c56ab6649fd0a
+  checked: '2026-12-18'
+HB6461:
+  hash: bfe5c8ffb31d2cc1d81e63c29273f250
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2025-12-04'
+  text: |-
+    Resources for Evaluating and Documenting AI Models or the READ AI Models Act
+
+    This bill requires the National Institute of Standards and Technology (NIST) to develop a customizable template for information to accompany artificial intelligence (AI) models.
+
+    Specifically, NIST must initiate a pilot program to establish a structured template that may be used to document information about an artificial intelligence model and any associated data, such as the model’s name, the developer, and the cutoff date for the model’s training data. The template must be modular to enable users to adopt and complete various sections to suit their needs and intended audience. NIST must also provide technical guidelines to accompany the template that incorporate consensus-based standards and industry best practices, as appropriate.
+
+    In developing these materials, NIST must collaborate with and conduct periodic outreach to various stakeholders, including private sector entities, international standards organizations, and institutions of higher education.
+
+    NIST must publish and solicit public comment on a draft of the template and guidelines. Within 12 months of the start of the pilot program, NIST must publish the finished products and report to Congress with an assessment of the program.
+HB6489:
+  hash: 872d2f3c5a1b1759134a30ef39b682d5
+  checked: '2026-12-18'
+HB6529:
+  hash: 25877e7cef1f9d389a459f24d56e69a7
+  checked: '2026-12-18'
+HB6530:
+  hash: a33350a5a092c1ad0f03b081d3a59981
+  checked: '2026-12-18'
+HB6571:
+  hash: 9086ed2e0c8832f618e399d587edcaf0
+  checked: '2026-12-18'
+HB6573:
+  hash: edbd7d4a14da10ad0450366321ca42a7
+  checked: '2026-12-18'
+HB6621:
+  hash: 9cfb27dba89b173bbc34af5af8a81f24
+  checked: '2026-12-18'
+HB6875:
+  hash: 7d58b4c7189e83d42d9a4440a32f7e3a
+  checked: '2026-12-18'
+HB6879:
+  hash: 9d066c54e2590071efad163a53724ced
+  checked: '2026-12-18'
+HB6909:
+  hash: 40a67ad428f1b8b85a30d4d09b1cdecd
+  checked: '2026-12-18'
+HB6996:
+  hash: 522a688424de0067772b2aeb877588e3
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-01-09'
+  text: |-
+    Full AI Stack Export Promotion Act
+
+    This bill requires specified departments to promote the export of the U.S. full artificial intelligence (AI) stack. Full AI stack refers to the compute and data infrastructure that enables AI research and development, including high-performance computing resources, data centers, trained algorithms deployed on such infrastructure, cloud services and infrastructure, and technical standards with which these facets operate.
+
+    Specifically, the Department of Commerce must establish and carry out a program to identify and receive proposals from industry consortia for exporting the U.S. full AI stack to allies and partners. (Commerce implemented this program following a July 2025 executive order .)
+
+    Additionally, Commerce must
+
+    The bill directs the Department of State to
+
+    The bill also requires certain reports to Congress.
+HB7058:
+  hash: e04ce6bb3df70a71b5e153fd9a1b1259
+  checked: '2026-12-18'
+HB7064:
+  hash: 387365f77aa778fa60b983f0f82f4409
+  checked: '2026-12-18'
+HB7110:
+  hash: b6d66bba84c489c53448b37a44b1d47a
+  checked: '2026-12-18'
+HB7151:
+  hash: a33e4c51d8befeaf26ea37b0c5df3b2e
+  checked: '2026-12-18'
+HB7158:
+  hash: 7aa63e1cabb19235aac84cedcf0041af
+  checked: '2026-12-18'
+HB7209:
+  hash: ef179cf28da2f80d01ce7e55e4bab3a2
+  checked: '2026-12-18'
+HB7218:
+  hash: 3af3aa024ef97c250d4582698c2dbce9
+  checked: '2026-12-18'
+HB7226:
+  hash: 16280c8f34539d854cc2e170ceb41702
+  checked: '2026-12-18'
+HB7294:
+  hash: 9529c405b21c6cd2bf4de350919b7d60
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-01-30'
+  text: |-
+    AI for Secure Networks Act
+
+    This bill requires the National Telecommunications and Information Administration (NTIA) to study and report to Congress on the impact of artificial intelligence (AI) technology on the security of telecommunications networks.
+
+    The report must include an analysis of (1) how AI may be used to improve and increase the security of telecommunications networks, including in connection with Open Radio Access Network or virtualized security technologies; and (2) risks to telecommunications network security posed by AI. The NTIA must seek public comment on the report before finalizing it and submitting it to Congress.
+HB7434:
+  hash: 1940883434f2bb0d574e55b64f0ee74f
+  checked: '2026-12-18'
+HB7576:
+  hash: 0a28754f35dfccb4fd7103c243158b37
+  checked: '2026-12-18'
+HB7635:
+  hash: 7d345480a7acf70b24b486e7b4bec54d
+  checked: '2026-12-18'
+HB7696:
+  hash: 8dc604882cfa46303f2bcc303349afe4
+  checked: '2026-12-18'
+HB7697:
+  hash: b6899f8a7cea0cc03f46c13c5496dffc
+  checked: '2026-12-18'
+HB7757:
+  hash: 79566198c0d7d9777a7b644604c71257
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-03-03'
+  text: |-
+    Kids Internet and Digital Safety Act or the KIDS Act
+
+    This bill requires specified online platforms to establish safeguards for minors. The safeguards include (1) limiting access to specified sexual material, (2) providing parental controls on social media and online video game platforms, and (3) requiring artificial intelligence (AI) chatbots to disclose certain information to users who are minors.
+
+    First, publicly available online platforms on which more than one-third of the content is considered sexual material harmful to minors under the bill must adopt technology to identify minors and prevent them from accessing such material.
+
+    Next, social media platforms must (1) implement default settings for minors that limit compulsive usage features and the ability of other users to communicate with minors, and (2) provide tools for parents to manage the privacy and account settings of a minor. Social media platforms may not allow ephemeral messaging features for minors.
+
+    The bill also requires online video game platforms to provide tools that allow parents to (1) limit communication between a minor and other users of the platform, and (2) restrict purchases by a minor on the platform.
+
+    Further, providers of AI chatbots must disclose to users who are minors (1) that the chatbot is an AI system and not a human, and (2) suicide and crisis intervention hotline information.
+
+    Finally, the bill requires specified studies and reports about the effects of social media platforms on minors and provides for enforcement of the bill's requirements by the Federal Trade Commission and state attorneys general.
+HB7783:
+  hash: 8ee554aa62a4279d75df4e903a359f7d
+  checked: '2026-12-18'
+HB7786:
+  hash: d53867a2bda1318478ebc2db7f816ff4
+  checked: '2026-12-18'
+HB7826:
+  hash: a7158f2d2c4d3469e8307c2f272d9b26
+  checked: '2026-12-18'
+HB7907:
+  hash: 3e1d4bda13fe0f9442179ae76a49ad79
+  checked: '2026-12-18'
+HB7968:
+  hash: 1dea2f0c3dc102b04ff953c0f7673086
+  checked: '2026-12-18'
+HB7985:
+  hash: 24043186afb2f23f8e9a0bce89858292
+  checked: '2026-12-18'
+HB7997:
+  hash: 5fcd65b45c2a391cf739cc3f8a6c7bc3
+  checked: '2026-12-18'
+HB8031:
+  hash: d69fd07f3b03b115cb062b8947e78a2c
+  checked: '2026-12-18'
+HB8094:
+  hash: 1631395244fa73811b2bfe5e63a4bf72
+  checked: '2026-12-18'
+HB8229:
+  hash: abf6d6aee06a5f0ff705f62f687086b3
+  checked: '2026-12-18'
+HB8283:
+  hash: baa41fd04bbb95ac44bdb23a100c00b8
+  checked: '2026-12-18'
+HB8323:
+  hash: d532d7712730672be505171f51553145
+  checked: '2026-12-18'
+HB8382:
+  hash: d468e734f8238c4b569fba01cb491bb6
+  checked: '2026-12-18'
+HB8479:
+  hash: cbbbc4075af1ca8b9bfb67729e5912d5
+  checked: '2026-12-18'
+HB8488:
+  hash: e82c3280a0e1886ff8bc782a1d2228c6
+  checked: '2026-12-18'
+HB8516:
+  hash: 5178bb9423b2be9059cfd70de7a620f8
+  checked: '2026-12-18'
+HB8526:
+  hash: 1aa886c3e7c92bf242f937635574c8de
+  checked: '2026-12-18'
+HB8623:
+  hash: 4e28bc17c6d40b2f7489984c73983325
+  checked: '2026-12-18'
+HB8664:
+  hash: 6843b90fa2f7579bdc5c22eab4ab4a87
+  checked: '2026-12-18'
+HB8747:
+  hash: 8488c0a7113acda8624057ae9825110e
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-05-12'
+  text: |-
+    K-12 AI Literacy and Readiness Act of 2026
+
+    This bill authorizes states and local educational agencies (LEAs) to use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example, LEAs may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.
+HB8819:
+  hash: 218b41561afe08ade7b16a51ec257726
+  checked: '2026-12-18'
+HB8881:
+  hash: 36ed7fab5b4d075f5f69c4317dc78ba1
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to House
+  date: '2026-06-03'
+  text: |-
+    SBA Artificial Intelligence Utilization Act of 2026
+
+    This bill requires the Small Business Administration (SBA) to annually report on the SBA's use of artificial intelligence and machine learning.
+
+    The report must include information about (1) the benefits and risks posed by the SBA's use of artificial intelligence and machine learning; and (2) measures that the SBA can take to identify, evaluate, and manage such benefits and risks, including explanations of how the SBA can retain human involvement in decisions informed by the use of artificial intelligence or machine learning.
+
+    Additionally, not later than 30 days after submitting each report, the SBA must brief the House Committee on Small Business and the Senate Committee on Small Business and Entrepreneurship about the report.
+HB8893:
+  hash: 9431f99fcfd4c7fb7a8cd5eaa558068a
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-05-19'
+  text: |-
+    Protecting Consumers from Deceptive AI Act
+
+    This bill requires the National Institute of Standards and Technology (NIST) to establish task forces to support the development of technical standards and guidelines for identifying content created using artificial intelligence (AI).
+
+    Specifically, the task forces must address (1) identifying and labeling audio, visual, or text-based content created or substantially modified using generative AI; and (2) providing content provenance metadata, watermarking, digital fingerprinting, and other relevant technical measures. ( Content provenance is information about the origin and history of digital content.)
+
+    The task forces must consider issuing guidance for online platforms on storing and displaying content provenance data and metadata in a manner that preserves privacy (e.g., by informing users when they are sharing content that contains content provenance data or metadata).
+
+    To the extent possible, the output of these task forces should inform the development of technical standards by private, consensus organizations.
+
+    The task forces must report to NIST within a specified period with recommendations related to relevant technical standards and guidance. They must also periodically report to Congress on their activities.
+HB8915:
+  hash: 0f6ee2dac5ee274afd0e8998f30d11d7
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-05-20'
+  text: |-
+    Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026 or the NO FAKES Act of 2026
+
+    This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.
+
+    Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2) for a product or service requiring authorization to avoid liability under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.
+
+    Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties. The bill exempts specified uses from liability, such as categories of conduct likely to involve protected speech under the First Amendment (e.g., news reporting, sports broadcasts, and satire).
+
+    The bill establishes (1) a notice-and-takedown process for unauthorized digital replicas; and (2) a counter-notification process, which allows an individual to contest the removal of a digital replica. The bill establishes penalties related to false or deceptive notice or counter-notice.
+
+    The bill expressly preempts state laws related to digital replicas except for causes of action under state statutes or common law in existence as of January 2, 2025.
+HB9125:
+  hash: 66f73a156bc17787d1f356d2bf3c62b7
+  checked: '2026-12-18'
+HB9183:
+  hash: cce6afd30d3a141590209e0daf7cd537
+  checked: '2026-12-18'
+HB9279:
+  hash: ef0cbe444d6f9d125a3db7ea34ead329
+  checked: '2026-12-18'
+HB9285:
+  hash: b5dc849ab6a6852a9d9b3ed53eb409df
+  checked: '2026-12-18'
+HB9307:
+  hash: 657e5dfeeb5a8e47e3241fb2c67cd898
+  checked: '2026-12-18'
+HB9323:
+  hash: 704a246f55ca662e701f29a23413848f
+  checked: '2026-12-18'
+HB9326:
+  hash: 392a6103b856ed501d79667e7826d6b6
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-15'
+  text: |-
+    Utilize Standards for All Act or the USA Act
+
+    This bill requires the National Institute of Standards and Technology (NIST) to support U.S. involvement in the development of standards for artificial intelligence (AI) and other critical and emerging technologies through briefings, pilot programs, and other activities.
+
+    Specifically, NIST must (1) brief Congress on opportunities for the federal government to support industry-led efforts to develop technical standards for AI and other critical and emerging technologies, (2) establish a web portal to inform U.S. industries and federal agencies of international efforts and opportunities to develop such standards, and (3) establish a five-year pilot program and award associated grants to support stakeholder meetings in the U.S. on developing such standards.
+
+    NIST must also advance the principles of openness, due process, and consensus in the development of international standards and promote coordination among federal agencies with respect to private-sector standards development for emerging technologies.
+HB9333:
+  hash: cd9a3138d8f6196f42046a31aa471597
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-18'
+  text: |-
+    AI Flaw Reporting and Security Enhancement Act
+
+    This bill establishes a program to facilitate the voluntary reporting and tracking of artificial intelligence (AI) flaws, to be administered by the National Institute of Standards and Technology (NIST).
+
+    In carrying out this program, NIST must seek to convene various stakeholders to establish common definitions for terms related to AI flaws and criteria for the classification of AI flaws (e.g., security-related flaws and safety-related flaws). The group must also support the development of technical standards and guidance related to detecting, managing, and disclosing AI flaws and prioritizing the remediation of such flaws.
+
+    Further, NIST must develop, or enter into cooperative agreements with institutions of higher education or research institutions to develop, infrastructure for the voluntary reporting, collection, and tracking of AI flaws. This must include a national database of AI flaws or the modification of an existing national database to account for AI flaws. (NIST currently administers a national database of cybersecurity vulnerabilities.) NIST must consider certain topics when developing this infrastructure, including the interoperability of the infrastructure with relevant existing systems, standards, and best practices.
+
+    Within three years of the bill’s enactment, NIST must report to Congress on the implementation of these provisions.
+
+    Under the bill, an AI flaw is a set of conditions or behaviors that allow for the violation of certain policies (e.g., safety or security policies) and is not necessarily associated with malicious intent.
+HB9334:
+  hash: 5ddeb72e58361474a681e7be12452558
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-18'
+  text: |-
+    Workforce for AI Trust Act
+
+    This bill provides for various workforce development and research programs related to artificial intelligence (AI).
+
+    For example, the bill authorizes the National Institute of Standards and Technology (NIST) to support education and workforce development activities to expand careers in the AI workforce. Further, the bill requires NIST to develop a common system for describing and classifying AI-related tasks, knowledge, and skills that can be used to develop job descriptions or competency areas (an AI workforce framework ). NIST must develop guidelines for using the framework and take other steps to support external use (e.g., through outreach and dissemination to AI education programs).
+
+    Separately, the National Science Foundation (NSF) may make awards through eligible institutions of higher education to support graduate and postdoctoral research fellowships across disciplines (including in social science and humanities) related to trustworthy AI. NSF may also make awards to support institutional workshops to advance the development and training of trustworthy AI systems.
+
+    NSF must encourage the use of AI to accelerate work across NSF-supported fields, including by supporting (1) training for undergraduate and graduate students and postdoctoral researchers, (2) workshops on the application of trustworthy AI to new uses, and (3) supplements to existing research awards for applying AI to ongoing research.
+
+    Further, NSF must generally ensure that merit review panels convened to evaluate AI-related proposals incorporate perspectives from diverse research disciplines (e.g., social science, ethics, and linguistics).
+HB9339:
+  hash: e358388cf5800be356dd99259b1893b1
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-18'
+  text: |-
+    Affordable Innovation for the Grid Act
+
+    This bill directs the Department of Energy to assess and report on the use of artificial intelligence and high-performance computing technologies to enhance the capacity, reliable operation, and operational efficiency of the bulk-power system.
+HB9341:
+  hash: d25c9183efc2d2c9bfa3801e70bbd108
+  checked: '2026-12-18'
+HB9352:
+  hash: a4e78b46b590d59688181cff65fed1bf
+  checked: '2026-12-18'
+HB9363:
+  hash: 533937924c933884109523413689a0d5
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-18'
+  text: |-
+    AI Security and Innovation Act
+
+    This bill establishes a Center for Artificial Intelligence (AI) Security and Innovation within the National Institute of Standards and Technology (NIST) to evaluate and address AI-related security risks. The bill provides statutory authority for many of the functions of NIST’s existing Center for Advancing Innovation and Standards for Super Intelligence.
+
+    Under the bill, the center must establish criteria to identify AI systems for evaluation. The center must enter into voluntary agreements with appropriate entities to evaluate these systems for potential risks to national or economic security. The center must assess systems developed in the United States and in certain foreign adversary nations (i.e., China, Iran, North Korea, and Russia).
+
+    The center must carry out a program for benchmarking AI capabilities and limitations over time. (A June 2026 executive order directs other federal agencies, in consultation with NIST, to develop a similar, classified benchmarking process to designate AI models that are eligible for voluntary security evaluations.)
+
+    The center must also support NIST efforts to develop voluntary standards and best practices for measuring and improving AI security generally and for evaluating applicable systems. Further, the center must be included in any interagency process convened by the Executive Office of the President related to AI policy.
+
+    The bill’s requirements sunset five years after enactment.
+HB9371:
+  hash: d17a11ca35a35eab8c9361a74abf5458
+  checked: '2026-12-18'
+HB9381:
+  hash: e104c4a1ab14f8a2f2550552238c420d
+  checked: '2026-12-18'
+HB9427:
+  hash: b53ff99602d54e343cbe78fcddaa86ab
+  checked: '2026-12-18'
+HB9439:
+  hash: f29603635160980e5a043ec66efb4dec
+  checked: '2026-12-18'
+HB9442:
+  hash: 43bf76d161934b13af62c43ee5c612fb
+  checked: '2026-12-18'
+HB9477:
+  hash: c3d3dec9685d3d9a84108d6f09587f2f
+  checked: '2026-12-18'
+HB9501:
+  hash: dbb4071b230fc3cac6ecb07d2616f5d3
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-06-29'
+  text: |-
+    AI Tax Integrity Act of 2026
+
+    This bill requires the Internal Revenue Service to establish a pilot program to use artificial intelligence to identify inaccurate federal tax returns. Upon completion of the pilot program, the Government Accountability Office must submit a report to Congress describing the
+HB9506:
+  hash: ad530e660c0ce41a923ad97c0b5ba7c5
+  checked: '2026-12-18'
+HB9566:
+  hash: 8c32e27dc737adaa4cf069cb142452b2
+  checked: '2026-12-18'
+HB9578:
+  hash: c14959bff26d8780105dc0c94cfd031a
+  checked: '2026-12-18'
+HB9619:
+  hash: 7b39fa17997948a4187f4094cea49e44
+  checked: '2026-12-18'
+HB9632:
+  hash: 8b9c76a643746c56d5ff02be37c70b2e
+  checked: '2026-12-18'
+HB9643:
+  hash: c0d6cdf4c6b9152c5a0d09ee414b5303
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-07-13'
+  text: |-
+    Comment Integrity and Management Act
+
+    This bill establishes requirements with respect to the submission of mass comments and computer-generated comments in the federal rulemaking process.
+
+    Specifically, the bill requires federal agencies to verify, to the greatest extent possible at the time a public comment is submitted, whether the comment has been submitted by a human being.
+
+    An agency also must determine whether comments are mass comments and may publish on the docket only a single representative copy of such comments or a single copy of one variation of mass comments that use standardized but not identical language. If the agency publishes only a single copy of a mass comment, the agency also must indicate the number of mass comments submitted that were identical or substantively identical to the representative copy or variation that the agency published.
+
+    Additionally, each agency must establish a policy with respect to the posting and consideration of computer-generated comments and mass-comments during the agency's rulemaking process.
+
+    The Office of Management and Budget must issue guidance for implementing the requirements of the bill, and the Government Accountability Office must report on the identification and effect of computer-generated comments in the rulemaking process. Additionally, the General Services Administration must update regulations.gov and the eRulemaking system as necessary to ensure compliance with the requirements the bill.
+HB9686:
+  hash: f418e8167af69abfb4c2bfd8e0f67fb8
+  checked: '2026-12-18'
+HB9715:
+  hash: 061e9ec09f946d9595688c66a9adf673
+  checked: '2026-12-18'
+HB9729:
+  hash: 807810a9b644cc7c28a150efc3e0b25c
+  checked: '2026-12-18'
+HB9734:
+  hash: de0c451bbf8fe39129463ce84cd53a00
+  checked: '2026-12-18'
+HB9757:
+  hash: 7ac03cc2c84f76b36d1b9dc026207ba9
+  checked: '2026-12-18'
+HB9862:
+  hash: 924046d189ccad3badc5b20995191e5e
+  checked: '2026-12-18'
+HB9907:
+  hash: 030644050f082ece813ee5ad8b7596f0
+  checked: '2026-12-18'
+HB9914:
+  hash: fe7b21079b3662aa68ae6108fcc9146c
+  checked: '2026-12-18'
+HB9917:
+  hash: 94ca98adcf0ad64724d968bf67721316
+  checked: '2026-12-18'
+HB9922:
+  hash: 55fdf0662ccadd0a80362d30d559c71d
+  checked: '2026-12-18'
+HB9925:
+  hash: 1d65b6eb320e1a41cfb9943b7246aa3f
+  checked: '2026-12-18'
+HB9939:
+  hash: ca96f797d9dde9699e41b46ba0d85e7d
+  checked: '2026-12-18'
+HB9965:
+  hash: f779674101a265cb57b3c9e3caec169e
+  checked: '2026-12-18'
+HB9985:
+  hash: 43da73317efdcd37e0804b0147d719f3
+  checked: '2026-12-18'
+HB10025:
+  hash: 57282278efea2435a71dc5e62054eddc
+  checked: '2026-12-18'
+HB10042:
+  hash: 67f51282f62e4d6ab6a4063028f2c571
+  checked: '2026-12-18'
+HB10044:
+  hash: a71c82a945f8b69f1a938b5b03c53785
+  checked: '2026-12-18'
+HB10110:
+  hash: 7605106da600f02c7a767826de8c13af
+  checked: '2026-12-18'
+HB10146:
+  hash: e932a79385486f23d9a4e6ff38a7018f
+  checked: '2026-12-18'
+HB10152:
+  hash: ddc7293fbf6fbb434cdc4c9d8a148ba5
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2026-08-27'
+  text: |-
+    Open-Source AI Leadership Act
+
+    This bill requires the Department of Commerce to assess and publish information about risks related to use of certain foreign adversary artificial intelligence (AI) models. The bill also authorizes Commerce to take specified actions to support adoption of U.S. AI models.
+
+    Specifically, the bill requires Commerce to identify, assess, and make public (as appropriate) any risk associated with the adoption and use of open AI models developed or made available by China, Iran, North Korea, or Russia, or an individual or entity subject to the control thereof. This includes risks related to the confidentiality of personal or proprietary information, the efficacy of features intended to prevent misuse of a model, or the economic or national security of the United States.
+
+    (An open AI model is an AI model (1) with model weights that are publicly released for download or distribution; or (2) that is distributed under an open license that permits use, modification, and redistribution of the model’s source code and model weights.)
+
+    Commerce must annually publish a report that assesses risks and provides information relating to the adoption, cost, and performance of foreign adversary open AI models, including a comparison with open AI models developed and made available by U.S. individuals and entities. Commerce must submit such reports to Congress.
+
+    Further, Commerce may take specified actions to support the adoption and use of open AI models developed by U.S. individuals and entities, including identifying and addressing barriers to the adoption and use of such models.
+HB10180:
+  hash: b61e30dc61dc60dd45ea4ff481c19c69
+  checked: '2026-12-18'
+HB10189:
+  hash: 304a753edab102974c6dd45763777b54
+  checked: '2026-12-18'
+HB10210:
+  hash: 9afd7879c6d8fb640a5f856ce3e090d3
+  checked: '2026-12-18'
+HB10315:
+  hash: 83fd90fbedde4847ea4a20ce8fab2ff6
+  checked: '2026-12-18'
+HB10362:
+  hash: 50ab43858a549fc6d5d027a778b65299
+  checked: '2026-12-18'
+HB10370:
+  hash: 11e673395dcd624f9a36fadd0f0e52e7
+  checked: '2026-12-18'
+HB10417:
+  hash: 39076bc20c924751d1e85076b584cf3f
+  checked: '2026-12-18'
+HB10418:
+  hash: 18a4b4ac88a12357e6a2d120fd1fb6b3
+  checked: '2026-12-18'
+HB10484:
+  hash: 2724730915b25ad958894a45d6d079f1
+  checked: '2026-12-18'
+HB10502:
+  hash: 0beb256a86ba756f2090b35678f08a82
+  checked: '2026-12-18'
+HB10515:
+  hash: db8f4f73da4814d66df63dc2fc144af3
+  checked: '2026-12-18'
+HB10519:
+  hash: ff1cce9f16b994726278b649bc741eab
+  checked: '2026-12-18'
+HB10538:
+  hash: 7d6e9609b17e5cee39de44b09e3a5178
+  checked: '2026-12-18'
+HB10567:
+  hash: b76bcf3e923cd44d842e0bbf24aaa01a
+  checked: '2026-12-18'
+HB10578:
+  hash: 57465c5f19d76da02db3f2697e58dbab
+  checked: '2026-12-18'
+HB10594:
+  hash: 2cda411edc20376dc14d68db9b6457cd
+  checked: '2026-12-18'
+HB10670:
+  hash: adbc755b3dbd85e6a4e75e717584a648
+  checked: '2026-12-18'
+HB10719:
+  hash: a2a7a680a84e7bf645c2df389bb3fa52
+  checked: '2026-12-18'
+HB10752:
+  hash: d135b0a8336e4b2ba9c2b12508cbe9d8
+  checked: '2026-12-18'
+HB10768:
+  hash: 40e497a04c227cac931ac5dd463e42f4
+  checked: '2026-12-18'
+HB10814:
+  hash: 17028befb9893d15d5aa8530c8f965e5
+  checked: '2026-12-18'
+HB10841:
+  hash: 6e36b4f797d2b33d7cbb2927fffb8321
+  checked: '2026-12-18'
+HB10873:
+  hash: b5dfbc459f566a1a2881ccd2f3443677
+  checked: '2026-12-18'
+HB10925:
+  hash: 0eeecff28d4349d8e355b50a2a7c3a36
+  checked: '2026-12-18'
+HB10981:
+  hash: f1bb1ce917264a5c7125bec0a3971549
+  checked: '2026-12-18'
+HB11046:
+  hash: 61f3c620de9dbc7a20d15ccb8cc35f43
+  checked: '2026-12-18'
+HB11048:
+  hash: 49bf7be82c6eb81f552e3cc83f7f1810
+  checked: '2026-12-18'
+HB11055:
+  hash: 2b99e5ca32d8886e9c76167e14fa01c5
+  checked: '2026-12-18'
+HB11076:
+  hash: a5e8df986636b300c49032df3fb0cd23
+  checked: '2026-12-18'
+HB11157:
+  hash: ee4c33ef0c001eb39f61cad286fa3868
+  checked: '2026-12-18'
+HB11193:
+  hash: 4ab3e7310c4408a7c85ff1a239c734a1
+  checked: '2026-12-18'
+HB11216:
+  hash: 011b2ec50cdc63888e4921decfc6385c
+  checked: '2026-12-18'
+HB11301:
+  hash: 94cbc5b55f9e1312b3fa83df29aa84bf
+  checked: '2026-12-18'
+HB11305:
+  hash: 6c6f108c76599f775a36bf8e4df42c72
+  checked: '2026-12-18'
+HB11312:
+  hash: 38e5ab36023ea40a2449b399d93d9971
+  checked: '2026-12-18'
+HB11337:
+  hash: ceaa2234b130bdfdc9ae03da62eca33c
+  checked: '2026-12-18'
+HB11406:
+  hash: e12f14eed3ca24d2ff93b5be936a236f
+  checked: '2026-12-18'
+SB146:
+  hash: e347a7da93428f9b2c26b2671e96cf1f
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Public Law
+  date: '2025-05-19'
+  text: |-
+    Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act or the TAKE IT DOWN Act
+
+    This act generally prohibits the nonconsensual online publication of intimate visual depictions of individuals, both authentic and computer-generated, and requires certain online platforms (e.g., social media platforms) to promptly remove such depictions upon receiving notice of their existence.
+
+    Specifically, the act prohibits the online publication of intimate visual depictions of
+
+    Violators are subject to mandatory restitution and criminal penalties, including prison, a fine, or both. Threats to publish intimate visual depictions of a subject are similarly prohibited and subject to criminal penalties.
+
+    Separately, covered platforms must establish a process through which subjects of intimate visual depictions may notify the platform of the existence of, and request removal of, an intimate visual depiction including the subject that was published without the subject’s consent. Covered platforms must remove such depictions within 48 hours of notification. Under the act, covered platforms are defined as public websites, online services, or applications that primarily provide a forum for user-generated content.
+SB232:
+  hash: 821fc1a00dd8e8c88718ca7b80e1cf5f
+  checked: '2026-12-18'
+SB321:
+  hash: 6df26844cc34d1f2012b17857bc60313
+  checked: '2026-12-18'
+SB501:
+  hash: 2e1178972cd4c5962d3222661854e3a9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-02-10'
+  text: |-
+    Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats
+
+    This bill requires the Department of Health and Human Services to develop a strategy for public health preparedness and response and biodefense that addresses the risks to national health security posed by the misuse of artificial intelligence, such as biological weapons and viruses and bacteria that are resistant to treatment.
+SB1085:
+  hash: df9400f73f4aae83672d014ecc6e42e8
+  checked: '2026-12-18'
+SB1110:
+  hash: be7676a0734eff144eb82f50af543ef0
+  checked: '2026-12-18'
+SB1213:
+  hash: 2dfa60624493e93d9d3e6cd240734b66
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-03-31'
+  text: |-
+    Protect Elections from Deceptive AI Act
+
+    This bill prohibits the distribution of materially deceptive audio or visual media that is generated by artificial intelligence (AI) relating to federal candidates.
+
+    The bill generally prohibits individuals, political committees, and other entities from knowingly distributing materially deceptive AI-generated audio or visual media in carrying out a federal election activity or of a federal candidate for the purpose of (1) influencing an election, or (2) soliciting funds. This prohibition does not apply to certain entities, such as radio or television broadcasting stations that broadcast such media with disclosures as part of a bona fide newscast.
+
+    The bill also permits a federal candidate whose voice or likeness appears in such materially deceptive AI-generated audio or visual media to bring a civil action for injunctive relief or damages.
+SB1269:
+  hash: 7afa0227a7d6636512b6630d084b0fdf
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-04-02'
+  text: |-
+    Promoting United States Leadership in Standards Act of 2025
+
+    This bill requires the National Institute of Standards and Technology (NIST) to support U.S. involvement in the development of standards for artificial intelligence (AI) and other critical and emerging technologies through briefings, pilot programs, and other activities. NIST must carry out these activities in coordination with the Department of State.
+
+    Specifically, NIST must (1) brief Congress on opportunities for the federal government to support industry-led efforts to develop technical standards for AI and other critical and emerging technologies, (2) establish a web portal to inform U.S. industries and federal agencies of international efforts and opportunities to develop such standards, and (3) establish a five-year pilot program and award associated grants to support stakeholder meetings in the U.S. on developing such standards.
+SB1290:
+  hash: 4e5abef5d2714237983cda733d24041f
+  checked: '2026-12-18'
+SB1367:
+  hash: 2cbc0f90474c6aaaf1e4b5ebe1f1679a
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-04-09'
+  text: |-
+    Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2025 or the NO FAKES Act of 2025
+
+    This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.
+
+    Specifically, the bill gives each individual or right holder the right to authorize the use of the individual's voice or visual likeness (1) in a digital replica, or (2) for a product or service requiring authorization to avoid liability under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.
+
+    Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties. The bill exempts specified uses from liability, such as categories of conduct likely to involve protected speech under the First Amendment (e.g., news reporting, sports broadcasts, and satire).
+
+    The bill establishes a notice-and-takedown process for unauthorized digital replicas. The bill establishes penalties related to false or deceptive notice.
+
+    The bill expressly preempts state laws related to digital replicas except for causes of action under state statutes or common law in existence as of January 2, 2025.
+SB1378:
+  hash: 3cfd22114aed090dc67dd553251021fd
+  checked: '2026-12-18'
+SB1396:
+  hash: a523e0e1ba2a1383cb3c5e95c652bd70
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-04-09'
+  text: |-
+    Content Origin Protection and Integrity from Edited and Deepfaked Media Act of 2025
+
+    This bill requires certain tools used to create or modify digital content, including artificial intelligence (AI), to allow users to embed in such content information documenting its origin and history. This is known as content provenance information . The bill also prohibits the removal or alteration of content provenance information in certain circumstances.
+
+    Specifically, tools used for the primary purpose of creating or significantly modifying content via algorithms, or creating or substantially modifying digital representations of copyrighted work, must allow users to include content provenance information in the resulting digital content.
+
+    Further, the bill prohibits certain large websites and applications (e.g., social media applications) from removing, altering, tampering with, or disabling content provenance information; and it prohibits any individual or entity from taking such actions in furtherance of an unfair or deceptive act in commerce.
+
+    Finally, the bill prohibits certain commercial uses of digital representations of copyrighted work that has associated content provenance information without the consent of the work’s owner. Specifically, such representations may not be used to (1) train a system that uses AI or an algorithm, or (2) create algorithmically generated or modified content.
+
+    The bill provides for enforcement by the Federal Trade Commission and state attorneys general (or other authorized state officials). Owners of digital representations of copyrighted content with associated content provenance information may also bring suit to enforce violations related to their content.
+SB1399:
+  hash: 9ec0d736c7240a84367c71737aa0438e
+  checked: '2026-12-18'
+SB1633:
+  hash: 7534bbbe2f83ae1b360161a693281510
+  checked: '2026-12-18'
+SB1638:
+  hash: 9b69f72f3e005900dffe73f86aa5ebc4
+  checked: '2026-12-18'
+SB1699:
+  hash: 8ee720844420c2d55f524da5e3439876
+  checked: '2026-12-18'
+SB1775:
+  hash: 529af8b8658bb051691df7e7912986f6
+  checked: '2026-12-18'
+SB1792:
+  hash: 1fd61c95c77cc6c0f74709ca60f6817b
+  checked: '2026-12-18'
+SB1837:
+  hash: a428e2a2d736c5915127fc0a656ef423
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Passed Senate
+  date: '2026-01-13'
+  text: |-
+    Disrupt Explicit Forged Images And Non-Consensual Edits Act of 2025 or the DEFIANCE Act of 2025
+
+    This bill expands civil remedies for the nonconsensual disclosure of intimate images (i.e., nonconsensual pornography). The bill also establishes a new federal civil action for nonconsensual conduct involving intimate digital forgeries (i.e., deepfakes). The term intimate digital forgery means any intimate visual depiction of an identifiable individual created using software, machine learning, artificial intelligence, or other computer-generated or technological means that looks authentic.
+
+    With respect to the nonconsensual disclosure of intimate images, current law allows an identifiable individual to recover civil remedies, including litigation costs, damages, and injunctive relief. This bill increases the available damages by allowing the individual to recover punitive damages and by including, as part of actual damages, profits of the defendant that are attributable to the conduct at issue.
+
+    The bill also allows an identifiable individual who is the subject of an intimate digital forgery to file a federal civil action against anyone who knowingly discloses, produces or possesses with intent to disclose, or solicits and receives the intimate digital forgery without the individual's consent. Under the bill, the identifiable individual may recover the same expanded civil remedies that are available for the nonconsensual disclosure of intimate images.
+
+    Finally, the bill establishes a 10-year statute of limitations for filing civil actions involving nonconsensual intimate digital forgeries or nonconsensual disclosure of intimate images. The statute begins to run when the individual discovers the violation or turns 18, whichever is later.
+SB2081:
+  hash: b4a798ddc4576803a35a7b9ab5219f81
+  checked: '2026-12-18'
+SB2117:
+  hash: 3c69638eb91f5bc3c09ede07486cf0d5
+  checked: '2026-12-18'
+SB2164:
+  hash: 377a35d2f118de8393b7a4def6351ec5
+  checked: '2026-12-18'
+SB2177:
+  hash: f8ad326f9ae1a77a7b80d3f79ca503a3
+  checked: '2026-12-18'
+SB2296:
+  hash: 6a6a3a7804230556a0bc45df8837f136
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2025-07-15'
+  text: |-
+    National Defense Authorization Act for Fiscal Year 2026
+
+    This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE). It also authorizes the Defense Nuclear Facilities Safety Board for FY2026. The bill authorizes appropriations but it does not provide budget authority, which is provided by appropriations legislation.
+
+    Among other elements, the bill
+
+    For additional information on the National Defense Authorization Act (NDAA) see
+SB2346:
+  hash: ed98a15e43697bfca07931f1eecf0a8b
+  checked: '2026-12-18'
+SB2367:
+  hash: 487fcacc247e5df2bf162694a2b722f6
+  checked: '2026-12-18'
+SB2381:
+  hash: d12bd2558876f0374a89b094b4f0fbf7
+  checked: '2026-12-18'
+SB2455:
+  hash: b3f853d07b639c39c34e5aafa7717758
+  checked: '2026-12-18'
+SB2528:
+  hash: 7ef7cb90b9b9fc9585824b684d71c11a
+  checked: '2026-12-18'
+SB2604:
+  hash: f362336c4666549c0d29afc063c3b14c
+  checked: '2026-12-18'
+SB2606:
+  hash: 40368dfecdc5b06758cee6dea5c6588b
+  checked: '2026-12-18'
+SB2615:
+  hash: c86e0911daad705e40b7695bd6268bee
+  checked: '2026-12-18'
+SB2714:
+  hash: fe44a8b520febedd1d08ce743668e178
+  checked: '2026-12-18'
+SB2740:
+  hash: 6d73a738463c25488cb423703dbace2d
+  checked: '2026-12-18'
+SB2750:
+  hash: 6edca7e34c15508224e2f056da208555
+  checked: '2026-12-18'
+SB2766:
+  hash: 244582de29085215d5719d1b060ae818
+  checked: '2026-12-18'
+SB2937:
+  hash: 171d0a933097699277e8f5f1f413cadf
+  checked: '2026-12-18'
+SB2938:
+  hash: '080d655ad7bb6a5a0248bc9198a2d2df'
+  checked: '2026-12-18'
+SB2997:
+  hash: 15d906cbdc555061d4b2bda06426d597
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-10-09'
+  text: |-
+    Right to Override Act
+
+    This bill requires employers of health care professionals to allow such professionals to override artificial intelligence clinical decision support systems. It also prohibits employers from retaliating against those who override these systems.
+
+    The bill defines artificial intelligence clinical decision support systems as technology that supports decision-making through the use of algorithms or models that are based on clinical practice guidelines or training data and that produces predictions, recommendations, evaluations, or analysis .
+
+    Health care facilities, health plans, and other entities (including government entities) that employ health care professionals and use these systems must adopt policies that allow health care professionals to use their independent judgment to override outputs from these systems. Such entities must also provide training and establish a committee to advise the entity on these systems. The Department of Health and Human Services (HHS) must enforce these requirements, including by imposing civil penalties for violations.
+
+    Also, the bill prohibits these employers from taking adverse employment actions, discriminating, or retaliating against those who override these systems in accordance with employer policies. The Department of Labor must enforce these protections, which may include civil penalties specified in the bill. Individuals alleging violations of these protections may (1) submit an administrative complaint to Labor, or (2) commence a civil action. State programs receiving federal funds do not have immunity regarding such civil actions brought by employees.
+
+    States may also bring civil actions against employers for violating the bill’s requirements upon notice to HHS or Labor, as appropriate.
+SB3062:
+  hash: 8347d5f5a320dcdb80e327dbace427fa
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2026-05-11'
+  text: |-
+    Guidelines for User Age-verification and Responsible Dialogue Act of 2026 or the GUARD Act
+
+    This bill establishes requirements for and limitations on entities that provide publicly available artificial intelligence (AI) chatbots, including AI companions.
+
+    Under the bill, an AI chatbot is an application or program that simulates human conversation by generating responses to user prompts. An AI companion is a type of AI chatbot that simulates a sustained interpersonal relationship or emotional interaction with the user.
+
+    The bill makes it a federal crime to provide an AI chatbot that exposes minors to sexual content or encourages minors to commit suicide or carry out nonsuicidal self-injury, unlawful physical or sexual violence, or homicide. A violation is subject to a criminal fine of up to $250,000 per offense.
+
+    Additionally, the bill prohibits minors from accessing AI companions. Under the bill, an entity that provides an AI chatbot must require each individual who accesses an AI companion to set up a user account and must also verify that the user is an adult. A violation is subject to a civil penalty of up to $250,000 per violation.
+
+    Finally, the bill requires an AI chatbot that is publicly available to disclose that the AI chatbot is not a human and is not a licensed professional (e.g. doctor, lawyer, or therapist). A violation is subject to a civil penalty of up to $250,000 per violation.
+SB3063:
+  hash: 7e05214274082ccc676a1845eae89524
+  checked: '2026-12-18'
+SB3108:
+  hash: 6cb310927624847b030ec72eda8a9d8c
+  checked: '2026-12-18'
+SB3150:
+  hash: 4c7695b4bf66ce6c024064ff0f817581
+  checked: '2026-12-18'
+SB3193:
+  hash: b38dd17d2369a2e37af755fbf200cc90
+  checked: '2026-12-18'
+SB3202:
+  hash: 2e031f057bf4f93176f834fa186942d3
+  checked: '2026-12-18'
+SB3269:
+  hash: 825e147849acc9bd521129e55232608e
+  checked: '2026-12-18'
+SB3308:
+  hash: 299e1fdeaca277cf0e9d9994b630c187
+  checked: '2026-12-18'
+SB3319:
+  hash: 5c0aad11d920d6d5fb975ae000f22238
+  checked: '2026-12-18'
+SB3336:
+  hash: d04b5e417ae0e5730d079162ab6ca75b
+  checked: '2026-12-18'
+SB3339:
+  hash: f76c5e322c6268789dddf1fd8f970d4d
+  checked: '2026-12-18'
+SB3354:
+  hash: aba532246df2d50201b330b35c4fa6b7
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2025-12-04'
+  text: |-
+    Quashing Unwanted and Interruptive Electronic Telecommunications Act or the QUIET Act
+
+    This bill establishes a disclosure requirement for robocalls that use artificial intelligence (AI) to emulate a human being and increases forfeiture and fine amounts for certain violations of the Telephone Consumer Protection Act (TCPA). (The TCPA prohibits certain telemarketing calls made without the recipient’s consent and using specified automated technologies.)
+
+    Specifically, any robocall that uses AI to emulate a human being must include a disclosure at the beginning of the message indicating that AI is being used. Under the bill, robocalls are defined as calls made or text messages sent (1) using automatic dialing technology, or (2) using an artificially generated message or an artificial or prerecorded voice. Calls or texts that are made or sent using equipment that requires substantial human intervention are excluded.
+
+    Further, the bill doubles the maximum forfeiture penalty and criminal fine that may be imposed for certain violations of the TCPA involving the use of AI to impersonate an individual or entity with the intent to defraud, cause harm, or wrongfully obtain anything of value. This provision applies to violations that occur after the bill’s enactment.
+SB3387:
+  hash: bb7aa012115c56fcd675e9ec0044e5d0
+  checked: '2026-12-18'
+SB3410:
+  hash: eb4dbfcc6392462761b1f0bfc6502298
+  checked: '2026-12-18'
+SB3454:
+  hash: 9394c11996c58e61b8ed5674aa7811f8
+  checked: '2026-12-18'
+SB3495:
+  hash: d6e02d6eba003d4fc23ce48d2d6a6ea9
+  checked: '2026-12-18'
+SB3557:
+  hash: a1c35102872a0f7ef69d8cececf110d7
+  checked: '2026-12-18'
+SB3563:
+  hash: 6b51a5cc8e52ba6d28a2c0bd778097d3
+  checked: '2026-12-18'
+SB3586:
+  hash: 9aa0f90d6f82e5380ec7094ef4c76e9b
+  checked: '2026-12-18'
+SB3680:
+  hash: f9cb763b8f98620c3cf4472204c09b46
+  checked: '2026-12-18'
+SB3809:
+  hash: 9cc6df2d09b06970472ca34a5dd55328
+  checked: '2026-12-18'
+SB3813:
+  hash: 580efa27d4546024dbf10476b46c1dd1
+  checked: '2026-12-18'
+SB3888:
+  hash: 6e47c9d18ddf537bc815ca58526be649
+  checked: '2026-12-18'
+SB3952:
+  hash: 71c6212a42b3b1f872ef08cb4eed0699
+  checked: '2026-12-18'
+SB3957:
+  hash: 0bdfbfcb727878417656aeb5c189f456
+  checked: '2026-12-18'
+SB3982:
+  hash: 1c4cb3dc5d948d02ca9e921e00c69c80
+  checked: '2026-12-18'
+SB4069:
+  hash: 64724f232b8a59a1fdde9aac121a3e4a
+  checked: '2026-12-18'
+SB4098:
+  hash: d70f4f65757e8679909ca2b3578b3324
+  checked: '2026-12-18'
+SB4113:
+  hash: 6e05337f920297c6686c81aa5397462b
+  checked: '2026-12-18'
+SB4154:
+  hash: c3d2d98edc6baa3a52aed378396e23b1
+  checked: '2026-12-18'
+SB4199:
+  hash: '0852829fe94662501ad72bd23493245c'
+  checked: '2026-12-18'
+SB4214:
+  hash: f2ddea04c7cc4fc14c8f2ec8fa4dfa08
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2026-03-25'
+  text: |-
+    Artificial Intelligence Data Center Moratorium Act
+
+    This bill prohibits building or upgrading artificial intelligence (AI) data centers until laws regulating AI and AI data centers are enacted. It also restricts the export of AI-related computing hardware to countries without similar laws in effect.
+
+    Specifically, no AI data center may be constructed or upgraded until laws are enacted (1) subjecting AI products to prerelease federal review and approval for safety and effectiveness, and (2) ensuring that AI-related economic gains benefit workers and the people of the United States (including by preventing AI-related job loss).
+
+    Further, with respect to AI data centers built or upgraded after the moratorium ends, these laws must ensure
+
+    Under the bill, the term AI data center includes collocated structures and equipment under common ownership or control used for AI development or operation that meet certain power and design specifications.
+
+    Additionally, the Department of Commerce must prohibit the export, reexport, or in-country transfer of specified computing hardware for AI-related use to any country that does not have comparable laws or regulations in effect.
+
+    Finally, the Department of Energy must periodically report on AI data centers’ funding sources, energy and water use, and labor.
+SB4216:
+  hash: 20aff2f02d378249f6a38c8375dfbde0
+  checked: '2026-12-18'
+SB4402:
+  hash: ea9d426f2a329d47837b58888193bb44
+  checked: '2026-12-18'
+SB4407:
+  hash: 13f26db41ee83808c9b6455cc3571f9b
+  checked: '2026-12-18'
+SB4414:
+  hash: 200d6c15b031267c860017ca661b616c
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2026-04-28'
+  text: |-
+    Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI Act
+
+    This bill authorizes the National Science Foundation to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.
+SB4441:
+  hash: 83c34cfd39c88fa7546bb3926549332c
+  checked: '2026-12-18'
+SB4456:
+  hash: 569792d5da5b4ce25a17d009dcf2b10d
+  checked: '2026-12-18'
+SB4476:
+  hash: af87ce3e99f3fcd5936eb7a9682d3057
+  checked: '2026-12-18'
+SB4591:
+  hash: aefe603684603064a94ec2bcba73a349
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2026-06-24'
+  text: |-
+    Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2026 or the NO FAKES Act of 2026
+
+    This bill creates a federal intellectual property right to protect individuals from unauthorized digital replicas (e.g., digital content made using generative artificial intelligence) of their voice and visual likeness.
+
+    Specifically, the bill gives each individual or right holder the right to authorize (1) the use of a digital replica embodying the individual's voice or visual likeness, or (2) the use of the individual's voice or visual likeness for a product or service requiring authorization to avoid liability under the bill. This property right is not assignable during the individual’s lifetime but is licensable and does not expire upon the death of the individual.
+
+    Generally, any individual or entity that engages in specified prohibited activities (e.g., distributing a digital replica without authorization) shall be liable in a civil action and subject to related penalties. The bill exempts specified uses from liability, such as categories of conduct likely to involve protected speech under the First Amendment (e.g., news reporting, sports broadcasts, and satire).
+
+    The bill establishes (1) a notice-and-takedown process for unauthorized digital replicas; and (2) a counter-notification process, which allows an individual to contest the removal of a digital replica. The bill establishes penalties related to false or deceptive notice or counter-notice.
+
+    The bill expressly preempts state laws related to digital replicas except for causes of action under state statutes or common law in existence as of January 2, 2025.
+SB4627:
+  hash: 581c24a1e50eb2817708754dbe8be4f7
+  checked: '2026-12-18'
+SB4656:
+  hash: e983b9ddcfb16f110f53b475a6a9abb4
+  checked: '2026-12-18'
+SB4678:
+  hash: cb418b6b51f0b501f3574782c8b0299f
+  checked: '2026-12-18'
+SB4683:
+  hash: 2e651b30241aa99654bfa5120eb1f4cf
+  checked: '2026-12-18'
+SB4707:
+  hash: fb81d99465d48b93334ee1bf24e787d6
+  checked: '2026-12-18'
+SB4727:
+  hash: 43aa9802cb788d90c7faf8664d7fcf75
+  checked: '2026-12-18'
+SB4742:
+  hash: dc05594ccf8e9e09bd3d155939cb90b8
+  checked: '2026-12-18'
+SB4743:
+  hash: 1e59472b59b41f04f251c8a4b9083af8
+  checked: '2026-12-18'
+SB4762:
+  hash: 87fd221ea37cd70e18f27d7ed5c471c7
+  checked: '2026-12-18'
+SB4770:
+  hash: 356806edd42f80d5869b1bc3ce4b61fe
+  checked: '2026-12-18'
+SB4774:
+  hash: 90c75b6af4e70df3c2e3580fd73dbb37
+  checked: '2026-12-18'
+SB4825:
+  hash: 7951445e382f7a1f8202ee8b7a2c2bd3
+  checked: '2026-12-18'
+SB4833:
+  hash: 00c44265be9b04bf7caaef6fd2e89167
+  checked: '2026-12-18'
+SB4855:
+  hash: a7fa5bb1c571e5bcccf2bbc774b691e0
+  checked: '2026-12-18'
+SB4915:
+  hash: 335b39e8dc883f00183ba4ed7d5ba14e
+  checked: '2026-12-18'
+SB4916:
+  hash: d4aaa4f425f1e2fa9931d7283b76b2c1
+  checked: '2026-12-18'
+SB4958:
+  hash: 76807201e82a3e1e985dfbbce1a10bf8
+  checked: '2026-12-18'
+SB5047:
+  hash: bfd80d4c2c0b4c3dfcd1d2ccbc8f45d9
+  checked: '2026-12-18'
+SB5050:
+  hash: b447c8075bf5295aa4564087de3d2632
+  checked: '2026-12-18'
+SB5051:
+  hash: e701363e82ba41131d9014c8642d21b3
+  checked: '2026-12-18'
+SB5054:
+  hash: 503db0611816cf3936fe5a4984e34c15
+  checked: '2026-12-18'
+SB5055:
+  hash: e0be8b81837441ac994bff12bd880dc0
+  checked: '2026-12-18'
+SB5057:
+  hash: 51272117249090e9509dda5a899c77d4
+  checked: '2026-12-18'
+SB5061:
+  hash: c6aa828b967b374348b0ca58d7e53fd8
+  checked: '2026-12-18'
+SB5105:
+  hash: 456b88a065f9ac0d0b09488b4045e5aa
+  checked: '2026-12-18'
+SB5117:
+  hash: 569718ef974e006a306f110c1fac81c0
+  checked: '2026-12-18'
+SB5135:
+  hash: 3dfdb1295d6351280665d4cc1b3f554d
+  checked: '2026-12-18'
+SB5154:
+  hash: 1b1bf12a8292f11d3a769fdc2abc0178
+  checked: '2026-12-18'
+SB5171:
+  hash: cd7dc70f4550910fcc89d5466ee7527b
+  checked: '2026-12-18'
+SB5225:
+  hash: 5c545e968630c24d52401eac6823707c
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2026-08-04'
+  text: |-
+    K-12 AI Literacy and Readiness Act of 2026
+
+    This bill authorizes states and local educational agencies (LEAs) to use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example, LEAs may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.
+SB5238:
+  hash: 4ce4a28028190d7967a4fb24ba8bf012
+  checked: '2026-12-18'
+SB5252:
+  hash: 0d30eb10a1f7eb63d96c4444385bd86a
+  checked: '2026-12-18'
+SB5307:
+  hash: 26ce74c1774dc2ab223af01b09509ac1
+  checked: '2026-12-18'
+SB5345:
+  hash: ca86de5333724e0e8115c5526fa7103c
+  checked: '2026-12-18'
+SB5358:
+  hash: 80a835269e86ced7f8bfef7d918d8d0a
+  checked: '2026-12-18'
+SB5382:
+  hash: '0094a560304c967a023148a3cb3f09e0'
+  checked: '2026-12-18'
+SB5417:
+  hash: 32db1c11ca5a26c3f422b9085d6a60ee
+  checked: '2026-12-18'
+SB5471:
+  hash: 0fa258bcc771210716ddc45120cc8d58
+  checked: '2026-12-18'
+SB5493:
+  hash: 81aa00c13c9a68832095f8577c8daeb3
+  checked: '2026-12-18'
+SB5518:
+  hash: 3ce7fb887c9e383d92df667385663291
+  checked: '2026-12-18'
+SB5541:
+  hash: b0f707008efff0dce7382520936c025f
+  checked: '2026-12-18'
+SB5576:
+  hash: 626060ae67564f75ae1f94b447882cbb
+  checked: '2026-12-18'
+SB5601:
+  hash: 75a95d489664ed12a09eb447a54c16cc
+  checked: '2026-12-18'
+SB5648:
+  hash: d5d9762f923daa7c399d4743bd212c54
+  checked: '2026-12-18'
+SB5664:
+  hash: '09f3af2dd55b1224d38c3ddbef56f546'
+  checked: '2026-12-18'
+SB5785:
+  hash: e1240a8f2344a07057a71fc79cc0b4ca
+  checked: '2026-12-18'
+SB5824:
+  hash: 299b9d7e2cd31fdf42fe2f84dbfbe4bc
+  checked: '2026-12-18'
+SB5856:
+  hash: d61981bac1fbda6be5c0f279737534a7
+  checked: '2026-12-18'
+SB5886:
+  hash: '08d009884a4e705a4bbfd4dd6a5ca096'
+  checked: '2026-12-18'
+SB5889:
+  hash: 745706216e133abe916e9e620862c740
+  checked: '2026-12-18'
+SB5894:
+  hash: f822f388e7a9de54cf6440b15f6b0a63
+  checked: '2026-12-18'
+SB5896:
+  hash: 37368944cfe812d383d363dbd34e9578
+  checked: '2026-12-18'
+SB5927:
+  hash: c456a419620c49d881d08e84bc75493f
+  checked: '2026-12-18'
+SB5932:
+  hash: a79e0e7c0936816d6ea87f292a97bde9
+  checked: '2026-12-18'
+SB5950:
+  hash: 7fb68fb9fc1ed899d0a73918d5d2a678
+  checked: '2026-12-18'
+SB5953:
+  hash: d109464cc033e56e344520c610c96ba0
+  checked: '2026-12-18'

@@ -521,6 +521,8 @@ bills:
     party: D
     state: IL
     district: 2
+  topics:
+  - Transparency/Oversight
 - number: HB1734
   title: Preventing Deep Fake Scams Act
   summary: To establish the Task Force on Artificial Intelligence in the Financial
@@ -639,6 +641,8 @@ bills:
     party: D
     state: PR
     district: 0
+  topics:
+  - Deepfakes
 - number: HB1770
   title: AI for Consumer Product Safety Act
   summary: To direct the Consumer Product Safety Commission to establish a pilot program
@@ -2451,6 +2455,8 @@ bills:
     party: R
     state: NE
     district: 3
+  topics:
+  - Government Use
 - number: HB5022
   title: No Advanced Chips for the CCP Act of 2025.
   summary: To require congressional approval for the export of advanced artificial
@@ -7882,6 +7888,8 @@ bills:
     party: D
     state: NV
     district: 4
+  topics:
+  - Government Use
 - number: HB9506
   title: To amend the National Artificial Intelligence Initiative Act of 2020 to require
     the Director of the Office of Science and Technology Policy to establish a prize

@@ -1080,6 +1080,8 @@ bills:
     party: D
     state: CA
     district: 52
+  topics:
+  - Defense
 - number: HB5148
   title: United States–Israel Artificial Intelligence Center Act
   summary: To establish the United States-Israel Artificial Intelligence Center to
@@ -1962,6 +1964,10 @@ bills:
     party: R
     state: OH
     district: 0
+  topics:
+  - Government Use
+  - Automated Decision-Making
+  - Privacy
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the

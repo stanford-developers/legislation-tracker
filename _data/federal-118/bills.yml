@@ -7417,6 +7417,8 @@ bills:
     party: R
     state: AK
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB4674
   title: Content Origin Protection and Integrity from Edited and Deepfaked Media Act
     of 2024

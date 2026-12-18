@@ -381,6 +381,28 @@ def fetch_ca_digests(settings, records, summaries)
   puts "Legislative Counsel's Digests: #{fetched} new or amended." if fetched.positive?
 end
 
+# One bill's latest CRS summary as a summaries entry (no text if it has
+# none yet), or nil if the request fails.
+def crs_summary(congress, r)
+  number = r["bill_number"]
+  type = CONGRESS_TYPES[number[/\A[A-Z]+/]] or return nil
+  uri = URI("#{CONGRESS_API}/#{congress}/#{type}/#{number[/\d+/]}/summaries")
+  uri.query = URI.encode_www_form(format: "json", api_key: CONGRESS_KEY)
+  response = Net::HTTP.get_response(uri)
+  # Never echo the URL: it carries the key.
+  return warn("  #{number}: congress.gov HTTP #{response.code}") unless response.is_a?(Net::HTTPSuccess)
+
+  latest = Array(JSON.parse(response.body)["summaries"]).max_by { |s| [s["actionDate"].to_s, s["updateDate"].to_s] }
+  entry = { "hash" => r["change_hash"], "checked" => Date.today.to_s }
+  return entry unless latest
+
+  entry.merge("source" => "CRS summary", "version" => latest["actionDesc"], "date" => latest["actionDate"],
+              "text" => plain_text(latest["text"]))
+rescue StandardError => e
+  warn "  #{number}: congress.gov failed (#{e.class})"
+  nil
+end
+
 def fetch_crs_summaries(settings, records, summaries)
   congress = ((Integer(settings["session"]) - 1789) / 2) + 1
   due = records.select do |r|
@@ -390,27 +412,25 @@ def fetch_crs_summaries(settings, records, summaries)
   return if due.empty?
   return if CONGRESS_KEY.empty?
 
+  # congress.gov answers slowly (seconds a request), so a few at a time; its
+  # limit is 5,000 an hour.
   fetched = 0
-  due.each do |r|
-    number = r["bill_number"]
-    type = CONGRESS_TYPES[number[/\A[A-Z]+/]] or next
-    uri = URI("#{CONGRESS_API}/#{congress}/#{type}/#{number[/\d+/]}/summaries")
-    uri.query = URI.encode_www_form(format: "json", api_key: CONGRESS_KEY)
-    response = Net::HTTP.get_response(uri)
-    # Never echo the URL: it carries the key.
-    next warn("  #{number}: congress.gov HTTP #{response.code}") unless response.is_a?(Net::HTTPSuccess)
+  queue = Queue.new
+  due.each { |r| queue << r }
+  lock = Mutex.new
+  Array.new([4, due.size].min) do
+    Thread.new do
+      while (r = (queue.pop(true) rescue nil))
+        entry = crs_summary(congress, r)
+        next unless entry
 
-    latest = Array(JSON.parse(response.body)["summaries"]).max_by { |s| [s["actionDate"].to_s, s["updateDate"].to_s] }
-    entry = { "hash" => r["change_hash"], "checked" => Date.today.to_s }
-    if latest
-      entry.merge!("source" => "CRS summary", "version" => latest["actionDesc"], "date" => latest["actionDate"],
-                   "text" => plain_text(latest["text"]))
-      fetched += 1
+        lock.synchronize do
+          fetched += 1 if entry["text"]
+          summaries[r["bill_number"]] = (summaries[r["bill_number"]] || {}).merge(entry)
+        end
+      end
     end
-    summaries[number] = (summaries[number] || {}).merge(entry)
-  rescue StandardError => e
-    warn "  #{number}: congress.gov failed (#{e.class})"
-  end
+  end.each(&:join)
   puts "CRS summaries: checked #{due.size} bills, #{fetched} have one."
 end
 

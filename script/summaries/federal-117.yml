@@ -1,0 +1,657 @@
+# Official summaries of the federal-117 bills, whose keywords tag a bill its
+# title and summary leave with no topic. Fetched by script/update.rb (see
+# "Official summaries" there); don't edit by hand.
+---
+HB2154:
+  hash: d4da699c6d591a70578f3a1063160e4b
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-03-23'
+  text: |-
+    Protecting Americans from Dangerous Algorithms Act
+
+    This bill limits a social media company's immunity from liability if it promotes certain content on its platform.
+
+    Specifically, the bill removes this immunity from a social media company with more than 10 million monthly users if it utilizes an algorithm, model, or other computational process to amplify or recommend content to a user that is directly relevant to a claim involving (1) interference with civil rights, (2) neglect to prevent interference with civil rights, or (3) acts of international terrorism.
+HB2438:
+  hash: 2823bd4d2e402d2241c2b24feafc733c
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-04-08'
+  text: |-
+    Justice in Forensic Algorithms Act of 2021 This bill establishes a federal framework to govern the use of computational forensic software. The term computational forensic software means software that relies on an automated computational process to assess evidence in a criminal investigation (e.g., facial recognition technology).
+
+    The framework contains various elements, including the following:
+HB2989:
+  hash: 06d15a3cdc9a1166411b4b6d64ec7145
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Passed House
+  date: '2021-10-25'
+  text: |-
+    Financial Transparency Act of 2021
+
+    This bill requires federal financial regulatory agencies to adopt specified data standards with respect to format, searchability, and transparency.
+
+    The bill also decreases, beginning September 30, 2031, the cap on the surplus funds of the Federal Reserve banks. (Amounts exceeding this cap are deposited in the general fund of the Treasury.)
+HB3611:
+  hash: a669461216224a195832e0abdc78f032
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-05-28'
+  text: |-
+    Algorithmic Justice and Online Platform Transparency Act
+
+    This bill establishes requirements for certain commercial online platforms (e.g., social media sites) that withhold or promote content through algorithms and related computational processes that use personal information.
+
+    The platforms must
+
+    If a platform uses algorithms to publish or sell advertising, it must maintain a library of the advertisements. The Federal Trade Commission must also adopt rules concerning deceptive advertising.
+
+    A platform's chief executive officer or other senior officer must certify compliance with disclosure requirements.
+
+    Additionally, platforms may not (1) employ algorithms or other design features that result in discrimination or similar harms based on demographic or biometric factors, or (2) process information such that it impairs voting rights. Further, users of a platform may not violate civil rights laws using the platform's algorithms.
+
+    The bill prohibits waivers or other methods that limit rights under the bill; provides whistleblower protections for individuals who report violations; and authorizes enforcement by specified federal agencies, states, and private individuals.
+
+    The bill also provides funding for an interagency task force to study the discriminatory use of personal information by platforms' algorithms.
+HB3723:
+  hash: e3f9474b145b7d99180d698a2c72d44a
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Passed House
+  date: '2021-06-23'
+  text: 'Consumer Safety Technology Act This bill requires various agencies to explore the use of emerging technologies in the context of consumer products and safety. First, the Consumer Product Safety Commission must consult with relevant stakeholders, such as data scientists and product manufacturers, and use artificial intelligence in a pilot program for a least one of the following processes: (1) tracking trends in injuries involving consumer products, (2) identifying consumer product hazards, (3) monitoring the sale of recalled consumer products, or (4) identifying consumer products that do not meet specified importation requirements related to product safety.'
+HB3844:
+  hash: 8bebb4859a9a982e978fea7013b01ed9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-06-11'
+  text: |-
+    Fellowships and Traineeships for Early-Career AI Researchers Act
+
+    This bill directs the National Science Foundation (NSF) to award grants and fellowships to support students and researchers in fields related to artificial intelligence.
+
+    Specifically, the NSF must award grants to institutions of higher education to establish traineeship programs for graduate students who pursue artificial intelligence-related research leading to a masters or doctorate degree. Among other things, an institution of higher education shall use such grant funds to (1) provide traineeships to students who are pursuing research in artificial intelligence leading to a masters or doctorate degree; and (2) establish scientific internship programs for students receiving traineeships in artificial intelligence at for-profit institutions, nonprofit research institutions, or government laboratories.
+
+    The NSF shall award fellowships to masters and doctoral students and postdoctoral researchers at institutions of higher education who are pursuing degrees or research in artificial intelligence and related fields, including in the field of technology ethics.
+HB4468:
+  hash: 4ffd40aa629aad9c665d1d3a4f93dd27
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-07-16'
+  text: |-
+    Artificial Intelligence for Agency Impact Act or the AI for Agency Impact Act
+
+    This bill requires each federal agency to establish and implement an artificial intelligence (AI) strategy, objectives, and metrics plan.
+
+    Each plan shall include
+HB4469:
+  hash: ead28bac2be2076db0b6e186980fee4c
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-07-16'
+  text: |-
+    AI in Counterterrorism Oversight Enhancement Act
+
+    This bill expands the responsibilities of the Privacy and Civil Liberties Oversight Board to include oversight of the use of artificial intelligence (AI) in counterterrorism and addresses related issues.
+
+    Specifically, the board must continually review any AI-enabled technologies used in counterterrorism efforts and determine whether such technologies protect privacy and civil liberties and adhere to relevant policies.
+
+    The bill also expands the board's authorities to access or subpoena information to include information about AI-enabled technologies used for counterintelligence, such as the training and testing processes for such technologies.
+
+    Furthermore, the bill expands the responsibilities of privacy and civil liberties officers to include responsibilities related to AI-enabled technologies used in counterterrorism. (Currently, the statute requires certain departments and agencies, including the Department of Justice and the Office of the Director of National Intelligence, to each designate one senior officer as a privacy and civil liberties officer to provide certain information to the board.)
+HB4521:
+  hash: cc63a6bfd9010f5f062fbe81df20efe9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Passed Senate
+  date: '2022-03-28'
+  text: |-
+    United States Innovation and Competition Act of 2021
+
+    This bill addresses U.S. technology and communications, foreign relations and national security, domestic manufacturing, education, trade, and other matters.
+
+    Among other provisions, the bill
+HB4985:
+  hash: 49d3bd8a7de76945628a3f123af4acc7
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-08-06'
+  text: |-
+    Digital Defense Leadership Act
+
+    This bill addresses and implements various programs and policies related to artificial intelligence and emerging technologies for national defense, including by requiring the President to transmit to Congress a national strategy relating to the global information domain and requiring the development of new federal and military career positions related to artificial intelligence and software development.
+HB5148:
+  hash: 1ab420755127d1574480f13681dea857
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-09-03'
+  text: |-
+    United States–Israel Artificial Intelligence Center Act
+
+    This bill requires the Department of State to establish the United States–Israel Artificial Intelligence Center to leverage the experience, knowledge, and expertise of institutions of higher education and private sector entities in the United States and Israel to develop more robust research and development cooperation in specified areas (e.g., machine learning, object detection, and speech recognition).
+HB5467:
+  hash: 185804d82cbf19db2525a7f24e25d1c1
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-09-30'
+  text: |-
+    Healthy Technology Act of 2021
+
+    This bill establishes that artificial intelligence (AI) or machine learning technology may be eligible to prescribe drugs.
+
+    Currently, certain drugs may be dispensed only upon a prescription provided by a practitioner licensed by law to administer the drug. Under this bill, an AI or machine learning technology may qualify as such a prescribing practitioner if the technology is (1) authorized by state law to prescribe the drug involved; and (2) approved, cleared, or authorized under certain federal provisions pertaining to medical devices and products.
+HB5921:
+  hash: 11b4c307338d2144cbf2d3e1d63574bc
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2021-11-09'
+  text: |-
+    Filter Bubble Transparency Act This bill establishes requirements for large online platforms that use algorithms applying artificial intelligence or machine learning to user-specific data to determine the manner in which content is displayed to users. Specifically, if an online platform applies such techniques to user-specific data that is not expressly provided by the user, the platform must (1) notify users that the platform uses such data, and (2) make a version of the platform available that uses only user-specific data that has been expressly provided by the user and which enables users to switch between the two platforms.
+
+    These requirements do not apply to search engines operated by downstream providers with fewer than 1,000 employees and that have an agreement to access an index of web pages from an upstream provider. However, the bill requires such upstream providers to make their algorithm available to downstream providers as part of such an agreement.
+HB6553:
+  hash: 5d2babf8805cfb91433ce0d1499456ad
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-02-01'
+  text: |-
+    Artificial Intelligence Job Opportunities and Background Summary Act of 2022 or the AI JOBS Act of 2022
+
+    This bill requires the Department of Labor to prepare and submit to Congress a report on artificial intelligence and its impact on the workforce.
+HB6580:
+  hash: a24dfb1ae06fcf607a2ee0cfd72fa3a2
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-02-03'
+  text: Algorithmic Accountability Act of 2022 This bill requires certain businesses that use automated decision systems to make critical decisions to study and report about the impact of those systems on consumers. Critical decisions include those that have a significant effect on a consumer's life such as the cost or availability of health care, housing, educational opportunities, or financial services. The Federal Trade Commission (FTC), in consultation with relevant stakeholders, must issue regulations to implement the bill. The bill provides for enforcement by the FTC and specified state officials. Further, the bill establishes a Bureau of Technology to advise the FTC about the technological aspects of its functions.
+HB7296:
+  hash: c777eaabea1491dc1d7ee46810f41ccf
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-03-30'
+  text: |-
+    Government Ownership and Oversight of Data in Artificial Intelligence Act of 2022 or the GOOD AI Act of 2022
+
+    This bill directs the Office of Management and Budget to (1) incorporate specified considerations and principles, and the input of specified individuals and entities, in developing an update of guidance for federal agency use of artificial intelligence; and (2) establish an Artificial Intelligence Hygiene Working Group.
+HB7683:
+  hash: aedc1f1cfd713a2f8febd3cf124902b8
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-05-06'
+  text: |-
+    Artificial Intelligence Training for the Acquisition Workforce Act or the AI Training Act
+
+    This bill requires the Office of Management and Budget (OMB) to establish or otherwise provide an artificial intelligence (AI) training program for the acquisition workforce of executive agencies (e.g., those responsible for program management or logistics), with exceptions.
+
+    The purpose of the program is to ensure that the workforce has knowledge of the capabilities and risks associated with AI.
+
+    The OMB must (1) update the program at least every two years, and (2) ensure there is a way to understand and measure the participation of the workforce and to receive and consider feedback from program participants.
+HB7776:
+  hash: 63cac7a166268d443c9c473640337a24
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Public Law
+  date: '2022-12-23'
+  text: |-
+    James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
+
+    This act authorizes defense-related activities and addresses a wide variety of other issues.
+
+    DIVISION A--DEPARTMENT OF DEFENSE AUTHORIZATIONS
+
+    This division establishes end strengths for the branches of the Armed Forces for FY2023, authorizes various defense-related activities for FY2023, and addresses other issues.
+
+    For example, this division
+
+    DIVISION B--MILITARY CONSTRUCTION AUTHORIZATIONS
+
+    Military Construction Authorization Act for Fiscal Year 2023
+
+    This division authorizes specified military construction and land acquisition projects and addresses related issues. Specifically, the division authorizes projects for the Army, the Navy, the Air Force, the reserve components of such branches, and the DOD agencies. The division also authorizes DOD to make certain contributions for NATO construction and to engage in land acquisition projects.
+
+    Other provisions in this division include
+
+    DIVISION C--DEPARTMENT OF ENERGY NATIONAL SECURITY AUTHORIZATIONS AND OTHER AUTHORIZATIONS
+
+    This division authorizes various FY2023 activities of the Department of Energy (DOE) and the U.S. Maritime Administration.
+
+    DOE activities authorized under this division include
+
+    The division also (1) requires the GAO to brief Congress on DOE's national security requirements plan for unencumbered uranium; (2) makes permanent a prohibition against national security laboratories using DOE research and development funds for administrative overhead costs; (3) eliminates a cap on the number of full-time equivalent NNSA employees; (4) prohibits the NNSA from reconverting or retiring a W76-2 warhead unless the NNSA certifies that, among other things, Russia and China do not have naval capabilities similar to the W76-2; and (5) reauthorizes the Defense Nuclear Facilities Safety Board and authorizes certain functions even after the board loses a quorum.
+
+    Furthermore, the division addresses various maritime-related issues, including
+
+    DIVISION D--FUNDING TABLES
+
+    This division establishes amounts authorized for various projects, programs, and activities, subject to the availability of appropriations.
+
+    DIVISION E--NON-DEPARTMENT OF DEFENSE MATTERS
+
+    This division addresses various issues including veterans affairs, inspectors general independence, foreign affairs, financial data transparency, and immigration.
+
+    This division establishes various requirements relating to Vet Centers at the Department of Veterans Affairs, such as (1) evaluating the productivity expectations for readjustment counselors, (2) ensuring that such counselors have opportunities to provide systemic feedback on the centers, and (3) developing and implementing staffing models.
+
+    This division also establishes a pilot program to provide grants to eligible entities to combat food insecurity among veterans and their family members.
+
+    The division establishes various requirements relating to placing an inspector general on non-duty status, such as requiring the President to provide to Congress in writing a substantive explanation of the detailed and case-specific reasons for the status change.
+
+    The division also establishes that certain illnesses and diseases shall be presumed to be work-related causes of disability or death for federal employees in fire protection activities.
+
+    This division also requires the Office of Personnel Management to establish and maintain a public website listing the occupant of each policy and supporting position in the federal government.
+
+    The division also reauthorizes through FY2027 a Department of Health and Human Services program to award grants to states to maintain programs related to assistive technology (technology to assist individuals with disabilities), and modifies various aspects of the program.
+
+    Furthermore, this division addresses various issues related to Taiwan. For example, the division (1) authorizes certain assistance to Taiwan, including Foreign Military Financing loans, loan guarantees, International Military Education and Training programs, and defense articles; (2) requires U.S. officials, including representatives to the United Nations, to actively support Taiwan's meaningful participation in international organizations; and (3) establishes a program to offer fellowships in Taiwan for eligible U.S. government employees.
+
+    This division also establishes interagency task forces to oversee and facilitate U.S. government efforts to respond to (1) the government of China's coercive economic policies, and (2) efforts by China's government to censor or intimidate U.S. persons (individuals or entities) in the United States.
+
+    This division addresses other issues concerning foreign relations. For example, the division
+
+    This division also establishes open data requirements for Treasury, the Securities and Exchange Commission, the Federal Deposit Insurance Corporation, the Office of the Comptroller of the Currency, the Consumer Financial Protection Bureau, the Federal Reserve System, the National Credit Union Administration, and the Federal Housing Finance Agency. For example, all public data assets published by these agencies must be (1) available as an open government data asset, (2) freely available for download, (3) in a human-readable format, and (4) accessible via an application programming interface where appropriate.
+
+    The division also addresses other issues, including by
+
+    DIVISION F--INTELLIGENCE AUTHORIZATION ACT FOR FISCAL YEAR 2023
+
+    Intelligence Authorization Act for Fiscal Year 2023
+
+    This division authorizes for FY2023 the federal government's intelligence-related activities and addresses related issues.
+
+    For example, the division
+
+    DIVISION G--HOMELAND SECURITY
+
+    This division modifies programs and activities related to the Department of Homeland Security (DHS) and addresses other issues.
+
+    For example, this division
+
+    This division also requires actions related to AI technologies. DHS must issue policies and procedures related to acquiring and using AI technologies. The Office of the Inspector General of DHS must identify training and investments needed to enable the office to continually advance its understanding of AI systems and develop best practices related to AI.
+
+    The division also requires the Office of Management and Budget to (1) develop initial means to address privacy protection issues related to AI systems, (2) require agencies to maintain information about AI used by the agency, and (3) initiate pilot programs for four new use cases for AI-enabled systems.
+
+    The Government Publishing Office must establish a website that allows the public to obtain electronic copies of congressionally mandated reports.
+
+    The Federal Emergency Management Agency must maintain the capability to help states, local governments, and Indian tribal governments build community resilience to technological hazards and related emerging threats.
+
+    DIVISION H--WATER RESOURCES
+
+    Water Resources Development Act of 2022
+
+    This division reauthorizes, deauthorizes, and modifies various water resources projects, provides for specified studies related to such projects, and addresses other issues.
+
+    For example, this division
+
+    DIVISION I--DEPARTMENT OF STATE AUTHORIZATIONS
+
+    Department of State Authorization Act of 2022
+
+    This division addresses issues related to the State Department and foreign affairs.
+
+    This division addresses the U.S. nationals who are detained abroad. Specifically, the division (1) requires the State Department to notify Congress of credible cases of such incidents, (2) establishes the position of Family Engagement Coordinator to coordinate communication with the family members of a detained individual, and (3) authorizes the State Department to pay rewards for information that prevents or resolves such cases.
+
+    The division also addresses issues relating to State Department personnel issues. For example, the division
+
+    This division also addresses cybersecurity and internet issues. For example, the division
+
+    The division also
+
+    DIVISION J--OCEANS AND ATMOSPHERE
+
+    This division addresses issues related to the oceans and the atmosphere.
+
+    The division reauthorizes the Coral Reef Conservation Act of 2000 through FY2027 and modifies the act. For example, the division
+
+    The division also addresses other issues relating to coral reefs. For example, the division
+
+    The division also addresses other related issues. For example, the division
+
+    DIVISION K--DON YOUNG COAST GUARD AUTHORIZATION ACT OF 2022
+
+    Don Young Coast Guard Authorization Act of 2022
+
+    This division establishes end-of-year strengths for the Coast Guard for FY2022 and FY2023, authorizes various Coast Guard activities, and addresses other issues.
+
+    For example, this division
+HB7811:
+  hash: eff3fe79ac3efa7a9257de9fb71d0517
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-05-18'
+  text: |-
+    AI for National Security Act
+
+    This bill modifies policy related to the Department of Defense enterprise-wide procurement of cyber data products and services, including by providing for the use of artificial intelligence-based endpoint security that prevents cyber-attacks and does not require constant internet connectivity to function.
+HB7900:
+  hash: c70058581c34800c9273012ca2938836
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Passed House
+  date: '2022-07-14'
+  text: |-
+    National Defense Authorization Act for Fiscal Year 2023
+
+    This bill authorizes Department of Defense (DOD) activities for FY2023 and addresses other issues.
+
+    For example, the bill
+HB8160:
+  hash: de87991bed18b11c569c9d226db38d1b
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-06-21'
+  text: |-
+    Political Bias In Algorithm Sorting Emails Act of 2022 or the Political BIAS Emails Act of 2022
+
+    This bill makes it unlawful for commercial email service providers to use a filtering algorithm to apply a label to an email sent to an email account from a political campaign unless the owner or user of the account took action to apply such label.
+HB9508:
+  hash: b8fd9c3a0651c558b5e1d11e210a49be
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-12-13'
+  text: |-
+    Averting the National Threat of Internet Surveillance, Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist Party Act or the ANTI-SOCIAL CCP Act
+
+    This bill requires the President to impose property-blocking sanctions on TikTok, its parent company ByteDance Ltd., and larger social media companies with ties to certain foreign countries.
+
+    Specifically, the sanctions shall apply if the relevant property interests are (1) in the United States; or (2) in the possession or control of a U.S. person, if blocking the transaction is necessary to prevent the company's commercial operation in the United States.
+
+    These sanctions shall also apply to larger social media companies involved with countries or persons (entities or individuals) of concern, generally defined as any foreign government or person engaged in activities adverse to U.S. security and safety and includes specific countries such as China, Russia, and North Korea. For the purposes of this bill, a person of concern also includes private companies and individuals domiciled in a country of concern and subject to the substantial influence of the government.
+
+    Specifically, in addition to TikTok and ByteDance, the sanctions shall apply to any social media company
+HB9631:
+  hash: 367217bc46f9c72bd23ba27822cf02ed
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-12-20'
+  text: |-
+    Preventing Deepfakes of Intimate Images Act
+
+    This bill makes it a crime to intentionally disclose a digital depiction that has been altered using artificial intelligence or similar technology of an individual engaging in sexually explicit conduct.
+HB9678:
+  hash: e18271c433856ee20db86658f6700f0a
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in House
+  date: '2022-12-22'
+  text: |-
+    Earth Act of 2022
+
+    This bill addresses climate change by establishing requirements concerning renewable energy, zero emission vehicles, regenerative agriculture, and tax incentives related to climate transition costs. Specifically, the bill requires that by 2030, 100% of
+
+    The Department of Energy (DOE), the Department of Transportation, and the Department of Agriculture (USDA) must create grants to pay up to 50% of the costs of meeting those requirements.
+
+    DOE must also issue regulations regarding the sourcing, recycling, and disposal of materials used to manufacture renewable energy sources (e.g., equipment that stores renewable energy). The goals of the regulations must be to (1) eliminate the use of rare earth metals in the manufacture of those sources, and (2) ensure the recycling of all such materials.
+
+    USDA must issue regulations that (1) require the reduction of greenhouse gas emissions resulting from certain land or livestock corporations, and (2) ensure the well-being of animals raised for human consumption or the production of dairy products.
+
+    The bill also provides tax incentives for electric suppliers, vehicle manufacturers, and such corporations to meet the requirements established by this bill by allowing them to double certain tax deductions for qualified capital climate transitions costs.
+SB1257:
+  hash: 0e9fc7ead3703511e8ae09c6493f9c05
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-04-20'
+  text: |-
+    AI Scholarship-for-Service Act
+
+    This bill establishes a federal artificial intelligence (AI) scholarship-for-service program to recruit and train AI professionals to lead and support AI in federal, state, local, and tribal governments.
+
+    Specifically, the National Science Foundation must establish criteria to designate qualified institutions of higher education (IHEs) as eligible to participate in the program. Such criteria must include (1) measures of an IHE's demonstrated excellence in the education of students in AI; and (2) measures of an IHE's ability to attract and retain a diverse and nontraditional student population in science, technology, engineering, and mathematics.
+
+    Further, the program must (1) provide scholarships through qualified IHEs to students who are enrolled in programs of study related to AI, (2) provide scholarship recipients with internship opportunities, (3) prioritize the employment placement of scholarship recipients in executive agencies, (4) identify opportunities to promote multidisciplinary programs of study that integrate basic or advanced AI training with other fields of study, and (5) support education research programs to train AI researchers and practitioners.
+
+    Additionally, the post-award employment obligations of a scholarship recipient must include three years of work for an executive agency; Congress; an interstate agency; a state, local, or tribal government; or a government-affiliated nonprofit that is considered to be critical infrastructure. A scholarship recipient who completes less than the required three years of service must repay the scholarship, or the scholarship must be treated as a Federal Direct Unsubsidized Stafford Loan that is subject to repayment.
+SB1353:
+  hash: 75fd9675cc29ec7d074526e9c9b6d5e8
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2022-12-19'
+  text: |-
+    Advancing American AI Act
+
+    This bill requires specified federal agencies to take steps to promote artificial intelligence (AI) while aligning with U.S. values, such as the protection of privacy, civil rights, and civil liberties. For example, the Department of Homeland Security (DHS) must issue policies and procedures for DHS related to the acquisition and use of AI and considerations for risks and impacts related to AI-enabled systems.
+SB1705:
+  hash: d9e6de2993f308fe1bf949fc52fe9dcc
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-05-19'
+  text: |-
+    Artificial Intelligence Capabilities and Transparency Act of 2021 or the AICT Act of 2021
+
+    This bill addresses artificial intelligence capabilities related to national defense and security.
+
+    The bill requires the Department of Defense (DOD) to designate a chief digital recruiting officer within the Office of the Under Secretary of Defense for Personnel and Readiness to oversee a digital recruiting office. The office must be responsible for (1) identifying DOD needs for specific types of digital talent, (2) recruiting technologists, (3) integrating federal scholarship for service programs into DOD civilian recruiting, and (4) partnering with human resource teams in the military services and DOD components to use direct-hire authorities to accelerate hiring. The Office of the Director of National Intelligence and the Department of Energy must also designate chief digital recruiting officers to be responsible for the same objectives in those departments.
+
+    DOD must carry out a pilot program to assess the feasibility and advisability of establishing the Artificial Intelligence Development and Prototyping Fund.
+
+    DOD must plan for the development of a modern digital ecosystem to enable development, testing, fielding, and continuous update of artificial intelligence-powered applications at speed and scale from headquarters to the tactical edge.
+
+    The National Institute of Standards and Technology within the Department of Commerce must establish a program to provide accreditation to organizations that are determined to be competent at evaluating the specified effects of artificial intelligence systems used by persons in DOD, an element of the intelligence community, or the Federal Bureau of Investigation.
+SB1776:
+  hash: 979a4a2c3a0b1a257b1ec8657cd27f8f
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-05-20'
+  text: |-
+    Artificial Intelligence for the Military Act of 2021
+
+    This bill requires the implementation of training and education related to emerging technologies and artificial intelligence for certain military personnel.
+
+    The bill requires expansion of the curriculum for military junior leader education to incorporate training material related to focuses that include problem definition and curation and a conceptual understanding of the artificial intelligence life cycle. Such training and education should include the use of existing artificial intelligence-enabled systems and tools.
+
+    The Department of Defense (DOD) must ensure that the curriculum for professional military education is revised in each of the military services to incorporate periodic courses on militarily significant emerging technologies.
+
+    DOD must establish a short course on emerging technologies for general and flag officers and senior executive-level civilian leaders. The course must be taught on an iterative, two-year cycle and address the most recent and relevant technologies and the application of these technologies to military and business outcomes in DOD.
+
+    DOD must ensure that the military services code appropriate billets to be filled by emerging technology-qualified officers and develop a process for qualification of officers in emerging technologies.
+
+    The process for qualifying officers for emerging technology-coded billets must be modeled on a streamlined version of the joint qualification process and may include credit for serving in emerging technology-focused (1) fellowships, (2) talent exchanges, (3) government positions, and (4) education courses.
+SB1896:
+  hash: eb978bd34de35935efe968e8287b1bfb
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-05-27'
+  text: |-
+    Algorithmic Justice and Online Platform Transparency Act
+
+    This bill establishes requirements for certain commercial online platforms (e.g., social media sites) that withhold or promote content through algorithms and related computational processes that use personal information.
+
+    The platforms must
+
+    If a platform uses algorithms to publish or sell advertising, it must maintain a library of the advertisements. The Federal Trade Commission must also adopt rules concerning deceptive advertising.
+
+    A platform's chief executive officer or other senior officer must certify compliance with disclosure requirements.
+
+    Additionally, platforms may not (1) employ algorithms or other design features that result in discrimination or similar harms based on demographic or biometric factors, or (2) process information such that it impairs voting rights. Further, users of a platform may not violate civil rights laws using the platform's algorithms.
+
+    The bill prohibits waivers or other methods that limit rights under the bill; provides whistleblower protections for individuals who report violations; and authorizes enforcement by specified federal agencies, states, and private individuals.
+
+    The bill also provides funding for an interagency task force to study the discriminatory use of personal information by platforms' algorithms.
+SB2024:
+  hash: b0265904fe1dd3282bbb1d17c9ad0832
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-06-10'
+  text: |-
+    Filter Bubble Transparency Act This bill establishes requirements for large online platforms that use algorithms applying artificial intelligence or machine learning to user-specific data to determine the manner in which content is displayed to users. Specifically, if an online platform applies such techniques to user-specific data that is not expressly provided by the user, the platform must (1) notify users that the platform uses such data, and (2) make a version of the platform available that uses only user-specific data that has been expressly provided by the user and which enables users to switch between the two platforms.
+
+    These requirements do not apply to search engines operated by downstream providers with fewer than 1,000 employees and that have an agreement to access an index of web pages from an upstream provider. However, the bill requires such upstream providers to make their algorithm available to downstream providers as part of such an agreement.
+SB2120:
+  hash: dcf4e4bb5f2480b99c7d225832f4b794
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-06-17'
+  text: |-
+    United States–Israel Artificial Intelligence Center Act
+
+    This bill requires the Department of State to establish the United States–Israel Artificial Intelligence Center to leverage the experience, knowledge, and expertise of institutions of higher education and private sector entities in the United States and Israel to develop more robust research and development cooperation in specified areas (e.g., machine learning, object detection, and speech recognition).
+SB2551:
+  hash: 9e36628824cb563a0448e0449235cff8
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Public Law
+  date: '2022-10-17'
+  text: |-
+    Artificial Intelligence Training for the Acquisition Workforce Act or the AI Training Act
+
+    This bill requires the Office of Management and Budget (OMB) to establish or otherwise provide an artificial intelligence (AI) training program for the acquisition workforce of executive agencies (e.g., those responsible for program management or logistics), with exceptions.
+
+    The purpose of the program is to ensure that the workforce has knowledge of the capabilities and risks associated with AI.
+
+    The OMB must (1) update the program at least every two years, and (2) ensure there is a way to understand and measure the participation of the workforce and to receive and consider feedback from program participants.
+SB2559:
+  hash: 239e7e46a88a32e0426ad31cc96ba8ea
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2022-05-24'
+  text: |-
+    Deepfake Task Force Act
+
+    This bill requires the Department of Homeland Security to coordinate with the White House Office of Science and Technology Policy to temporarily establish the National Deepfake Provenance Task Force.
+
+    Comprised of federal and nonfederal stakeholders, the task force must address threats posed by digital content forgeries (i.e., digital audio, images, and text fabricated or manipulated using artificial intelligence, machine learning, and other emerging technologies with the intent to mislead). The task force's activities include developing a plan to reduce the proliferation of digital content forgeries.
+
+    The task force terminates 90 days after submitting its final report.
+SB2904:
+  hash: 554e6b0a0d3041275659a849c1618095
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-09-30'
+  text: |-
+    Department of Defense Artificial Intelligence Metrics Act of 2021
+
+    This bill requires the Department of Defense (DOD) to review the potential applications of artificial intelligence and digital technology to DOD platforms, processes, and operations. The bill also requires DOD to establish performance objectives and accompanying metrics for the incorporation of artificial intelligence and digital readiness into such platforms, processes, and operations.
+SB3029:
+  hash: f3b32149826acc60ad26bb8c4d503d6d
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-10-20'
+  text: |-
+    Protecting Americans from Dangerous Algorithms Act
+
+    This bill limits a social media company's immunity from liability if it promotes certain content on its platform.
+
+    Specifically, the bill removes this immunity from a social media company with more than 10 million monthly users if it utilizes an algorithm, model, or other computational process to amplify or recommend content to a user that is directly relevant to a claim involving (1) interference with civil rights, (2) neglect to prevent interference with civil rights, or (3) acts of international terrorism.
+SB3035:
+  hash: aa16e5e8e8d225babeff9d85a5deb999
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Reported to Senate
+  date: '2022-02-28'
+  text: |-
+    Government Ownership and Oversight of Data in Artificial Intelligence Act of 2021 or the GOOD AI Act of 2021
+
+    This bill directs the Office of Management and Budget to (1) incorporate specified considerations and principles, and the input of specified individuals and entities, in developing an update of guidance for federal agency use of artificial intelligence; and (2) establish an Artificial Intelligence Hygiene Working Group.
+SB3175:
+  hash: dc47f014efd36273809ec775e6ae8fd9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2021-11-04'
+  text: |-
+    Advancing American Artificial Intelligence Innovation Act of 2021
+
+    This bill requires the Department of Defense (DOD) to implement a pilot program to assess the feasibility and advisability of establishing data libraries for developing and enhancing artificial intelligence capabilities to ensure that DOD is able to procure optimal artificial intelligence and machine learning software capabilities.
+
+    DOD must brief the congressional defense committees on the implementation of this pilot program.
+SB3572:
+  hash: 4b317144d81a819ae64285ead2899dae
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-02-03'
+  text: Algorithmic Accountability Act of 2022 This bill requires certain businesses that use automated decision systems to make critical decisions to study and report about the impact of those systems on consumers. Critical decisions include those that have a significant effect on a consumer's life such as the cost or availability of health care, housing, educational opportunities, or financial services. The Federal Trade Commission (FTC), in consultation with relevant stakeholders, must issue regulations to implement the bill. The bill provides for enforcement by the FTC and specified state officials. Further, the bill establishes a Bureau of Technology to advise the FTC about the technological aspects of its functions.
+SB3608:
+  hash: feb90396cd649921812e5194e7d17f88
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-02-09'
+  text: |-
+    Nudging Users to Drive Good Experiences on Social Media Act or the Social Media NUDGE Act
+
+    This bill requires social media platforms that have more than 20 million monthly active users to implement certain content-agnostic interventions to address social media addiction and the amplification or prioritization of certain content.
+
+    First, the National Science Foundation and the National Academy of Sciences, Engineering, and Medicine must conduct a study to identify reasonable content-agnostic interventions such as limits on account creation and content sharing. Second, the Federal Trade Commission (FTC) must issue regulations requiring social media platforms to implement appropriate interventions identified by the study.
+
+    The bill provides for enforcement of the requirements of this bill by the FTC.
+SB4295:
+  hash: 832e5ced727cb74de9d8d6d9353fc8d9
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-05-24'
+  text: |-
+    Financial Data Transparency Act of 2022
+
+    This bill requires federal financial regulatory agencies to adopt specified data standards with respect to format, searchability, and transparency.
+
+    The bill also decreases, beginning September 30, 2031, the cap on the surplus funds of the Federal Reserve banks. (Amounts exceeding this cap are deposited in the general fund of the Treasury.)
+
+    The Government Accountability Office must report on the feasibility of applying the taxonomy established by this bill to the wider federal government.
+SB4409:
+  hash: 7213df71ba02a3ee1b6c3fdac8c7f564
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-06-15'
+  text: |-
+    Political Bias In Algorithm Sorting Emails Act of 2022 or the Political BIAS Emails Act of 2022
+
+    This bill restricts email providers from applying filtering algorithms that label political campaign messages as spam and requires providers to publicly report on their email delivery practices.
+SB5245:
+  hash: ba3d963e73057e9afdc8dc0099aa3cd3
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-12-13'
+  text: |-
+    Averting the National Threat of Internet Surveillance, Oppressive Censorship and Influence, and Algorithmic Learning by the Chinese Communist Party Act or the ANTI-SOCIAL CCP Act
+
+    This bill requires the President to impose property-blocking sanctions on TikTok, its parent company ByteDance Ltd., and larger social media companies with ties to certain foreign countries.
+
+    Specifically, the sanctions shall apply if the relevant property interests are (1) in the United States; or (2) in the possession or control of a U.S. person, if blocking the transaction is necessary to prevent the company's commercial operation in the United States.
+
+    These sanctions shall also apply to larger social media companies involved with countries or persons (entities or individuals) of concern, generally defined as any foreign government or person engaged in activities adverse to U.S. security and safety and includes specific countries such as China, Russia, and North Korea. For the purposes of this bill, a person of concern also includes private companies and individuals domiciled in a country of concern and subject to the substantial influence of the government.
+
+    Specifically, in addition to TikTok and ByteDance, the sanctions shall apply to any social media company
+SB5351:
+  hash: 84977599b7633821a97b9d77cddd5edd
+  checked: '2026-12-18'
+  source: CRS summary
+  version: Introduced in Senate
+  date: '2022-12-21'
+  text: |-
+    Stopping Unlawful Negative Machine Impacts through National Evaluation Act
+
+    This bill makes an entity that uses artificial intelligence (AI) to make or inform decisions liable for violations of civil rights laws caused by those decisions in the same manner and to the same extent as if the entity made the decision without using AI.
+
+    Additionally, the bill establishes a temporary program within the National Institute of Technology and Standards to evaluate AI systems for bias and discrimination on the basis of race, sex, age, and other protected characteristics and assist in mitigating those effects. The program terminates on December 31, 2028.
