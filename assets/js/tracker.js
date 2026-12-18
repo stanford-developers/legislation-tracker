@@ -155,7 +155,7 @@
 
   // The top-to-bottom layout for narrow screens.
   var NARROW = 600;  // chart widths below this use it
-  var V_GUTTER = 126; // step labels, left of the bars
+  var V_GUTTER = 126; // step labels, left of the bars; set to fit them in draw()
   var V_RIGHT = 84;   // labels beside the stopped nodes
   var V_TOP = 8;
   var V_STEP = 64;    // from one step's row to the next
@@ -291,15 +291,31 @@
     var cw = chart.clientWidth;
     vertical = cw > 0 && cw < NARROW;
     var width = vertical ? cw : Math.max(cw, 720);
+    chart.textContent = "";
+    var svg = el("svg", { width: width, "aria-hidden": "true" }, chart);
+
+    // The left margin fits its widest label (a chamber header or a step
+    // with its count), measured in the page's own font.
+    if (vertical) {
+      var widest = 0;
+      ["FIRST CHAMBER", "SECOND CHAMBER"].forEach(function (h) {
+        var t = text(svg, 0, 0, h, "leg-house");
+        widest = Math.max(widest, t.getComputedTextLength());
+        svg.removeChild(t);
+      });
+      SHORT.forEach(function (label, k) {
+        var t = countLabel(svg, 0, 0, String(byId["m" + k] ? byId["m" + k].value : 0), label);
+        widest = Math.max(widest, t.getComputedTextLength() + 5);
+        svg.removeChild(t);
+      });
+      V_GUTTER = Math.ceil(8 + widest + 14);
+    }
+
     var height;
     if (vertical) height = layoutV(width);
     else { layout(width); height = TOP + PLOT_H + BOTTOM; }
-    chart.textContent = "";
-
-    var svg = el("svg", {
-      viewBox: "0 0 " + width + " " + height,
-      width: width, height: height, "aria-hidden": "true"
-    }, chart);
+    svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+    svg.setAttribute("height", height);
 
     // Headers for the two chambers, each spanning its committee and floor
     // steps: across the top, or down the left edge on a narrow screen.
@@ -713,6 +729,8 @@
   draw();
   renderTopics();
   renderBipartisan();
+  // Text widths change once the web font arrives.
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   var last = chart.clientWidth;
   window.addEventListener("resize", function () {
     if (chart.clientWidth !== last) {
