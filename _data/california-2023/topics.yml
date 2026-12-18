@@ -1,6 +1,36 @@
-# Hand topic tags for /california/2023-2024/, added on top of the ones Claude
-# gives (script/classified/california-2023.yml); write a tag "-Topic" to take
-# one of Claude's away. A refresh never touches this file. One line per bill,
-# its number written the way LegiScan writes it (no space: "AB1018"):
+# Hand topic tags for /california/2023-2024/, added on top of the topics the
+# keywords in script/topics.yml give. A refresh never touches this file. One
+# line per bill, its number written the way LegiScan writes it (no space),
+# then its tags: a topic adds it, "-Topic" takes one away.
 #
-#   AB1018: [Privacy, -Copyright]
+#   AB1018: [Privacy, -Labor]
+#
+# Spell topics exactly as in script/topics.yml, so every session shares one
+# set of filter buttons; script/update.rb --retag lists any that aren't.
+
+AB302: [Transparency/Oversight]
+AB331: [Transparency/Oversight, Liability]
+AB1836: [Liability]
+AB2013: [Privacy]
+AB2355: [Transparency/Oversight, Deepfakes]
+AB2652: [Transparency/Oversight]
+AB2655: [Liability]
+AB2811: [Transparency/Oversight, Private Sector Use]
+AB2839: [Liability]
+AB2877: [Child Safety]
+AB2885: [Transparency/Oversight, Government Use]
+AB2905: [Transparency/Oversight]
+AB2930: [Transparency/Oversight, Liability]
+AB3030: [Transparency/Oversight]
+AB3050: [-Government Use]
+AB3095: [Transparency/Oversight]
+AB3204: [Privacy]
+SB313: [Transparency/Oversight]
+SB896: [Transparency/Oversight, -Cybersecurity, -Catastrophic Risk]
+SB942: [Deepfakes, Liability, -Consumer Protection]
+SB970: [Transparency/Oversight, Consumer Protection]
+SB1047: [Transparency/Oversight, Liability, Cybersecurity, Emergency Shutdown, IVOs, Whistleblowers, Compute]
+SB1120: [Automated Decision-Making]
+SB1154: [Private Sector Use]
+SB1235: [Transparency/Oversight]
+SB1288: [Transparency/Oversight]

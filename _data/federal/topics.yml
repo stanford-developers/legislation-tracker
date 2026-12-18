@@ -1,9 +1,9 @@
-# Topic tags for the bills on /federal/, kept by hand. A refresh never touches
-# this file. One line per bill, its number written the way LegiScan writes it
-# (no space: "HB1234", "SB5"), then its topics:
+# Hand topic tags for /federal/120th/, added on top of the topics the
+# keywords in script/topics.yml give. A refresh never touches this file. One
+# line per bill, its number written the way LegiScan writes it (no space),
+# then its tags: a topic adds it, "-Topic" takes one away.
 #
-#   HB1234: [Liability, Privacy]
+#   HB1234: [Privacy, -Copyright]
 #
-# Spell a topic the same way every time: each distinct spelling becomes its
-# own filter button. script/update.rb lists any number here that matches no
-# bill, and any bill without a topic.
+# Spell topics exactly as in script/topics.yml, so every session shares one
+# set of filter buttons; script/update.rb --retag lists any that aren't.

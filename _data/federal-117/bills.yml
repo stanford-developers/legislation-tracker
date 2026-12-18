@@ -231,8 +231,7 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Government Use
-  - Automated Decision-Making
+  - Liability
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
@@ -264,6 +263,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Government Use
   - Private Sector Use
   stage: 3
@@ -295,7 +295,6 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Automated Decision-Making
   - Privacy
   stage: 1
   ended: true
@@ -376,7 +375,6 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Government Use
   - Consumer Protection
   stage: 3
   ended: true
@@ -452,7 +450,6 @@ bills:
     state: OH
     district: 16
   topics:
-  - Education
   - Research/Innovation
 - number: HB4468
   title: AI for Agency Impact Act
@@ -496,9 +493,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Government Use
   - Privacy
-  - Defense
   stage: 1
   ended: true
   last_action: Committee Consideration and Mark-up Session Held.
@@ -536,7 +531,11 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Government Use
+  - Transparency/Oversight
+  - Labor
+  - Cybersecurity
+  - Research/Innovation
+  - Foreign Adversaries
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -1065,8 +1064,6 @@ bills:
     D: 2
     R: 1
   bipartisan: true
-  topics:
-  - Defense
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Water Resources and Environment.
@@ -1142,7 +1139,6 @@ bills:
     district: 29
   topics:
   - Research/Innovation
-  - Foreign Adversaries
 - number: HB5467
   title: Healthy Technology Act of 2021
   summary: To amend the Federal Food, Drug, and Cosmetic Act to clarify that artificial
@@ -1203,8 +1199,7 @@ bills:
     state: MA
     district: 3
   topics:
-  - Privacy
-  - Consumer Protection
+  - Transparency/Oversight
 - number: HB6553
   title: AI JOBS Act of 2022
   summary: To promote a 21st century artificial intelligence workforce.
@@ -1483,7 +1478,6 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -1513,6 +1507,7 @@ bills:
   bipartisan: true
   topics:
   - Government Use
+  - Labor
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -1541,8 +1536,16 @@ bills:
     R: 2
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Government Use
+  - Private Sector Use
+  - Healthcare
+  - Privacy
+  - Liability
+  - Cybersecurity
+  - Catastrophic Risk
   - Defense
+  - Foreign Adversaries
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -1582,6 +1585,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Government Use
   - Cybersecurity
   - Defense
   stage: 1
@@ -1612,8 +1616,8 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Government Use
-  - Privacy
+  - Labor
+  - Healthcare
   - Defense
   stage: 4
   ended: true
@@ -1872,8 +1876,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Deepfakes
-  - Liability
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -1918,9 +1922,6 @@ bills:
     D: 1
     R: 1
   bipartisan: true
-  topics:
-  - Government Use
-  - Education
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -1961,8 +1962,6 @@ bills:
     party: R
     state: OH
     district: 0
-  topics:
-  - Government Use
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
@@ -1981,6 +1980,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Government Use
   - Research/Innovation
   stage: 1
@@ -2039,7 +2039,6 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Automated Decision-Making
   - Privacy
   stage: 1
   ended: true
@@ -2127,8 +2126,7 @@ bills:
     state: WY
     district: 0
   topics:
-  - Privacy
-  - Consumer Protection
+  - Transparency/Oversight
 - number: SB2120
   title: United States–Israel Artificial Intelligence Center Act
   summary: A bill to establish the United States-Israel Artificial Intelligence Center
@@ -2192,7 +2190,6 @@ bills:
     district: 0
   topics:
   - Research/Innovation
-  - Foreign Adversaries
 - number: SB2551
   title: AI Training Act
   summary: A bill to require the Director of the Office of Management and Budget to
@@ -2211,6 +2208,7 @@ bills:
   bipartisan: true
   topics:
   - Government Use
+  - Labor
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-207.'
@@ -2346,7 +2344,6 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2376,7 +2373,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Research/Innovation
   - Defense
   stage: 1
   ended: true
@@ -2477,7 +2473,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Consumer Protection
   stage: 1
   ended: true
@@ -2512,6 +2507,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Government Use
   - Private Sector Use
   stage: 1

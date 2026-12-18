@@ -1,15 +1,19 @@
-# Hand topic tags for the bills on /california/2027-2028/. A LegiScan refresh
-# never touches this file. One line per bill, its number written the way
-# LegiScan writes it (no space: "AB1018", not "AB 1018"), then its topics:
+# Hand topic tags for /california/2027-2028/, added on top of the topics the
+# keywords in script/topics.yml give. A refresh never touches this file. One
+# line per bill, its number written the way LegiScan writes it (no space),
+# then its tags: a topic adds it, "-Topic" takes one away.
 #
-#   AB1018: [Privacy, Labor]
-#   SB53: [Transparency/Oversight]
+#   AB1018: [Privacy, -Labor]
 #
-# These are added on top of the topics Claude gives
-# (script/classified/california.yml); write "-Topic" to take one away. Use
-# only the topic names in script/topics.yml, spelled exactly the same, so
-# every session shares one set of filter buttons. script/update.rb --retag
-# lists any tag that isn't one of them.
+# Spell topics exactly as in script/topics.yml, so every session shares one
+# set of filter buttons; script/update.rb --retag lists any that aren't.
 
-AB1: [IVOs]
+AB1: [Liability, Cybersecurity, Catastrophic Risk, IVOs, Whistleblowers]
 AB21: [IVOs]
+AB30: [Research/Innovation]
+AB79: [Transparency/Oversight]
+ACA1: [Transparency/Oversight, Government Use]
+SB21: [Private Sector Use]
+SB27: [Transparency/Oversight, RSI, -Research/Innovation]
+SB28: [Catastrophic Risk]
+SB42: [Energy]

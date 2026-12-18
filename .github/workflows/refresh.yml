@@ -2,10 +2,9 @@
 # morning and commits any changes, which republishes the site.
 #
 # Needs the repository secret LEGISCAN_API_KEY (Settings → Secrets and
-# variables → Actions), ANTHROPIC_API_KEY for Claude to tag new and changed
-# bills' topics (without it they get keyword topics until a run with it), and
-# CONGRESS_API_KEY for the federal bills' CRS summaries Claude reads. Past
-# sessions are never pulled here.
+# variables → Actions), and optionally CONGRESS_API_KEY for federal bills'
+# CRS summaries (see "Official summaries" in script/update.rb). Past sessions
+# are never pulled here.
 
 name: Refresh bills
 
@@ -31,10 +30,6 @@ jobs:
         with:
           ruby-version: "3.3"
 
-      # The SDK Claude's topic tagging uses; nothing else needs a gem.
-      - name: Install the Anthropic SDK
-        run: gem install anthropic --no-document
-
       # Bill records keyed by LegiScan's change hash, so each run downloads
       # only bills that changed. Cache keys can't be overwritten, so each run
       # saves a new one (even when the pull fails) and the next restores the
@@ -55,7 +50,6 @@ jobs:
         id: pull
         env:
           LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: ruby script/update.rb
         continue-on-error: true
@@ -71,7 +65,7 @@ jobs:
 
       - name: Commit any changes
         run: |
-          git add _data script/classified script/summaries
+          git add _data script/summaries
           if git diff --cached --quiet; then
             echo "No changes."
           else

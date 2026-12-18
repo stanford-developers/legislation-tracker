@@ -1,5 +1,50 @@
-# Hand topic tags for /california/2025-2026/, added on top of the ones Claude
-# gives (script/classified/california-2025.yml). A refresh never touches this
-# file.
+# Hand topic tags for /california/2025-2026/, added on top of the topics the
+# keywords in script/topics.yml give. A refresh never touches this file. One
+# line per bill, its number written the way LegiScan writes it (no space),
+# then its tags: a topic adds it, "-Topic" takes one away.
 #
-#   SB1142: [Deepfakes]
+#   AB1018: [Privacy, -Labor]
+#
+# Spell topics exactly as in script/topics.yml, so every session shares one
+# set of filter buttons; script/update.rb --retag lists any that aren't.
+
+AB410: [Consumer Protection]
+AB412: [Transparency/Oversight]
+AB489: [Consumer Protection]
+AB621: [Liability]
+AB723: [Private Sector Use, Consumer Protection]
+AB853: [Deepfakes]
+AB1018: [Transparency/Oversight, Liability]
+AB1064: [Chatbots, Liability]
+AB1405: [IVOs]
+AB1609: [Consumer Protection]
+AB1898: [Automated Decision-Making]
+AB1979: [Privacy]
+AB2025: [Private Sector Use, Consumer Protection]
+AB2169: [Consumer Protection]
+AB2412: [Transparency/Oversight]
+AB2575: [Labor, Liability]
+AB2653: [Transparency/Oversight]
+SB7: [Transparency/Oversight]
+SB11: [Transparency/Oversight, Consumer Protection]
+SB52: [Consumer Protection]
+SB53: [Liability, Cybersecurity, Catastrophic Risk, Whistleblowers, Compute]
+SB69: [-Automated Decision-Making]
+SB243: [Transparency/Oversight, Child Safety, Liability]
+SB295: [Private Sector Use]
+SB468: [Cybersecurity]
+SB503: [Transparency/Oversight, Automated Decision-Making]
+SB524: [Transparency/Oversight]
+SB574: [Private Sector Use]
+SB579: [Transparency/Oversight]
+SB813: [Transparency/Oversight, Liability]
+SB833: [Emergency Shutdown]
+SB867: [Child Safety]
+SB1000: [Deepfakes]
+SB1011: [Energy]
+SB1050: [Transparency/Oversight]
+SB1106: [Transparency/Oversight, Government Use]
+SB1111: [Liability]
+SB1146: [Consumer Protection]
+SB1159: [Government Use]
+SB1248: [Transparency/Oversight]

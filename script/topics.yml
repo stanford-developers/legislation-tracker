@@ -3,34 +3,29 @@
 #
 #   Topic name:
 #     description: >-
-#       What the topic covers, in plain words. Claude reads this to tag each
-#       bill, so write it as a definition, with any "not for ..." limits.
+#       What the topic covers, in plain words: the definition to tag by,
+#       with any "not for ..." limits.
 #     keywords:
 #       - regex
 #
-# How a bill gets its topics (script/update.rb):
+# script/update.rb gives a bill every topic with a keyword (a Ruby regex,
+# case-insensitive) that matches its title or LegiScan summary. A bill that
+# matches nothing is tried again on its official summary's "This bill
+# would ..." paragraph (California's Legislative Counsel's Digest, or the CRS
+# summary). California summaries name the codes they amend ("Health and
+# Safety Code"), so some patterns skip those with (?! ... code).
 #
-#   1. Claude reads the bill's title and summary with these descriptions and
-#      picks the topics that fit. Its picks are saved in
-#      script/classified/<tracker>.yml with a fingerprint of what it read, so
-#      a bill is sent again only when its title or summary changes. Needs
-#      ANTHROPIC_API_KEY.
-#   2. With no key, a bill not yet classified falls back to the keywords:
-#      each regex (Ruby, case-insensitive) is matched against the bill's
-#      title, summary and LegiScan subject terms. California summaries name
-#      the codes they amend ("Health and Safety Code"), so some patterns skip
-#      those with (?! ... code).
-#   3. Hand tags in _data/<tracker>/topics.yml go on top of either: spell a
-#      tag exactly like a topic here to add it, or write "-Topic" to take one
-#      away.
+# Keywords are approximate, so keep them specific: a broad word ("commission",
+# "innovation", "consumers") tags many bills wrongly. Hand tags in
+# _data/<tracker>/topics.yml go on top: spell a tag exactly like a topic here
+# to add it, or write "-Topic" to take one away. Every bill through the 119th
+# Congress and the 2027-2028 California session has been checked by hand that
+# way; new bills get keywords until someone checks them.
 #
-# After editing a description, have Claude reclassify every bill (about one
-# cent a bill):
+# After editing, retag every session from the cached bills (no LegiScan
+# requests):
 #
-#   ruby script/update.rb --retag --reclassify
-#
-# After editing only keywords, `ruby script/update.rb --retag` re-runs them
-# from the cached bills. Neither calls LegiScan.
+#   ruby script/update.rb --retag
 
 Transparency/Oversight:
   description: >-
@@ -39,16 +34,12 @@ Transparency/Oversight:
   keywords:
     - oversight
     - governance
-    - regulat
-    - commission
     - task force
-    - council
     - registr
-    - licens
     - standards
-    - accountab
+    - algorithmic accountability
     - \baudit
-    - (impact|risk) assessment
+    - impact assessment
     - risk management
     - safety review
     - large developers?
@@ -59,7 +50,6 @@ Transparency/Oversight:
     - provenance
     - content (credentials|origin|authenticity)
     - incident report
-    - (AI|artificial intelligence) (security|incidents?)
 
 Government Use:
   description: >-
@@ -67,22 +57,21 @@ Government Use:
     Not for a bill that only gives an agency a regulatory job over private AI (that is Transparency/Oversight); Defense covers the military's own use.
   keywords:
     - (state|federal|local|civilian|executive) agenc
-    - government(al)? (use|operations|services|entit|efficiency)
     - procurement
-    - acquisitions?
     - state contracts
     - public (sector|services?|benefits|employees?|contracts|communications)
     - Office of Management and Budget
     - Department of Technology
     - chief (AI|artificial intelligence) officer
-    - Attorney General
-    - law enforcement
     - \bpolice
-    - \bcourts?\b
     - judicial
     - State Bar
-    - arbitrat
     - Customs and Border Protection
+    - \bagencies\b
+    - Federal (Government|officials|employees|agency|AI system)
+    - E-Government
+    - Personnel Management
+    - Government Accountability Office
 
 Private Sector Use:
   description: >-
@@ -93,37 +82,22 @@ Private Sector Use:
     - businesses
     - small business
     - Main Street
-    - employers?
-    - compan(y|ies)
-    - commercial
-    - consumers?
-    - insur(er|ance)(?! code)
     - financ(e|ial)
-    - \bbank
-    - \bcredit
-    - advertis
-    - pric(e|es|ing)\b
     - price-(fixing|setting)
     - retail
     - grocer
     - \brental
     - landlord
-    - housing
     - \bfarm
-    - agricultur
 
 Automated Decision-Making:
   description: >-
     AI or algorithms that make or shape consequential decisions about people (jobs, credit, housing, insurance, health care coverage, benefits, criminal justice), and algorithmic bias, discrimination, civil rights and profiling.
   keywords:
     - automated decision
-    - \balgorithm
+    - algorithmic (discrimination|bias|decision)
     - consequential decisions?
-    - high-risk
-    - \bbias
-    - discriminat
     - civil rights
-    - profiling
 
 Labor:
   description: >-
@@ -132,7 +106,6 @@ Labor:
     - employ(?!ment of)
     - \bworkers?\b
     - workplace
-    - labor(?! code)
     - \bjobs?\b
     - hiring
     - displacement
@@ -150,7 +123,6 @@ Education:
     - teachers?
     - K-12
     - colleges?
-    - universit(y|ies)
     - postsecondary
     - education(?! code|al opportunit)
     - literacy
@@ -174,9 +146,8 @@ Healthcare:
     - medicaid
     - physicians?
     - nurs(e|ing)
-    - mental
+    - mental health
     - \bdrugs?\b
-    - pharma
 
 Child Safety:
   description: >-
@@ -209,13 +180,10 @@ Deepfakes:
     - deep ?fakes?
     - digital (replica|forger)
     - synthetic (media|content|images?|performers?|voices?)
-    - digitally altered
     - (deceptive|manipulated|materially deceptive) (media|audio|video|content)
     - deceptive (AI|artificial intelligence)
     - false depictions?
     - forged images?
-    - computer-generated
-    - artificial voices?
     - voice clon
     - likeness
     - impersonat
@@ -223,6 +191,11 @@ Deepfakes:
     - intimate (image|visual|depiction)
     - sexually explicit
     - spot the fakes
+    - provenance
+    - child pornography
+    - AI-generated (election |audio|visual|media|content to impersonate)
+    - fabricated
+    - fraudulent(ly)? misrepresent
 
 Elections:
   description: >-
@@ -230,7 +203,7 @@ Elections:
     Not for the word "campaign" in a non-political sense.
   keywords:
     - election(?!s code)
-    - campaign
+    - (political|election) campaign|campaign (ads?|advertis|communications?|finance)|Election Campaign
     - political (ads?|advertis|communications?|emails?)
     - Political Reform Act
     - \bvot(e|er|ers|ing)\b
@@ -256,18 +229,15 @@ Copyright:
   keywords:
     - copyright
     - fair use
-    - intellectual property
-    - title 17
     - training data
     - \bpatents?\b
-    - trademark
 
 Consumer Protection:
   description: >-
     Protecting consumers from AI-enabled harm in the market: fraud and scams, unfair or deceptive practices, false advertising, AI robocalls and robotexts, algorithmic price-fixing, collusion and surveillance pricing, product safety, consumers' rights to know or opt out.
   keywords:
     - consumer protection
-    - \bfraud
+    - financial crimes|fraud enabled
     - \bscams?\b
     - unfair or deceptive
     - deceptive (acts|practices|trade)
@@ -282,18 +252,36 @@ Consumer Protection:
     - algorithmic (pricing|collusion)
     - collusion
     - product safety
+    - pric(e|es|ing)\b
+    - \btoys?\b
+    - automatic dialing
+    - sponsored content
+    - switching costs
+    - (personalized|individualized) (prices|recommendations)
 
 Liability:
   description: >-
     Who answers in law for AI harm: liability of developers or deployers, private rights of action and civil suits, damages and injunctions, tort and product liability, criminal penalties tied to AI conduct, safe harbors from liability, Section 230 and AI.
   keywords:
-    - liab(le|ilit)
     - right of action
     - civil action
     - damages
     - injunctive relief
     - \btort
     - parties to a crime
+    - section 230
+    - \bimmunity
+    - rights? (to|of) relief
+    - legal (recourse|standards)
+    - \bpenalt
+    - title 18
+    - \bcrimes?\b
+    - criminal
+    - civil rights law
+    - Trademark Act
+    - property rights
+    - antitrust
+    - \bprohibit (the )?(distribution|production|use)
 
 Cybersecurity:
   description: >-
@@ -302,6 +290,13 @@ Cybersecurity:
     - cyber
     - critical infrastructure
     - \bhack
+    - (AI|artificial intelligence|A\.I\.|model|models|networks?) security
+    - secur(e|ing) (AI|artificial intelligence|A\.I\.)
+    - Secure A\.I\.
+    - security (incidents?|readiness)
+    - bug bount
+    - model theft
+    - insider threat
 
 Catastrophic Risk:
   description: >-
@@ -391,16 +386,14 @@ Research/Innovation:
     Not for "research" meaning a one-off study or report about a policy question.
   keywords:
     - \bresearch
-    - innovat
+    - innovation (hub|center|institute|prize|challenge|fund)s?|research and innovation
     - grand challenges?
-    - fellowships?
     - traineeships?
     - National Artificial Intelligence Research Resource
     - \bNAIRR\b
     - National Artificial Intelligence Initiative
     - open-source
     - leadership in (AI|artificial intelligence)
-    - (AI|artificial intelligence) leadership
     - testbeds?
     - sandbox
 
@@ -431,17 +424,16 @@ Energy:
     Energy and the grid: AI's electricity demand, power generation and grid capacity, utilities and ratepayers, AI used to manage energy systems.
     Not for an agency name (Department of Energy) alone.
   keywords:
-    - energy
+    - energy (use|usage|consumption|demand|efficien|infrastructure|production|storage)|electricity|power (grid|generation|demand|plants?)
     - \bgrid\b
     - electric
     - power usage
-    - utilit(y|ies)
 
 Defense:
   description: >-
     Military and national security: the Department of Defense and armed forces' use of AI, autonomous weapons, the intelligence community, defense authorization acts' AI provisions, national security threats from AI.
   keywords:
-    - national (security|defense)
+    - national defense
     - department of (defense|war)
     - \bmilitary\b
     - armed forces

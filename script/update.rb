@@ -7,7 +7,6 @@
 #   ruby script/update.rb california-2025  # one tracker, current or past
 #   ruby script/update.rb --force ...      # skip the refresh limit
 #   ruby script/update.rb --retag          # redo topics and titles, from the cache
-#   ruby script/update.rb --retag --reclassify  # and have Claude retag every bill
 #   ruby script/update.rb --retag --summaries   # fetch official summaries first
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
@@ -28,8 +27,8 @@
 # re-run only downloads bills that changed, as LegiScan asks. Delete the
 # folder to force a full refresh.
 #
-# Standard library only, so this runs with plain `ruby`, except for tagging
-# topics with Claude, which needs `gem install anthropic` (see "Topics").
+# Standard library only, so this runs with plain `ruby` (plus the `unzip`
+# command, for California's bulk downloads).
 
 require "net/http"
 require "uri"
@@ -37,7 +36,6 @@ require "json"
 require "yaml"
 require "fileutils"
 require "date"
-require "digest"
 require "cgi"
 require "open3"
 
@@ -72,16 +70,11 @@ class TrackerError < StandardError; end
 class SessionNotStarted < TrackerError; end
 
 # The topics, shared by every tracker: name => { description, keywords }.
-# Claude tags each bill from the descriptions (see "Topics" below); the
-# keywords are the fallback, regexes matched against a bill's title, summary
-# and LegiScan subjects. Hand tags in _data/<tracker>/topics.yml go on top.
+# Each topic's keywords are regexes matched against a bill's title and
+# summary (see "Topics" below). Hand tags in _data/<tracker>/topics.yml go on
+# top.
 TOPICS = YAML.load_file(File.join(ROOT, "script", "topics.yml"))
 TOPIC_RULES = TOPICS.to_h { |name, t| [name, Regexp.new(Array(t["keywords"]).join("|"), Regexp::IGNORECASE)] }
-CLASSIFIED_DIR = File.join(ROOT, "script", "classified")
-# --reclassify (with --retag) sends every bill to Claude again, for after the
-# topic descriptions change.
-RECLASSIFY = !ARGV.delete("--reclassify").nil?
-CLAUDE_KEY = ENV.fetch("ANTHROPIC_API_KEY", "").strip
 # --summaries (with --retag) fetches official summaries for the bills already
 # fetched, which a refresh does on its own; see "Official summaries".
 FETCH_SUMMARIES = !ARGV.delete("--summaries").nil?
@@ -225,182 +218,30 @@ end
 
 # --- Topics ------------------------------------------------------------------
 #
-# Claude reads each bill's title and summaries (LegiScan's, and the official
-# one where there is one) alongside the topic descriptions in
-# script/topics.yml and picks the topics that fit. Its picks are kept in
-# script/classified/<tracker>.yml (committed) with a fingerprint of the text
-# it read, so a bill goes to Claude once, and again only if that text changes
-# (or with --reclassify). Until it goes again (no ANTHROPIC_API_KEY, or a
-# failed call), a bill keeps the topics Claude last gave it; a bill Claude has
-# never tagged gets the keyword topics.
-
-CLAUDE_MODEL = "claude-opus-5-5"
-CLAUDE_WORKERS = 6
+# A bill gets every topic whose keywords match its title or LegiScan summary.
+# LegiScan's subject terms are left out: they are broad policy areas
+# ("Government operations and politics") that tagged too much. A bill that
+# matches nothing is matched again on the official summary's "This bill
+# would ..." paragraph, where there is one (see "Official summaries"); used
+# for every bill, that longer text tags far too much.
 
 def keyword_topics(bill)
-  subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
-  text = "#{bill["title"].to_s.strip} #{bill["description"].to_s.strip} #{subjects.join(" ")}"
-  TOPIC_RULES.select { |_, rule| rule.match?(text) }.keys
-end
+  text = "#{bill["title"].to_s.strip} #{bill["description"].to_s.strip}"
+  topics = TOPIC_RULES.select { |_, rule| rule.match?(text) }.keys
+  return topics unless topics.empty? && bill["official_summary"]
 
-def classify_text(bill)
-  text = "Title: #{bill["title"].to_s.squeeze(" ").strip}\n\nSummary: #{bill["description"].to_s.squeeze(" ").strip}"
-  official = bill["official_summary"]
-  official ? "#{text}\n\n#{official["source"]} (#{official["version"]}):\n\n#{official["text"]}" : text
-end
-
-def fingerprint(bill)
-  Digest::SHA256.hexdigest(classify_text(bill))[0, 12]
-end
-
-CLASSIFY_PROMPT = <<~PROMPT
-  You tag AI bills in the California Legislature and the U.S. Congress with
-  policy topics for Stanford's AI legislation tracker. You'll get one bill's
-  title, LegiScan's one-line summary, and usually an official summary: for
-  California, the Legislative Counsel's Digest, which describes existing law
-  before what "this bill" would do; for Congress, the Congressional Research
-  Service's summary. Return the topics that fit what the bill would do about
-  AI.
-
-  - Give every topic whose definition fits a real part of the bill, and none
-    for a passing word: "campaign" in a non-political sense isn't Elections,
-    an agency's name isn't Energy or Healthcare, "leadership" isn't
-    Research/Innovation.
-  - Most bills get one to four topics. Every bill gets at least one.
-  - Package bills (defense authorizations, appropriations) are tracked for
-    their AI provisions: tag those, not every subject in the package.
-  - Likeness and voice rights are Deepfakes, not Copyright.
-  - A chatbot bill gets Chatbots, and Child Safety only if it singles out
-    minors.
-  - Transparency/Oversight only when the bill creates oversight of AI
-    (disclosure or labels, audits or assessments, reporting duties, standards,
-    a governing body); it is the topic most often given wrongly.
-  - Penalties or a right to sue mean Liability.
-  - Government Use is government using or buying AI, not an agency's job
-    regulating others.
-
-  The topics:
-
-  %s
-PROMPT
-
-def claude_client
-  @claude_client ||= begin
-    require "anthropic"
-    Anthropic::Client.new(api_key: CLAUDE_KEY)
-  end
-end
-
-# The one place the script needs a gem: `gem install anthropic`. Built here,
-# before any threads start.
-def claude_ready?
-  claude_client
-  true
-rescue LoadError
-  warn "ANTHROPIC_API_KEY is set but the anthropic gem isn't installed (gem install anthropic); using keyword topics."
-  false
-end
-
-# Claude's topics for one bill, or nil if the call fails.
-def claude_topics(bill)
-  definitions = TOPICS.map { |name, t| "#{name}: #{t["description"].to_s.strip}" }.join("\n\n")
-  message = claude_client.beta.messages.create(
-    model: CLAUDE_MODEL,
-    max_tokens: 4096,
-    # If Claude declines (unlikely for bill summaries), retry on the model the
-    # API picks for that case.
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: :default,
-    system_: [{ type: "text", text: format(CLASSIFY_PROMPT, definitions), cache_control: { type: "ephemeral" } }],
-    output_config: {
-      effort: :low,
-      format_: {
-        type: :json_schema,
-        schema: {
-          type: "object",
-          properties: { topics: { type: "array", items: { type: "string", enum: TOPICS.keys } } },
-          required: ["topics"],
-          additionalProperties: false
-        }
-      }
-    },
-    messages: [{ role: "user", content: classify_text(bill) }]
-  )
-  unless message.stop_reason == :end_turn
-    warn "  #{bill["bill_number"]}: Claude stopped (#{message.stop_reason}); keyword topics for now"
-    return nil
-  end
-
-  text = message.content.find { |b| b.type == :text }&.text
-  topics = JSON.parse(text.to_s)["topics"] & TOPICS.keys
-  topics.empty? ? nil : TOPICS.keys & topics # in topics.yml order
-rescue StandardError => e
-  warn "  #{bill["bill_number"]}: Claude call failed (#{e.class}: #{e.message.to_s[0, 200]}); keyword topics for now"
-  nil
-end
-
-def load_classified(name)
-  path = File.join(CLASSIFIED_DIR, "#{name}.yml")
-  File.exist?(path) ? (YAML.load_file(path) || {}) : {}
-end
-
-def save_classified(name, classified)
-  FileUtils.mkdir_p(CLASSIFIED_DIR)
-  header = <<~YAML
-    # Topics Claude gave each #{name} bill, from its title and summary, with a
-    # fingerprint of that text. Written by script/update.rb, which sends a bill
-    # again only when the fingerprint changes; see script/topics.yml. Correct
-    # a bill in _data/#{name}/topics.yml, not here.
-  YAML
-  sorted = classified.sort_by { |n, _| [n[/\A\D+/], n[/\d+/].to_i] }.to_h
-  File.write(File.join(CLASSIFIED_DIR, "#{name}.yml"), header + sorted.to_yaml)
-end
-
-# Topics for each bill record, by bill number: Claude's where it has (or can
-# now get) them, keywords otherwise. Updates `classified` in place.
-def topics_for_all(records, classified)
-  todo = records.reject do |r|
-    entry = classified[r["bill_number"]]
-    entry && entry["input"] == fingerprint(r) && !RECLASSIFY
-  end
-  if !todo.empty? && !CLAUDE_KEY.empty? && claude_ready?
-    puts "Asking Claude to tag #{todo.size} bills."
-    queue = Queue.new
-    todo.each { |r| queue << r }
-    lock = Mutex.new
-    Array.new([CLAUDE_WORKERS, todo.size].min) do
-      Thread.new do
-        while (r = (queue.pop(true) rescue nil))
-          topics = claude_topics(r)
-          lock.synchronize { classified[r["bill_number"]] = { "input" => fingerprint(r), "topics" => topics } } if topics
-        end
-      end
-    end.each(&:join)
-  end
-  fallback = stale = 0
-  result = records.to_h do |r|
-    entry = classified[r["bill_number"]]
-    if entry
-      stale += 1 unless entry["input"] == fingerprint(r)
-      next [r["bill_number"], entry["topics"]]
-    end
-
-    fallback += 1
-    [r["bill_number"], keyword_topics(r)]
-  end
-  why = CLAUDE_KEY.empty? ? " (no ANTHROPIC_API_KEY)" : ""
-  puts "#{fallback} bills have keyword topics only#{why}; a run with the key will send them to Claude." if fallback.positive?
-  puts "#{stale} bills' text changed since Claude tagged them#{why}; they keep those topics until it tags them again." if stale.positive?
-  result
+  lead = bill["official_summary"]["text"].to_s.split(/\n\n/).find { |p| p =~ /\AThis (bill|act)\b/ }.to_s
+  TOPIC_RULES.select { |_, rule| rule.match?(lead) }.keys
 end
 
 # --- Official summaries ------------------------------------------------------
 #
 # LegiScan's summary of a California bill is one line ("An act to add Section
 # 22757 to the Business and Professions Code, relating to artificial
-# intelligence"), and of a federal bill its long title. Claude tags far better
-# from the official summaries, fetched from public bulk data (not by scraping
-# bill pages) and kept in script/summaries/<tracker>.yml:
+# intelligence"), and of a federal bill its long title. For a bill those leave
+# with no topic, the keywords are tried on the official summary, fetched from
+# public bulk data (not by scraping bill pages) and kept in
+# script/summaries/<tracker>.yml:
 #
 #   California: the Legislative Counsel's Digest of each bill's latest
 #   version, from the Legislature's downloads site. Each run reads the week's
@@ -408,7 +249,8 @@ end
 #   is looked up in the full session file (hundreds of MB), at most weekly.
 #
 #   Congress: the Congressional Research Service summary, from the
-#   congress.gov API (needs CONGRESS_API_KEY, free from api.data.gov). A bill
+#   congress.gov API (optional: needs CONGRESS_API_KEY, free from
+#   api.data.gov). A bill
 #   is checked when LegiScan says it changed, or weekly while it has none,
 #   since CRS summaries trail introduction by weeks.
 #
@@ -431,9 +273,9 @@ end
 def save_summaries(name, summaries)
   FileUtils.mkdir_p(SUMMARY_DIR)
   header = <<~YAML
-    # Official summaries of the #{name} bills, which Claude reads to tag their
-    # topics. Fetched by script/update.rb (see "Official summaries" there);
-    # don't edit by hand.
+    # Official summaries of the #{name} bills, whose keywords tag a bill its
+    # title and summary leave with no topic. Fetched by script/update.rb (see
+    # "Official summaries" there); don't edit by hand.
   YAML
   sorted = summaries.sort_by { |n, _| [n[/\A\D+/], n[/\d+/].to_i] }.to_h
   File.write(File.join(SUMMARY_DIR, "#{name}.yml"), header + sorted.to_yaml(line_width: -1))
@@ -546,9 +388,7 @@ def fetch_crs_summaries(settings, records, summaries)
     recheck?(entry) || entry["hash"] != r["change_hash"]
   end
   return if due.empty?
-  if CONGRESS_KEY.empty?
-    return puts("No CONGRESS_API_KEY, so no CRS summaries for #{due.size} bills (free key: api.data.gov/signup).")
-  end
+  return if CONGRESS_KEY.empty?
 
   fetched = 0
   due.each do |r|
@@ -575,7 +415,7 @@ def fetch_crs_summaries(settings, records, summaries)
 end
 
 # Puts each bill's official summary on its record as "official_summary", for
-# classify_text, fetching new ones first when `fetch` is set.
+# keyword_topics, fetching new ones first when `fetch` is set.
 def attach_summaries(name, settings, records, fetch:)
   summaries = load_summaries(name)
   if fetch
@@ -631,14 +471,11 @@ def retag(names)
     missing = 0
     records = data["bills"].filter_map { |b| cached[[settings["state"], Integer(settings["session"]), b["number"]]] }
     attach_summaries(name, settings, records, fetch: FETCH_SUMMARIES)
-    classified = load_classified(name)
-    all_topics = topics_for_all(records, classified)
-    save_classified(name, classified)
     data["bills"].each do |b|
       record = cached[[settings["state"], Integer(settings["session"]), b["number"]]]
       next missing += 1 unless record
 
-      topics = all_topics.fetch(b["number"])
+      topics = keyword_topics(record)
       if topics.empty? then b.delete("topics") else b["topics"] = topics end
       b["title"], includes = display_title(record["title"], ai, overrides[b["number"]])
       if includes.empty? then b.delete("includes") else b["includes"] = includes end
@@ -737,10 +574,6 @@ def update(name)
   puts
 
   attach_summaries(name, settings, kept, fetch: true)
-  classified = load_classified(name)
-  all_topics = topics_for_all(kept, classified)
-  # Bills that left the set (dropped by `exclude`, say) leave the file too.
-  save_classified(name, classified.slice(*kept.map { |b| b["bill_number"] }))
 
   bills = kept.map do |bill|
     number = bill["bill_number"]
@@ -754,7 +587,7 @@ def update(name)
     parties = signers.map { |s| s["party"].to_s }.reject(&:empty?).tally
     title, includes = display_title(bill["title"], keep, (settings["short_titles"] || {})[number])
     summary = bill["description"].to_s.strip
-    topics = all_topics.fetch(number)
+    topics = keyword_topics(bill)
 
     {
       "number" => number,

@@ -34,7 +34,6 @@ bills:
     party: D
     district: 79
   topics:
-  - Transparency/Oversight
   - Government Use
   - Automated Decision-Making
 - number: AB331
@@ -62,9 +61,7 @@ bills:
     party: D
     district: 77
   topics:
-  - Transparency/Oversight
   - Automated Decision-Making
-  - Liability
 - number: AB1008
   title: 'California Consumer Privacy Act of 2018: personal information.'
   summary: An act to amend Section 1798.140 of the Civil Code, relating to privacy.
@@ -260,7 +257,6 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
-  - Liability
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
@@ -286,7 +282,6 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2013
   topics:
   - Transparency/Oversight
-  - Privacy
   - Copyright
 - number: AB2355
   title: 'Political Reform Act of 1974: political advertisements: artificial intelligence.'
@@ -312,8 +307,6 @@ bills:
   last_action_date: '2024-09-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2355
   topics:
-  - Transparency/Oversight
-  - Deepfakes
   - Elections
 - number: AB2512
   title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
@@ -391,7 +384,6 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Education
   stage: 1
   ended: true
@@ -423,7 +415,6 @@ bills:
   topics:
   - Deepfakes
   - Elections
-  - Liability
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 261, Statutes of 2024.
@@ -453,9 +444,6 @@ bills:
     of author.'
   last_action_date: '2024-04-01'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2811
-  topics:
-  - Transparency/Oversight
-  - Private Sector Use
 - number: AB2839
   title: 'Elections: deceptive media in advertisements.'
   summary: An act to amend Section 35 of the Code of Civil Procedure, and to add Section
@@ -489,7 +477,6 @@ bills:
   topics:
   - Deepfakes
   - Elections
-  - Liability
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 262, Statutes of 2024.
@@ -565,7 +552,6 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Child Safety
   - Privacy
   stage: 3
   ended: true
@@ -595,9 +581,6 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 843, Statutes of 2024.
   last_action_date: '2024-09-28'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2885
-  topics:
-  - Transparency/Oversight
-  - Government Use
 - number: AB2905
   title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
   summary: An act to amend Section 2874 of the Public Utilities Code, relating to
@@ -617,7 +600,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Consumer Protection
   stage: 6
   ended: true
@@ -643,9 +625,7 @@ bills:
   last_action_date: '2024-08-31'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2930
   topics:
-  - Transparency/Oversight
   - Automated Decision-Making
-  - Liability
 - number: AB3030
   title: 'Health care services: artificial intelligence.'
   summary: An act to add Chapter 2.13 (commencing with Section 1339.75) to Division
@@ -664,7 +644,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Healthcare
   stage: 6
   ended: true
@@ -691,6 +670,7 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3050
   topics:
   - Transparency/Oversight
+  - Government Use
   - Deepfakes
 - number: AB3058
   title: 'California Unconditional Benefit Program: employment replaced by automation
@@ -731,8 +711,6 @@ bills:
   last_action: From printer. May be heard in committee March 18.
   last_action_date: '2024-02-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3095
-  topics:
-  - Transparency/Oversight
 - number: AB3204
   title: Data Digesters Registration Act.
   summary: An act to add Title 1.81.8 (commencing with Section 1798.321) to Part 4
@@ -753,7 +731,6 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3204
   topics:
   - Transparency/Oversight
-  - Privacy
 - number: AB3211
   title: California Digital Content Provenance Standards.
   summary: An act to add Chapter 41 (commencing with Section 22949.90) to Division
@@ -800,7 +777,6 @@ bills:
     party: D
     district: 16
   topics:
-  - Transparency/Oversight
   - Government Use
 - number: SB892
   title: 'Public contracts: automated decision systems: procurement standards.'
@@ -889,8 +865,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Government Use
+  - Cybersecurity
+  - Catastrophic Risk
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 928, Statutes of 2024.
@@ -963,8 +940,7 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB942
   topics:
   - Transparency/Oversight
-  - Deepfakes
-  - Liability
+  - Consumer Protection
 - number: SB970
   title: Artificial intelligence technology.
   summary: An act to add Chapter 22.7 (commencing with Section 22650) to Division
@@ -987,9 +963,7 @@ bills:
   last_action_date: '2024-05-16'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB970
   topics:
-  - Transparency/Oversight
   - Deepfakes
-  - Consumer Protection
   - Liability
 - number: SB981
   title: Sexually explicit digital images.
@@ -1036,14 +1010,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Liability
-  - Cybersecurity
   - Catastrophic Risk
-  - Emergency Shutdown
-  - IVOs
-  - Whistleblowers
-  - Compute
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
@@ -1076,7 +1043,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Automated Decision-Making
   - Healthcare
   stage: 6
   ended: true
@@ -1102,7 +1068,6 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Private Sector Use
   - Consumer Protection
   stage: 1
   ended: true
@@ -1133,7 +1098,6 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Education
   - Deepfakes
   stage: 1
@@ -1163,7 +1127,6 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Education
   stage: 6
   ended: true

@@ -34,10 +34,6 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Liability
-  - Cybersecurity
-  - Catastrophic Risk
-  - Whistleblowers
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -181,7 +177,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Research/Innovation
   - Compute
   stage: 0
   ended: false
@@ -259,7 +254,6 @@ bills:
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
   topics:
-  - Transparency/Oversight
   - Government Use
   - Automated Decision-Making
 - number: AB98
@@ -300,9 +294,6 @@ bills:
   last_action: Introduced. To print.
   last_action_date: '2026-12-07'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280ACA1
-  topics:
-  - Transparency/Oversight
-  - Government Use
 - number: SB6
   title: 'Crime: artificial intelligence liability.'
   summary: An act to add Chapter 5 (commencing with Section 653.80) to Title 15 of
@@ -407,7 +398,6 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -453,9 +443,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Catastrophic Risk
-  - RSI
+  - Research/Innovation
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -475,7 +464,6 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Catastrophic Risk
   - Whistleblowers
   stage: 0
   ended: false
@@ -546,7 +534,6 @@ bills:
   bipartisan: false
   topics:
   - Data Centers
-  - Energy
   stage: 0
   ended: false
   last_action: Introduced. To Com. on RLS. for assignment. To print.

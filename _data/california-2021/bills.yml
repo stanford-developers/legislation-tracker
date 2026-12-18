@@ -21,10 +21,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
   - Labor
-  - Privacy
   stage: 1
   ended: true
   last_action: 'From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 5.
@@ -49,7 +46,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Deepfakes
   stage: 6
   ended: true
