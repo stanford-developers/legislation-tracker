@@ -1,0 +1,62 @@
+# Pulls the current California and federal sessions from LegiScan every
+# morning and commits any changes, which republishes the site.
+#
+# Needs the repository secret LEGISCAN_API_KEY (Settings → Secrets and
+# variables → Actions). Past sessions are never pulled here.
+
+name: Refresh bills
+
+on:
+  schedule:
+    - cron: "0 14 * * *"   # 6 AM Pacific in winter, 7 AM in summer (GitHub may run it a little late)
+  workflow_dispatch:        # the "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-bills
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      # Bill records keyed by LegiScan's change hash, so each run downloads
+      # only bills that changed. Cache keys can't be overwritten, so each run
+      # saves a new one and the next restores the latest.
+      - name: Restore the LegiScan cache
+        uses: actions/cache@v4
+        with:
+          path: .legiscan-cache
+          key: legiscan-${{ github.run_id }}
+          restore-keys: legiscan-
+
+      - name: Pull the current sessions
+        id: pull
+        env:
+          LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+        run: ruby script/update.rb
+        continue-on-error: true
+
+      - name: Commit any changes
+        run: |
+          git add _data
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Daily bill refresh, $(TZ=America/Los_Angeles date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Fail if the pull failed
+        if: steps.pull.outcome == 'failure'
+        run: exit 1

@@ -81,6 +81,12 @@ Last runs are kept in `.legiscan-cache/runs.json`; a tracker asked for
 sooner is skipped, and `--force` overrides. The script prints how many
 requests it used.
 
+A GitHub Actions job (`.github/workflows/refresh.yml`) does this every
+morning at 6 AM Pacific: it pulls the current sessions with the key in the
+repository secret `LEGISCAN_API_KEY` and commits any changed bills, which
+republishes the site. To run it sooner, use **Run workflow** on the repo's
+Actions tab (it skips a session already pulled that day, UTC).
+
 After editing `script/topics.yml`, retag every session (topics and short titles) from the cached bill
 records with `ruby script/update.rb --retag`. It makes no LegiScan requests.
 

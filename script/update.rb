@@ -60,6 +60,9 @@ KEY = ENV.fetch("LEGISCAN_API_KEY", "").strip
 abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY." if KEY.empty? && !RETAG
 
 class TrackerError < StandardError; end
+# A session LegiScan doesn't list yet (a new Congress before it convenes):
+# skipped, not a failure.
+class SessionNotStarted < TrackerError; end
 
 # Topic tags found automatically, shared by every tracker: topic name =>
 # regexes matched against each bill's title, summary and LegiScan subjects.
@@ -292,7 +295,7 @@ def update(name)
   session = api("getSessionList", state: settings.fetch("state"))["sessions"].find do |s|
     s["year_start"] == year && s["special"].to_i.zero?
   end
-  raise TrackerError, "LegiScan has no #{year} #{settings["legislature"]} session yet." unless session
+  raise SessionNotStarted, "LegiScan has no #{year} #{settings["legislature"]} session yet." unless session
 
   puts "Session: #{session["session_name"]} (id #{session["session_id"]})"
 
@@ -426,6 +429,8 @@ names.each do |name|
   abort "No tracker named #{name}; see script/trackers/." unless File.exist?(File.join(TRACKER_DIR, "#{name}.yml"))
   begin
     update(name)
+  rescue SessionNotStarted => e
+    puts e.message
   rescue TrackerError => e
     warn e.message
     failed = true
