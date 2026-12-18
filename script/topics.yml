@@ -121,7 +121,6 @@ Transparency/Oversight:
   - provenance
   - content (credentials|origin|authenticity)
   - incident report
-  - kill switch
   - (AI|artificial intelligence) (security|incidents?)
 
 RSI:
@@ -316,3 +315,12 @@ Research/Innovation:
   - (AI|artificial intelligence) leadership
   - testbeds?
   - sandbox
+
+Emergency Shutdown:
+  - shut ?down
+  - shut down
+  - kill switch
+  - off[- ]switch
+  - emergency (button|stop)
+  - human-controlled
+  - (deactivat|disabl)(e|ing) (the |an? )?(AI|artificial intelligence|systems?|models?)

@@ -12,8 +12,8 @@ HB4974: [Government Use]                           # DETECT: AI for IRS tax-frau
 HB9501: [Government Use]                           # same, AI Tax Integrity Act
 HB7294: [Cybersecurity]                            # telecom network security study
 HB9323: [Government Use, Transparency/Oversight]   # a federal Department of AI
-HB10567: [Catastrophic Risk, Transparency/Oversight] # human-controlled shutdown in all AI systems
-SB5417: [Catastrophic Risk, Transparency/Oversight]
+HB10567: [Catastrophic Risk] # human-controlled shutdown in all AI systems
+SB5417: [Catastrophic Risk]
 HB10768: [Government Use, Defense]                 # White House office on AI threats
 HB10925: [Government Use]                          # State Dept. capacity on AI-enabled trafficking
 SB3495: [Deepfakes, Private Sector Use]            # AI-enabled scams and impersonation

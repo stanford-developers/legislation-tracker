@@ -8577,8 +8577,8 @@ bills:
     state: NC
     district: 4
   topics:
-  - Transparency/Oversight
   - Government Use
+  - Emergency Shutdown
 - number: HB9922
   title: AI Transparency in Elections Act of 2026
   summary: To amend the Federal Election Campaign Act of 1971 to provide further transparency
@@ -9627,6 +9627,8 @@ bills:
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-09-24'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10567/all-info
+  topics:
+  - Emergency Shutdown
 - number: HB10578
   title: AI DATA Act
   summary: To authorize certain labor market data collection activities and to improve
@@ -15095,6 +15097,8 @@ bills:
     Transportation.
   last_action_date: '2026-09-16'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/5417/all-info
+  topics:
+  - Emergency Shutdown
 - number: SB5471
   title: AI Systems Transparency Act
   summary: A bill to require disclosure of certain information relating to artificial
