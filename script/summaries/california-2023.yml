@@ -1,0 +1,522 @@
+# Official summaries of the california-2023 bills, which Claude reads to tag their
+# topics. Fetched by script/update.rb (see "Official summaries" there);
+# don't edit by hand.
+---
+AB302:
+  source: Legislative Counsel's Digest
+  version: 20230AB30294CHP
+  date: '2023-10-13'
+  text: |-
+    Existing law establishes the Department of Technology within the Government Operations Agency and requires the Director of Technology to supervise the Department of Technology and report directly to the Governor on issues relating to information technology.
+
+    This bill would require the department, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined. The bill would require the comprehensive inventory to include a description of, among other things, the categories of data and personal information the automated decision system uses to make its decisions. On or before January 1, 2025, and annually thereafter, the bill would require the department to submit a report of the above-described comprehensive inventory to specified committees of the Legislature.
+  checked: '2026-12-18'
+AB331:
+  source: Legislative Counsel's Digest
+  version: 20230AB33195AMD
+  date: '2023-04-19'
+  text: |-
+    The Unruh Civil Rights Act provides that all persons within the jurisdiction of this state are free and equal, and regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status are entitled to the full and equal accommodations, advantages, facilities, privileges, or services in all business establishments of every kind whatsoever.
+
+    The California Fair Employment and Housing Act protects and safeguards the right and opportunity of all persons to seek, obtain, and hold employment without discrimination, abridgment, or harassment on account of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, age, sexual orientation, reproductive health decisionmaking, or veteran or military status. The act establishes the Civil Rights Department within the Business, Consumer Services, and Housing Agency and requires the department to, among other things, bring civil actions to enforce the act.
+
+    This bill would, among other things, require a deployer, as defined, and a developer of an automated decision tool, as defined, to, on or before January 1, 2025, and annually thereafter, perform an impact assessment for any automated decision tool the deployer uses that includes, among other things, a statement of the purpose of the automated decision tool and its intended benefits, uses, and deployment contexts. The bill would require a deployer or developer to provide the impact assessment to the Civil Rights Department within 60 days of its completion and would punish a violation of that provision with an administrative fine of not more than $10,000 to be recovered in an administrative enforcement action brought by the Civil Rights Department. The bill would authorize certain public attorneys, including the Attorney General, to bring a civil action against a deployer or developer for a violation of the bill. The bill would require a public attorney to, before commencing an action for injunctive relief, provide 45 days’ written notice to a deployer or developer of the alleged violations of the bill and would provide a deployer or developer a specified opportunity to cure those violations, if, among other things, the deployer or developer provides the person who gave the notice an express written statement, under penalty of perjury, that the violation has been cured and that no further violations shall occur. By expanding the scope of the crime of perjury, this bill would impose a state-mandated local program.
+
+    This bill would require a deployer to, at or before the time an automated decision tool is used to make a consequential decision, as defined, notify any natural person that is the subject of the consequential decision that an automated decision tool is being used to make, or be a controlling factor in making, the consequential decision and to provide that person with, among other things, a statement of the purpose of the automated decision tool. The bill would, if a consequential decision is made solely based on the output of an automated decision tool, require a deployer to, if technically feasible, accommodate a natural person’s request to not be subject to the automated decision tool and to be subject to an alternative selection process or accommodation, as prescribed.
+
+    This bill would prohibit a deployer from using an automated decision tool that results in algorithmic discrimination, which the bill would define to mean the condition in which an automated decision tool contributes to unjustified differential treatment or impacts disfavoring people based on their actual or perceived race, color, ethnicity, sex, religion, age, national origin, limited English proficiency, disability, veteran status, genetic information, reproductive health, or any other classification protected by state law. The bill would, on and after January 1, 2026, authorize a person to bring a civil action against a deployer or developer for a violation of that provision.
+
+    This bill would define “deployer” and “developer” to include a local government agency and would thereby impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that with regard to certain mandates no reimbursement is required by this act for a specified reason.
+
+    With regard to any other mandates, this bill would provide that, if the Commission on State Mandates determines that the bill contains costs so mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above.
+  checked: '2026-12-18'
+AB1008:
+  source: Legislative Counsel's Digest
+  version: 20230AB100893CHP
+  date: '2024-09-28'
+  text: |-
+    The California Consumer Privacy Act of 2018 (CCPA) grants to a consumer various rights with respect to personal information, as defined, that is collected by a business, as defined, including by requiring a business that controls the collection of a consumer’s personal information to, at or before the point of collection, make certain disclosures to the consumer. The California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA. The CCPA establishes the California Privacy Protection Agency and vests it with full administrative power, authority, and jurisdiction to implement and enforce the CCPA.
+
+    This bill would specify that personal information can exist in various formats.
+
+    The California Privacy Rights Act of 2020 authorizes the Legislature to amend the act to further the purposes and intent of the act by a majority vote of both houses of the Legislature, as specified.
+
+    This bill would declare that its provisions further the purposes and intent of the California Privacy Rights Act of 2020.
+
+    This bill would incorporate additional changes to Section 1798.140 of the Civil Code proposed by SB 1223 to be operative only if this bill and SB 1223 are enacted and this bill is enacted last.
+  checked: '2026-12-18'
+AB1791:
+  source: Legislative Counsel's Digest
+  version: 20230AB179194AMD
+  date: '2024-06-20'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the legal implications associated with the use of digital content forgery technologies, deepfakes, and technologies allowing public verification of digital content provenance.
+
+    This bill would, on and after January 1, 2028, require a social media platform, as defined, to redact personal provenance data, as defined, from content uploaded to the social media platform by a user, except as prescribed, and would prohibit a social media platform from redacting system provenance data, as defined, from content uploaded to the social media platform by a user, except as prescribed.
+  checked: '2026-12-18'
+AB1831:
+  source: Legislative Counsel's Digest
+  version: 20230AB183191CHP
+  date: '2024-09-29'
+  text: |-
+    Existing law prohibits the production, development, duplication, distribution, or possession, as specified, of matter, in specified formats, that depicts a person under 18 years of age engaging in or simulating sexual conduct, as defined. Existing law separately prohibits this conduct where it is done for consideration or where such matter is shared with a minor.
+
+    Existing law provides an enhanced punishment when these offenses are committed using government property.
+
+    This bill would expand the scope of certain of these provisions to include matter that is digitally altered or generated by the use of artificial intelligence, as such matter is defined.
+
+    By expanding the scope of an existing crime, this bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+
+    This bill would become operative only if SB 1381 of the 2023–24 Regular Session is enacted and takes effect on or before January 1, 2025.
+  checked: '2026-12-18'
+AB1836:
+  source: Legislative Counsel's Digest
+  version: 20230AB183692CHP
+  date: '2024-09-17'
+  text: |-
+    Existing law establishes a cause of action for damages on behalf of specified injured parties for the unauthorized use of a deceased personality’s name, voice, signature, photograph, or likeness in any manner, on or in products, merchandise, or goods, or for purposes of advertising or selling, or soliciting purchases of, products, merchandise, goods, or services within 70 years of the personality’s death, except as specified.
+
+    Existing law specifies that for the above-described provision, a play, book, magazine, newspaper, musical composition, audiovisual work, radio or television program, single and original work of art, work of political or newsworthy value, or an advertisement or commercial announcement for any of these works, shall not be considered a product, article of merchandise, good, or service if it is fictional or nonfictional entertainment, or a dramatic, literary, or musical work.
+
+    This bill would make a person who produces, distributes, or makes available the digital replica of a deceased personality’s voice or likeness in an expressive audiovisual work or sound recording without specified prior consent liable to any injured party in an amount equal to the greater of $10,000 or the actual damages suffered by a person controlling the rights to the deceased personality’s likeness, except as prescribed. The bill would define “digital replica” to mean a computer-generated, highly realistic electronic representation that is readily identifiable as the voice or visual likeness of an individual that is embodied in a sound recording, image, audiovisual work, or transmission in which the actual individual either did not actually perform or appear, or the actual individual did perform or appear, but the fundamental character of the performance or appearance has been materially altered.
+  checked: '2026-12-18'
+AB2013:
+  source: Legislative Counsel's Digest
+  version: 20230AB201393CHP
+  date: '2024-09-28'
+  text: |-
+    Existing law requires the Department of Technology, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined.
+
+    This bill would require, on or before January 1, 2026, and before each time thereafter that a generative artificial intelligence system or service, as defined, or a substantial modification to a generative artificial intelligence system or service, released on or after January 1, 2022, is made available to Californians for use, regardless of whether the terms of that use include compensation, a developer of the system or service to post on the developer’s internet website documentation, as specified, regarding the data used to train the generative artificial intelligence system or service. The bill would require that this documentation include, among other requirements, a high-level summary of the datasets used in the development of the system or service, as specified.
+  checked: '2026-12-18'
+AB2355:
+  source: Legislative Counsel's Digest
+  version: 20230AB235593CHP
+  date: '2024-09-17'
+  text: |-
+    Existing law, the Political Reform Act of 1974, requires certain advertisements to contain specified disclosures. The Fair Political Practices Commission is charged with administering and implementing the act, and may, when it determines a violation has occurred, bring an administrative action and issue an order requiring the violator to cease and desist the violation, file specified documents, or pay a monetary penalty of up to $5,000 per violation. The commission may also, in certain instances, bring a civil action against any person who violates any provision of the act.
+
+    This bill would require a committee that creates, originally publishes, or originally distributes a qualified political advertisement to include in the advertisement a specified disclosure that the advertisement was generated or substantially altered using artificial intelligence, as defined. The bill would prescribe formatting requirements for this disclosure depending on the medium of the qualified political advertisement. The bill would define “qualified political advertisement” to include any advertisement, as specified, that contains any image, audio, or video that is generated or substantially altered using artificial intelligence. The bill would specify that any image, audio, video, or other media is generated or substantially altered using artificial intelligence if it is entirely created using artificial intelligence and would falsely appear to a reasonable person to be authentic or materially altered by artificial intelligence such that a reasonable person would have a fundamentally different understanding of the altered media when comparing it to an unaltered version. The bill would authorize the commission to enforce a violation of these disclosure requirements by seeking injunctive relief to compel compliance or pursuing any other administrative or civil remedies available to the commission under the act. The bill would specify that a violation of these disclosure requirements does not constitute a misdemeanor.
+
+    The Political Reform Act of 1974, an initiative measure, provides that the Legislature may amend the act to further the act’s purposes upon a 2 3 vote of each house of the Legislature and compliance with specified procedural requirements.
+
+    This bill would declare that it furthers the purposes of the act.
+  checked: '2026-12-18'
+AB2512:
+  source: Legislative Counsel's Digest
+  version: 20230AB251298AMD
+  date: '2024-02-26'
+  text: |-
+    Existing law authorizes the Public Utilities Commission to control and regulate the connection of an automatic dialing-announcing device to a telephone line. Existing law defines “automatic dialing-announcing device” as any automatic equipment that incorporates a storage capability of telephone numbers to be called, or a random or sequential number generator capable of producing numbers to be called, and the capability, working alone or in conjunction with other equipment, to disseminate a prerecorded message to the telephone number called. Existing law imposes various requirements on the use of an automatic dialing-announcing device.
+
+    This bill would expand that definition of “automatic dialing-announcing device” to include calls made using an artificial voice, as specified.
+
+    Under existing law, a violation of any order, decision, rule, direction, demand, or requirement of the commission is a crime.
+
+    Because a violation of a commission action implementing this bill’s requirements would be a crime, the bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+AB2602:
+  source: Legislative Counsel's Digest
+  version: 20230AB260292CHP
+  date: '2024-09-17'
+  text: |-
+    Existing law prohibits an employer from requiring an employee or applicant for employment to agree, in writing, to any term or condition that is known by the employer to be illegal. Existing law provides that certain contractual agreements between an employer and employee are against public policy, including specified provisions affecting an employee’s membership in a labor organization and the protection of state law in employment. Under existing law, enforcement of state labor laws is generally committed to the Division of Labor Standards Enforcement within the Department of Industrial Relations under the direction of the Labor Commissioner.
+
+    This bill would provide that a provision in an agreement between an individual and any other person for the performance of personal or professional services is unenforceable only as it relates to a new performance, fixed on or after January 1, 2025, by a digital replica of the individual if the provision meets specified conditions relating to the use of a digital replica of the voice or likeness of an individual in lieu of the work of the individual. The bill would define “digital replica” to mean a computer-generated, highly realistic electronic representation that is readily identifiable as the voice or visual likeness of an individual that is embodied in a sound recording, image, audiovisual work, or transmission in which the actual individual either did not actually perform or appear, or the actual individual did perform or appear, but the fundamental character of the performance or appearance has been materially altered, except as prescribed.
+  checked: '2026-12-18'
+AB2652:
+  source: Legislative Counsel's Digest
+  version: 20230AB265297AMD
+  date: '2024-04-18'
+  text: |-
+    Existing law requires the Superintendent of Public Instruction to establish procedures within the State Department of Education to, among other things, annually identify the critical needs for which effective educational programs and practices are to be identified, developed, and disseminated to public schools.
+
+    This bill would require the Superintendent, in consultation with the State Board of Education, to convene a working group, composed as provided, for specific purposes related to artificial intelligence in public schools, as specified. The bill would require, among other things, the working group to develop, on or before January 1, 2026, guidance for local educational agencies and charter schools on the safe use of artificial intelligence in education, and to, on or before July 1, 2026, develop a model policy for local educational agencies and charter schools regarding the safe and effective use of artificial intelligence in ways that benefit, and do not harm, pupils and educators, as provided. The bill would require the working group to, on or before September 1, 2026, report its findings and recommendations to the appropriate policy and fiscal committees of the Legislature, the Legislative Analyst’s Office, the state board, and the Department of Finance, as provided. The bill would make implementation of these provisions contingent upon an appropriation by the Legislature, as provided.
+  checked: '2026-12-18'
+AB2655:
+  source: Legislative Counsel's Digest
+  version: 20230AB265589CHP
+  date: '2024-09-17'
+  text: |-
+    Existing law establishes requirements for the conduct of election campaigns, including requirements regarding the endorsement of candidates, political corporations, campaign funds, fair campaign practices, and libel and slander. Existing law, until January 1, 2027, prohibits any person, committee, or other entity from distributing, with actual malice, materially deceptive audio or visual media of a candidate for elective office with the intent to injure the candidate’s reputation or to deceive a voter into voting for or against the candidate, within 60 days of the election. Existing law requires specified actions pertaining to elections to be given precedence when they are filed in court, including actions involving the registration of voters, the certification of candidates and measures, and election contests, and, until January 1, 2027, actions involving the foregoing prohibition against materially deceptive media.
+
+    This bill, to be known as the Defending Democracy from Deepfake Deception Act of 2024, would require a large online platform, as defined, to block the posting of materially deceptive content related to elections in California, during specified periods before and after an election. The bill would require a large online platform to label certain additional content inauthentic, fake, or false during specified periods before and after an election in California.
+
+    The bill would require a large online platform to develop procedures for California residents to report content that has not been blocked or labeled in compliance with the act. The bill would also authorize candidates for elected office, elected officials, elections officials, the Attorney General, and a district attorney or city attorney to seek injunctive relief against a large online platform for noncompliance with the act, as specified, and would assign precedence to such actions when they are filed in court.
+
+    The bill would exempt from its provisions a broadcasting station and a regularly published online newspaper, magazine, or other periodical of general circulation that satisfy specified requirements. The bill would also exempt content that is satire or parody.
+
+    The bill would incorporate additional changes to Section 35 of the Code of Civil Procedure proposed by AB 2839 to be operative only if this bill and AB 2839 are enacted and this bill is enacted last.
+  checked: '2026-12-18'
+AB2811:
+  source: Legislative Counsel's Digest
+  version: 20230AB281198AMD
+  date: '2024-03-21'
+  text: |-
+    Existing law, the State Bar Act, regulates the conduct of attorneys. Existing law provides that it is the duty of an attorney to, among other things, support the Constitution and laws of the United States and this state, and to maintain inviolate the confidence, and at every peril to the attorney to preserve the secrets, of the attorney’s client.
+
+    This bill would additionally require an attorney to execute and maintain, for a period of 7 years, an affidavit certifying whether generative artificial intelligence, as defined, was used in the drafting of each document that the attorney files, or intends to file, in a state or federal court within this state. The bill would require an attorney to, upon request or demand by a state or federal court within this state, file the affidavit with the court, provided that the 7-year retention period has not yet expired.
+  checked: '2026-12-18'
+AB2839:
+  source: Legislative Counsel's Digest
+  version: 20230AB283991CHP
+  date: '2024-09-17'
+  text: |-
+    Existing law prohibits certain distribution of materially deceptive audio or visual media of a candidate within 60 days of an election at which the candidate will appear on the ballot, unless the media includes a disclosure stating that the media has been manipulated, subject to specified exemptions. Existing law authorizes a candidate whose voice or likeness appears in audio or visual media distributed in violation of these provisions to file specified actions, and it requires a court to place such proceedings on the calendar in the order of their date of filing and give the proceedings precedence.
+
+    This bill would prohibit a person, committee, or other entity from knowingly distributing an advertisement or other election communication, as defined, that contains certain materially deceptive content, as defined, with malice, as defined, subject to specified exemptions. The bill would apply this prohibition within 120 days of an election in California and, in specified cases, 60 days after an election. The bill would authorize a recipient of materially deceptive content distributed in violation of this section, candidate or committee participating in the election, or elections official, as defined, to file a civil action to enjoin the distribution of the media and to seek damages against the person, committee, or other entity that distributed it, except as specified. The bill would require a court to place such proceedings on the calendar in the order of their date of filing and give the proceedings precedence.
+
+    This bill would incorporate additional changes to Section 35 of the Code of Civil Procedure proposed by AB 2655 to be operative only if this bill and AB 2655 are enacted and this bill is enacted last.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+AB2876:
+  source: Legislative Counsel's Digest
+  version: 20230AB287695CHP
+  date: '2024-09-29'
+  text: |-
+    Existing law establishes the Instructional Quality Commission and requires the commission to, among other things, recommend curriculum frameworks and the adoption of instructional materials to the State Board of Education. Existing law requires the commission to consider incorporating the Model Library Standards into the next revision of the English language arts/English language development (ELA/ELD) curriculum framework after January 1, 2024, and to also consider incorporating media literacy content at each grade level. Existing law also requires the commission to consider incorporating media literacy content into the mathematics, science, and history-social science curriculum frameworks when those frameworks are next revised after January 1, 2024. Existing law defines media literacy, for that purpose, as the ability to access, analyze, evaluate, and use media and information and encompasses the foundational skills that lead to digital citizenship.
+
+    This bill would require the commission to consider including the Model Library Standards, including media literacy content, in its criteria for evaluating instructional materials when the state board next adopts ELA/ELD instructional materials, as provided. The bill would require the commission to consider including media literacy content in its criteria for evaluating instructional materials when the state board next adopts mathematics, science, and history-social science instructional materials, as provided. The bill would also require the commission to consider incorporating Artificial Intelligence (AI) literacy content into the mathematics, science, and history-social science curriculum frameworks when those frameworks are next revised after January 1, 2025, and would require the commission to consider including AI literacy in its criteria for evaluating instructional materials when the state board next adopts mathematics, science, and history-social science instructional materials, as provided. The bill would define “AI literacy” for these purposes as the knowledge, skills, and attitudes associated with how artificial intelligence works, including its principles, concepts, and applications, as well as how to use artificial intelligence, including its limitations, implications, and ethical considerations.
+  checked: '2026-12-18'
+AB2877:
+  source: Legislative Counsel's Digest
+  version: 20230AB287795AMD
+  date: '2024-06-27'
+  text: |-
+    The California Consumer Privacy Act of 2018 (CCPA) grants to a consumer various rights with respect to personal information, as defined, that is collected by a business, as defined, including a requirement that a business have the affirmative authorization of the consumer or the consumer’s parent or guardian, as provided, before selling or sharing the personal information of a consumer that the business has actual knowledge is less than 16 years of age. The California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA. The CCPA establishes the California Privacy Protection Agency and vests it with full administrative power, authority, and jurisdiction to implement and enforce the CCPA.
+
+    This bill would, except if certain conditions are met, prohibit a developer, as defined, from using the personal information of a consumer less than 16 years of age, as specified, to train or fine-tune, as defined, an artificial intelligence system or service unless the consumer or the consumer’s parent or guardian, as specified, has affirmatively authorized that use of the consumer’s personal information. The bill would require, if affirmative authorization is given, a developer to deidentify and aggregate the personal information subject to the authorization before using the personal information to train or retrain an artificial intelligence system or service. The bill would define “artificial intelligence” to mean an engineered or machine-based system that, for explicit or implicit objectives, infers from the input it receives how to generate outputs that can influence physical or virtual environments and would define “train” to mean to expose artificial intelligence to data in order to alter the relationship between inputs and outputs.
+
+    The California Privacy Rights Act of 2020 authorizes the Legislature to amend the act to further the purposes and intent of the act by a majority vote of both houses of the Legislature, as specified.
+
+    This bill would declare that its provisions further the purposes and intent of the California Privacy Rights Act of 2020.
+  checked: '2026-12-18'
+AB2885:
+  source: Legislative Counsel's Digest
+  version: 20230AB288593CHP
+  date: '2024-09-28'
+  text: |-
+    Existing law establishes the Government Operations Agency, which is governed by the Secretary of Government Operations. Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, evaluate the impact of the proliferation of deepfakes, defined to mean audio or visual content that has been generated or manipulated by artificial intelligence that would falsely appear to be authentic or truthful and that features depictions of people appearing to say or do things they did not say or do without their consent, on state government, California-based businesses, and residents of the state.
+
+    Existing law establishes within the Government Operations Agency the Department of Technology, which is supervised by the Director of Technology. Existing law requires the Department of Technology to conduct, in coordination with other interagency bodies as it deems appropriate, a comprehensive inventory of all high-risk automated decision systems that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, any state agency. Existing law defines an “automated decision system” as a computational process derived from machine learning, statistical modeling, data analytics, or artificial intelligence that issues simplified output, including a score, classification, or recommendation, that is used to assist or replace human discretionary decisionmaking and materially impacts natural persons.
+
+    Existing law requires each local agency, as defined, to provide specified information to the public before approving an economic development subsidy, as defined, within its jurisdiction, and to, among other things, hold hearings and issue annual reports on those subsidies, as provided. Existing law requires those reports to contain, among other things, information about any net job loss or replacement due to the use of automation, artificial intelligence, or other technologies, if known.
+
+    Existing law establishes the California Online Community College, under the administration of the Board of Governors of the California Community Colleges, for purposes of creating an organized system of accessible, flexible, and high-quality online content, courses, and programs focused on providing industry-valued credentials compatible with the vocational and educational needs of Californians who are not currently accessing higher education. Existing law requires the California Online Community College to develop a Research and Development Unit to, among other things, focus on using technology, data science, behavioral science, machine learning, and artificial intelligence to build out student supports, as provided.
+
+    Existing law requires a social media company, as defined, to submit a terms of service report on a semiannual basis to the Attorney General, as prescribed. Existing law requires the terms of service report to include, for each social medial platform owned or operated by the company, specified information that is disaggregated into categories, including how content was flagged or actioned by company employees or contractors, artificial intelligence software, community moderators, civil society partners, and users.
+
+    This bill would define the term ”artificial intelligence” for the purposes of the above-described provisions to mean an engineered or machine-based system that varies in its level of autonomy and that can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+  checked: '2026-12-18'
+AB2905:
+  source: Legislative Counsel's Digest
+  version: 20230AB290594CHP
+  date: '2024-09-20'
+  text: |-
+    Existing law authorizes the Public Utilities Commission to control and regulate the connection of an automatic dialing-announcing device, as defined, to a telephone line. Existing law imposes various requirements on the use of an automatic dialing-announcing device, including that whenever telephone calls are placed through the use of an automatic dialing-announcing device, the device may be operated only after an unrecorded, natural voice announcement has been made to the person called by the person calling. Existing law requires the announcement to state the nature of the call and provide specified information about the business or organization being represented, if any, and inquire as to whether the person called consents to hear the prerecorded message.
+
+    This bill would require the announcement to also inform the person called if the prerecorded message uses an artificial voice, as defined.
+
+    Under existing law, a violation of any order, decision, rule, direction, demand, or requirement of the commission is a crime.
+
+    Because a violation of a commission action implementing this bill’s requirements would be a crime, the bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+AB2930:
+  source: Legislative Counsel's Digest
+  version: 20230AB293091AMD
+  date: '2024-08-28'
+  text: |-
+    The Unruh Civil Rights Act provides that all persons within the jurisdiction of this state are free and equal and, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status, are entitled to the full and equal accommodations, advantages, facilities, privileges, or services in all business establishments of every kind whatsoever.
+
+    The California Fair Employment and Housing Act establishes the Civil Rights Department within the Business, Consumer Services, and Housing Agency and requires the department to, among other things, bring civil actions to enforce the act.
+
+    This bill would, among other things, require, as prescribed, a deployer, as defined, and a developer of an automated decision system, as defined, to perform an impact assessment on any automated decision system before the system is first deployed and annually thereafter that includes, among other things, a statement of the purpose of the automated decision system and its intended benefits, uses, and deployment contexts. The bill would require a deployer or a developer to provide any impact assessment that it performed to the Civil Rights Department and would exempt an impact assessment provided to the department from the California Public Records Act, as prescribed.
+
+    This bill would require a deployer to, prior to an automated decision system making a consequential decision, as defined, or being a substantial factor, as defined, in making a consequential decision, notify any natural person that is subject to the consequential decision that an automated decision system is being used and to provide that person with specified information. The bill would require a deployer that has deployed an automated decision system to make, or be a substantial factor in making, a consequential decision concerning a natural person, to provide to the natural person, among other things, an opportunity to correct any incorrect personal data. The bill would, if a consequential decision is made solely based on the output of an automated decision system, require a deployer to, if technically feasible, accommodate a natural person’s request to not be subject to the automated decision system and to instead be subject to an alternative selection process or accommodation, as prescribed.
+
+    This bill would prohibit a deployer from using an automated decision system if an impact assessment identifies a reasonable risk of algorithmic discrimination, which the bill would define to mean the condition in which an automated decision system contributes to unlawful discrimination, including differential treatment or impacts disfavoring people based on their actual or perceived race, color, ethnicity, sex, religion, age, national origin, limited English proficiency, disability, veteran status, genetic information, reproductive health, or any other classification protected by state or federal law, until that risk has been mitigated. The bill would also prohibit a developer from making available to potential deployers an automated decision system until the risk of algorithmic discrimination has been mitigated.
+
+    This bill would authorize the Civil Rights Department to bring a civil action against a deployer or developer for a violation of the bill and would authorize a court to award, only in an action for a violation involving algorithmic discrimination, a civil penalty of $25,000 per violation. The bill would require the Civil Rights Department to, before commencing an action for injunctive relief, provide 45 days’ written notice to a deployer or developer of the alleged violations of the bill and would provide a deployer or developer a specified opportunity to cure those violations, if the deployer or developer provides the person who gave the notice an express written statement, under penalty of perjury, that the violation has been cured and that no further violations shall occur. By expanding the scope of the crime of perjury, this bill would impose a state-mandated local program.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+AB3030:
+  source: Legislative Counsel's Digest
+  version: 20230AB303091CHP
+  date: '2024-09-28'
+  text: |-
+    Existing law provides for the licensure and regulation of health facilities and clinics by the State Department of Public Health. Existing law, the Medical Practice Act, establishes the Medical Board of California for the licensing, regulation, and discipline of physicians and surgeons. Existing law, the Osteopathic Act, enacted by an initiative measure, establishes the Osteopathic Medical Board of California for the licensing and regulation of osteopathic physicians and surgeons.
+
+    This bill would require a health facility, clinic, physician’s office, or office of a group practice that uses generative artificial intelligence to generate written or verbal patient communications pertaining to patient clinical information, as defined, to ensure that those communications include both (1) a disclaimer that indicates to the patient that a communication was generated by generative artificial intelligence, as specified, and (2) clear instructions describing how a patient may contact a human health care provider, employee, or other appropriate person. The bill would exempt from this requirement a communication read and reviewed by a human licensed or certified health care provider. Under the bill, a violation of these provisions by a physician would be subject to the jurisdiction of the Medical Board of California or Osteopathic Medical Board of California, as appropriate.
+  checked: '2026-12-18'
+AB3050:
+  source: Legislative Counsel's Digest
+  version: 20230AB305099INT
+  date: '2024-02-16'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, as defined.
+
+    This bill would require the Department of Technology to issue regulations to establish standards for watermarks to be included in covered AI-generated material, as defined. The bill would require the department’s standard to, at minimum, require an AI-generating entity to include digital content provenance in the watermarks. The bill would prohibit an AI-generating entity from creating covered AI-generated material unless the material includes a watermark that meets the standards established by the department. The bill would provide that the prohibition becomes operative on the date that is one year after the date on which the department issues the regulations to establish standards for watermarks.
+
+    Under existing law, a person who knowingly uses another’s name, voice, signature, photograph, or likeness, in any manner, on or in products, merchandise, or goods, or for the purposes of advertising or selling, or soliciting purchases of, products, merchandise, goods, or services, without that person’s prior consent is liable for any damages sustained by the person or persons injured as a result thereof and for the payment to the injured party of any profits attributable to that unauthorized use.
+
+    This bill would provide that an AI-generating entity or individual that creates a deepfake using a person’s name, voice, signature, photograph, or likeness, in any manner, without permission from the person being depicted in the deepfake, is liable for the actual damages suffered by the person or persons as a result of the unauthorized use.
+
+    This bill would provide that an AI-generating entity that violates the provisions of this act is subject to a civil penalty assessed by the department in an amount, as determined by the department, not less than $250 or more than $500.
+  checked: '2026-12-18'
+AB3058:
+  source: Legislative Counsel's Digest
+  version: 20230AB305898AMD
+  date: '2024-03-21'
+  text: |-
+    Existing law requires the Employment Development Department to implement and administer the unemployment insurance program in this state, and provides for the payment of unemployment compensation benefits to eligible individuals who are unemployed through no fault of their own. Under existing law, unemployment compensation benefit award computations are based on wages paid in the base period. Existing law provides that an individual who is unemployed in any week and is eligible for unemployment compensation benefits shall be paid an unemployment compensation benefit with respect to that week in an amount equal to their weekly benefit amount, as provided. Existing law provides the maximum amount of unemployment compensation benefits payable to an individual during any one benefit year shall not exceed the lower of 26 times their weekly benefit amount or 1 2 the total wages paid to the individual during their base period.
+
+    This bill would establish, until January 1, 2029, the California Unconditional Benefit Income (CalUBI) Pilot Program, to be administered by the Employment Development Department upon appropriation by the Legislature, for the purpose of providing assistance to individuals who are unemployed because of automation or artificial intelligence. The bill would authorize an eligible individual, as defined, to submit an application to the department to receive $1,000 each month for a period of 12 months, starting as late as January 1, 2027, and until January 1, 2028, upon a determination that the individual is unemployed because of automation or artificial intelligence and has received the maximum amount of unemployment compensation benefits described in the paragraph above before the first $1,000 is distributed.
+
+    The bill would require the department to adopt regulations to implement the CalUBI Pilot Program, on or before January 1, 2026, pursuant to the Administrative Procedure Act. The bill would provide that income received pursuant to the program is not considered taxable income for the purpose of state income taxes, shall not be considered in calculating any state tax credits, and does not affect income eligibility for any other programs administered and funded by the state. The bill would require the department to submit a report to the Legislature of policy recommendations based on the performance of the CalUBI Pilot Program, as specified, no later than December 31, 2028.
+
+    This bill would make findings and declarations related to a gift of public funds.
+  checked: '2026-12-18'
+AB3095:
+  source: Legislative Counsel's Digest
+  version: 20230AB309599INT
+  date: '2024-02-16'
+  text: |-
+    Existing law establishes within the Government Operations Agency the Department of Technology, which is supervised by the Director of Technology. Existing law authorizes the director and the department to exercise various powers in creating and managing the information technology policy of the state.
+
+    This bill would declare the intent of the Legislature to enact legislation relating to artificial intelligence.
+  checked: '2026-12-18'
+AB3204:
+  source: Legislative Counsel's Digest
+  version: 20230AB320498AMD
+  date: '2024-04-18'
+  text: |-
+    The California Consumer Privacy Act of 2018 (CCPA) grants a consumer various rights with respect to personal information that is collected or sold by a business. The CCPA defines various terms for these purposes. The California Privacy Rights Act of 2020 (CPRA), approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA and establishes the California Privacy Protection Agency (agency) and vests the agency with full administrative power, authority, and jurisdiction to enforce the CCPA.
+
+    Existing law requires data brokers to register with the agency, pay a registration fee, and provide certain information, prescribes penalties for failure to register as required by these provisions, requires the agency to create a page on its internet website where this registration information is accessible to the public, and creates a fund known as the “Data Brokers’ Registry Fund” that may be used by the agency, upon appropriation, to, among other things, offset the reasonable costs of establishing and maintaining the informational website and the costs incurred by the state courts and the agency in connection with enforcing these provisions, as specified. Existing law defines various terms for these purposes, including by incorporating specified definitions provided in the CPRA.
+
+    This bill would require data digesters to register with the agency, pay a registration fee, and provide specified information, prescribe penalties for a failure to register as required by these provisions, require the agency to create a page on its internet website where this registration information is accessible to the public, and create a fund known as the “Data Digester Registry Fund” to be administered by the agency to be available for expenditure by the agency, upon appropriation, to offset the reasonable costs of establishing and maintaining the informational website and the costs incurred by the state courts and the agency in connection with enforcing these provisions, as specified. The bill would define various terms and incorporate specified definitions provided in the CPRA for these purposes.
+  checked: '2026-12-18'
+AB3211:
+  source: Legislative Counsel's Digest
+  version: 20230AB321193AMD
+  date: '2024-08-23'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, as defined.
+
+    This bill, the California Digital Content Provenance Standards, would require a generative artificial intelligence (AI) provider, as provided, to, among other things, apply provenance data to synthetic content produced or significantly modified by a generative AI system that the provider makes available, as those terms are defined, and to conduct adversarial testing exercises, as prescribed. The bill would prohibit, among other things, providers and distributors of software and online services from making available a system, application, tool, or service that is designed for the primary purpose of removing provenance data from synthetic content, as provided.
+
+    This bill would require a newly manufactured recording device sold, offered for sale, or distributed in California to offer users the option to apply difficult to remove provenance data to nonsynthetic content produced by that device and would require the application of that provenance data to be compatible with state-of-the-art adopted and relevant industry standards. If technically feasible and secure, the bill would require a recording device manufacturer to offer a software or firmware update enabling a user of a recording device manufactured before July 1, 2026, and purchased in California to apply difficult to remove provenance data to the nonsynthetic content created by the device and decode any provenance data attached to nonsynthetic content created by the device.
+
+    This bill would require a large online platform, as defined, capable of disseminating specified content to use labels to disclose, as specified, any machine-readable provenance data detected in synthetic content that is distributed on its platform. If content uploaded to or distributed on a large online platform by a user does not contain specified provenance data or if the content’s provenance data cannot be interpreted or detected, the bill would require a large online platform to label the content as having unknown provenance. The bill would require a large online platform to use a visual disclosure that contains specified information, including the copyrightholder or licensor information, when labeling and disclosing provenance data of sound recordings and music videos.
+
+    Beginning July 1, 2026, and annually thereafter, this bill would require a large online platform to produce a transparency report that identifies moderation of deceptive synthetic content on their platform and would authorize that report to include, among other things, instances where synthetic or potentially deceptive content was identified and removed by the platform, as applicable.
+
+    This bill would authorize the Department of Technology (department) to assess specified administrative penalties for prescribed violations of the bill’s provisions, including an administrative penalty of up to $100,000 for each violation that is intentional or is the result of grossly negligent conduct, to be deposited in the Digital Content Provenance Administrative Fund which the bill would establish in the State Treasury. The bill would, upon appropriation by the Legislature for this express purpose, authorize the expenditure of moneys in the fund by the department to administer these provisions.
+
+    This bill would make its provisions operative on July 1, 2026.
+  checked: '2026-12-18'
+SB313:
+  source: Legislative Counsel's Digest
+  version: 20230SB31398AMD
+  date: '2023-04-10'
+  text: |-
+    Existing law establishes within the Government Operations Agency the Department of Technology, under the supervision of the Director of Technology, also known as the State Chief Information Officer. Existing law requires the director to, among other things, provide technology direction to agency and department chief information officers to ensure the integration of statewide technology initiatives, compliance with information technology policies and standards, and the promotion of the alignment and effective management of information technology services.
+
+    This bill would enact the California AI-ware Act, which would establish, within the Department of Technology, the Office of Artificial Intelligence, and would grant the office the power and authority necessary to guide the design, use, and deployment of automated systems by a state agency to ensure that all AI systems are designed and deployed in a manner that is consistent with state and federal laws and regulations regarding privacy and civil liberties and that minimizes bias and promotes equitable outcomes for all Californians.
+
+    Existing law imposes various requirements on state agencies concerning technological matters, including requiring every state agency that utilizes any method, device, identifier, or other database application on the internet to electronically collect personal information regarding any user to prominently display a prescribed notice at an initial point of communication with a potential user.
+
+    This bill would require any state agency that utilizes generative artificial intelligence to directly communicate with a natural person to provide notice to that person that the interaction with the state agency is being communicated through artificial intelligence, as specified. This bill would require the state agency to provide instructions, as specified, to inform the natural person how they can directly communicate with a natural person from the state agency.
+
+    The bill would make related legislative findings and declarations.
+  checked: '2026-12-18'
+SB892:
+  source: Legislative Counsel's Digest
+  version: 20230SB89293ENR
+  date: '2024-09-05'
+  text: |-
+    Existing law requires all contracts for the acquisition of information technology goods and services related to information technology projects, as defined, to be made by or under the supervision of the Department of Technology. Existing law requires all other contracts for the acquisition of information technology goods or services to be made by or under the supervision of the Department of General Services. Under existing law, both the Department of Technology and the Department of General Services are authorized to delegate their authority to another agency, as specified.
+
+    This bill would require the Department of Technology to develop and adopt regulations to create an automated decision system (ADS) procurement standard. To develop those regulations, the bill would require the department to consider principles and industry standards addressed in specified publications regarding AI risk management. The bill would require the ADS procurement standard to include, among other things, a detailed risk assessment procedure that analyzes specified characteristics of the ADS, methods for appropriate risk controls, as provided, and adverse incident monitoring procedures. The bill would require the department to, among other things, collaborate with specified organizations to develop the ADS procurement standard and review and update the ADS procurement standard and related regulations, as specified.
+
+    Commencing January 1, 2027, this bill would prohibit a state agency from procuring an ADS, entering into a contract for an ADS, or any service that utilizes an ADS, as specified, until the department has adopted regulations creating an ADS procurement standard. Commencing January 1, 2027, the bill would also require a contract for an ADS or a service that utilizes an ADS, as specified, to include a clause that, among other things, provides a completed risk assessment of the relevant ADS, as specified, requires adherence to appropriate risk controls, and provides procedures for adverse incident monitoring.
+  checked: '2026-12-18'
+SB893:
+  source: Legislative Counsel's Digest
+  version: 20230SB89396AMD
+  date: '2024-07-03'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, defined to mean audio or visual content that has been generated or manipulated by artificial intelligence that would falsely appear to be authentic or truthful and that features depictions of people appearing to say or do things they did not say or do without their consent, on state government, California-based businesses, and residents of the state.
+
+    This bill would require the Government Operations Agency, the Governor’s Office of Business and Economic Development, the California Privacy Protection Agency, and the Department of Technology to collaborate to establish the California Artificial Intelligence Research Hub (hub) in the Government Operations Agency, as prescribed. The bill would require the hub to serve as a centralized entity to facilitate collaboration between government agencies, academic institutions, and private sector partners to advance artificial intelligence research and development that seeks to harness the technology’s full potential for public benefit while safeguarding privacy, advancing security, and addressing risks and potential harms to society, as prescribed.
+  checked: '2026-12-18'
+SB896:
+  source: Legislative Counsel's Digest
+  version: 20230SB89692CHP
+  date: '2024-09-29'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, defined to mean audio or visual content that has been generated or manipulated by artificial intelligence that would falsely appear to be authentic or truthful and that features depictions of people appearing to say or do things they did not say or do without their consent, on state government, California-based businesses, and residents of the state.
+
+    This bill, the Generative Artificial Intelligence Accountability Act, would, among other things, require the Department of Technology, under the guidance of the Government Operations Agency, the Office of Data and Innovation, and the Department of Human Resources, to update the report to the Governor, as required by Executive Order No. N-12-23, as prescribed. The bill would require the Office of Emergency Services to, as appropriate, perform a risk analysis of potential threats posed by the use of generative artificial intelligence to California’s critical infrastructure, including those that could lead to mass casualty events and would require a high-level summary of the analysis be provided annually to the Legislature.
+
+    This bill would also require a state agency or department that utilizes generative artificial intelligence to directly communicate with a person regarding government services and benefits to ensure that those communications include both (1) a disclaimer that indicates to the person that the communication was generated by generative artificial intelligence and (2) information, as specified, describing how the person may contact a human employee of the state agency or department.
+  checked: '2026-12-18'
+SB926:
+  source: Legislative Counsel's Digest
+  version: 20230SB92692CHP
+  date: '2024-09-19'
+  text: |-
+    Existing law defines certain acts as disorderly conduct, punishable as a misdemeanor. Under existing law, it is disorderly conduct to intentionally distribute or cause to be distributed the image of the intimate body part or parts of another identifiable person, or an image of the person depicted engaged in an act of sexual intercourse, sodomy, oral copulation, sexual penetration, or an image of masturbation by the person depicted or in which the person depicted participates, under circumstances in which the persons agree or understand that the image shall remain private, the person distributing the image knows or should know that distribution of the image will cause serious emotional distress, and the person depicted suffers that distress.
+
+    This bill would make it a crime for a person who is 18 years of age or older to intentionally create and distribute or cause to be distributed any photo realistic image, digital image, electronic image, computer image, computer-generated image, or other pictorial representation of an intimate body part or parts of another identifiable person, or an image of the person depicted engaged in an act of sexual intercourse, sodomy, oral copulation, sexual penetration, or an image of masturbation by the person depicted or in which the person depicted participates that was created in a manner that would cause a reasonable person to believe the image is an authentic image of the person depicted, under circumstances in which the person distributing the image knows or should know that distribution of the image will cause serious emotional distress, and the person depicted suffers that distress. By expanding the scope of a crime, this bill would impose a state-mandated local program.
+
+    This bill would incorporate additional changes to Section 647 of the Penal Code proposed by AB 1874, AB 1962, and SB 1414, to be operative only if this bill and some or all of those other bills are enacted and this bill is enacted last.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+SB942:
+  source: Legislative Counsel's Digest
+  version: 20230SB94291CHP
+  date: '2024-09-19'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, defined to mean audio or visual content that has been generated or manipulated by artificial intelligence that would falsely appear to be authentic or truthful and that features depictions of people appearing to say or do things they did not say or do without their consent, on state government, California-based businesses, and residents of the state.
+
+    This bill, the California AI Transparency Act, would, among other things, require a covered provider, as defined, to make available an artificial intelligence (AI) detection tool at no cost to the user that meets certain criteria, including that the AI detection tool is publicly accessible. The bill would require a covered provider to offer the user an option to include a manifest disclosure in image, video, or audio content, or content that is any combination thereof, created or altered by the covered provider’s generative artificial intelligence (GenAI) system that, among other things, identifies content as AI-generated content and is clear, conspicuous, appropriate for the medium of the content, and understandable to a reasonable person. The bill would require a covered provider to include a latent disclosure in AI-generated image, video, audio content, or content that is any combination thereof, created by the covered provider’s GenAI system that, among other things, to the extent that it is technically feasible and reasonable conveys certain information, either directly or through a link to a permanent internet website, regarding the provenance of the content. The bill would require a covered provider that knows a third-party licensee modified a licensed GenAI system such that it is no longer capable of including the disclosures described above in content the system creates or alters to revoke the license within 96 hours of discovering the licensee’s action and would require a third-party licensee to cease using a licensed GenAI system after the license for the system has been revoked by the covered provider.
+
+    This bill would make a covered provider that violates these provisions liable for a civil penalty in the amount of $5,000 per violation to be collected in a civil action filed by the Attorney General, a city attorney, or a county counsel, as prescribed. The bill would, for a violation by a third-party licensee of the requirement to cease using a licensed GenAI system after the license of the system has been revoked, authorize the Attorney General, a county counsel, or a city attorney to bring a civil action for injunctive relief and reasonable attorney’s fees and costs.
+
+    This bill would make its provisions operative on January 1, 2026.
+  checked: '2026-12-18'
+SB970:
+  source: Legislative Counsel's Digest
+  version: 20230SB97098AMD
+  date: '2024-04-11'
+  text: |-
+    (1) Existing law prohibits the false impersonation of another person in either their personal or official capacity with the intent to steal or defraud, as specified.
+
+    This bill would define various terms related to artificial intelligence and synthetic content, and would clarify that use of such synthetic content, as specified, is deemed to be a false personation for purposes of these and other criminal provisions.
+
+    (2) Existing law creates a civil cause of action against any person who knowingly uses the name, voice, signature, photograph, or likeness of another person, without their consent, for specified purposes.
+
+    This bill would clarify that, for purposes of this cause of action, a synthetic voice or likeness that a reasonable person would believe to be a genuine voice or likeness, is deemed to be the voice or likeness of the person depicted.
+
+    (3) Existing law governs the admissibility of evidence in court proceedings. Existing law prescribes procedures for the authentication of photographs and audio and video recordings.
+
+    This bill would require the Judicial Council, by no later than January 1, 2026, to review the impact of artificial intelligence on the introduction of evidence in court proceedings and develop any necessary rules of court to assist courts in assessing claims that evidence that is being introduced has been generated by or manipulated by artificial intelligence.
+
+    (4) Existing law establishes the Department of Consumer Affairs the within the Business, Consumer Services, and Housing Agency to protect and promote the interests of consumers. Existing law places certain requirements on various specified businesses, including household movers, tanning facilities, video arcades, and tax preparers.
+
+    This bill would require, by July 1, 2026, any person or entity that sells or provides access to any artificial intelligence technology that is designed to create synthetic content, as defined, to provide a consumer warning that misuse of the technology may result in civil or criminal liability for the user. The bill would require the Department of Consumer Affairs to specify the form and content of the consumer warning and post it on a publicly accessible page of its internet website by January 1, 2026. The bill would also impose a civil penalty for violations of the requirement.
+  checked: '2026-12-18'
+SB981:
+  source: Legislative Counsel's Digest
+  version: 20230SB98192CHP
+  date: '2024-09-19'
+  text: |-
+    Existing law generally regulates social media platforms, including by requiring a social media platform to provide, in a mechanism that is reasonably accessible to users, a means for a user who is a California resident to report material to the social media platform that the user reasonably believes is, among other things, child sexual abuse material.
+
+    This bill would require a social media platform to provide a mechanism that is reasonably accessible to a reporting user who is a California resident who has an account with the social media platform to report sexually explicit digital identity theft to the social media platform. The bill would define “sexually explicit digital identity theft” to mean the posting of covered material on a social media platform and would define “covered material” to mean material that meets certain criteria, including that the material is an image or video created or altered through digitization that would appear to a reasonable person to be an image or video of an intimate body part of an identifiable person or an identifiable person engaged in certain sexual acts, and that the reporting person is the person depicted in the material and did not consent to the use of the reporting person’s likeness in the material. The bill would also require a social media platform to immediately remove a reported instance of sexually explicit digital identity theft from being publicly viewable on the social media platform if the social media platform determines there is a reasonable basis to believe the reported sexually explicit digital identity theft is sexually explicit digital identity theft, as prescribed.
+  checked: '2026-12-18'
+SB1047:
+  source: Legislative Counsel's Digest
+  version: 20230SB104788ENR
+  date: '2024-09-03'
+  text: |-
+    Existing law requires the Secretary of Government Operations to develop a coordinated plan to, among other things, investigate the feasibility of, and obstacles to, developing standards and technologies for state departments to determine digital content provenance. For the purpose of informing that coordinated plan, existing law requires the secretary to evaluate, among other things, the impact of the proliferation of deepfakes, defined to mean audio or visual content that has been generated or manipulated by artificial intelligence that would falsely appear to be authentic or truthful and that features depictions of people appearing to say or do things they did not say or do without their consent, on state government, California-based businesses, and residents of the state.
+
+    This bill would enact the Safe and Secure Innovation for Frontier Artificial Intelligence Models Act to, among other things, require that a developer, before beginning to initially train a covered model, as defined, comply with various requirements, including implementing the capability to promptly enact a full shutdown, as defined, and implement a written and separate safety and security protocol, as specified. The bill would require a developer to retain an unredacted copy of the safety and security protocol for as long as the covered model is made available for commercial, public, or foreseeably public use plus 5 years, including records and dates of any updates or revisions and would require a developer to grant to the Attorney General access to the unredacted safety and security protocol. The bill would prohibit a developer from using a covered model or covered model derivative for a purpose not exclusively related to the training or reasonable evaluation of the covered model or compliance with state or federal law or making a covered model or a covered model derivative available for commercial or public, or foreseeably public, use, if there is an unreasonable risk that the covered model or covered model derivative will cause or materially enable a critical harm, as defined. The bill would require a developer, beginning January 1, 2026, to annually retain a third-party auditor to perform an independent audit of compliance with those provisions, as prescribed. The bill would require the auditor to produce an audit report, as prescribed, and would require a developer to retain an unredacted copy of the audit report for as long as the covered model is made available for commercial, public, or foreseeably public use plus 5 years. The bill would require a developer to grant to the Attorney General access to the unredacted auditor’s report upon request. The bill would exempt from disclosure under the California Public Records Act the safety and security protocol and the auditor’s report described above.
+
+    This bill would require a developer of a covered model to submit to the Attorney General a statement of compliance with these provisions, as specified. The bill would also require a developer of a covered model to report each artificial intelligence safety incident affecting the covered model or any covered model derivative controlled by the developer to the Attorney General, as prescribed.
+
+    This bill would require a person that operates a computing cluster, as defined, to implement written policies and procedures to do certain things when a customer utilizes compute resources that would be sufficient to train a covered model, including assess whether a prospective customer intends to utilize the computing cluster to train a covered model.
+
+    This bill would authorize the Attorney General to bring a civil action, as provided. The bill would also provide for whistleblower protections, including by prohibiting a developer of a covered model or a contractor or subcontractor of the developer from preventing an employee from disclosing information, or retaliating against an employee for disclosing information, to the Attorney General or Labor Commissioner if the employee has reasonable cause to believe the information indicates the developer is out of compliance with certain requirements or that the covered model poses an unreasonable risk of critical harm.
+
+    This bill would create the Board of Frontier Models within the Government Operations Agency, independent of the Department of Technology, and provide for the board’s membership. The bill would require the Government Operations Agency to, on or before January 1, 2027, and annually thereafter, issue regulations to, among other things, update the definition of a “covered model,” as provided, and would require the regulations to be approved by the board before taking effect.
+
+    This bill would establish in the Government Operations Agency a consortium required to develop a framework for the creation of a public cloud computing cluster to be known as “CalCompute” that advances the development and deployment of artificial intelligence that is safe, ethical, equitable, and sustainable by, among other things, fostering research and innovation that benefits the public, as prescribed. The bill would, on or before January 1, 2026, require the Government Operations Agency to submit a report from the consortium to the Legislature with that framework. The bill would make those provisions operative only upon an appropriation in a budget act for its purposes.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+  checked: '2026-12-18'
+SB1120:
+  source: Legislative Counsel's Digest
+  version: 20230SB112090CHP
+  date: '2024-09-28'
+  text: |-
+    Existing law, the Knox-Keene Health Care Service Plan Act of 1975, provides for the licensure and regulation of health care service plans by the Department of Managed Health Care, and makes a willful violation of the act a crime. Existing law provides for the regulation of disability insurers by the Department of Insurance. Existing law generally authorizes a health care service plan or disability insurer to use prior authorization and other utilization review or utilization management functions, under which a licensed physician or a licensed health care professional who is competent to evaluate specific clinical issues may approve, modify, delay, or deny requests for health care services based on medical necessity. Existing law requires a health care service plan or disability insurer, including those plans or insurers that delegate utilization review or utilization management functions to medical groups, independent practice associations, or to other contracting providers, to comply with specified requirements and limitations on their utilization review or utilization management functions. Existing law authorizes the Director of the Department of Managed Health Care or the Insurance Commissioner to assess an administrative penalty to a health care service plan or disability insurer, as applicable, for failure to comply with those requirements.
+
+    This bill would require a health care service plan or disability insurer, including a specialized health care service plan or specialized health insurer, that uses an artificial intelligence, algorithm, or other software tool for the purpose of utilization review or utilization management functions, or that contracts with or otherwise works through an entity that uses that type of tool, to ensure compliance with specified requirements, including that the artificial intelligence, algorithm, or other software tool bases its determination on specified information and is fairly and equitably applied, as specified. Because a willful violation of these provisions by a health care service plan would be a crime, this bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+SB1154:
+  source: Legislative Counsel's Digest
+  version: 20230SB115498AMD
+  date: '2024-03-18'
+  text: |-
+    Existing law establishes the Attorney General as the head of the Department of Justice, with charge of all legal matters in which the state is interested, except as specified. Existing law imposes various requirements on the Attorney General related to consumer protection, including, among others, the supervision of charitable trusts and the enforcement of antitrust laws. Existing law, commonly known as the Cartwright Act, identifies certain acts that are unlawful restraints of trade and unlawful trusts and prescribes provisions for its enforcement through civil actions.
+
+    This bill, the California Preventing Algorithmic Collusion Act of 2024 (the act), would require a person, as defined, upon request of the Attorney General, to provide to the Attorney General a written report, as specified, on each pricing algorithm, as defined, identified in the request. The act would require that all information submitted in a report under these provisions be treated as confidential and be considered privileged and confidential trade secrets exempt from disclosure under the California Public Records Act. The act would authorize the Attorney General to share the report with the National Institute of Standards and Technology for technical assistance in understanding the report, as specified.
+
+    This act would prohibit a person from using or distributing any pricing algorithm that uses, incorporates, or was trained with nonpublic competitor data, as defined. If the Attorney General has reason to believe that a person has violated these provisions, the act would authorize the Attorney General to bring a civil action against the person in any court of competent jurisdiction in this state, as specified. The act would provide that certain presumptions are established as applicable, including that the defendant entered into a contract in restraint of trade, as specified, if the Attorney General establishes any of specified requirements, including that the defendant distributed the pricing algorithm to 2 or more persons with the intent that the pricing algorithm be used to set or recommend a price, as defined, or commercial term, as defined, of a product or service in the same market or a related market and 2 or more persons used the pricing algorithm to set or recommend a price or commercial term of a product or service.
+
+    This act would require a person that has $5,000,000 or more in annual revenue that uses a pricing algorithm to recommend or set a price or commercial term to make certain disclosures, as specified, including to a customer, before the customer purchases the relevant product or service, that the price or a commercial term is set or recommended by a pricing algorithm. The act would provide that failure to comply with these disclosure provisions constitutes an unfair trade practice, as specified. If the Attorney General has reason to believe that a person has violated these disclosure provisions, the act authorizes the Attorney General to bring a civil action against the person in any court of competent jurisdiction in this state, as specified.
+
+    Existing law establishes the Governor’s Office of Business and Economic Development (GO-Biz), which serves the Governor as the lead entity for economic strategy and the marketing of California on issues relating to business development, private sector investment, and economic growth. Existing law establishes the Department of Financial Protection and Innovation in the Business, Consumer Services, and Housing Agency, headed by the Commissioner of Financial Protection and Innovation. Under existing law, the department has charge of the execution of specified laws relating to various financial institutions and financial services. Existing law requires the commissioner to publish on the department’s internet website an annual report detailing actions taken during the prior year, including, among others, recommendations intended to result in improved oversight, greater transparency, or increased availability of beneficial financial products and services in the marketplace.
+
+    This act would require, on or before January 1, 2027, the office of the Attorney General to publish on its internet website, and notify the Legislature of the publication of, the results of a study conducted in collaboration with GO-Biz and the Department of Financial Protection and Innovation on the use of pricing algorithms using, incorporating, or trained with either or both public and nonpublic data, as specified, including, among other information, the prevalence of pricing algorithms.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+  checked: '2026-12-18'
+SB1235:
+  source: Legislative Counsel's Digest
+  version: 20230SB123598AMD
+  date: '2024-04-15'
+  text: |-
+    Existing law requires the Secretary of Government Operations, upon appropriation by the Legislature, to evaluate, among other things, the impact the proliferation of deepfakes, as defined, has on state government, California-based businesses, and residents of the state, and the risks, including privacy risks, associated with the deployment of digital content forgery technologies and deepfakes on state and local government, California-based businesses, and residents of the state.
+
+    Existing law establishes the California Community Colleges, the California State University, and the University of California as the public segments of postsecondary education in the state.
+
+    This bill would require California State University, Long Beach, in consultation with other public institutions of higher education, to establish the Artificial Intelligence and Deepfake Working Group, and authorize California State University, Long Beach to develop a scoping plan in the first year to establish the topics that may be evaluated by, and the stakeholders that may be included in, the working group. The bill would authorize California State University, Long Beach to include, as part of the working group, at least one representative of 10 specified interests, the Secretary of the Government Operations Agency, the Executive Director of the California Privacy Protection Agency, and the Secretary of State, or their designees. The bill would require the working group, on or before January 1, 2026, and annually thereafter, to submit a report to the Legislature on the working group’s research and findings related to the relevant issues and impacts of artificial intelligence and deepfakes evaluated by the working group, as specified.
+  checked: '2026-12-18'
+SB1288:
+  source: Legislative Counsel's Digest
+  version: 20230SB128892CHP
+  date: '2024-09-28'
+  text: |-
+    Existing law requires the Superintendent of Public Instruction to establish procedures within the State Department of Education to, among other things, annually identify the critical needs for which effective educational programs and practices are to be identified, developed, and disseminated to public schools.
+
+    This bill would require the Superintendent to convene a working group, composed as provided, for specific purposes related to artificial intelligence in public schools, as specified. The bill would require, among other things, the working group to develop, on or before January 1, 2026, guidance for school districts, county offices of education, and charter schools on the safe use of artificial intelligence in education, and to, on or before July 1, 2026, develop a model policy for those local educational agencies regarding the safe and effective use of artificial intelligence in ways that benefit, and do not negatively impact, pupils and educators, as provided. The bill would require the working group to, on or before January 1, 2027, report its findings and recommendations to the appropriate policy and fiscal committees of the Legislature, as provided. The bill would dissolve the working group upon submission of that report, and would repeal these provisions as of January 1, 2031.
+  checked: '2026-12-18'

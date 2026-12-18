@@ -2,9 +2,10 @@
 # morning and commits any changes, which republishes the site.
 #
 # Needs the repository secret LEGISCAN_API_KEY (Settings → Secrets and
-# variables → Actions), and ANTHROPIC_API_KEY for Claude to tag new and
-# changed bills' topics (without it they get keyword topics until a run with
-# it). Past sessions are never pulled here.
+# variables → Actions), ANTHROPIC_API_KEY for Claude to tag new and changed
+# bills' topics (without it they get keyword topics until a run with it), and
+# CONGRESS_API_KEY for the federal bills' CRS summaries Claude reads. Past
+# sessions are never pulled here.
 
 name: Refresh bills
 
@@ -38,10 +39,15 @@ jobs:
       # only bills that changed. Cache keys can't be overwritten, so each run
       # saves a new one (even when the pull fails) and the next restores the
       # latest.
+      # California's bulk downloads (.legiscan-cache/leginfo) are left out:
+      # the full session file runs to hundreds of MB, and each run needs only
+      # that day's files.
       - name: Restore the LegiScan cache
         uses: actions/cache/restore@v4
         with:
-          path: .legiscan-cache
+          path: |
+            .legiscan-cache
+            !.legiscan-cache/leginfo
           key: legiscan-${{ github.run_id }}
           restore-keys: legiscan-
 
@@ -50,6 +56,7 @@ jobs:
         env:
           LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: ruby script/update.rb
         continue-on-error: true
 
@@ -57,12 +64,14 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: .legiscan-cache
+          path: |
+            .legiscan-cache
+            !.legiscan-cache/leginfo
           key: legiscan-${{ github.run_id }}
 
       - name: Commit any changes
         run: |
-          git add _data script/classified
+          git add _data script/classified script/summaries
           if git diff --cached --quiet; then
             echo "No changes."
           else

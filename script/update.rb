@@ -8,6 +8,7 @@
 #   ruby script/update.rb --force ...      # skip the refresh limit
 #   ruby script/update.rb --retag          # redo topics and titles, from the cache
 #   ruby script/update.rb --retag --reclassify  # and have Claude retag every bill
+#   ruby script/update.rb --retag --summaries   # fetch official summaries first
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
 # most once every `refresh_days` (its settings; 7 if unset) days, with last
@@ -37,6 +38,8 @@ require "yaml"
 require "fileutils"
 require "date"
 require "digest"
+require "cgi"
+require "open3"
 
 ROOT = File.expand_path("..", __dir__)
 TRACKER_DIR = File.join(ROOT, "script", "trackers")
@@ -79,6 +82,11 @@ CLASSIFIED_DIR = File.join(ROOT, "script", "classified")
 # topic descriptions change.
 RECLASSIFY = !ARGV.delete("--reclassify").nil?
 CLAUDE_KEY = ENV.fetch("ANTHROPIC_API_KEY", "").strip
+# --summaries (with --retag) fetches official summaries for the bills already
+# fetched, which a refresh does on its own; see "Official summaries".
+FETCH_SUMMARIES = !ARGV.delete("--summaries").nil?
+SUMMARY_DIR = File.join(ROOT, "script", "summaries")
+CONGRESS_KEY = ENV.fetch("CONGRESS_API_KEY", "").strip
 
 DEFAULT_REFRESH_DAYS = 7
 RUNS_FILE = File.join(CACHE_DIR, "runs.json")
@@ -217,13 +225,14 @@ end
 
 # --- Topics ------------------------------------------------------------------
 #
-# Claude reads each bill's title and summary alongside the topic descriptions
-# in script/topics.yml and picks the topics that fit. Its picks are kept in
+# Claude reads each bill's title and summaries (LegiScan's, and the official
+# one where there is one) alongside the topic descriptions in
+# script/topics.yml and picks the topics that fit. Its picks are kept in
 # script/classified/<tracker>.yml (committed) with a fingerprint of the text
-# it read, so a bill goes to Claude once, and again only if its title or
-# summary changes (or with --reclassify). Without ANTHROPIC_API_KEY, or if a
-# call fails, a bill not yet classified gets the keyword topics instead, and
-# is sent on the next run that has a key.
+# it read, so a bill goes to Claude once, and again only if that text changes
+# (or with --reclassify). Until it goes again (no ANTHROPIC_API_KEY, or a
+# failed call), a bill keeps the topics Claude last gave it; a bill Claude has
+# never tagged gets the keyword topics.
 
 CLAUDE_MODEL = "claude-opus-5-5"
 CLAUDE_WORKERS = 6
@@ -235,7 +244,9 @@ def keyword_topics(bill)
 end
 
 def classify_text(bill)
-  "Title: #{bill["title"].to_s.squeeze(" ").strip}\n\nSummary: #{bill["description"].to_s.squeeze(" ").strip}"
+  text = "Title: #{bill["title"].to_s.squeeze(" ").strip}\n\nSummary: #{bill["description"].to_s.squeeze(" ").strip}"
+  official = bill["official_summary"]
+  official ? "#{text}\n\n#{official["source"]} (#{official["version"]}):\n\n#{official["text"]}" : text
 end
 
 def fingerprint(bill)
@@ -245,9 +256,11 @@ end
 CLASSIFY_PROMPT = <<~PROMPT
   You tag AI bills in the California Legislature and the U.S. Congress with
   policy topics for Stanford's AI legislation tracker. You'll get one bill's
-  title and summary (for California, the Legislative Counsel's digest, which
-  describes existing law before what "this bill" would do). Return the topics
-  that fit what the bill would do about AI.
+  title, LegiScan's one-line summary, and usually an official summary: for
+  California, the Legislative Counsel's Digest, which describes existing law
+  before what "this bill" would do; for Congress, the Congressional Research
+  Service's summary. Return the topics that fit what the bill would do about
+  AI.
 
   - Give every topic whose definition fits a real part of the bill, and none
     for a passing word: "campaign" in a non-political sense isn't Elections,
@@ -364,19 +377,218 @@ def topics_for_all(records, classified)
       end
     end.each(&:join)
   end
-  fallback = 0
+  fallback = stale = 0
   result = records.to_h do |r|
     entry = classified[r["bill_number"]]
-    next [r["bill_number"], entry["topics"]] if entry && entry["input"] == fingerprint(r)
+    if entry
+      stale += 1 unless entry["input"] == fingerprint(r)
+      next [r["bill_number"], entry["topics"]]
+    end
 
     fallback += 1
     [r["bill_number"], keyword_topics(r)]
   end
-  if fallback.positive?
-    puts "#{fallback} bills have keyword topics only#{" (no ANTHROPIC_API_KEY)" if CLAUDE_KEY.empty?}; " \
-         "a run with the key will send them to Claude."
-  end
+  why = CLAUDE_KEY.empty? ? " (no ANTHROPIC_API_KEY)" : ""
+  puts "#{fallback} bills have keyword topics only#{why}; a run with the key will send them to Claude." if fallback.positive?
+  puts "#{stale} bills' text changed since Claude tagged them#{why}; they keep those topics until it tags them again." if stale.positive?
   result
+end
+
+# --- Official summaries ------------------------------------------------------
+#
+# LegiScan's summary of a California bill is one line ("An act to add Section
+# 22757 to the Business and Professions Code, relating to artificial
+# intelligence"), and of a federal bill its long title. Claude tags far better
+# from the official summaries, fetched from public bulk data (not by scraping
+# bill pages) and kept in script/summaries/<tracker>.yml:
+#
+#   California: the Legislative Counsel's Digest of each bill's latest
+#   version, from the Legislature's downloads site. Each run reads the week's
+#   daily files (a few hundred KB); a bill not in them that has no digest yet
+#   is looked up in the full session file (hundreds of MB), at most weekly.
+#
+#   Congress: the Congressional Research Service summary, from the
+#   congress.gov API (needs CONGRESS_API_KEY, free from api.data.gov). A bill
+#   is checked when LegiScan says it changed, or weekly while it has none,
+#   since CRS summaries trail introduction by weeks.
+#
+# A refresh fetches them for the bills it pulls; `--retag --summaries` fetches
+# them for the bills already fetched. Downloads are kept in
+# .legiscan-cache/leginfo/ for the day.
+
+LEGINFO = "https://downloads.leginfo.legislature.ca.gov/"
+LEGINFO_DIR = File.join(CACHE_DIR, "leginfo")
+CONGRESS_API = "https://api.congress.gov/v3/bill"
+CONGRESS_TYPES = { "HB" => "hr", "SB" => "s", "HJR" => "hjres", "SJR" => "sjres",
+                   "HR" => "hres", "SR" => "sres", "HCR" => "hconres", "SCR" => "sconres" }.freeze
+RECHECK_DAYS = 7
+
+def load_summaries(name)
+  path = File.join(SUMMARY_DIR, "#{name}.yml")
+  File.exist?(path) ? (YAML.load_file(path) || {}) : {}
+end
+
+def save_summaries(name, summaries)
+  FileUtils.mkdir_p(SUMMARY_DIR)
+  header = <<~YAML
+    # Official summaries of the #{name} bills, which Claude reads to tag their
+    # topics. Fetched by script/update.rb (see "Official summaries" there);
+    # don't edit by hand.
+  YAML
+  sorted = summaries.sort_by { |n, _| [n[/\A\D+/], n[/\d+/].to_i] }.to_h
+  File.write(File.join(SUMMARY_DIR, "#{name}.yml"), header + sorted.to_yaml(line_width: -1))
+end
+
+def plain_text(html)
+  paragraphs = html.to_s.scan(%r{<p\b[^>]*>(.*?)</p>}m).map(&:first)
+  paragraphs = [html.to_s] if paragraphs.empty?
+  paragraphs.map { |p| CGI.unescapeHTML(p.gsub(/<[^>]+>/, " ").gsub("&nbsp;", " ")).gsub(/[[:space:]]+/, " ").strip }.reject(&:empty?).join("\n\n")
+end
+
+def recheck?(entry)
+  entry.nil? || (entry["text"].nil? && Date.parse(entry["checked"].to_s) <= Date.today - RECHECK_DAYS)
+rescue Date::Error
+  true
+end
+
+# Saves a URL to `path`, reusing a copy fetched in the last 20 hours. False
+# if the server has no such file.
+def download(url, path, quiet: false)
+  return true if File.exist?(path) && File.mtime(path) > Time.now - (20 * 3600)
+
+  FileUtils.mkdir_p(File.dirname(path))
+  uri = URI(url)
+  print "Downloading #{url} ..." unless quiet
+  Net::HTTP.start(uri.host, uri.port, use_ssl: uri.scheme == "https", read_timeout: 600) do |http|
+    http.request_get(uri.request_uri, "User-Agent" => "legislation-tracker") do |res|
+      unless res.is_a?(Net::HTTPSuccess)
+        puts " HTTP #{res.code}" unless quiet
+        return false
+      end
+      File.open("#{path}.part", "wb") { |f| res.read_body { |chunk| f.write(chunk) } }
+    end
+  end
+  File.rename("#{path}.part", path)
+  puts " #{File.size(path) / 1_000_000} MB" unless quiet
+  true
+end
+
+# One member of a zip file, or nil. Ruby has no zip reader of its own; unzip
+# is on macOS and GitHub's runners.
+def unzip(zip, member)
+  out, _err, status = Open3.capture3("unzip", "-p", zip, member, binmode: true)
+  status.success? && !out.empty? ? out.force_encoding("UTF-8").scrub : nil
+end
+
+# The newest version of each wanted California bill in one pubinfo zip, from
+# its BILL_VERSION_TBL: tab-separated, values in backticks. A version's number
+# counts down from 99 (introduced) as it is amended.
+def ca_versions(zip, wanted)
+  table = unzip(zip, "BILL_VERSION_TBL.dat") or return {}
+  table.each_line.each_with_object({}) do |line, found|
+    f = line.chomp.split("\t").map { |v| v.delete("`") }
+    next unless wanted.key?(f[1])
+
+    version = { "id" => f[0], "num" => f[2].to_i, "date" => f[3].to_s[0, 10], "action" => f[4],
+                "lob" => f[14], "zip" => zip }
+    found[f[1]] = version if newer?(version, found[f[1]])
+  end
+end
+
+def newer?(a, b)
+  b.nil? || [-a["num"], a["date"]].<=>([-b["num"], b["date"]]).positive?
+end
+
+def fetch_ca_digests(settings, records, summaries)
+  year = Integer(settings["session"])
+  wanted = records.to_h { |r| ["#{year}#{year + 1}0#{r["bill_number"]}", r["bill_number"]] }
+  found = {}
+  merge = ->(versions) { versions.each { |id, v| found[id] = v if newer?(v, found[id]) } }
+
+  # The current session's daily files: each holds the records added that day.
+  if Date.today <= Date.new(year + 2, 1, 1)
+    %w[Mon Tue Wed Thu Fri Sat].each do |day|
+      zip = File.join(LEGINFO_DIR, "pubinfo_#{day}.zip")
+      merge.(ca_versions(zip, wanted)) if download("#{LEGINFO}pubinfo_#{day}.zip", zip, quiet: true)
+    end
+  end
+  missing = wanted.reject { |id, n| found[id] || !recheck?(summaries[n]) }
+  unless missing.empty?
+    zip = File.join(LEGINFO_DIR, "pubinfo_#{year}.zip")
+    merge.(ca_versions(zip, missing)) if download("#{LEGINFO}pubinfo_#{year}.zip", zip)
+  end
+
+  fetched = 0
+  wanted.each do |id, number|
+    version = found[id]
+    entry = summaries[number]
+    unless version
+      summaries[number] = (entry || {}).merge("checked" => Date.today.to_s) if missing.key?(id)
+      next
+    end
+    next if entry && entry["version"] == version["id"] && entry["text"]
+
+    xml = unzip(version["zip"], version["lob"])
+    digest = xml && plain_text(xml[%r{<caml:DigestText>(.*?)</caml:DigestText>}m, 1])
+    next warn("  #{number}: no Legislative Counsel's Digest in #{version["id"]}") if digest.to_s.empty?
+
+    summaries[number] = { "source" => "Legislative Counsel's Digest", "version" => version["id"],
+                          "date" => version["date"], "text" => digest, "checked" => Date.today.to_s }
+    fetched += 1
+  end
+  puts "Legislative Counsel's Digests: #{fetched} new or amended." if fetched.positive?
+end
+
+def fetch_crs_summaries(settings, records, summaries)
+  congress = ((Integer(settings["session"]) - 1789) / 2) + 1
+  due = records.select do |r|
+    entry = summaries[r["bill_number"]]
+    recheck?(entry) || entry["hash"] != r["change_hash"]
+  end
+  return if due.empty?
+  if CONGRESS_KEY.empty?
+    return puts("No CONGRESS_API_KEY, so no CRS summaries for #{due.size} bills (free key: api.data.gov/signup).")
+  end
+
+  fetched = 0
+  due.each do |r|
+    number = r["bill_number"]
+    type = CONGRESS_TYPES[number[/\A[A-Z]+/]] or next
+    uri = URI("#{CONGRESS_API}/#{congress}/#{type}/#{number[/\d+/]}/summaries")
+    uri.query = URI.encode_www_form(format: "json", api_key: CONGRESS_KEY)
+    response = Net::HTTP.get_response(uri)
+    # Never echo the URL: it carries the key.
+    next warn("  #{number}: congress.gov HTTP #{response.code}") unless response.is_a?(Net::HTTPSuccess)
+
+    latest = Array(JSON.parse(response.body)["summaries"]).max_by { |s| [s["actionDate"].to_s, s["updateDate"].to_s] }
+    entry = { "hash" => r["change_hash"], "checked" => Date.today.to_s }
+    if latest
+      entry.merge!("source" => "CRS summary", "version" => latest["actionDesc"], "date" => latest["actionDate"],
+                   "text" => plain_text(latest["text"]))
+      fetched += 1
+    end
+    summaries[number] = (summaries[number] || {}).merge(entry)
+  rescue StandardError => e
+    warn "  #{number}: congress.gov failed (#{e.class})"
+  end
+  puts "CRS summaries: checked #{due.size} bills, #{fetched} have one."
+end
+
+# Puts each bill's official summary on its record as "official_summary", for
+# classify_text, fetching new ones first when `fetch` is set.
+def attach_summaries(name, settings, records, fetch:)
+  summaries = load_summaries(name)
+  if fetch
+    case settings["state"]
+    when "CA" then fetch_ca_digests(settings, records, summaries)
+    when "US" then fetch_crs_summaries(settings, records, summaries)
+    end
+    save_summaries(name, summaries.slice(*records.map { |r| r["bill_number"] }))
+  end
+  records.each do |r|
+    entry = summaries[r["bill_number"]]
+    r["official_summary"] = entry if entry && entry["text"]
+  end
 end
 
 # A bill's people who aren't committees, as [authors, everyone else]. Authors
@@ -418,6 +630,7 @@ def retag(names)
     data = YAML.load_file(path)
     missing = 0
     records = data["bills"].filter_map { |b| cached[[settings["state"], Integer(settings["session"]), b["number"]]] }
+    attach_summaries(name, settings, records, fetch: FETCH_SUMMARIES)
     classified = load_classified(name)
     all_topics = topics_for_all(records, classified)
     save_classified(name, classified)
@@ -523,6 +736,7 @@ def update(name)
   end
   puts
 
+  attach_summaries(name, settings, kept, fetch: true)
   classified = load_classified(name)
   all_topics = topics_for_all(kept, classified)
   # Bills that left the set (dropped by `exclude`, say) leave the file too.
@@ -600,6 +814,9 @@ def update(name)
   puts "belong to `include` in script/trackers/#{name}.yml:"
   review.sort.each { |line| puts "  #{line}" }
 end
+
+# Run directly, not when loaded by another script.
+return unless $PROGRAM_NAME == __FILE__
 
 current = Dir[File.join(TRACKER_DIR, "*.yml")].sort.reject { |f| YAML.load_file(f).key?("base") }
 names = ARGV.empty? ? current.map { |f| File.basename(f, ".yml") } : ARGV

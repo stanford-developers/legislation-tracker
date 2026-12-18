@@ -1,0 +1,313 @@
+# Official summaries of the california bills, which Claude reads to tag their
+# topics. Fetched by script/update.rb (see "Official summaries" there);
+# don't edit by hand.
+---
+AB1:
+  source: Legislative Counsel's Digest
+  version: 20270AB199INT
+  date: '2026-12-07'
+  text: |-
+    Existing law, the Transparency in Frontier Artificial Intelligence Act (TFAIA), imposes various safety-related requirements on frontier developers of artificial intelligence models and defines terms for those purposes. Among other requirements, the TFAIA requires a frontier developer before or concurrently with deploying a new frontier model to publish a transparency report containing specified information relating to the frontier model. The TFAIA also requires a large frontier developer, as defined, to maintain and publish a frontier AI framework describing, among other things, how it assesses and mitigates catastrophic risks and to include summaries of those risk assessments in its transparency reports. The TFAIA requires the Office of Emergency Services to establish a mechanism for a frontier developer or a member of the public to report a critical safety incident, as defined, and requires a frontier developer to report specified critical safety incidents within prescribed timeframes.
+
+    Existing law requires the Government Operations Agency to establish, on or before January 1, 2029, an AI auditor registry on the agency’s internet website allowing AI auditors to register with the agency, as prescribed. Existing law also requires the agency to, on or before January 1, 2028, take certain actions related to the selection and regulation of certain entities, defined as “independent verification organizations,” designated by the agency as having demonstrated expertise in assessing the risks posed by an AI system or model and identifying the metrics and methodologies that form the basis for that assessment.
+
+    This bill would make various revisions and additions to the TFAIA and would recast the TFAIA as the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act. In this regard, the bill would, among other revisions, alter the required elements of the transparency report and frontier AI framework. The bill would limit the frontier developers required to publish a transparency report to a large frontier developer. The bill would require a large frontier developer, on or before February 1, 2028, and annually thereafter, to publish on its internet website its “safety investment ratio,” defined as the percentage of its total expenditures on artificial intelligence research and development that is dedicated to evaluating or mitigating catastrophic risks.
+
+    This bill would impose various safety-related actions under the ASSURE Act. In this regard, before a frontier developer initially uses or releases a frontier model in a manner that could foreseeably affect a third party, the frontier developer would be required to develop and maintain a specified risk containment protocol. The ASSURE Act would require the risk containment protocol to enable the frontier developer to promptly suspend the research, development, assessment, use, and release of frontier models under the frontier developer’s control and to promptly contain and report to the office a critical safety incident upon becoming aware of it.
+
+    This bill would, under the ASSURE Act, require a large frontier developer to notify the Office of Emergency Services at least 30 days before first initiating the training of a foundation model that is reasonably likely to qualify as a frontier model once training is complete, as specified. The bill would require, within 30 days after receiving that notice, the office to, in consultation with the Government Operations Agency, assign one or more embedded evaluators, as defined, to the large frontier developer. The bill would generally regulate the relationship between an embedded evaluator and a large frontier developer, including by requiring a large frontier developer to provide its assigned embedded evaluator with timely access to information, personnel, computing resources, facilities, and frontier models under the large frontier developer’s control that is reasonably necessary to perform the evaluator’s duties, including by performing evaluations at the embedded evaluator’s direction.
+
+    This bill would require an embedded evaluator to, among other things, assess its assigned large frontier developer’s compliance with the ASSURE Act and certain whistleblower protections. The bill would require the embedded evaluator to submit an unredacted report detailing the large frontier developer’s compliance to the large frontier developer and the office, as prescribed. The bill would require the embedded evaluator to, on or before April 1, 2027, and at least every 90 days thereafter, submit an unredacted report to the large frontier developer and the office that assesses the catastrophic risks posed by its assigned large frontier developer’s frontier models, as prescribed. The bill would require each report produced by an embedded evaluator pursuant to those provisions to include, among other things, the signature of the lead evaluator certifying the results of the report. By expanding the scope of the crime of perjury, this bill would impose a state-mandated local program. This bill would require that reports and other information submitted pursuant to the ASSURE Act and certain whistleblower protections be kept confidential.
+
+    Existing law prohibits a frontier developer from making, adopting, enforcing, or entering into a rule, regulation, policy, or contract that prevents a covered employee from disclosing, or retaliates against a covered employee for disclosing, information to the Attorney General, a federal authority, a person with authority over the covered employee, or another covered employee who has authority to investigate, discover, or correct the reported issue, if the covered employee has reasonable cause to believe that the information discloses that the frontier developer’s activities pose a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the frontier developer has violated the TFAIA.
+
+    This bill would expand the scope of the above-described employment protections for disclosures. Specifically, among other revisions, the bill would expand the definition of covered employee to mean an employee, former employee, contractor, subcontractor, unpaid advisor, board member, or corporate officer of a frontier developer. The bill would expand the entities to whom a covered employee’s disclosures are protected to include the Office of Emergency Services, the Legislature, and an embedded evaluator.
+
+    Existing law provides that the loss of value of equity does not count as damage to or loss of property for the purposes of the above-described employment protections for disclosures related to specified activities of a frontier developer.
+
+    This bill would revise that provision to limit the exclusion of the loss of value of equity to that of a frontier developer.
+
+    Existing law requires the Office of Emergency Services to establish and lead the California Cybersecurity Integration Center with the primary mission of reducing the likelihood and severity of cyber incidents that could damage California’s economy, its critical infrastructure, or public and private sector computer networks in the state, as specified.
+
+    This bill would require, on or before January 1, 2028, the office to establish and lead the California Frontier AI Preparedness Center, the primary mission of which would be to collect, research, monitor, assess, and publish information relevant to catastrophic risk, as specified, and to administer the ASSURE Act, as prescribed. The bill would authorize the Governor to, upon the recommendation of the office, appoint up to 10 frontier AI safety officers, as specified, within the California Frontier AI Preparedness Center who serve at the pleasure of the Governor.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+AB13:
+  source: Legislative Counsel's Digest
+  version: 20270AB1399INT
+  date: '2026-12-07'
+  text: |-
+    Existing law requires the convening of a working group, comprised of specified categories of individuals, of which at least one-half are required to be of current, credentialed public school teachers serving in elementary and secondary teaching positions with knowledge of the use of artificial intelligence in education, for purposes related to assessing and detailing the use of artificial intelligence in public schools, as specified. Existing law requires the working group to develop, on or before January 1, 2026, guidance for school districts, county offices of education, and charter schools on the safe use of artificial intelligence in education, and to develop, on or before July 1, 2026, a model policy for those local educational agencies regarding the safe and effective use of artificial intelligence in ways that benefit, and do not negatively impact, pupils and educators, as provided. Existing law requires the working group to report, on or before January 1, 2027, its findings and recommendations to the appropriate policy and fiscal committees of the Legislature, as provided. Existing law dissolves the working group upon submission of that report and repeals these provisions as of January 1, 2031.
+
+    This bill would make nonsubstantive changes to the above-described provisions.
+  checked: '2026-12-18'
+AB21:
+  source: Legislative Counsel's Digest
+  version: 20270AB2199INT
+  date: '2026-12-07'
+  text: |-
+    Existing law requires that the Government Operations Agency take certain actions related to the selection and regulation of independent verification organizations (IVOs) that are designated by the agency as having demonstrated expertise in assessing the risks posed by an artificial intelligence (AI) system or model and identifying the metrics and methodologies that form the basis for that assessment.
+
+    Existing law requires the Government Operations Agency to, no later than January 1, 2029, establish an AI Auditor Registry on the agency’s internet website, as provided, and prohibits an unregistered person from offering, selling, or conducting a covered AI audit, as defined. Existing law creates the AI Auditors’ Registration Fund within the State Treasury to be administered by the agency, with moneys available upon appropriation by the Legislature to administer the provisions applicable to AI auditors.
+
+    This bill would state the intent of the Legislature to enact legislation that would require the entities subject to an audit conducted by an IVO or AI auditor to pay a uniform statutory assessment to a dedicated fund that supports the accreditation, responsibilities, duties, and functions of qualified IVOs and AI auditors.
+  checked: '2026-12-18'
+AB24:
+  source: Legislative Counsel's Digest
+  version: 20270AB2499INT
+  date: '2026-12-07'
+  text: |-
+    Existing law establishes the office of the Attorney General and sets forth the Attorney General’s powers and duties, including prosecuting or defending causes to which the state is a party. Existing law defines “artificial intelligence” for purposes of civil liability and prohibits a defendant who developed, modified, or used artificial intelligence from asserting as a defense that the artificial intelligence autonomously caused the harm to the plaintiff.
+
+    This bill would, in any civil action brought by the Attorney General in the name of the people, require that any action taken by an artificial intelligence model or agent be deemed to be the intentional act of the developer or developers of that model or agent, except as specified. The bill would specify that these provisions do not create a defense for any other defendant involved in the use or modification of the model or agent.
+  checked: '2026-12-18'
+AB25:
+  source: Legislative Counsel's Digest
+  version: 20270AB2599INT
+  date: '2026-12-07'
+  text: |-
+    Existing law, with certain exceptions, prohibits an employer, as defined, from using a workplace surveillance tool that uses artificial intelligence to, among other things, collect neural data or recognize an individual’s emotional state. Existing law defines artificial intelligence to mean an engineered or machine-based system that varies in its level of autonomy and that can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+
+    Existing law, beginning on July 1, 2027, regulates an employer‘s use of an automated decision system (ADS) by, among other things, prohibiting an employer from relying solely on an ADS when making a disciplinary or termination decision. Existing law defines ADS to mean any computational process derived from machine learning, statistical modeling, data analytics, or artificial intelligence that issues simplified output, including a score, classification, or recommendation, that is used to assist or replace human discretionary decisionmaking and materially impacts natural persons, except as specified.
+
+    The bill would state the intent of the Legislature to enact legislation that would prohibit employers from selling workers’ data for profit or using workers’ personal information or data to train artificial intelligence systems in ways that eliminate their jobs or substantially change their pay.
+  checked: '2026-12-18'
+AB26:
+  source: Legislative Counsel's Digest
+  version: 20270AB2699INT
+  date: '2026-12-07'
+  text: |-
+    Existing law classifies the parties to crimes as principals and accessories. Under existing law, a person who harbors, conceals, or aids a principal in the commission of a felony with the intent that the principal avoid or escape arrest, trial, conviction, or punishment is an accessory to that felony.
+
+    This bill would authorize the prosecution and punishment of a person who knowingly uses artificial intelligence, as defined, to engage in conduct that is a criminal offense and who acts with intent to promote or assist in the commission of that offense. By expanding who may be prosecuted and punished for a criminal offense, this bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+AB30:
+  source: Legislative Counsel's Digest
+  version: 20270AB3099INT
+  date: '2026-12-07'
+  text: |-
+    Existing law establishes a consortium within the Government Operations Agency to develop a framework for the creation of a public cloud computing cluster, to be known as CalCompute, that advances the development and deployment of artificial intelligence that is safe, ethical, equitable, and sustainable. Existing law requires the consortium to make reasonable efforts to ensure that CalCompute is established within the University of California to the extent possible and requires the Government Operations Agency, on or before January 1, 2027, to submit a report from the consortium to the Legislature containing the framework, upon which the consortium is dissolved. Existing law authorizes the University of California, if CalCompute is established within it, to receive private donations for the purposes of implementing CalCompute.
+
+    This bill would authorize the University of California (UC) to establish a public cloud computing cluster known as CalCompute and, if the UC opts to do so, would prescribe the conditions for that establishment. The bill would require the Government Operations Agency to, no later than 6 months after the effective date of the bill, impose an annual charge on a large frontier developer to fund the creation and operation of CalCompute that is proportional to the large frontier developer’s global annual revenue or global annual expenditures on artificial intelligence research and development, whichever is greater, for the most recent fiscal year and reasonably calculated to cover the costs of establishing and operating CalCompute at a scale sufficient to fulfill the specified purposes of CalCompute. The bill would authorize the Government Operations Agency to require a large frontier developer to submit information necessary to determine the amount of the charge imposed pursuant to this subdivision, which the bill would make confidential.
+
+    This bill would require moneys collected from the charge to be deposited into the CalCompute Fund, which the bill would create in the State Treasury, and would require moneys in the fund to be available, upon appropriation by the Legislature, solely to fund the operation of CalCompute.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+AB44:
+  source: Legislative Counsel's Digest
+  version: 20270AB4499INT
+  date: '2026-12-07'
+  text: |-
+    Existing law establishes the Division of Labor Standards Enforcement within the Department of Industrial Relations to administer and enforce various laws relating to employment and working conditions.
+
+    This bill would state the intent of the Legislature to enact legislation to protect and empower workers regarding the use of artificial intelligence in the workplace by ensuring all workers across all industries are given advance notice of the various types of artificial intelligence-powered tools deployed by their employers.
+  checked: '2026-12-18'
+AB78:
+  source: Legislative Counsel's Digest
+  version: 20270AB7899INT
+  date: '2026-12-11'
+  text: |-
+    Existing law, the California Consumer Privacy Act of 2018 (CCPA), grants a consumer various rights with respect to personal information that is collected or sold by a business, as defined, including the right to direct a business that sells or shares personal information about the consumer to third parties not to sell or share the consumer’s personal information, as specified. Existing law, the California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA and established the California Privacy Protection Agency and vested the agency with full administrative power, authority, and jurisdiction to enforce those provisions.
+
+    Existing law requires a retail grocery store or grocery department within a general retail merchandise store that uses a point-of-sale system to have a clearly readable price indicated on 85% of the total number of packaged consumer commodities offered for sale, subject to specified exemptions.
+
+    This bill would state the intent of the Legislature to pass legislation to prohibit surveillance pricing and would make related findings and declarations.
+  checked: '2026-12-18'
+AB79:
+  source: Legislative Counsel's Digest
+  version: 20270AB7999INT
+  date: '2026-12-11'
+  text: |-
+    Existing law establishes the Department of Technology within the Government Operations Agency and requires the Director of Technology to supervise the Department of Technology and report directly to the Governor on issues relating to information technology.
+
+    Existing law requires the department, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined. Existing law requires the comprehensive inventory to include a description of, among other things, the categories of data and personal information the automated decision system uses to make its decisions. On or before January 1, 2025, and annually thereafter, existing law requires the department to submit a report of the above-described comprehensive inventory to specified committees of the Legislature. Existing law makes this reporting requirement inoperative on January 1, 2029.
+
+    This bill would, instead, require the department to submit the above-described report annually until January 1, 2034, as provided.
+  checked: '2026-12-18'
+AB98:
+  source: Legislative Counsel's Digest
+  version: 20270AB9899INT
+  date: '2026-12-16'
+  text: |-
+    Existing law, the Financial Institutions Law, regulates the activities of various financial entities, including commercial banks, industrial banks, trust companies, credit unions, and savings associations. Existing law establishes the Department of Financial Protection and Innovation, which is responsible for the administration and enforcement of specified laws relating to various financial institutions and financial services.
+
+    This bill would state the intent of the Legislature to enact legislation to regulate financial transactions and account activity initiated, facilitated, or undertaken by an artificial intelligence system or agent, as provided. In this regard, the bill would state the intent that the legislation establish certain requirements related to an artificial intelligence system’s or agent’s ability to authorize financial transactions on a consumer’s account. The bill would state the intent that the legislation establish requirements on artificial intelligence developers to enable financial institutions to discern when interactions involve an artificial intelligence system or agent. The bill would state the intent that the legislation establish safeguards to protect consumers and their financial assets from unauthorized or improper actions by an artificial intelligence system or agent. The bill would make related findings and declarations.
+  checked: '2026-12-18'
+ACA1:
+  source: Legislative Counsel's Digest
+  version: 20270ACA199INT
+  date: '2026-12-07'
+  text: |-
+    Existing provisions of the California Constitution vest the legislative power of the State in the California Legislature, which consists of the Senate and Assembly. The Constitution generally requires a bill passed by the Legislature to become a statute if presented to and signed by the Governor. The Constitution requires the Legislature to enact laws, and strengthen enforcement of existing laws, prohibiting Members of the Legislature from engaging in activities which conflict with the proper discharge of their duties and responsibilities.
+
+    This measure would prohibit legislators and the Governor from ceding to Artificial Intelligence their constitutional responsibility to enact or adopt legislation.
+  checked: '2026-12-18'
+SB6:
+  source: Legislative Counsel's Digest
+  version: 20270SB699INT
+  date: '2026-12-07'
+  text: |-
+    Existing law regulates the use and development of artificial intelligence, as defined, and imposes civil liability for harm caused by artificial intelligence. Existing law defines various unlawful acts and imposes criminal penalties for the commission of those unlawful acts.
+
+    This bill would make it a felony to develop an artificial intelligence model or system that the person knows or reasonably should know is potentially able to be or is potentially able to become incapable of human control, as defined. By creating a new crime, this bill would impose a state-mandated local program.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+SB8:
+  source: Legislative Counsel's Digest
+  version: 20270SB899INT
+  date: '2026-12-07'
+  text: |-
+    Existing law generally regulates, and provides for consumer protections with respect to, artificial intelligence, including Adam’s Law, which requires operators of companion chatbots with child users to implement certain safety measures.
+
+    This bill would require a developer of an agentic artificial intelligence to ensure that any agentic AI developed by the developer does certain things, including prohibiting the agentic AI from recording or transcribing conversations or video with a natural person without express prior consent. The bill would prohibit a state agency from procuring, deploying, or using an agentic AI that does not comply with these provisions.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+SB11:
+  source: Legislative Counsel's Digest
+  version: 20270SB1199INT
+  date: '2026-12-07'
+  text: |-
+    (1) Existing law, the Transparency in Frontier Artificial Intelligence Act, imposes specified transparency, safety, and catastrophic risk reporting requirements on frontier developers, as defined, and makes a violation of those provisions subject to a civil penalty enforced by the Attorney General. Existing law requires the Government Operations Agency to establish criteria for designating independent verification organizations to assess frontier artificial intelligence models.
+
+    This bill would require a California-domiciled frontier developer, as defined, to immediately pause and refrain from specified activities utilizing an automated process by which a frontier model iteratively modifies its own source code, model weights, or architecture, or trains a successor frontier model, without documented human evaluation and explicit authorization before executing each subsequent training iteration, regardless of the geographic location of the computing infrastructure used to conduct those activities, except as specified for safety research or active federal defense and intelligence contracts. The bill would keep this moratorium in effect until the Government Operations Agency certifies in writing to the Legislature that the frontier developer can monitor and control artificial intelligence systems involved in developing more advanced artificial intelligence systems, as verified by an independent verification organization. The bill would subject a violation of these provisions to a civil penalty of up to $1,000,000 per day of noncompliance, recovered in a civil action brought by the Attorney General.
+
+    (2) Existing law, the Personal Income Tax Law and the Corporation Tax Law, allows various credits against the taxes imposed by those laws, including, in modified conformity with federal income tax laws, a credit for increasing research activities.
+
+    The bill would require the Attorney General, upon a final judgment imposing a civil penalty for a violation of the moratorium described above, to notify the Franchise Tax Board. Upon receipt of that notification, the bill would make the California-domiciled frontier developer ineligible for the research and development tax credit for the taxable year in which the final judgment is entered and any subsequent taxable year during which the violation continues. The bill would also require the Franchise Tax Board to recapture any research and development tax credit allowed to the developer for any taxable year commencing on or after the operative date of the bill in which a violation occurred, and would provide for the assessment of that recapture, as specified.
+
+    (3) This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+SB13:
+  source: Legislative Counsel's Digest
+  version: 20270SB1399INT
+  date: '2026-12-07'
+  text: |-
+    Existing law requires, on or before January 1, 2028, the Government Operations Agency to take certain actions related to the selection and regulation of certain entities, defined as “independent verification organizations (IVO),” designated by the agency as having demonstrated expertise in assessing the risks posed by an AI system or model and identifying the metrics and methodologies that form the basis for that assessment.
+
+    The Transparency in Frontier Artificial Intelligence Act, among other things related to ensuring the safety of certain artificial intelligence models, requires a large frontier developer to write, implement, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models and describes how the large frontier developer approaches, among other things, incorporating national standards, international standards, and industry-consensus best practices into its frontier AI framework.
+
+    This bill would require the Government Operations Agency to establish outcome standards, practice standards, and security standards for the development and deployment of frontier artificial intelligence models, as prescribed, and to establish certain contracting requirements for agreements between an IVO and a frontier developer. The bill would require a frontier developer to submit to ongoing oversight by an IVO, as specified, and would require the IVO to report the results of that oversight to the agency. The bill would require the agency to keep those reports confidential. The bill would require a senior official, as defined, of the frontier developer to review each report and sign a written statement, which the frontier developer would be required to submit to the agency with the report, certifying certain facts about the report. By expanding the scope of the crime of perjury, the bill would impose a state-mandated local program.
+
+    This bill would punish noncompliance by a frontier developer with a civil penalty of an unspecified amount to be recovered in a civil action brought only by the Attorney General, as specified.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+
+    The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.
+
+    This bill would provide that no reimbursement is required by this act for a specified reason.
+  checked: '2026-12-18'
+SB21:
+  source: Legislative Counsel's Digest
+  version: 20270SB2199INT
+  date: '2026-12-07'
+  text: |-
+    Existing law, the Transparency in Frontier Artificial Intelligence Act (TFAIA), among other things related to ensuring the safety of certain artificial intelligence models, requires a large frontier developer to write, implement, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models and describes how the large frontier developer approaches, among other things, incorporating national standards, international standards, and industry-consensus best practices into its frontier AI framework.
+
+    Existing law requires that the Government Operations Agency take certain actions related to the selection and regulation of independent verification organizations, as defined, that are designated by the agency as having demonstrated expertise in assessing the risks posed by an AI system or model and identifying the metrics and methodologies that form the basis for that assessment.
+
+    This bill would prohibit a business with annual gross revenues in excess of $25,000,000, as specified, from using an AI model for commercial purposes unless the model has passed a qualifying safety review. The bill would define “qualifying safety review” as an assessment by an independent verification organization that evaluates an artificial intelligence model’s parameters, including, among others, whether the model is designed to engage in recursive self improvement. The bill would deem a model to have passed a qualifying safety review after an independent verification organization certifies that the model meets the applicable safety standards and appropriately mitigates risks that threaten the safety of the model. The bill would require the Government Operations Agency to adopt regulations to establish the applicable standards and the procedure for determining whether a covered model satisfies the qualifying safety review. The bill would authorize the agency to adopt emergency regulations to implement the bill’s provisions, as specified. The bill would require compliance with its provisions according to a schedule based on when the agency adopts regulations and the annual gross revenue of the business, as prescribed. The bill would impose a civil penalty for noncompliance to be enforced by the Attorney General. The bill would also make related findings and declarations.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+SB25:
+  source: Legislative Counsel's Digest
+  version: 20270SB2599INT
+  date: '2026-12-07'
+  text: |-
+    Existing law requires the Office of Emergency Services to establish and lead the California Cybersecurity Integration Center. Existing law states that the center’s mission is to reduce the likelihood and severity of cyber incidents that could damage California’s economy, its critical infrastructure, or public and private sector computer networks in the state. Existing law requires the center to serve as the central organizing hub of state government’s cybersecurity activities and coordinate information sharing with specified entities, including local, state, and federal agencies. Existing law requires the center to develop, on or before January 1, 2027, in consultation with the Office of Information Security and the Government Operations Agency, a California AI Cybersecurity Collaboration Playbook, as specified, to facilitate information sharing across the cyber and artificial intelligence communities and to strengthen collective cyber defenses against emerging threats.
+
+    This bill would declare the intent of the Legislature to enact legislation that would require reasonable cybersecurity measures to be employed to protect connected critical infrastructure.
+  checked: '2026-12-18'
+SB27:
+  source: Legislative Counsel's Digest
+  version: 20270SB2799INT
+  date: '2026-12-07'
+  text: |-
+    Existing law, the Transparency in Frontier Artificial Intelligence Act, among other things related to ensuring the safety of certain artificial intelligence models, requires a large frontier developer to write, implement, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models and describes how the large frontier developer approaches, among other things, incorporating national standards, international standards, and industry-consensus best practices into its frontier AI framework.
+
+    This bill, on or before May 5, 2027, would require a very large frontier developer, as defined, to publish monthly on its internet website a frontier visibility report that contains, among other things, an assessment of the capabilities of its most capable frontier model, as specified. The bill would require the report to contain the results of a survey asking its employees to estimate the extent to which their use of frontier models increased or decreased their productivity in research and development of frontier models, as specified. The report would also be required to include the total computing power used by, or on behalf of, the very large frontier developer during the reporting period, the amount and percentage of that total used for certain categories of activities, and the methodology used to measure the computing power, among other related information. The bill, beginning October 1, 2028, would require the report to be verified by an independent verification organization and to include specified information related to that verification.
+
+    The bill would authorize a very large frontier developer to make redactions to documents required to be published under the above-described provisions that are necessary to protect the very large frontier developer’s trade secrets, the very large frontier developer’s cybersecurity, public safety, or the national security of the United States or to comply with a federal or state law. If a very large frontier developer redacts information in a document pursuant to that authorization, the bill would require the very large frontier developer to describe the character and justification of the redaction in any published version of the document to the extent permitted by the concerns that justify redaction, submit an unredacted version of the report to the Office of Emergency Services concurrently with publishing the document, and retain the unredacted version of the report for at least 5 years. The bill would, except as specified, make confidential any information submitted by a very large frontier developer to the office pursuant to those provisions.
+
+    This bill would also, beginning April 1, 2027, prohibit a very large frontier developer from using more than an unspecified percentage of the total computing power it uses for certain research and development activities. The bill would, beginning on July 1, 2027, and every 3 months thereafter, require the Office of Emergency Services to review that limit and would authorize the office to adopt regulations to modify it or replace or supplement it with alternative measures necessary to prevent critical capability escalation, which may include requiring any very large frontier developer to take certain actions related to safety and limiting computing power.
+
+    This bill would punish noncompliance with a certain civil penalty enforced by the Attorney General.
+
+    Existing constitutional provisions require that a statute that limits the right of access to the meetings of public bodies or the writings of public officials and agencies be adopted with findings demonstrating the interest protected by the limitation and the need for protecting that interest.
+
+    This bill would make legislative findings to that effect.
+
+    This bill would declare that it is to take effect immediately as an urgency statute.
+  checked: '2026-12-18'
+SB28:
+  source: Legislative Counsel's Digest
+  version: 20270SB2899INT
+  date: '2026-12-07'
+  text: |-
+    Existing law, the Transparency in Frontier Artificial Intelligence Act, among other things related to the safety of artificial intelligence models, requires a developer, as defined, to clearly and conspicuously publish on its internet website a frontier AI framework, including cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties. Existing law prohibits a frontier developer from making, adopting, enforcing, or entering into a rule, regulation, policy, or contract that prevents a covered employee from disclosing, or retaliates against a covered employee for disclosing, information to the Attorney General, a federal authority, a person with authority over the covered employee, or another covered employee who has authority to investigate, discover, or correct the reported issue, if the covered employee has reasonable cause to believe that the information discloses that the frontier developer’s activities pose a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the frontier developer has violated the Transparency in Frontier Artificial Intelligence Act. Existing law defines “covered employee” for this purpose to mean an employee responsible for assessing, managing, or addressing risk of critical safety incidents. Existing law defines “critical safety incident” to include, among other incidents, loss of control of a foundation model causing death or bodily injury.
+
+    This bill would expand the scope of the above-described employment protections for disclosures. Specifically, the bill would expand the definition of covered employee to include an employee, contractor, subcontractor, and an independent evaluator of a frontier developer with access to information concerning activities by the frontier developer that pose a catastrophic risk or other substantial danger to public health or safety. The bill would expand the definition of “critical safety incident” to include loss of control of a foundation model, regardless of whether or not it causes death or bodily injury. The bill would expand the entities to whom a covered employees disclosures are protected to include an independent verification organization, the Legislature, and the Office of Emergency Services. The bill would also expand the types of information that is protected to include information that discloses a critical safety incident involving a frontier model or unauthorized access to, or exfiltration of, model weights. The bill would prohibit a frontier developer from requiring a covered employee to obtain approval or provide advance notice before disclosing information. The bill would require a frontier developer to provide a covered employee with notice of the employee’s rights if the developer requires the employee to sign a nondisclosure or confidentiality agreement, as specified.
+  checked: '2026-12-18'
+SB29:
+  source: Legislative Counsel's Digest
+  version: 20270SB2999INT
+  date: '2026-12-07'
+  text: |-
+    Existing law generally defines the rights of a person, including, subject to the qualifications and restrictions provided by law, the right of protection from bodily restraint or harm, from personal insult, from defamation, and from injury to the person’s personal relations.
+
+    This bill would provide that an artificial intelligence is not a natural person or a legal person and would prohibit an artificial intelligence from being deemed for the purpose of any law to possess consciousness, self-awareness, or a similar trait of a living being.
+  checked: '2026-12-18'
+SB30:
+  source: Legislative Counsel's Digest
+  version: 20270SB3099INT
+  date: '2026-12-07'
+  text: |-
+    The California Consumer Privacy Act of 2018 (CCPA) grants to a consumer various rights with respect to personal information, as defined, that is collected by a business, as defined, including the right to direct a business that collects sensitive personal information about the consumer to limit its use of the consumer’s sensitive personal information to that use which is necessary to perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services, to perform certain other services, and as authorized by certain regulation. The California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA. The CCPA establishes the California Privacy Protection Agency (CPPA) and vests it with full administrative power, authority, and jurisdiction to implement and enforce the CCPA.
+
+    This bill would provide that a consumer has the right to not have their personal information used or transferred to train an artificial intelligence system, as defined. The bill would prohibit a business from using or transferring to a third party any personal information of a consumer to train an artificial intelligence system, unless the business obtains the consumer’s consent for the business or third party to use the consumer’s personal information and provides the consumer with a clear and conspicuous disclosure of how the business or third party will use the consumer’s personal information, as provided. The bill would require the CPPA to make and prescribe reasonable rules and regulations as may be necessary to implement, administer, and enforce those provisions.
+
+    The California Privacy Rights Act of 2020 authorizes the Legislature to amend the act to further the purposes and intent of the act by a majority vote of both houses of the Legislature, as specified.
+
+    This bill would declare that its provisions further the purposes and intent of the California Privacy Rights Act of 2020.
+  checked: '2026-12-18'
+SB42:
+  source: Legislative Counsel's Digest
+  version: 20270SB4299INT
+  date: '2026-12-17'
+  text: |-
+    Existing law generally regulates the activities of state and local entities, including the procedures and requirements relating to certain actions they wish to take.
+
+    This bill, the AI Data Center Community Empowerment Act, would prohibit a public agency, as defined, from assisting or cooperating with, whether by loan, grant, license, permit, easement, or otherwise, any agency of the federal government or private developer in the planning, construction, or operation of a data center on covered federal land, as defined, unless the local government that the federal land is geographically located within has satisfied certain specified requirements. These requirements would include, among other things, making findings that the data center would not have an adverse effect on certain aspects of the environment or tribal cultural resources, as specified, and that the data center could be adequately served by all required utilities and public services with no cost shift to local residents. These requirements would also include a cost impact analysis, a payment in lieu of taxes agreement with the data center developer, a public hearing, and a vote by the local government’s legislative body. The bill would specify that these provisions create no obligation for a local government to satisfy these requirements, unless the local government chooses to do so. The bill would also prohibit a public agency from seeking to compel or obligate a local government to take any of the actions required to comply with the requirements in these provisions.
+
+    This bill would also include related legislative findings and declarations.
+
+    The bill would include findings that changes proposed by this bill address a matter of statewide concern rather than a municipal affair and, therefore, apply to all cities, including charter cities.
+
+    This bill would declare the severability of its provisions.
+  checked: '2026-12-18'
