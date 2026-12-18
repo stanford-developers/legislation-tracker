@@ -10,7 +10,7 @@
 # session shares one set of filter buttons. script/update.rb --retag lists
 # any tag that isn't one of them.
 
-AB1: [Transparency/Oversight, IVOs, Whistleblowers]
+AB1: [IVOs, Whistleblowers, Catastrophic Risk]
 AB13: [Transparency/Oversight]
 AB21: [IVOs]
 AB24: [Liability]

@@ -9,4 +9,13 @@ AB2885: [Transparency/Oversight, Government Use]   # one definition of "artifici
 AB3050: [Transparency/Oversight, Government Use]   # Department of Technology standards (Gov. Code 11547.6)
 AB3095: [Transparency/Oversight]                   # spot bill, "relating to technology"
 SB970: [Deepfakes, Liability, Government Use]      # likeness, AI evidence in court, impersonation
-SB1047: [Emergency Shutdown]                       # required full-shutdown capability for covered models
+SB1047: [Emergency Shutdown, Transparency/Oversight, Whistleblowers, Compute, IVOs]# required full-shutdown capability for covered models
+AB1831: [Deepfakes]
+AB1836: [-Copyright]
+AB2355: [Deepfakes, -Private Sector Use]
+AB2512: [Private Sector Use, -Energy]
+AB2905: [Private Sector Use, -Energy]
+AB2839: [-Private Sector Use]
+AB3204: [Privacy, Private Sector Use]
+SB896: [Government Use]
+SB1154: [Private Sector Use]

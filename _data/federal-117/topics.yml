@@ -5,6 +5,16 @@
 #
 #   HB1234: [Privacy, -Copyright]
 
-HB7776: [-Government Use, -Private Sector Use]     # NDAA FY2023
-HB7900: [-Private Sector Use]                      # NDAA FY2023
+HB7776: [-Catastrophic Risk, -Healthcare, -Private Sector Use]# NDAA FY2023
+HB7900: [-Healthcare, -Private Sector Use]         # NDAA FY2023
 SB2904: [-Private Sector Use]                      # DoD AI metrics
+HB2154: [Liability]
+SB3029: [Liability]
+HB3723: [Government Use]
+HB4469: [Government Use]
+HB4521: [Compute]
+HB7296: [Privacy]
+SB3035: [Privacy]
+HB9508: [-Elections]
+SB5245: [-Elections]
+HB9631: [Liability, -Transparency/Oversight]
