@@ -1,0 +1,17 @@
+# Topics Claude gave each california-2021 bill, from its title and summary, with a
+# fingerprint of that text. Written by script/update.rb, which sends a bill
+# again only when the fingerprint changes; see script/topics.yml. Correct
+# a bill in _data/california-2021/topics.yml, not here.
+---
+AB1651:
+  input: dbbe0fcf9029
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Labor
+  - Privacy
+SB1216:
+  input: 100acd12ca4a
+  topics:
+  - Transparency/Oversight
+  - Deepfakes

@@ -1,0 +1,207 @@
+# Topics Claude gave each california-2023 bill, from its title and summary, with a
+# fingerprint of that text. Written by script/update.rb, which sends a bill
+# again only when the fingerprint changes; see script/topics.yml. Correct
+# a bill in _data/california-2023/topics.yml, not here.
+---
+AB302:
+  input: a25836e5ceab
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Automated Decision-Making
+AB331:
+  input: aaf0ada28ebf
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Liability
+AB1008:
+  input: 927d4ec6c0b4
+  topics:
+  - Privacy
+AB1791:
+  input: '521311999873'
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+AB1831:
+  input: 1b8acd733b07
+  topics:
+  - Child Safety
+  - Deepfakes
+  - Liability
+AB1836:
+  input: e6a084b823ad
+  topics:
+  - Deepfakes
+  - Liability
+AB2013:
+  input: 6dc036935aeb
+  topics:
+  - Transparency/Oversight
+  - Privacy
+  - Copyright
+AB2355:
+  input: 11e5d5143c06
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+  - Elections
+AB2512:
+  input: 7231eae738f8
+  topics:
+  - Consumer Protection
+AB2602:
+  input: c86e8d77bed3
+  topics:
+  - Labor
+  - Deepfakes
+AB2652:
+  input: 0aba4c6357fb
+  topics:
+  - Transparency/Oversight
+  - Education
+AB2655:
+  input: 994d867f9b55
+  topics:
+  - Deepfakes
+  - Elections
+  - Liability
+AB2811:
+  input: f268a01a4fb1
+  topics:
+  - Transparency/Oversight
+  - Private Sector Use
+AB2839:
+  input: 293bee9bba0c
+  topics:
+  - Deepfakes
+  - Elections
+  - Liability
+AB2876:
+  input: ce886030e817
+  topics:
+  - Education
+AB2877:
+  input: 3b25c686d53b
+  topics:
+  - Child Safety
+  - Privacy
+AB2885:
+  input: d5adff6c9828
+  topics:
+  - Transparency/Oversight
+  - Government Use
+AB2905:
+  input: b4728ee40a5f
+  topics:
+  - Transparency/Oversight
+  - Consumer Protection
+AB2930:
+  input: 2aa51572dfa7
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Liability
+AB3030:
+  input: 98441bfb801e
+  topics:
+  - Transparency/Oversight
+  - Healthcare
+AB3050:
+  input: 7b8660037b2c
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+AB3058:
+  input: f382ae642d0f
+  topics:
+  - Labor
+AB3095:
+  input: f7b5bd6f107c
+  topics:
+  - Transparency/Oversight
+AB3204:
+  input: d00b846556e2
+  topics:
+  - Transparency/Oversight
+  - Privacy
+AB3211:
+  input: 4931e956fa07
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+SB313:
+  input: 5b7a6ef4dd0e
+  topics:
+  - Transparency/Oversight
+  - Government Use
+SB892:
+  input: ee57e4ce2c8a
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Automated Decision-Making
+SB893:
+  input: 3df095c69ac7
+  topics:
+  - Research/Innovation
+SB896:
+  input: d78b0e4890b9
+  topics:
+  - Transparency/Oversight
+  - Government Use
+SB926:
+  input: 8a2ae2560996
+  topics:
+  - Deepfakes
+  - Liability
+SB942:
+  input: b6b749c34229
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+  - Liability
+SB970:
+  input: 6dfedbd2dce7
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+  - Consumer Protection
+  - Liability
+SB981:
+  input: 4c9b65885e43
+  topics:
+  - Deepfakes
+SB1047:
+  input: 6750d1d74402
+  topics:
+  - Transparency/Oversight
+  - Liability
+  - Cybersecurity
+  - Catastrophic Risk
+  - Emergency Shutdown
+  - IVOs
+  - Whistleblowers
+  - Compute
+SB1120:
+  input: fc693fd0d208
+  topics:
+  - Automated Decision-Making
+  - Healthcare
+SB1154:
+  input: 5b7ed7585822
+  topics:
+  - Private Sector Use
+  - Consumer Protection
+SB1235:
+  input: feee31718e0d
+  topics:
+  - Transparency/Oversight
+  - Education
+  - Deepfakes
+SB1288:
+  input: 872498bf24f7
+  topics:
+  - Transparency/Oversight
+  - Education

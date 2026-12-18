@@ -1,326 +1,475 @@
-# Topics tagged automatically on every tracker by script/update.rb, the lab's
-# own categories:
+# The topics every tracker tags bills with, the lab's own categories, shared
+# by every tracker:
 #
 #   Topic name:
-#     - regex
-#     - another regex
+#     description: >-
+#       What the topic covers, in plain words. Claude reads this to tag each
+#       bill, so write it as a definition, with any "not for ..." limits.
+#     keywords:
+#       - regex
 #
-# Each regex (Ruby, case-insensitive) is matched against a bill's title, its
-# summary, and LegiScan's subject terms (Congress only, e.g. "Health",
-# "Armed forces and national security"). A bill gets every topic with a match.
-# California summaries name the codes they amend ("Health and Safety Code"),
-# so some patterns skip those with (?! ... code).
+# How a bill gets its topics (script/update.rb):
 #
-# These are keyword rules, so they're approximate. Hand tags in
-# _data/<tracker>/topics.yml are added on top, for anything they can't see;
-# spell a hand tag exactly like a topic here to merge them, or write it
-# "-Topic" to take away an automatic topic that doesn't fit. After editing,
-# retag from the cached bills without calling LegiScan:
+#   1. Claude reads the bill's title and summary with these descriptions and
+#      picks the topics that fit. Its picks are saved in
+#      script/classified/<tracker>.yml with a fingerprint of what it read, so
+#      a bill is sent again only when its title or summary changes. Needs
+#      ANTHROPIC_API_KEY.
+#   2. With no key, a bill not yet classified falls back to the keywords:
+#      each regex (Ruby, case-insensitive) is matched against the bill's
+#      title, summary and LegiScan subject terms. California summaries name
+#      the codes they amend ("Health and Safety Code"), so some patterns skip
+#      those with (?! ... code).
+#   3. Hand tags in _data/<tracker>/topics.yml go on top of either: spell a
+#      tag exactly like a topic here to add it, or write "-Topic" to take one
+#      away.
 #
-#   ruby script/update.rb --retag
-
-Agentic AI:
-  - agentic
-  - \bAI agents?\b
-  - artificial intelligence agents?
-  - autonomous (AI )?agents?
-
-Catastrophic Risk:
-  - catastroph
-  - critical (harms?|risks?)
-  - mass casualt
-  - weapons of mass destruction
-  - (chemical|biological|radiological|nuclear) weapons?
-  - \bCBRN\b
-  - bioweapon
-  - existential
-  - loss of (human )?control
-  - frontier (AI|artificial intelligence|models?|developers?)
-  - artificial general intelligence
-  - \bAGI\b
-  - superintelligen
-  - \bASI\b
-
-Compute:
-  - compute\b
-  - computing (power|resources|capacity|clusters?)
-  - computational (power|resources)
-  - supercomput
-  - cloud computing
-  - \bGPUs?\b
-  - semiconductor
-  - \bchips?\b
-  - floating-point operations
-  - \bFLOPS?\b
-
-Cybersecurity:
-  - cyber
-  - critical infrastructure
-  - \bhack
-
-IVOs:
-  - independent verification
-  - verification organizations?
-  - \bIVOs?\b
-  - third-party (audit|verif|assess)
-
-Labor:
-  - employ(?!ment of)
-  - \bworkers?\b
-  - workplace
-  - labor(?! code)
-  - \bjobs?\b
-  - hiring
-  - displacement
-  - workforce
-  - Labor and employment
-
-Liability:
-  - liab(le|ilit)
-  - right of action
-  - civil action
-  - damages
-  - injunctive relief
-  - \btort
-  - parties to a crime
-
-Privacy:
-  - privacy
-  - personal (information|data)
-  - consumer data
-  - biometric
-  - surveillance
-  - facial recognition
-  - data brokers?
-  - worker data
-
-Personhood:
-  - personhood
-  - legal (person|status|personality)
+# After editing a description, have Claude reclassify every bill (about one
+# cent a bill):
+#
+#   ruby script/update.rb --retag --reclassify
+#
+# After editing only keywords, `ruby script/update.rb --retag` re-runs them
+# from the cached bills. Neither calls LegiScan.
 
 Transparency/Oversight:
-  - oversight
-  - governance
-  - regulat
-  - commission
-  - task force
-  - council
-  - registr
-  - licens
-  - standards
-  - accountab
-  - \baudit
-  - (impact|risk) assessment
-  - risk management
-  - safety review
-  - large developers?
-  - transparen
-  - disclos
-  - \blabel
-  - watermark
-  - provenance
-  - content (credentials|origin|authenticity)
-  - incident report
-  - (AI|artificial intelligence) (security|incidents?)
-
-RSI:
-  - recursive(ly)? self-improv
-  - self-improving
-  - \bRSI\b
-  - automated (AI )?research
-  - self-replicat
-
-Whistleblowers:
-  - whistle ?blow
-
-Data Centers:
-  - data cent(er|re)s?
-  - hyperscale
-
-Deepfakes:
-  - deep ?fakes?
-  - digital (replica|forger)
-  - synthetic (media|content|images?|performers?|voices?)
-  - digitally altered
-  - (deceptive|manipulated|materially deceptive) (media|audio|video|content)
-  - deceptive (AI|artificial intelligence)
-  - false depictions?
-  - forged images?
-  - computer-generated
-  - artificial voices?
-  - voice clon
-  - likeness
-  - impersonat
-  - NO FAKES
-  - intimate (image|visual|depiction)
-  - sexually explicit
-  - spot the fakes
-
-Child Safety:
-  - \bminors?\b
-  - \bchild(ren)?\b
-  - \bkids?\b
-  - \byouth
-  - \bteen(s|agers?)?\b
-  - \bCSAM\b
-  - obscene matter
-  - age (verification|assurance)
-  - parental (consent|controls?)
-  - chat ?bots?
-  - companion
-  - conversational AI
-
-Healthcare:
-  - health(?! and safety code)
-  - medical
-  - patients?
-  - prior authorization
-  - utilization review
-  - clinical
-  - hospitals?
-  - medicare
-  - medicaid
-  - physicians?
-  - nurs(e|ing)
-  - mental
-  - \bdrugs?\b
-  - pharma
-
-Education:
-  - pupils?
-  - \bschools?\b
-  - students?
-  - classroom
-  - teachers?
-  - K-12
-  - colleges?
-  - universit(y|ies)
-  - postsecondary
-  - education(?! code|al opportunit)
-  - literacy
-  - curricul
-  - computer science
-  - \bSTEM\b
-  - apprentice
-
-Energy:
-  - energy
-  - \bgrid\b
-  - electric
-  - power usage
-  - utilit(y|ies)
-
-Defense:
-  - national (security|defense)
-  - department of (defense|war)
-  - \bmilitary\b
-  - armed forces
-  - \bPentagon\b
-  - intelligence (community|authorization)
-  - defense (authorization|production|industrial|contractors?|department)
-  - \bNDAA\b
-  - autonomous weapons?
-  - weapons? systems?
-  - (Secretary|Department) of Defense
-  - in defense\b
-  - Director of National Intelligence
-  - \bChina\b
-  - Chinese
-  - \bCCP\b
-  - foreign adversar
-  - adversarial (AI|artificial intelligence|nations?|countries)
-  - countries of concern
-
-Automated Decision-Making:
-  - automated decision
-  - \balgorithm
-  - consequential decisions?
-  - high-risk
-  - \bbias
-  - discriminat
-  - civil rights
-  - profiling
-
-Elections:
-  - election(?!s code)
-  - campaign
-  - political (ads?|advertis|communications?|emails?)
-  - Political Reform Act
-  - \bvot(e|er|ers|ing)\b
-  - ballot
-
-Copyright:
-  - copyright
-  - fair use
-  - intellectual property
-  - title 17
-  - training data
-  - \bpatents?\b
-  - trademark
+  description: >-
+    The bill creates rules, bodies or reporting meant to oversee AI itself: disclosure or labeling that content or a system is AI, watermarks and provenance, model or system transparency reports, impact or risk assessments, audits, safety frameworks, incident reporting, registries or licensing of AI, standards (e.g. NIST), and commissions, task forces, councils or offices set up to study or govern AI.
+    Not for a bill that only uses AI for some purpose or only orders a one-off study of AI in a narrow field unless that study is the bill's main act; not because a bill mentions "regulations" or an agency in passing.
+  keywords:
+    - oversight
+    - governance
+    - regulat
+    - commission
+    - task force
+    - council
+    - registr
+    - licens
+    - standards
+    - accountab
+    - \baudit
+    - (impact|risk) assessment
+    - risk management
+    - safety review
+    - large developers?
+    - transparen
+    - disclos
+    - \blabel
+    - watermark
+    - provenance
+    - content (credentials|origin|authenticity)
+    - incident report
+    - (AI|artificial intelligence) (security|incidents?)
 
 Government Use:
-  - (state|federal|local|civilian|executive) agenc
-  - government(al)? (use|operations|services|entit|efficiency)
-  - procurement
-  - acquisitions?
-  - state contracts
-  - public (sector|services?|benefits|employees?|contracts|communications)
-  - Office of Management and Budget
-  - Department of Technology
-  - chief (AI|artificial intelligence) officer
-  - Attorney General
-  - law enforcement
-  - \bpolice
-  - \bcourts?\b
-  - judicial
-  - State Bar
-  - arbitrat
-  - Customs and Border Protection
+  description: >-
+    Government's own use or acquisition of AI: federal, state or local agencies, courts, police, the military's civilian side, procurement, pilots, chief AI officers, AI in public benefits or services, government AI workforce and inventories.
+    Not for a bill that only gives an agency a regulatory job over private AI (that is Transparency/Oversight); Defense covers the military's own use.
+  keywords:
+    - (state|federal|local|civilian|executive) agenc
+    - government(al)? (use|operations|services|entit|efficiency)
+    - procurement
+    - acquisitions?
+    - state contracts
+    - public (sector|services?|benefits|employees?|contracts|communications)
+    - Office of Management and Budget
+    - Department of Technology
+    - chief (AI|artificial intelligence) officer
+    - Attorney General
+    - law enforcement
+    - \bpolice
+    - \bcourts?\b
+    - judicial
+    - State Bar
+    - arbitrat
+    - Customs and Border Protection
 
 Private Sector Use:
-  - private sector
-  - businesses
-  - small business
-  - Main Street
-  - employers?
-  - compan(y|ies)
-  - commercial
-  - consumers?
-  - insur(er|ance)(?! code)
-  - financ(e|ial)
-  - \bbank
-  - \bcredit
-  - advertis
-  - pric(e|es|ing)\b
-  - price-(fixing|setting)
-  - retail
-  - grocer
-  - \brental
-  - landlord
-  - housing
-  - \bfarm
-  - agricultur
+  description: >-
+    Rules for or support of AI used by businesses and industries: companies deploying AI, small business adoption, finance, banking, insurance, housing and rentals, agriculture, retail, advertising.
+    Not for a bill aimed only at government or at consumers' protection as such (see Consumer Protection).
+  keywords:
+    - private sector
+    - businesses
+    - small business
+    - Main Street
+    - employers?
+    - compan(y|ies)
+    - commercial
+    - consumers?
+    - insur(er|ance)(?! code)
+    - financ(e|ial)
+    - \bbank
+    - \bcredit
+    - advertis
+    - pric(e|es|ing)\b
+    - price-(fixing|setting)
+    - retail
+    - grocer
+    - \brental
+    - landlord
+    - housing
+    - \bfarm
+    - agricultur
 
-Research/Innovation:
-  - \bresearch
-  - innovat
-  - grand challenges?
-  - fellowships?
-  - traineeships?
-  - National Artificial Intelligence Research Resource
-  - \bNAIRR\b
-  - National Artificial Intelligence Initiative
-  - open-source
-  - leadership in (AI|artificial intelligence)
-  - (AI|artificial intelligence) leadership
-  - testbeds?
-  - sandbox
+Automated Decision-Making:
+  description: >-
+    AI or algorithms that make or shape consequential decisions about people (jobs, credit, housing, insurance, health care coverage, benefits, criminal justice), and algorithmic bias, discrimination, civil rights and profiling.
+  keywords:
+    - automated decision
+    - \balgorithm
+    - consequential decisions?
+    - high-risk
+    - \bbias
+    - discriminat
+    - civil rights
+    - profiling
+
+Labor:
+  description: >-
+    Workers and work: AI in hiring, firing, management or surveillance of workers, job displacement and its effects, workforce training and reskilling for an AI economy, unions, worker data, performers' and employees' rights.
+  keywords:
+    - employ(?!ment of)
+    - \bworkers?\b
+    - workplace
+    - labor(?! code)
+    - \bjobs?\b
+    - hiring
+    - displacement
+    - workforce
+    - Labor and employment
+
+Education:
+  description: >-
+    Schools, colleges and learning: AI in K-12 or higher education, AI literacy and curricula, students and teachers, computer science or STEM education, apprenticeships and education-based training programs.
+  keywords:
+    - pupils?
+    - \bschools?\b
+    - students?
+    - classroom
+    - teachers?
+    - K-12
+    - colleges?
+    - universit(y|ies)
+    - postsecondary
+    - education(?! code|al opportunit)
+    - literacy
+    - curricul
+    - computer science
+    - \bSTEM\b
+    - apprentice
+
+Healthcare:
+  description: >-
+    Health and medicine: AI in clinical care, diagnosis, prescribing, medical devices, health insurance and prior authorization or utilization review, Medicare and Medicaid, mental health, public health, drug development.
+  keywords:
+    - health(?! and safety code)
+    - medical
+    - patients?
+    - prior authorization
+    - utilization review
+    - clinical
+    - hospitals?
+    - medicare
+    - medicaid
+    - physicians?
+    - nurs(e|ing)
+    - mental
+    - \bdrugs?\b
+    - pharma
+
+Child Safety:
+  description: >-
+    Protecting minors: children's online safety, age verification and parental controls, AI-generated child sexual abuse material, minors' use of chatbots or AI products, protections specific to children or teens.
+    Not for a chatbot bill that doesn't single out minors (that is Chatbots alone).
+  keywords:
+    - \bminors?\b
+    - \bchild(ren)?\b
+    - \bkids?\b
+    - \byouth
+    - \bteen(s|agers?)?\b
+    - \bCSAM\b
+    - obscene matter
+    - age (verification|assurance)
+    - parental (consent|controls?)
+
+Chatbots:
+  description: >-
+    Chatbots and conversational AI: companion or "AI friend" chatbots, customer-service bots, disclosure that a user is talking to a bot, chatbot safety protocols (self-harm, crisis referral), AI that converses with people as if human.
+  keywords:
+    - chat ?bots?
+    - companion
+    - conversational (AI|artificial intelligence|agents?)
+    - \bbots?\b
+
+Deepfakes:
+  description: >-
+    Synthetic or manipulated media of real people or events: deepfakes, digital replicas and likeness or voice rights, AI-generated intimate images, impersonation and voice cloning, materially deceptive election media, detection of synthetic media.
+  keywords:
+    - deep ?fakes?
+    - digital (replica|forger)
+    - synthetic (media|content|images?|performers?|voices?)
+    - digitally altered
+    - (deceptive|manipulated|materially deceptive) (media|audio|video|content)
+    - deceptive (AI|artificial intelligence)
+    - false depictions?
+    - forged images?
+    - computer-generated
+    - artificial voices?
+    - voice clon
+    - likeness
+    - impersonat
+    - NO FAKES
+    - intimate (image|visual|depiction)
+    - sexually explicit
+    - spot the fakes
+
+Elections:
+  description: >-
+    Elections and political speech: AI in political ads and campaign communications, election deepfakes, voter information, election administration and security.
+    Not for the word "campaign" in a non-political sense.
+  keywords:
+    - election(?!s code)
+    - campaign
+    - political (ads?|advertis|communications?|emails?)
+    - Political Reform Act
+    - \bvot(e|er|ers|ing)\b
+    - ballot
+
+Privacy:
+  description: >-
+    Personal data and surveillance: privacy rights over data used for or by AI, training on personal data, biometric data and facial recognition, data brokers, surveillance of people (by companies or government), worker data.
+  keywords:
+    - privacy
+    - personal (information|data)
+    - consumer data
+    - biometric
+    - surveillance
+    - facial recognition
+    - data brokers?
+    - worker data
+
+Copyright:
+  description: >-
+    Intellectual property: copyright in AI training data or AI outputs, fair use, disclosure of copyrighted training material, patents and trademarks involving AI.
+    Not for likeness or voice rights alone (that is Deepfakes).
+  keywords:
+    - copyright
+    - fair use
+    - intellectual property
+    - title 17
+    - training data
+    - \bpatents?\b
+    - trademark
+
+Consumer Protection:
+  description: >-
+    Protecting consumers from AI-enabled harm in the market: fraud and scams, unfair or deceptive practices, false advertising, AI robocalls and robotexts, algorithmic price-fixing, collusion and surveillance pricing, product safety, consumers' rights to know or opt out.
+  keywords:
+    - consumer protection
+    - \bfraud
+    - \bscams?\b
+    - unfair or deceptive
+    - deceptive (acts|practices|trade)
+    - false advertising
+    - Federal Trade Commission
+    - \bFTC\b
+    - robo ?(calls?|texts?)
+    - telemarket
+    - price-(fixing|setting)
+    - pric(e|ing) (fixing|discrimination)
+    - surveillance pricing
+    - algorithmic (pricing|collusion)
+    - collusion
+    - product safety
+
+Liability:
+  description: >-
+    Who answers in law for AI harm: liability of developers or deployers, private rights of action and civil suits, damages and injunctions, tort and product liability, criminal penalties tied to AI conduct, safe harbors from liability, Section 230 and AI.
+  keywords:
+    - liab(le|ilit)
+    - right of action
+    - civil action
+    - damages
+    - injunctive relief
+    - \btort
+    - parties to a crime
+
+Cybersecurity:
+  description: >-
+    Security of and with AI: AI in cyber defense or attack, securing AI models and weights, critical infrastructure protection, hacking and AI-enabled cyber threats, AI security incidents.
+  keywords:
+    - cyber
+    - critical infrastructure
+    - \bhack
+
+Catastrophic Risk:
+  description: >-
+    Severe, large-scale AI risks: frontier or most powerful models, catastrophic harms, chemical, biological, radiological or nuclear weapons uplift, mass casualties, loss of human control, artificial general intelligence or superintelligence, existential risk.
+  keywords:
+    - catastroph
+    - critical (harms?|risks?)
+    - mass casualt
+    - weapons of mass destruction
+    - (chemical|biological|radiological|nuclear) weapons?
+    - \bCBRN\b
+    - bioweapon
+    - existential
+    - loss of (human )?control
+    - frontier (AI|artificial intelligence|models?|developers?)
+    - artificial general intelligence
+    - \bAGI\b
+    - superintelligen
+    - \bASI\b
 
 Emergency Shutdown:
-  - shut ?down
-  - shut down
-  - kill switch
-  - off[- ]switch
-  - emergency (button|stop)
-  - human-controlled
-  - (deactivat|disabl)(e|ing) (the |an? )?(AI|artificial intelligence|systems?|models?)
+  description: >-
+    The ability to halt AI: kill switches, emergency shutdown or deactivation capabilities, human-controlled off switches for AI systems or models.
+  keywords:
+    - shut ?down
+    - shut down
+    - kill switch
+    - off[- ]switch
+    - emergency (button|stop)
+    - human-controlled
+    - (deactivat|disabl)(e|ing) (the |an? )?(AI|artificial intelligence|systems?|models?)
+
+RSI:
+  description: >-
+    Recursive self-improvement: AI that improves or replicates itself, automated AI research and development, AI systems building AI.
+  keywords:
+    - recursive(ly)? self-improv
+    - self-improving
+    - \bRSI\b
+    - automated (AI )?research
+    - self-replicat
+
+Agentic AI:
+  description: >-
+    AI agents: autonomous systems that take actions on someone's behalf (not just generate content), agent identity and authorization, liability or rules specific to AI agents.
+  keywords:
+    - agentic
+    - \bAI agents?\b
+    - artificial intelligence agents?
+    - autonomous (AI )?agents?
+
+IVOs:
+  description: >-
+    Independent verification: third-party audits, assessments or certification of AI by independent verification organizations, accreditation of auditors.
+  keywords:
+    - independent verification
+    - verification organizations?
+    - \bIVOs?\b
+    - third-party (audit|verif|assess)
+
+Whistleblowers:
+  description: >-
+    Protections for employees or contractors who report AI risks or violations.
+  keywords:
+    - whistle ?blow
+
+Personhood:
+  description: >-
+    Legal status of AI: whether AI can be a legal person, hold rights, own property, be an author or inventor, or be held responsible as an entity.
+  keywords:
+    - personhood
+    - legal (person|status|personality)
+
+Preemption:
+  description: >-
+    Federal and state power over AI: federal laws that would override, preempt or pause state or local AI laws (moratoriums, uniformity acts), or state bills that respond to such preemption.
+  keywords:
+    - preempt
+    - moratorium on (the enforcement of )?state
+    - state (AI |artificial intelligence )?laws?
+    - uniformity
+    - patchwork
+
+Research/Innovation:
+  description: >-
+    Advancing AI science and industry: federal or state research funding, research programs and grand challenges, the National AI Research Resource, testbeds and sandboxes, open-source AI, fellowships, U.S. leadership and competitiveness in AI.
+    Not for "research" meaning a one-off study or report about a policy question.
+  keywords:
+    - \bresearch
+    - innovat
+    - grand challenges?
+    - fellowships?
+    - traineeships?
+    - National Artificial Intelligence Research Resource
+    - \bNAIRR\b
+    - National Artificial Intelligence Initiative
+    - open-source
+    - leadership in (AI|artificial intelligence)
+    - (AI|artificial intelligence) leadership
+    - testbeds?
+    - sandbox
+
+Compute:
+  description: >-
+    Computing power: AI chips and semiconductors, compute thresholds (FLOPs), GPUs, supercomputers, cloud compute access, shared compute resources like NAIRR or CalCompute.
+  keywords:
+    - compute\b
+    - computing (power|resources|capacity|clusters?)
+    - computational (power|resources)
+    - supercomput
+    - cloud computing
+    - \bGPUs?\b
+    - semiconductor
+    - \bchips?\b
+    - floating-point operations
+    - \bFLOPS?\b
+
+Data Centers:
+  description: >-
+    Data centers: siting, permitting, moratoriums, energy and water use of data centers, hyperscale facilities, their costs to ratepayers.
+  keywords:
+    - data cent(er|re)s?
+    - hyperscale
+
+Energy:
+  description: >-
+    Energy and the grid: AI's electricity demand, power generation and grid capacity, utilities and ratepayers, AI used to manage energy systems.
+    Not for an agency name (Department of Energy) alone.
+  keywords:
+    - energy
+    - \bgrid\b
+    - electric
+    - power usage
+    - utilit(y|ies)
+
+Defense:
+  description: >-
+    Military and national security: the Department of Defense and armed forces' use of AI, autonomous weapons, the intelligence community, defense authorization acts' AI provisions, national security threats from AI.
+  keywords:
+    - national (security|defense)
+    - department of (defense|war)
+    - \bmilitary\b
+    - armed forces
+    - \bPentagon\b
+    - intelligence (community|authorization)
+    - defense (authorization|production|industrial|contractors?|department)
+    - \bNDAA\b
+    - autonomous weapons?
+    - weapons? systems?
+    - (Secretary|Department) of Defense
+    - in defense\b
+    - Director of National Intelligence
+
+Foreign Adversaries:
+  description: >-
+    China and other adversary nations: export controls on AI chips or models, chip smuggling and location verification, bans on adversary AI apps or models (e.g. DeepSeek) in government, foreign adversary investment or data access, U.S.–China AI competition, international AI diplomacy and alliances.
+  keywords:
+    - \bChina\b
+    - Chinese
+    - \bCCP\b
+    - foreign adversar
+    - adversarial (nations?|countries)
+    - countries of concern
+    - export control
+    - \bexports?\b
+    - smuggl
+    - DeepSeek
+    - People's Republic
+    - Russia
+    - Iran
+    - North Korea

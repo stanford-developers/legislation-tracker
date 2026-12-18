@@ -34,6 +34,10 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
+  - Liability
+  - Cybersecurity
+  - Catastrophic Risk
+  - Whistleblowers
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -93,7 +97,6 @@ bills:
   bipartisan: false
   topics:
   - Liability
-  - Government Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -178,8 +181,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
+  - Research/Innovation
   - Compute
-  - Education
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -231,7 +234,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
-  - Private Sector Use
+  - Consumer Protection
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 11.
@@ -256,8 +259,9 @@ bills:
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
   topics:
-  - Automated Decision-Making
+  - Transparency/Oversight
   - Government Use
+  - Automated Decision-Making
 - number: AB98
   title: 'Financial institutions: artificial intelligence.'
   summary: An act relating to financial institutions.
@@ -296,6 +300,9 @@ bills:
   last_action: Introduced. To print.
   last_action_date: '2026-12-07'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280ACA1
+  topics:
+  - Transparency/Oversight
+  - Government Use
 - number: SB6
   title: 'Crime: artificial intelligence liability.'
   summary: An act to add Chapter 5 (commencing with Section 653.80) to Title 15 of
@@ -355,9 +362,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
-  - Private Sector Use
+  - Catastrophic Risk
   - Research/Innovation
   stage: 0
   ended: false
@@ -378,8 +384,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - IVOs
   - Transparency/Oversight
+  - IVOs
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -447,8 +453,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Catastrophic Risk
-  - Research/Innovation
+  - RSI
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -468,6 +475,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Catastrophic Risk
   - Whistleblowers
   stage: 0
   ended: false
@@ -509,7 +517,6 @@ bills:
   bipartisan: false
   topics:
   - Privacy
-  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -539,6 +546,7 @@ bills:
   bipartisan: false
   topics:
   - Data Centers
+  - Energy
   stage: 0
   ended: false
   last_action: Introduced. To Com. on RLS. for assignment. To print.

@@ -1,0 +1,214 @@
+# Topics Claude gave each federal-117 bill, from its title and summary, with a
+# fingerprint of that text. Written by script/update.rb, which sends a bill
+# again only when the fingerprint changes; see script/topics.yml. Correct
+# a bill in _data/federal-117/topics.yml, not here.
+---
+HB2154:
+  input: cc53db0ac01c
+  topics:
+  - Liability
+HB2438:
+  input: 4b95ed21f239
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Automated Decision-Making
+HB2989:
+  input: 23b89509cda0
+  topics:
+  - Government Use
+  - Private Sector Use
+HB3611:
+  input: 1b6f8b1b7262
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Privacy
+HB3723:
+  input: 1e897a54b71c
+  topics:
+  - Government Use
+  - Consumer Protection
+HB3844:
+  input: fed8254be1d9
+  topics:
+  - Education
+  - Research/Innovation
+HB4468:
+  input: 22390e77c6a2
+  topics:
+  - Government Use
+HB4469:
+  input: a9485128035b
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Privacy
+  - Defense
+HB4521:
+  input: e66fe916e4a3
+  topics:
+  - Government Use
+HB4985:
+  input: 708f6ba22b5c
+  topics:
+  - Defense
+HB5148:
+  input: 03f7458cdb2c
+  topics:
+  - Research/Innovation
+  - Foreign Adversaries
+HB5467:
+  input: ba097a4b5cf5
+  topics:
+  - Healthcare
+HB5921:
+  input: 46d3c078fef4
+  topics:
+  - Privacy
+  - Consumer Protection
+HB6553:
+  input: 18d63836a3a8
+  topics:
+  - Labor
+HB6580:
+  input: 93f12137019c
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Consumer Protection
+HB7296:
+  input: 425ea77f6f11
+  topics:
+  - Transparency/Oversight
+  - Government Use
+HB7683:
+  input: c1b9b193f99e
+  topics:
+  - Government Use
+HB7776:
+  input: 53093affc248
+  topics:
+  - Government Use
+  - Defense
+HB7811:
+  input: bc99499bd708
+  topics:
+  - Cybersecurity
+  - Defense
+HB7900:
+  input: 22e4e5d30d0d
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Privacy
+  - Defense
+HB8160:
+  input: 787104c9140b
+  topics:
+  - Elections
+HB9508:
+  input: cdfea54416a9
+  topics:
+  - Privacy
+  - Foreign Adversaries
+HB9631:
+  input: 874bf5eb05fb
+  topics:
+  - Deepfakes
+  - Liability
+HB9678:
+  input: 5d78cb71b821
+  topics:
+  - Energy
+SB1257:
+  input: 7e2f298ab080
+  topics:
+  - Government Use
+  - Education
+SB1353:
+  input: 5bcf1d417bb3
+  topics:
+  - Government Use
+SB1705:
+  input: 399825c6c0a8
+  topics:
+  - Government Use
+  - Research/Innovation
+SB1776:
+  input: b6f1d00b8d78
+  topics:
+  - Defense
+SB1896:
+  input: e2531b0deaa9
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Privacy
+SB2024:
+  input: 7149d75daec9
+  topics:
+  - Privacy
+  - Consumer Protection
+SB2120:
+  input: 23e9abc7e113
+  topics:
+  - Research/Innovation
+  - Foreign Adversaries
+SB2551:
+  input: c1c81c9ae8c3
+  topics:
+  - Government Use
+SB2559:
+  input: 93019671096d
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+SB2904:
+  input: e309efee3abe
+  topics:
+  - Defense
+SB3029:
+  input: 584b36404eab
+  topics:
+  - Liability
+SB3035:
+  input: f47c8e5e25a1
+  topics:
+  - Transparency/Oversight
+  - Government Use
+SB3175:
+  input: a98d318b370f
+  topics:
+  - Research/Innovation
+  - Defense
+SB3572:
+  input: 57bc28677424
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Consumer Protection
+SB3608:
+  input: 98dead761f8d
+  topics:
+  - Transparency/Oversight
+  - Consumer Protection
+SB4295:
+  input: 94c91a36b964
+  topics:
+  - Government Use
+  - Private Sector Use
+SB4409:
+  input: 57c89bd8e497
+  topics:
+  - Elections
+SB5245:
+  input: f3d366344a94
+  topics:
+  - Privacy
+  - Foreign Adversaries
+SB5351:
+  input: 0533bf988d1f
+  topics:
+  - Automated Decision-Making
+  - Liability

@@ -1,20 +1,6 @@
-# Hand topic tags for /federal/117th/, added on top of the automatic ones from
-# script/topics.yml; write a tag "-Topic" to take an automatic one away. A
-# refresh never touches this file. One line per bill, its number written the
-# way LegiScan writes it (no space: "HB1234"):
+# Hand topic tags for /federal/117th/, added on top of the ones Claude gives
+# (script/classified/federal-117.yml); write a tag "-Topic" to take one of
+# Claude's away. A refresh never touches this file. One line per bill, its
+# number written the way LegiScan writes it (no space: "HB1234"):
 #
 #   HB1234: [Privacy, -Copyright]
-
-HB7776: [-Catastrophic Risk, -Healthcare, -Private Sector Use]# NDAA FY2023
-HB7900: [-Healthcare, -Private Sector Use]         # NDAA FY2023
-SB2904: [-Private Sector Use]                      # DoD AI metrics
-HB2154: [Liability]
-SB3029: [Liability]
-HB3723: [Government Use]
-HB4469: [Government Use]
-HB4521: [Compute]
-HB7296: [Privacy]
-SB3035: [Privacy]
-HB9508: [-Elections]
-SB5245: [-Elections]
-HB9631: [Liability, -Transparency/Oversight]

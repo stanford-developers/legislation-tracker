@@ -5,29 +5,11 @@
 #   AB1018: [Privacy, Labor]
 #   SB53: [Transparency/Oversight]
 #
-# These are added on top of the automatic topics from script/topics.yml. Use
-# only the topic names defined there, spelled exactly the same, so every
-# session shares one set of filter buttons. script/update.rb --retag lists
-# any tag that isn't one of them.
+# These are added on top of the topics Claude gives
+# (script/classified/california.yml); write "-Topic" to take one away. Use
+# only the topic names in script/topics.yml, spelled exactly the same, so
+# every session shares one set of filter buttons. script/update.rb --retag
+# lists any tag that isn't one of them.
 
-AB1: [IVOs, Whistleblowers, Catastrophic Risk]
-AB13: [Transparency/Oversight]
+AB1: [IVOs]
 AB21: [IVOs]
-AB24: [Liability]
-AB25: [Labor]
-AB26: [Liability]
-AB30: [Compute]
-AB44: [Labor]
-AB78: [Privacy]
-AB79: [Transparency/Oversight]
-ACA1: [Labor, Personhood]
-SB6: [Liability]
-SB8: [Agentic AI, Transparency/Oversight]
-SB11: [RSI]
-SB13: [IVOs]
-SB21: [Transparency/Oversight]
-SB25: [Cybersecurity]
-SB27: [Transparency/Oversight]
-SB28: [Whistleblowers]
-SB29: [Personhood]
-SB30: [Privacy]

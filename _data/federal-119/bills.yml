@@ -22,7 +22,6 @@ bills:
   bipartisan: false
   topics:
   - Healthcare
-  - Research/Innovation
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -75,6 +74,7 @@ bills:
   url: https://www.congress.gov/bill/119th-congress/house-bill/334/all-info
   topics:
   - Transparency/Oversight
+  - Consumer Protection
 - number: HB633
   title: TAKE IT DOWN Act
   summary: To require covered platforms to remove nonconsensual intimate visual depictions,
@@ -91,7 +91,9 @@ bills:
     D: 11
   bipartisan: true
   topics:
+  - Child Safety
   - Deepfakes
+  - Liability
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 59.
   last_action_date: '2025-04-28'
@@ -322,6 +324,8 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H519)
   last_action_date: '2025-02-06'
@@ -483,7 +487,8 @@ bills:
   bipartisan: false
   topics:
   - Child Safety
-  - Government Use
+  - Deepfakes
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-02-13'
@@ -539,8 +544,9 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Deepfakes
   - Private Sector Use
+  - Deepfakes
+  - Consumer Protection
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-02-27'
@@ -618,7 +624,6 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Defense
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -659,9 +664,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Private Sector Use
-  - Research/Innovation
+  - Government Use
+  - Consumer Protection
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -788,8 +792,8 @@ bills:
     state: NJ
     district: 10
   topics:
-  - Automated Decision-Making
   - Private Sector Use
+  - Consumer Protection
 - number: HB2152
   title: AI PLAN Act
   summary: To require a strategy to defend against the economic and national security
@@ -808,9 +812,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Defense
-  - Private Sector Use
+  - Consumer Protection
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 615.
   last_action_date: '2026-06-24'
@@ -1053,6 +1055,7 @@ bills:
     district: 3
   topics:
   - Research/Innovation
+  - Compute
 - number: HB2564
   title: Protect Victims of Digital Exploitation and Manipulation Act of 2025
   summary: To amend title 18, United States Code, to prohibit the production or distribution
@@ -1070,7 +1073,7 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
-  - Government Use
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-01'
@@ -1093,6 +1096,8 @@ bills:
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2025-04-09'
   url: https://www.congress.gov/bill/119th-congress/house-bill/2770/all-info
+  topics:
+  - Government Use
 - number: HB2794
   title: NO FAKES Act of 2025
   summary: To protect intellectual property rights in the voice and visual likeness
@@ -1110,7 +1115,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Copyright
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -1227,8 +1232,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Defense
   - Government Use
+  - Defense
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -1266,9 +1271,8 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Transparency/Oversight
+  - Liability
   - Whistleblowers
-  - Automated Decision-Making
   stage: 1
   last_action: Referred to the House Committee on Education and Workforce.
   last_action_date: '2025-05-15'
@@ -1341,7 +1345,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Government Use
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-05-21'
@@ -1790,6 +1794,8 @@ bills:
     party: R
     state: MO
     district: 4
+  topics:
+  - Government Use
 - number: HB3679
   title: Small Business Artificial Intelligence Advancement Act
   summary: To require the Director of the National Institute of Standards and Technology
@@ -1807,7 +1813,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Private Sector Use
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -1852,7 +1857,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Labor
   - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
@@ -1892,7 +1896,6 @@ bills:
   bipartisan: true
   topics:
   - Defense
-  - Government Use
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-06-06'
@@ -1919,7 +1922,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency/Oversight
+  - Cybersecurity
   - Defense
   stage: 1
   last_action: Referred to the House Committee on Intelligence (Permanent Select).
@@ -2002,8 +2005,8 @@ bills:
     state: NY
     district: 15
   topics:
-  - Defense
   - Government Use
+  - Foreign Adversaries
 - number: HB4296
   title: CROP for Farming Act
   summary: To amend the Food Security Act of 1985 to address emissions of certain
@@ -2020,7 +2023,6 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Healthcare
   - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Agriculture.
@@ -2079,7 +2081,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Government Use
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-07-23'
@@ -2364,7 +2366,8 @@ bills:
     district: 5
   topics:
   - Automated Decision-Making
-  - Private Sector Use
+  - Labor
+  - Consumer Protection
 - number: HB4801
   title: Unleashing AI Innovation in Financial Services Act
   summary: To establish AI Innovation Labs that permit certain persons to experiment
@@ -2459,6 +2462,8 @@ bills:
     party: R
     state: NE
     district: 3
+  topics:
+  - Government Use
 - number: HB5022
   title: No Advanced Chips for the CCP Act of 2025.
   summary: To require congressional approval for the export of advanced artificial
@@ -2505,7 +2510,7 @@ bills:
     district: 5
   topics:
   - Compute
-  - Defense
+  - Foreign Adversaries
 - number: HB5045
   title: HEALTH AI Act
   summary: To direct the Secretary of Health and Human Services to establish a grant
@@ -2605,7 +2610,7 @@ bills:
   topics:
   - Deepfakes
   - Elections
-  - Government Use
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2025-09-10'
@@ -2743,7 +2748,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Government Use
+  - Data Centers
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -2992,9 +2997,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Child Safety
-  - Education
+  - Chatbots
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee in the Nature of a Substitute
     (Amended) by Voice Vote.
@@ -3057,8 +3061,7 @@ bills:
   last_action_date: '2025-12-19'
   url: https://www.congress.gov/bill/119th-congress/house-bill/5388/all-info
   topics:
-  - Government Use
-  - Research/Innovation
+  - Preemption
 - number: HB5466
   title: GUARD Act
   summary: To authorize the Secretary of Defense to establish a National Security
@@ -3075,9 +3078,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Education
-  - Defense
   - Research/Innovation
+  - Defense
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-09-18'
@@ -3125,6 +3127,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Automated Decision-Making
+  - Consumer Protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-09-19'
@@ -3454,7 +3457,6 @@ bills:
     district: 1
   topics:
   - Private Sector Use
-  - Research/Innovation
 - number: HB5885
   title: GAIN AI Act of 2025
   summary: To require entities seeking a license to export advanced artificial intelligence
@@ -3473,10 +3475,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Transparency/Oversight
-  - Defense
-  - Private Sector Use
-  - Research/Innovation
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-10-31'
@@ -3518,9 +3517,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Liability
+  - Data Centers
   - Energy
-  - Defense
   stage: 1
   last_action: Referred to the House Committee on Financial Services.
   last_action_date: '2025-11-07'
@@ -3541,8 +3539,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Healthcare
   - Education
+  - Healthcare
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-18'
@@ -3573,7 +3571,6 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Education
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -3612,7 +3609,6 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
-  - Automated Decision-Making
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -3673,7 +3669,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Child Safety
-  - Automated Decision-Making
+  - Consumer Protection
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -3696,8 +3692,6 @@ bills:
   bipartisan: true
   topics:
   - Liability
-  - Transparency/Oversight
-  - Automated Decision-Making
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-11-21'
@@ -3770,7 +3764,7 @@ bills:
     state: NJ
     district: 5
   topics:
-  - Defense
+  - Foreign Adversaries
 - number: HB6304
   title: AI for America Act
   summary: To codify a national strategy for artificial intelligence that promotes
@@ -3787,8 +3781,7 @@ bills:
     R: 3
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
+  - Research/Innovation
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
     addition to the Committee on Energy and Commerce, for a period to be subsequently
@@ -3823,9 +3816,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Government Use
-  - Private Sector Use
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2025-11-25'
@@ -3853,10 +3845,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity
-  - Liability
-  - Privacy
   - Deepfakes
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-12-01'
@@ -4040,7 +4030,9 @@ bills:
     state: OH
     district: 3
   topics:
+  - Transparency/Oversight
   - Automated Decision-Making
+  - Liability
 - number: HB6361
   title: Ban AI Denials in Medicare Act
   summary: To prohibit the Secretary of Health and Human Services from testing the
@@ -4058,6 +4050,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
+  - Automated Decision-Making
   - Healthcare
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
@@ -4103,9 +4096,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Labor
   - Automated Decision-Making
-  - Private Sector Use
+  - Labor
+  - Liability
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on House Administration, and Oversight and Government Reform,
@@ -4277,6 +4270,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Child Safety
+  - Chatbots
   stage: 1
   last_action: Forwarded by Subcommittee to Full Committee by Voice Vote.
   last_action_date: '2025-12-11'
@@ -4298,7 +4292,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Data Centers
   - Energy
   stage: 1
@@ -4449,7 +4442,6 @@ bills:
   bipartisan: false
   topics:
   - Cybersecurity
-  - Labor
   - Defense
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
@@ -4506,7 +4498,6 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Labor
   - Government Use
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
@@ -4626,8 +4617,8 @@ bills:
     D: 5
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
+  - Compute
+  - Foreign Adversaries
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 42 - 2.'
@@ -4881,8 +4872,7 @@ bills:
   bipartisan: false
   topics:
   - Compute
-  - Defense
-  - Private Sector Use
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-12-18'
@@ -4986,6 +4976,7 @@ bills:
   bipartisan: true
   topics:
   - Defense
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2025-12-18'
@@ -5011,8 +5002,9 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Private Sector Use
+  - Research/Innovation
+  - Compute
+  - Foreign Adversaries
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 37 - 7.'
@@ -5040,8 +5032,8 @@ bills:
     R: 11
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Defense
+  - Foreign Adversaries
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 45 - 0.'
   last_action_date: '2026-03-26'
@@ -5114,8 +5106,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Privacy
   - Healthcare
+  - Privacy
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-14'
@@ -5232,6 +5224,8 @@ bills:
     state: FL
     district: 24
   topics:
+  - Transparency/Oversight
+  - Government Use
   - Automated Decision-Making
 - number: HB7151
   title: Artificial Intelligence Public Awareness and Education Campaign Act
@@ -5252,7 +5246,6 @@ bills:
   bipartisan: true
   topics:
   - Education
-  - Elections
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-20'
@@ -5376,7 +5369,6 @@ bills:
     state: CA
     district: 12
   topics:
-  - Transparency/Oversight
   - Copyright
 - number: HB7218
   title: CHAT Act
@@ -5394,6 +5386,7 @@ bills:
   bipartisan: false
   topics:
   - Child Safety
+  - Chatbots
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-01-22'
@@ -5420,7 +5413,6 @@ bills:
     R: 3
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Government Use
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
@@ -5485,6 +5477,8 @@ bills:
     party: D
     state: VA
     district: 7
+  topics:
+  - Cybersecurity
 - number: HB7434
   title: AI Grand Challenges Act of 2026
   summary: To authorize the Director of the National Science Foundation to identify
@@ -5530,7 +5524,6 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-13'
@@ -5572,8 +5565,7 @@ bills:
   bipartisan: false
   topics:
   - Energy
-  - Defense
-  - Private Sector Use
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-20'
@@ -5596,10 +5588,8 @@ bills:
   bipartisan: false
   topics:
   - Cybersecurity
-  - Labor
-  - Education
-  - Energy
   - Research/Innovation
+  - Energy
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-02-26'
@@ -5630,8 +5620,8 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Energy
   - Research/Innovation
+  - Energy
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-02-25'
@@ -5664,8 +5654,7 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
-  - Education
-  - Automated Decision-Making
+  - Chatbots
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -5723,8 +5712,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Deepfakes
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on the Judiciary, Science, Space, and Technology, and Foreign Affairs,
@@ -5761,7 +5751,6 @@ bills:
   bipartisan: false
   topics:
   - Education
-  - Private Sector Use
   - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -5796,7 +5785,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-12'
@@ -5880,7 +5869,6 @@ bills:
     district: 31
   topics:
   - Private Sector Use
-  - Research/Innovation
 - number: HB7985
   title: CHATBOT Act
   summary: To prohibit the marketing, advertising, or provision of professional services
@@ -5896,9 +5884,8 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Child Safety
-  - Private Sector Use
+  - Chatbots
+  - Consumer Protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-03-18'
@@ -5963,7 +5950,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
-  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -6011,7 +5997,7 @@ bills:
   last_action_date: '2026-03-20'
   url: https://www.congress.gov/bill/119th-congress/house-bill/8031/all-info
   topics:
-  - Transparency/Oversight
+  - Preemption
   cosponsor_list:
   - name: Ted Lieu
     title: Representative
@@ -6206,7 +6192,6 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Automated Decision-Making
   - Copyright
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -6250,8 +6235,7 @@ bills:
   last_action_date: '2026-04-09'
   url: https://www.congress.gov/bill/119th-congress/house-bill/8229/all-info
   topics:
-  - Automated Decision-Making
-  - Private Sector Use
+  - Consumer Protection
 - number: HB8283
   title: Deterring American AI Model Theft Act of 2026
   summary: To prevent foreign adversaries from threatening the national security of
@@ -6269,7 +6253,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Defense
+  - Cybersecurity
+  - Foreign Adversaries
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.'
   last_action_date: '2026-04-22'
@@ -6397,7 +6382,6 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
-  - Copyright
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-04-16'
@@ -6420,6 +6404,8 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
+  - Chatbots
+  - Consumer Protection
   stage: 1
   last_action: Sponsor introductory remarks on measure. (CR H3000-3001)
   last_action_date: '2026-04-21'
@@ -6452,7 +6438,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
-  - Private Sector Use
+  - Consumer Protection
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -6491,10 +6477,7 @@ bills:
     D: 11
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Data Centers
-  - Healthcare
-  - Elections
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-04-23'
@@ -6612,7 +6595,6 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Healthcare
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -6636,7 +6618,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Child Safety
-  - Government Use
+  - Chatbots
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Energy and Commerce, for a period to be subsequently determined by
@@ -6706,7 +6688,7 @@ bills:
     state: CA
     district: 31
   topics:
-  - Private Sector Use
+  - Government Use
 - number: HB8747
   title: K–12 AI Literacy and Readiness Act of 2026
   summary: To amend the Elementary and Secondary Education Act of 1965 to include
@@ -6794,7 +6776,7 @@ bills:
     state: NY
     district: 16
   topics:
-  - Private Sector Use
+  - Government Use
 - number: HB8893
   title: Protecting Consumers from Deceptive AI Act
   summary: To require the National Institute of Standards and Technology to establish
@@ -6815,7 +6797,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
-  - Private Sector Use
+  - Consumer Protection
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -6869,7 +6851,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Copyright
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-05-20'
@@ -7054,7 +7036,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Automated Decision-Making
-  - Government Use
   stage: 1
   last_action: Referred to the Committee on the Judiciary, and in addition to the
     Committee on Oversight and Government Reform, for a period to be subsequently
@@ -7105,7 +7086,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Data Centers
-  - Healthcare
   - Energy
   stage: 1
   last_action: Referred to the Committee on Science, Space, and Technology, and in
@@ -7240,7 +7220,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Labor
+  - Government Use
   - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
@@ -7262,7 +7242,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Privacy
+  - Government Use
   - Healthcare
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -7291,7 +7271,6 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Energy
   - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -7332,6 +7311,8 @@ bills:
     party: D
     state: CA
     district: 17
+  topics:
+  - Transparency/Oversight
 - number: HB9326
   title: USA Act
   summary: To promote United States leadership in technical standards by directing
@@ -7351,6 +7332,7 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
+  - Foreign Adversaries
   stage: 1
   last_action: Ordered to be Reported in the Nature of a Substitute (Amended) by Voice
     Vote.
@@ -7381,6 +7363,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Cybersecurity
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 35 - 0.'
@@ -7450,8 +7433,8 @@ bills:
     D: 3
   bipartisan: true
   topics:
+  - Compute
   - Energy
-  - Research/Innovation
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Energy and Natural Resources.
@@ -7505,7 +7488,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Government Use
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 0.'
@@ -7614,6 +7596,7 @@ bills:
     district: 1
   topics:
   - Transparency/Oversight
+  - Cybersecurity
   - Research/Innovation
 - number: HB9371
   title: SLASH Prices Act
@@ -7651,8 +7634,7 @@ bills:
     district: 10
   topics:
   - Transparency/Oversight
-  - Automated Decision-Making
-  - Private Sector Use
+  - Consumer Protection
 - number: HB9381
   title: AWARE Act
   summary: To direct the Bureau of Labor Statistics to report on the usage of artificial
@@ -7669,7 +7651,6 @@ bills:
   bipartisan: false
   topics:
   - Labor
-  - Research/Innovation
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 782.
   last_action_date: '2026-11-18'
@@ -7921,6 +7902,8 @@ bills:
     party: D
     state: NV
     district: 4
+  topics:
+  - Government Use
 - number: HB9506
   title: To amend the National Artificial Intelligence Initiative Act of 2020 to require
     the Director of the Office of Science and Technology Policy to establish a prize
@@ -7973,7 +7956,6 @@ bills:
   last_action_date: '2026-07-07'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9566/all-info
   topics:
-  - Automated Decision-Making
   - Government Use
 - number: HB9578
   title: Spot the Fakes Act
@@ -8043,8 +8025,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
+  - Chatbots
   - Privacy
-  - Child Safety
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
@@ -8082,7 +8064,6 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Child Safety
   - Healthcare
   - Research/Innovation
   stage: 1
@@ -8116,8 +8097,6 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Deepfakes
   - Government Use
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 24 - 19.'
@@ -8155,7 +8134,6 @@ bills:
     district: 5
   topics:
   - Private Sector Use
-  - Research/Innovation
 - number: HB9715
   title: Intelligent Arbitration Act of 2026
   summary: To permit the use of artificial intelligence in arbitration, and for other
@@ -8175,7 +8153,7 @@ bills:
   last_action_date: '2026-07-15'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9715/all-info
   topics:
-  - Government Use
+  - Private Sector Use
 - number: HB9729
   title: Human Authority over Autonomous Weapons Act of 2026
   summary: To amend title 10, United States Code, to direct the Secretary of Defense
@@ -8232,6 +8210,7 @@ bills:
     D: 1
   bipartisan: true
   topics:
+  - Automated Decision-Making
   - Healthcare
   stage: 1
   last_action: Referred to the Committee on Ways and Means, and in addition to the
@@ -8270,7 +8249,7 @@ bills:
   last_action_date: '2026-07-16'
   url: https://www.congress.gov/bill/119th-congress/house-bill/9757/all-info
   topics:
-  - Child Safety
+  - Chatbots
 - number: HB9862
   title: Responsible Artificial Intelligence for Veterans Act of 2026
   summary: To direct the Secretary of Veterans Affairs to seek to enter into an agreement
@@ -8288,9 +8267,9 @@ bills:
     R: 2
   bipartisan: false
   topics:
+  - Government Use
   - Healthcare
-  - Defense
-  - Research/Innovation
+  - IVOs
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-07-29'
@@ -8338,8 +8317,8 @@ bills:
     R: 11
   bipartisan: true
   topics:
+  - Liability
   - Catastrophic Risk
-  - Labor
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -8577,7 +8556,6 @@ bills:
     state: NC
     district: 4
   topics:
-  - Government Use
   - Emergency Shutdown
 - number: HB9922
   title: AI Transparency in Elections Act of 2026
@@ -8629,8 +8607,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Elections
-  - Government Use
-  - Private Sector Use
 - number: HB9925
   title: FRONTIER Act
   summary: To provide for Federal oversight of the development and deployment of frontier
@@ -8647,8 +8623,8 @@ bills:
     R: 6
   bipartisan: true
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
+  - Catastrophic Risk
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -8799,7 +8775,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Energy
+  - Transparency/Oversight
+  - Catastrophic Risk
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-07-27'
@@ -8843,8 +8820,8 @@ bills:
     state: TX
     district: 16
   topics:
+  - Deepfakes
   - Elections
-  - Government Use
 - number: HB10025
   title: Preventing Abuse of Digital Replicas Act
   summary: To amend the Trademark Act of 1946 to clarify the applicability of Federal
@@ -8862,7 +8839,7 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
-  - Copyright
+  - Liability
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-08-03'
@@ -8967,9 +8944,8 @@ bills:
   last_action_date: '2026-08-17'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10110/all-info
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
   - Private Sector Use
+  - Consumer Protection
 - number: HB10146
   title: AI Advertising Disclosure Act
   summary: To require a covered tool to disclose when the covered tool provides sponsored
@@ -9042,6 +9018,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Consumer Protection
 - number: HB10152
   title: Open-Source AI Leadership Act
   summary: To direct the Secretary of Commerce to support the adoption and use of
@@ -9114,7 +9091,6 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Liability
   - Transparency/Oversight
   - Defense
   stage: 1
@@ -9150,10 +9126,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Labor
-  - Transparency/Oversight
+  - Automated Decision-Making
   - Healthcare
-  - Private Sector Use
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -9248,8 +9222,8 @@ bills:
   last_action_date: '2026-09-14'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10362/all-info
   topics:
+  - Cybersecurity
   - Agentic AI
-  - Transparency/Oversight
   cosponsor_list:
   - name: Michael Lawler
     title: Representative
@@ -9279,7 +9253,6 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Child Safety
   - Healthcare
   - Research/Innovation
   stage: 1
@@ -9314,7 +9287,7 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Defense
+  - Government Use
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-29'
@@ -9337,8 +9310,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Defense
+  - Government Use
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-09-23'
@@ -9360,7 +9332,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
+  - Government Use
   - Defense
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2026-09-17'
@@ -9386,6 +9360,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
+  - Government Use
   - Privacy
   - Defense
   stage: 1
@@ -9425,8 +9401,8 @@ bills:
   bipartisan: false
   topics:
   - Labor
-  - Privacy
   - Education
+  - Privacy
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committees on Science, Space, and Technology, and Ways and Means, for a
@@ -9495,7 +9471,6 @@ bills:
   bipartisan: true
   topics:
   - Cybersecurity
-  - Defense
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-22'
@@ -9536,9 +9511,8 @@ bills:
     D: 14
   bipartisan: false
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
-  - Government Use
+  - Catastrophic Risk
   stage: 1
   last_action: Referred to the House Committee on Oversight and Government Reform.
   last_action_date: '2026-09-24'
@@ -9647,7 +9621,6 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Transparency/Oversight
   stage: 1
   last_action: Referred to the Committee on Education and Workforce, and in addition
     to the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -9688,7 +9661,7 @@ bills:
     D: 3
   bipartisan: true
   topics:
-  - Liability
+  - Cybersecurity
   - Research/Innovation
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
@@ -9757,8 +9730,8 @@ bills:
     state: NY
     district: 1
   topics:
-  - Defense
   - Government Use
+  - Foreign Adversaries
 - number: HB10719
   title: Protecting Kids from Human-Like Chatbots Act
   summary: To establish age-appropriate design standards and safety safeguards for
@@ -9775,8 +9748,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Child Safety
+  - Chatbots
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Science, Space, and Technology, for a period to be subsequently
@@ -9821,9 +9794,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Cybersecurity
   - Transparency/Oversight
-  - Defense
+  - Cybersecurity
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-10-07'
@@ -9853,6 +9825,9 @@ bills:
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-10-09'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10768/all-info
+  topics:
+  - Transparency/Oversight
+  - Defense
 - number: HB10814
   title: REAL Political Advertisements Act
   summary: To amend the Federal Election Campaign Act of 1971 to provide further transparency
@@ -9874,8 +9849,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Elections
-  - Government Use
-  - Private Sector Use
   stage: 1
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2026-10-15'
@@ -10092,7 +10065,7 @@ bills:
     district: 24
   topics:
   - Elections
-  - Government Use
+  - Liability
 - number: HB10873
   title: AI Cyber Defense Act
   summary: To require the National Institute of Standards and Technology to carry
@@ -10110,8 +10083,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Cybersecurity
   - Transparency/Oversight
+  - Cybersecurity
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-10-22'
@@ -10151,6 +10124,8 @@ bills:
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-10-29'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10925/all-info
+  topics:
+  - Government Use
 - number: HB10981
   title: American AI Security Act
   summary: To direct the Secretary of Commerce to promulgate regulations related to
@@ -10168,6 +10143,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Cybersecurity
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Intelligence (Permanent Select), for a period to be subsequently
@@ -10210,8 +10186,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Cybersecurity
-  - Defense
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-17'
@@ -10243,8 +10220,8 @@ bills:
   last_action_date: '2026-11-17'
   url: https://www.congress.gov/bill/119th-congress/house-bill/11048/all-info
   topics:
-  - Transparency/Oversight
-  - Private Sector Use
+  - Government Use
+  - Defense
 - number: HB11055
   title: BRIDGE AI Act
   summary: To amend the Homeland Security Act of 2002 to establish within the Cybersecurity
@@ -10264,9 +10241,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Government Use
+  - Labor
   - Cybersecurity
-  - Defense
-  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-18'
@@ -10295,10 +10272,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Agentic AI
-  - Cybersecurity
-  - Transparency/Oversight
   - Government Use
+  - Cybersecurity
+  - Agentic AI
   stage: 1
   last_action: Referred to the Committee on Homeland Security, and in addition to
     the Committee on Oversight and Government Reform, for a period to be subsequently
@@ -10322,10 +10298,9 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
+  - Catastrophic Risk
   - RSI
-  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-11-24'
@@ -10355,8 +10330,8 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Healthcare
   - Automated Decision-Making
+  - Healthcare
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committees on Ways and Means, and Education and Workforce, for a period to
@@ -10462,6 +10437,7 @@ bills:
     state: NJ
     district: 5
   topics:
+  - Cybersecurity
   - Defense
 - number: HB11312
   title: To establish liability for injuries to nonusers caused by artificial intelligence,
@@ -10508,9 +10484,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Deepfakes
   - Healthcare
-  - Private Sector Use
+  - Deepfakes
+  - Consumer Protection
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-12-10'
@@ -10537,9 +10513,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
-  - Defense
+  - Catastrophic Risk
+  - Foreign Adversaries
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committee on Science, Space, and Technology, for a period to be subsequently determined
@@ -10579,7 +10555,9 @@ bills:
     R: 11
   bipartisan: true
   topics:
+  - Child Safety
   - Deepfakes
+  - Liability
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 119-12.'
@@ -10709,10 +10687,9 @@ bills:
     D: 9
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
-  - Government Use
   - Private Sector Use
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-01-23'
@@ -10779,8 +10756,8 @@ bills:
   last_action_date: '2025-01-29'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/321/all-info
   topics:
-  - Defense
-  - Government Use
+  - Liability
+  - Foreign Adversaries
 - number: SB501
   title: Strategy for Public Health Preparedness and Response to Artificial Intelligence
     Threats
@@ -10800,6 +10777,7 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
+  - Catastrophic Risk
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -10827,6 +10805,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Government Use
   - Healthcare
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
@@ -10855,7 +10834,6 @@ bills:
     R: 8
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
@@ -10917,7 +10895,7 @@ bills:
   topics:
   - Deepfakes
   - Elections
-  - Government Use
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-03-31'
@@ -10963,6 +10941,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Foreign Adversaries
   stage: 1
   last_action: Committee on Health, Education, Labor, and Pensions. Hearings held.
   last_action_date: '2026-03-19'
@@ -10993,9 +10972,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Cybersecurity
   - Labor
-  - Transparency/Oversight
+  - Cybersecurity
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11024,7 +11002,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Copyright
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-04-09'
@@ -11131,6 +11109,8 @@ bills:
     party: D
     state: VT
     district: 0
+  topics:
+  - Government Use
 - number: SB1396
   title: Content Origin Protection and Integrity from Edited and Deepfaked Media Act
     of 2025
@@ -11150,6 +11130,8 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
+  - Copyright
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11183,7 +11165,6 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
-  - Automated Decision-Making
   stage: 1
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2025-04-09'
@@ -11292,7 +11273,8 @@ bills:
     state: NC
     district: 0
   topics:
-  - Defense
+  - Government Use
+  - Foreign Adversaries
 - number: SB1699
   title: Artificial Intelligence Public Awareness and Education Campaign Act
   summary: A bill to require the Secretary of Commerce to conduct a public awareness
@@ -11312,7 +11294,6 @@ bills:
   bipartisan: true
   topics:
   - Education
-  - Elections
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11365,8 +11346,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Defense
   - Government Use
+  - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-05-15'
@@ -11394,9 +11375,8 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Transparency/Oversight
+  - Liability
   - Whistleblowers
-  - Automated Decision-Making
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -11486,7 +11466,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Government Use
+  - Liability
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2026-01-13'
@@ -11547,8 +11527,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Liability
-  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11572,8 +11552,9 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Deepfakes
   - Private Sector Use
+  - Deepfakes
+  - Consumer Protection
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -11603,6 +11584,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Automated Decision-Making
+  - Consumer Protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11676,8 +11658,8 @@ bills:
     state: PA
     district: 0
   topics:
-  - Defense
   - Government Use
+  - Foreign Adversaries
 - number: SB2296
   title: National Defense Authorization Act for Fiscal Year 2026
   summary: An original bill to authorize appropriations for fiscal year 2026 for military
@@ -11695,16 +11677,10 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Liability
-  - Transparency/Oversight
-  - Child Safety
-  - Healthcare
-  - Energy
-  - Defense
-  - Automated Decision-Making
   - Government Use
-  - Private Sector Use
-  - Research/Innovation
+  - Compute
+  - Defense
+  - Foreign Adversaries
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2025-11-12'
@@ -11730,7 +11706,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Elections
-  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2025-07-17'
@@ -11768,9 +11743,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Liability
   - Privacy
-  - Transparency/Oversight
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2025-07-21'
@@ -11864,7 +11838,6 @@ bills:
     state: CA
     district: 0
   topics:
-  - Transparency/Oversight
   - Copyright
 - number: SB2528
   title: Unleashing AI Innovation in Financial Services Act
@@ -11960,7 +11933,6 @@ bills:
   bipartisan: false
   topics:
   - Cybersecurity
-  - Labor
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -11984,6 +11956,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - IVOs
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12021,6 +11994,7 @@ bills:
   bipartisan: false
   topics:
   - Child Safety
+  - Chatbots
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12049,7 +12023,6 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
@@ -12093,7 +12066,6 @@ bills:
   last_action_date: '2025-09-10'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/2750/all-info
   topics:
-  - Transparency/Oversight
   - Research/Innovation
 - number: SB2766
   title: Consumer Safety Technology Act
@@ -12114,9 +12086,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Private Sector Use
-  - Research/Innovation
+  - Government Use
+  - Consumer Protection
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12152,7 +12123,7 @@ bills:
   last_action_date: '2025-09-29'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/2937/all-info
   topics:
-  - Transparency/Oversight
+  - Liability
   cosponsor_list:
   - name: Josh Hawley
     title: Senator
@@ -12195,7 +12166,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Energy
+  - Transparency/Oversight
+  - Catastrophic Risk
   stage: 1
   last_action: Committee on Homeland Security and Governmental Affairs. Hearings held.
   last_action_date: '2026-09-30'
@@ -12227,6 +12199,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
+  - Labor
   - Healthcare
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
@@ -12262,7 +12235,8 @@ bills:
   topics:
   - Transparency/Oversight
   - Child Safety
-  - Government Use
+  - Chatbots
+  - Liability
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 406.
@@ -12384,9 +12358,8 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Privacy
   - Education
-  - Research/Innovation
+  - Privacy
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -12448,10 +12421,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Transparency/Oversight
-  - Defense
-  - Private Sector Use
-  - Research/Innovation
+  - Foreign Adversaries
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -12501,8 +12471,6 @@ bills:
   bipartisan: true
   topics:
   - Liability
-  - Transparency/Oversight
-  - Automated Decision-Making
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12531,7 +12499,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
+  - Cybersecurity
   - Defense
   stage: 1
   last_action: Read twice and referred to the Select Committee on Intelligence.
@@ -12561,7 +12529,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Energy
+  - Data Centers
   stage: 1
   last_action: 'Committee on Energy and Natural Resources Subcommittee on Energy.
     Hearings held. With printed Hearing: S.Hrg. 119-366.'
@@ -12624,7 +12592,9 @@ bills:
     state: HI
     district: 0
   topics:
+  - Transparency/Oversight
   - Automated Decision-Making
+  - Liability
 - number: SB3319
   title: Workforce of the Future Act of 2025
   summary: A bill to promote a 21st century workforce, to authorize grants to support
@@ -12676,7 +12646,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Liability
+  - Cybersecurity
   - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
@@ -12707,7 +12677,6 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -12754,6 +12723,8 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12807,7 +12778,7 @@ bills:
     district: 0
   topics:
   - Automated Decision-Making
-  - Private Sector Use
+  - Consumer Protection
 - number: SB3410
   title: A bill to establish Federal agency technology and artificial intelligence
     talent teams to improve competitive service hiring practices, and for other purposes.
@@ -12825,8 +12796,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Labor
   - Government Use
+  - Labor
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -12853,9 +12824,8 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Education
-  - Defense
   - Research/Innovation
+  - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-12-11'
@@ -12892,6 +12862,10 @@ bills:
     party: R
     state: WV
     district: 0
+  topics:
+  - Deepfakes
+  - Consumer Protection
+  - Liability
 - number: SB3557
   title: States' Right to Regulate AI Act
   summary: A bill to prohibit the use of Federal funds to implement the Executive
@@ -12913,7 +12887,7 @@ bills:
   last_action_date: '2025-12-17'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/3557/all-info
   topics:
-  - Transparency/Oversight
+  - Preemption
   cosponsor_list:
   - name: Chris Van Hollen
     title: Senator
@@ -12984,6 +12958,8 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Government Use
+  - Deepfakes
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -13105,6 +13081,8 @@ bills:
     state: NJ
     district: 0
   topics:
+  - Transparency/Oversight
+  - Government Use
   - Automated Decision-Making
 - number: SB3809
   title: AI Grand Challenges Act of 2026
@@ -13217,7 +13195,6 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Private Sector Use
   - Research/Innovation
   stage: 1
   last_action: Star Print ordered on the bill.
@@ -13283,8 +13260,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Deepfakes
+  - Consumer Protection
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -13324,7 +13302,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -13352,8 +13330,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Government Use
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -13409,7 +13387,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
-  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -13445,8 +13422,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Privacy
   - Child Safety
+  - Chatbots
+  - Privacy
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 753.
@@ -13494,7 +13472,7 @@ bills:
   last_action_date: '2026-03-26'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/4216/all-info
   topics:
-  - Transparency/Oversight
+  - Preemption
   cosponsor_list:
   - name: Christopher Coons
     title: Senator
@@ -13539,6 +13517,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
+  - Government Use
   - Privacy
   - Defense
   stage: 1
@@ -13562,9 +13542,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Transparency/Oversight
   - Child Safety
-  - Healthcare
+  - Chatbots
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 754.
@@ -13677,6 +13656,7 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  - Compute
 - number: SB4456
   title: AI OVERWATCH Act
   summary: A bill to require the Under Secretary of Commerce for Industry and Security
@@ -13694,9 +13674,8 @@ bills:
     R: 6
   bipartisan: true
   topics:
-  - Transparency/Oversight
-  - Automated Decision-Making
-  - Private Sector Use
+  - Compute
+  - Foreign Adversaries
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -13780,8 +13759,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Labor
   - Transparency/Oversight
+  - Labor
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -13810,7 +13789,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
-  - Copyright
+  - Liability
   stage: 2
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
     No. 446.
@@ -13940,7 +13919,6 @@ bills:
     district: 0
   topics:
   - Private Sector Use
-  - Research/Innovation
 - number: SB4656
   title: Secure and Accountable Military AI Act of 2026
   summary: A bill to provide for secure and accountable use of artificial intelligence
@@ -13956,7 +13934,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
+  - Cybersecurity
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -13979,9 +13957,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Deepfakes
   - Child Safety
-  - Government Use
+  - Chatbots
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-06-03'
@@ -14047,6 +14025,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -14080,7 +14059,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Data Centers
-  - Healthcare
   - Energy
   stage: 1
   last_action: Read twice and referred to the Committee on Environment and Public
@@ -14126,7 +14104,6 @@ bills:
   bipartisan: true
   topics:
   - Labor
-  - Transparency/Oversight
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -14162,7 +14139,6 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
-  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -14190,8 +14166,7 @@ bills:
     R: 4
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Government Use
+  - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -14230,7 +14205,6 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Energy
   - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Energy and Natural Resources.
@@ -14270,9 +14244,9 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
+  - Deepfakes
   - Elections
-  - Government Use
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Rules and Administration.
   last_action_date: '2026-06-11'
@@ -14321,6 +14295,8 @@ bills:
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-06-18'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/4825/all-info
+  topics:
+  - Private Sector Use
 - number: SB4833
   title: No Robot Bosses Act
   summary: A bill to prohibit certain uses of automated decision systems by employers,
@@ -14337,9 +14313,9 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Labor
   - Automated Decision-Making
-  - Private Sector Use
+  - Labor
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -14394,10 +14370,10 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Privacy
   - Transparency/Oversight
   - Child Safety
-  - Private Sector Use
+  - Privacy
+  - IVOs
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -14447,6 +14423,7 @@ bills:
     district: 0
   topics:
   - Transparency/Oversight
+  - Consumer Protection
 - number: SB4916
   title: Aging with Artificial Intelligence Act of 2026
   summary: A bill to address the effects of artificial intelligence-enabled systems,
@@ -14463,8 +14440,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Child Safety
-  - Healthcare
+  - Chatbots
+  - Consumer Protection
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -14503,7 +14480,6 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Child Safety
   - Education
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
@@ -14586,9 +14562,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Consumer Protection
   - Agentic AI
-  - Automated Decision-Making
-  - Private Sector Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -14610,7 +14585,6 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Data Centers
   - Energy
   stage: 1
@@ -14674,6 +14648,7 @@ bills:
     district: 0
   topics:
   - Government Use
+  - Deepfakes
 - number: SB5061
   title: Secure A.I. Development Act of 2026
   summary: A bill to improve the tracking and processing of security and safety incidents
@@ -14689,7 +14664,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Defense
+  - Transparency/Oversight
+  - Cybersecurity
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -14711,8 +14687,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Liability
   - Catastrophic Risk
-  - Labor
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-07-23'
@@ -14751,8 +14727,8 @@ bills:
     district: 0
   topics:
   - Transparency/Oversight
-  - Child Safety
-  - Private Sector Use
+  - Chatbots
+  - Consumer Protection
 - number: SB5135
   title: AI Ads Act
   summary: A bill to amend the Federal Election Campaign Act of 1971 to clarify that
@@ -14775,8 +14751,8 @@ bills:
   last_action_date: '2026-07-27'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/5135/all-info
   topics:
+  - Deepfakes
   - Elections
-  - Government Use
 - number: SB5154
   title: CHAT Act 2.0 Children Harmed by AI Technology Act 2.0
   summary: A bill to establish protections for minors who use companion artificial
@@ -14794,6 +14770,7 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
+  - Chatbots
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -14822,6 +14799,7 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
+  - Consumer Protection
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2026-12-11'
@@ -14899,10 +14877,9 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Transparency/Oversight
-  - Child Safety
+  - Deepfakes
   - Elections
-  - Government Use
+  - Liability
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-04'
@@ -14937,8 +14914,8 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Defense
-  - Private Sector Use
+  - Cybersecurity
+  - Foreign Adversaries
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -14988,7 +14965,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Defense
+  - Labor
   - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
@@ -15016,7 +14993,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Defense
+  - Transparency/Oversight
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2026-08-06'
@@ -15077,7 +15054,7 @@ bills:
     state: VA
     district: 0
   topics:
-  - Defense
+  - Foreign Adversaries
 - number: SB5417
   title: AI Emergency Button Act
   summary: A bill to require entities to include human-controlled shutdown mechanisms
@@ -15153,9 +15130,8 @@ bills:
     I: 1
   bipartisan: false
   topics:
-  - Catastrophic Risk
   - Transparency/Oversight
-  - Government Use
+  - Catastrophic Risk
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -15179,6 +15155,8 @@ bills:
   last_action: Read twice and referred to the Committee on Finance.
   last_action_date: '2026-09-24'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/5518/all-info
+  topics:
+  - Labor
 - number: SB5541
   title: Cybersecurity and AI Board of Investigations Act of 2026
   summary: A bill to establish the Cybersecurity and AI Board of Investigations, and
@@ -15194,6 +15172,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Cybersecurity
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -15232,7 +15211,7 @@ bills:
     district: 0
   topics:
   - Transparency/Oversight
-  - Government Use
+  - Cybersecurity
 - number: SB5601
   title: Insider Threat Reporting and Security Guidance Act of 2026
   summary: A bill to require the Secretary of Defense to establish reporting requirements
@@ -15249,6 +15228,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
+  - Cybersecurity
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -15284,6 +15265,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  - Automated Decision-Making
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -15378,7 +15360,6 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Transparency/Oversight
   - Defense
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -15401,7 +15382,7 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Private Sector Use
+  - IVOs
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -15488,6 +15469,7 @@ bills:
     state: MN
     district: 0
   topics:
+  - Cybersecurity
   - Defense
 - number: SB5896
   title: A bill to direct the Secretary of Commerce to support the adoption and use
@@ -15517,6 +15499,9 @@ bills:
     party: R
     state: SD
     district: 0
+  topics:
+  - Private Sector Use
+  - Research/Innovation
 - number: SB5927
   title: A bill to amend title 17, United States Code, to clarify fair use exceptions
     relating to artificial intelligence training, and for other purposes.
@@ -15566,9 +15551,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Labor
-  - Transparency/Oversight
-  - Education
+  - Government Use
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -15603,7 +15586,8 @@ bills:
   last_action_date: '2026-12-14'
   url: https://www.congress.gov/bill/119th-congress/senate-bill/5950/all-info
   topics:
-  - Defense
+  - Liability
+  - Foreign Adversaries
 - number: SB5953
   title: A bill to require frontier model developers to provide information to the
     Secretary of Commerce about national security capabilities and emerging threats,
@@ -15623,6 +15607,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Catastrophic Risk
   - Defense
   stage: 1

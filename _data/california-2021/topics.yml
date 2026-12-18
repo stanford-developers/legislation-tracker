@@ -1,8 +1,6 @@
-# Hand topic tags for /california/2021-2022/, added on top of the automatic ones from
-# script/topics.yml; write a tag "-Topic" to take an automatic one away. A
-# refresh never touches this file. One line per bill, its number written the
-# way LegiScan writes it (no space: "AB1018"):
+# Hand topic tags for /california/2021-2022/, added on top of the ones Claude
+# gives (script/classified/california-2021.yml); write a tag "-Topic" to take
+# one of Claude's away. A refresh never touches this file. One line per bill,
+# its number written the way LegiScan writes it (no space: "AB1018"):
 #
 #   AB1018: [Privacy, -Copyright]
-
-AB1651: [Privacy, Automated Decision-Making]

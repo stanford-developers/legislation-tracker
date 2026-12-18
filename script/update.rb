@@ -7,6 +7,7 @@
 #   ruby script/update.rb california-2025  # one tracker, current or past
 #   ruby script/update.rb --force ...      # skip the refresh limit
 #   ruby script/update.rb --retag          # redo topics and titles, from the cache
+#   ruby script/update.rb --retag --reclassify  # and have Claude retag every bill
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
 # most once every `refresh_days` (its settings; 7 if unset) days, with last
@@ -26,7 +27,8 @@
 # re-run only downloads bills that changed, as LegiScan asks. Delete the
 # folder to force a full refresh.
 #
-# Standard library only, so this runs with plain `ruby`.
+# Standard library only, so this runs with plain `ruby`, except for tagging
+# topics with Claude, which needs `gem install anthropic` (see "Topics").
 
 require "net/http"
 require "uri"
@@ -34,6 +36,7 @@ require "json"
 require "yaml"
 require "fileutils"
 require "date"
+require "digest"
 
 ROOT = File.expand_path("..", __dir__)
 TRACKER_DIR = File.join(ROOT, "script", "trackers")
@@ -65,11 +68,17 @@ class TrackerError < StandardError; end
 # skipped, not a failure.
 class SessionNotStarted < TrackerError; end
 
-# Topic tags found automatically, shared by every tracker: topic name =>
-# regexes matched against each bill's title, summary and LegiScan subjects.
-# Hand tags in _data/<tracker>/topics.yml are added on top of these.
-TOPIC_RULES = YAML.load_file(File.join(ROOT, "script", "topics.yml"))
-                  .to_h { |name, sources| [name, Regexp.new(Array(sources).join("|"), Regexp::IGNORECASE)] }
+# The topics, shared by every tracker: name => { description, keywords }.
+# Claude tags each bill from the descriptions (see "Topics" below); the
+# keywords are the fallback, regexes matched against a bill's title, summary
+# and LegiScan subjects. Hand tags in _data/<tracker>/topics.yml go on top.
+TOPICS = YAML.load_file(File.join(ROOT, "script", "topics.yml"))
+TOPIC_RULES = TOPICS.to_h { |name, t| [name, Regexp.new(Array(t["keywords"]).join("|"), Regexp::IGNORECASE)] }
+CLASSIFIED_DIR = File.join(ROOT, "script", "classified")
+# --reclassify (with --retag) sends every bill to Claude again, for after the
+# topic descriptions change.
+RECLASSIFY = !ARGV.delete("--reclassify").nil?
+CLAUDE_KEY = ENV.fetch("ANTHROPIC_API_KEY", "").strip
 
 DEFAULT_REFRESH_DAYS = 7
 RUNS_FILE = File.join(CACHE_DIR, "runs.json")
@@ -206,10 +215,168 @@ def display_title(raw, ai, override)
   [shown, includes]
 end
 
-def topics_for(bill)
+# --- Topics ------------------------------------------------------------------
+#
+# Claude reads each bill's title and summary alongside the topic descriptions
+# in script/topics.yml and picks the topics that fit. Its picks are kept in
+# script/classified/<tracker>.yml (committed) with a fingerprint of the text
+# it read, so a bill goes to Claude once, and again only if its title or
+# summary changes (or with --reclassify). Without ANTHROPIC_API_KEY, or if a
+# call fails, a bill not yet classified gets the keyword topics instead, and
+# is sent on the next run that has a key.
+
+CLAUDE_MODEL = "claude-opus-5-5"
+CLAUDE_WORKERS = 6
+
+def keyword_topics(bill)
   subjects = bill.fetch("subjects", []).map { |s| s["subject_name"] }
   text = "#{bill["title"].to_s.strip} #{bill["description"].to_s.strip} #{subjects.join(" ")}"
   TOPIC_RULES.select { |_, rule| rule.match?(text) }.keys
+end
+
+def classify_text(bill)
+  "Title: #{bill["title"].to_s.squeeze(" ").strip}\n\nSummary: #{bill["description"].to_s.squeeze(" ").strip}"
+end
+
+def fingerprint(bill)
+  Digest::SHA256.hexdigest(classify_text(bill))[0, 12]
+end
+
+CLASSIFY_PROMPT = <<~PROMPT
+  You tag AI bills in the California Legislature and the U.S. Congress with
+  policy topics for Stanford's AI legislation tracker. You'll get one bill's
+  title and summary (for California, the Legislative Counsel's digest, which
+  describes existing law before what "this bill" would do). Return the topics
+  that fit what the bill would do about AI.
+
+  - Give every topic whose definition fits a real part of the bill, and none
+    for a passing word: "campaign" in a non-political sense isn't Elections,
+    an agency's name isn't Energy or Healthcare, "leadership" isn't
+    Research/Innovation.
+  - Most bills get one to four topics. Every bill gets at least one.
+  - Package bills (defense authorizations, appropriations) are tracked for
+    their AI provisions: tag those, not every subject in the package.
+  - Likeness and voice rights are Deepfakes, not Copyright.
+  - A chatbot bill gets Chatbots, and Child Safety only if it singles out
+    minors.
+  - Transparency/Oversight only when the bill creates oversight of AI
+    (disclosure or labels, audits or assessments, reporting duties, standards,
+    a governing body); it is the topic most often given wrongly.
+  - Penalties or a right to sue mean Liability.
+  - Government Use is government using or buying AI, not an agency's job
+    regulating others.
+
+  The topics:
+
+  %s
+PROMPT
+
+def claude_client
+  @claude_client ||= begin
+    require "anthropic"
+    Anthropic::Client.new(api_key: CLAUDE_KEY)
+  end
+end
+
+# The one place the script needs a gem: `gem install anthropic`. Built here,
+# before any threads start.
+def claude_ready?
+  claude_client
+  true
+rescue LoadError
+  warn "ANTHROPIC_API_KEY is set but the anthropic gem isn't installed (gem install anthropic); using keyword topics."
+  false
+end
+
+# Claude's topics for one bill, or nil if the call fails.
+def claude_topics(bill)
+  definitions = TOPICS.map { |name, t| "#{name}: #{t["description"].to_s.strip}" }.join("\n\n")
+  message = claude_client.beta.messages.create(
+    model: CLAUDE_MODEL,
+    max_tokens: 4096,
+    # If Claude declines (unlikely for bill summaries), retry on the model the
+    # API picks for that case.
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: :default,
+    system_: [{ type: "text", text: format(CLASSIFY_PROMPT, definitions), cache_control: { type: "ephemeral" } }],
+    output_config: {
+      effort: :low,
+      format_: {
+        type: :json_schema,
+        schema: {
+          type: "object",
+          properties: { topics: { type: "array", items: { type: "string", enum: TOPICS.keys } } },
+          required: ["topics"],
+          additionalProperties: false
+        }
+      }
+    },
+    messages: [{ role: "user", content: classify_text(bill) }]
+  )
+  unless message.stop_reason == :end_turn
+    warn "  #{bill["bill_number"]}: Claude stopped (#{message.stop_reason}); keyword topics for now"
+    return nil
+  end
+
+  text = message.content.find { |b| b.type == :text }&.text
+  topics = JSON.parse(text.to_s)["topics"] & TOPICS.keys
+  topics.empty? ? nil : TOPICS.keys & topics # in topics.yml order
+rescue StandardError => e
+  warn "  #{bill["bill_number"]}: Claude call failed (#{e.class}: #{e.message.to_s[0, 200]}); keyword topics for now"
+  nil
+end
+
+def load_classified(name)
+  path = File.join(CLASSIFIED_DIR, "#{name}.yml")
+  File.exist?(path) ? (YAML.load_file(path) || {}) : {}
+end
+
+def save_classified(name, classified)
+  FileUtils.mkdir_p(CLASSIFIED_DIR)
+  header = <<~YAML
+    # Topics Claude gave each #{name} bill, from its title and summary, with a
+    # fingerprint of that text. Written by script/update.rb, which sends a bill
+    # again only when the fingerprint changes; see script/topics.yml. Correct
+    # a bill in _data/#{name}/topics.yml, not here.
+  YAML
+  sorted = classified.sort_by { |n, _| [n[/\A\D+/], n[/\d+/].to_i] }.to_h
+  File.write(File.join(CLASSIFIED_DIR, "#{name}.yml"), header + sorted.to_yaml)
+end
+
+# Topics for each bill record, by bill number: Claude's where it has (or can
+# now get) them, keywords otherwise. Updates `classified` in place.
+def topics_for_all(records, classified)
+  todo = records.reject do |r|
+    entry = classified[r["bill_number"]]
+    entry && entry["input"] == fingerprint(r) && !RECLASSIFY
+  end
+  if !todo.empty? && !CLAUDE_KEY.empty? && claude_ready?
+    puts "Asking Claude to tag #{todo.size} bills."
+    queue = Queue.new
+    todo.each { |r| queue << r }
+    lock = Mutex.new
+    Array.new([CLAUDE_WORKERS, todo.size].min) do
+      Thread.new do
+        while (r = (queue.pop(true) rescue nil))
+          topics = claude_topics(r)
+          lock.synchronize { classified[r["bill_number"]] = { "input" => fingerprint(r), "topics" => topics } } if topics
+        end
+      end
+    end.each(&:join)
+  end
+  fallback = 0
+  result = records.to_h do |r|
+    entry = classified[r["bill_number"]]
+    next [r["bill_number"], entry["topics"]] if entry && entry["input"] == fingerprint(r)
+
+    fallback += 1
+    [r["bill_number"], keyword_topics(r)]
+  end
+  if fallback.positive?
+    puts "#{fallback} bills have keyword topics only#{" (no ANTHROPIC_API_KEY)" if CLAUDE_KEY.empty?}; " \
+         "a run with the key will send them to Claude."
+  end
+  result
 end
 
 # A bill's people who aren't committees, as [authors, everyone else]. Authors
@@ -250,11 +417,15 @@ def retag(names)
     header = File.readlines(path).take_while { |l| l.start_with?("#") }.join
     data = YAML.load_file(path)
     missing = 0
+    records = data["bills"].filter_map { |b| cached[[settings["state"], Integer(settings["session"]), b["number"]]] }
+    classified = load_classified(name)
+    all_topics = topics_for_all(records, classified)
+    save_classified(name, classified)
     data["bills"].each do |b|
       record = cached[[settings["state"], Integer(settings["session"]), b["number"]]]
       next missing += 1 unless record
 
-      topics = topics_for(record)
+      topics = all_topics.fetch(b["number"])
       if topics.empty? then b.delete("topics") else b["topics"] = topics end
       b["title"], includes = display_title(record["title"], ai, overrides[b["number"]])
       if includes.empty? then b.delete("includes") else b["includes"] = includes end
@@ -332,7 +503,7 @@ def update(name)
   ended = session["sine_die"].to_i == 1 ||
           Date.today >= Date.new(year + ends["years_after_start"], ends["month"], ends["day"])
 
-  bills = []
+  kept = []
   review = []
   candidates.each_with_index do |(id, hash), i|
     print "\rReading bills: #{i + 1}/#{candidates.size}"
@@ -348,6 +519,17 @@ def update(name)
       next
     end
 
+    kept << bill
+  end
+  puts
+
+  classified = load_classified(name)
+  all_topics = topics_for_all(kept, classified)
+  # Bills that left the set (dropped by `exclude`, say) leave the file too.
+  save_classified(name, classified.slice(*kept.map { |b| b["bill_number"] }))
+
+  bills = kept.map do |bill|
+    number = bill["bill_number"]
     stage = stage_of(bill, act, holding)
     last = bill.fetch("history", []).last || {}
     authors, others = people(bill, titles, lower)
@@ -358,9 +540,9 @@ def update(name)
     parties = signers.map { |s| s["party"].to_s }.reject(&:empty?).tally
     title, includes = display_title(bill["title"], keep, (settings["short_titles"] || {})[number])
     summary = bill["description"].to_s.strip
-    topics = topics_for(bill)
+    topics = all_topics.fetch(number)
 
-    bills << {
+    {
       "number" => number,
       "title" => title,
       "includes" => includes.empty? ? nil : includes,
@@ -381,7 +563,6 @@ def update(name)
       "url" => bill["state_link"].to_s.empty? ? bill["url"] : bill["state_link"]
     }.compact
   end
-  puts
 
   bills.sort_by! { |b| [b["number"][/\A\D+/], b["number"][/\d+/].to_i] }
   raise TrackerError, "No bills matched; leaving #{output.sub("#{ROOT}/", "")} as it is." if bills.empty?

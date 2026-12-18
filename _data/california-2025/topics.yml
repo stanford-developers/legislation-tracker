@@ -1,13 +1,5 @@
-# Hand topic tags for /california/2025-2026/, added on top of the automatic
-# ones from script/topics.yml. A refresh never touches this file.
+# Hand topic tags for /california/2025-2026/, added on top of the ones Claude
+# gives (script/classified/california-2025.yml). A refresh never touches this
+# file.
 #
 #   SB1142: [Deepfakes]
-
-SB1142: [Deepfakes]
-SB11: [Deepfakes, Liability, Government Use]       # likeness, AI evidence in court, impersonation
-AB502: [-Private Sector Use]
-SB295: [Private Sector Use]
-AB410: [Child Safety]
-AB1405: [IVOs]
-SB53: [Catastrophic Risk, Whistleblowers, Compute]
-SB813: [Liability]

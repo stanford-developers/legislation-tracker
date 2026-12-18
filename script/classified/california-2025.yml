@@ -1,0 +1,333 @@
+# Topics Claude gave each california-2025 bill, from its title and summary, with a
+# fingerprint of that text. Written by script/update.rb, which sends a bill
+# again only when the fingerprint changes; see script/topics.yml. Correct
+# a bill in _data/california-2025/topics.yml, not here.
+---
+AB316:
+  input: e72e60080a56
+  topics:
+  - Liability
+AB410:
+  input: e6815e6845c4
+  topics:
+  - Transparency/Oversight
+  - Chatbots
+  - Consumer Protection
+AB412:
+  input: c4ed58ae27f3
+  topics:
+  - Transparency/Oversight
+  - Copyright
+AB489:
+  input: 161ca36d7f21
+  topics:
+  - Healthcare
+  - Consumer Protection
+AB502:
+  input: 18db6dc034a8
+  topics:
+  - Deepfakes
+  - Elections
+AB621:
+  input: f61a39944c4c
+  topics:
+  - Deepfakes
+  - Liability
+AB723:
+  input: 4a8f4b652b02
+  topics:
+  - Transparency/Oversight
+  - Private Sector Use
+  - Consumer Protection
+AB853:
+  input: fb1fc422db4a
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+AB979:
+  input: 3e96bb7b11af
+  topics:
+  - Cybersecurity
+AB1018:
+  input: 1505e7ef8f73
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Liability
+AB1064:
+  input: 88dfac6d2099
+  topics:
+  - Child Safety
+  - Chatbots
+  - Liability
+AB1405:
+  input: 6c13b744b1eb
+  topics:
+  - Transparency/Oversight
+  - IVOs
+AB1609:
+  input: c315c05a5256
+  topics:
+  - Chatbots
+  - Consumer Protection
+AB1651:
+  input: 9b8d3d136852
+  topics:
+  - Government Use
+AB1898:
+  input: 9b794e932cf5
+  topics:
+  - Automated Decision-Making
+  - Labor
+AB1979:
+  input: f9c50d22cc4a
+  topics:
+  - Healthcare
+  - Privacy
+AB1988:
+  input: 274e1a18b540
+  topics:
+  - Chatbots
+AB2023:
+  input: eae861320a2f
+  topics:
+  - Child Safety
+  - Chatbots
+AB2025:
+  input: e8f3e8fbbbf6
+  topics:
+  - Transparency/Oversight
+  - Private Sector Use
+  - Consumer Protection
+AB2027:
+  input: 6553efda26f1
+  topics:
+  - Labor
+  - Privacy
+AB2169:
+  input: '018a2c0173cc'
+  topics:
+  - Privacy
+  - Consumer Protection
+AB2392:
+  input: 7002154cfd91
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Education
+AB2412:
+  input: 2febeda0a311
+  topics:
+  - Transparency/Oversight
+  - Government Use
+AB2487:
+  input: 51a0bcb13326
+  topics:
+  - Labor
+  - Education
+AB2504:
+  input: 0c3e88e156bb
+  topics:
+  - Education
+AB2545:
+  input: e97b1742d6f4
+  topics:
+  - Labor
+AB2575:
+  input: 3eed8e52e064
+  topics:
+  - Labor
+  - Healthcare
+  - Liability
+AB2583:
+  input: '0877741f0479'
+  topics:
+  - Private Sector Use
+AB2653:
+  input: fba64a511a3e
+  topics:
+  - Transparency/Oversight
+  - Government Use
+AB2656:
+  input: 26960bff18e5
+  topics:
+  - Government Use
+  - Labor
+AB2713:
+  input: ddc3202c8f25
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+SB7:
+  input: 0772a6b5aca1
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Labor
+SB11:
+  input: 4f9ba1a18eed
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+  - Consumer Protection
+  - Liability
+SB52:
+  input: 742b0f67e5d3
+  topics:
+  - Private Sector Use
+  - Consumer Protection
+SB53:
+  input: 27eb6b8ca5af
+  topics:
+  - Transparency/Oversight
+  - Liability
+  - Cybersecurity
+  - Catastrophic Risk
+  - Whistleblowers
+  - Compute
+SB69:
+  input: 90f88cd31fbc
+  topics:
+  - Transparency/Oversight
+SB243:
+  input: a8d208d9f74e
+  topics:
+  - Transparency/Oversight
+  - Child Safety
+  - Chatbots
+  - Liability
+SB295:
+  input: 629394d3b846
+  topics:
+  - Private Sector Use
+  - Consumer Protection
+SB300:
+  input: ea3670c018dd
+  topics:
+  - Chatbots
+SB366:
+  input: f912136fa0e0
+  topics:
+  - Labor
+SB384:
+  input: 2ecb8e563860
+  topics:
+  - Private Sector Use
+  - Consumer Protection
+SB430:
+  input: 572cc1084a96
+  topics:
+  - Government Use
+  - Automated Decision-Making
+SB468:
+  input: bb27cbce6ebf
+  topics:
+  - Privacy
+  - Cybersecurity
+SB503:
+  input: dd75d74974a8
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Healthcare
+SB524:
+  input: 2c6a22cf4250
+  topics:
+  - Transparency/Oversight
+  - Government Use
+SB574:
+  input: ebe52c1e586c
+  topics:
+  - Government Use
+  - Private Sector Use
+SB579:
+  input: a7373e82f7e5
+  topics:
+  - Transparency/Oversight
+  - Healthcare
+SB813:
+  input: 0ed31cbbef38
+  topics:
+  - Transparency/Oversight
+  - Liability
+  - IVOs
+SB833:
+  input: 63072a0e0979
+  topics:
+  - Transparency/Oversight
+  - Cybersecurity
+  - Emergency Shutdown
+SB867:
+  input: cc8fcdf77f1a
+  topics:
+  - Child Safety
+  - Chatbots
+  - Consumer Protection
+SB903:
+  input: bc80e0633204
+  topics:
+  - Healthcare
+SB947:
+  input: 0772a6b5aca1
+  topics:
+  - Automated Decision-Making
+  - Labor
+SB951:
+  input: 454f607e3cf0
+  topics:
+  - Labor
+SB1000:
+  input: df38b82b1391
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+SB1011:
+  input: 8ee0d973cec6
+  topics:
+  - Transparency/Oversight
+  - Labor
+  - Energy
+SB1050:
+  input: bf9bc0084705
+  topics:
+  - Transparency/Oversight
+  - Deepfakes
+  - Consumer Protection
+SB1106:
+  input: 23724641afcc
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Agentic AI
+SB1111:
+  input: 433d1397766d
+  topics:
+  - Deepfakes
+  - Liability
+SB1119:
+  input: 4a7897f4ada2
+  topics:
+  - Child Safety
+  - Chatbots
+SB1142:
+  input: 2fc8d51172c4
+  topics:
+  - Deepfakes
+  - Liability
+SB1146:
+  input: 5db50b2c4dc7
+  topics:
+  - Healthcare
+  - Deepfakes
+  - Consumer Protection
+SB1159:
+  input: 388a8dd8186f
+  topics:
+  - Transparency/Oversight
+  - Government Use
+SB1248:
+  input: b39d2c2ad4da
+  topics:
+  - Transparency/Oversight
+  - Government Use
+  - Automated Decision-Making
