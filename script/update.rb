@@ -60,7 +60,8 @@ KEY = ENV.fetch("LEGISCAN_API_KEY", "").strip
 abort "No LegiScan key. Copy .env.example to .env and fill in LEGISCAN_API_KEY." if KEY.empty? && !RETAG
 
 class TrackerError < StandardError; end
-# A session LegiScan doesn't list yet (a new Congress before it convenes):
+# A session LegiScan doesn't list yet, or that has no bills yet (a new
+# Congress before it convenes):
 # skipped, not a failure.
 class SessionNotStarted < TrackerError; end
 
@@ -320,6 +321,7 @@ def update(name)
     end
   end
   puts "Search returned #{candidates.size} candidate bills."
+  raise SessionNotStarted, "No bills in the #{session["session_name"]} yet." if candidates.empty?
 
   keep = Regexp.union(settings.fetch("title_patterns").map { |p| pattern(p) })
   act = settings.fetch("actions", {}).to_h { |k, v| [k.to_sym, pattern(v)] }

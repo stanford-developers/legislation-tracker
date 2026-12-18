@@ -30,9 +30,10 @@ jobs:
 
       # Bill records keyed by LegiScan's change hash, so each run downloads
       # only bills that changed. Cache keys can't be overwritten, so each run
-      # saves a new one and the next restores the latest.
+      # saves a new one (even when the pull fails) and the next restores the
+      # latest.
       - name: Restore the LegiScan cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: .legiscan-cache
           key: legiscan-${{ github.run_id }}
@@ -44,6 +45,13 @@ jobs:
           LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
         run: ruby script/update.rb
         continue-on-error: true
+
+      - name: Save the LegiScan cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .legiscan-cache
+          key: legiscan-${{ github.run_id }}
 
       - name: Commit any changes
         run: |
