@@ -2000,7 +2000,7 @@ bills:
     state: NY
     district: 15
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: HB4296
   title: CROP for Farming Act
   summary: To amend the Food Security Act of 1985 to address emissions of certain
@@ -2503,7 +2503,7 @@ bills:
     district: 5
   topics:
   - Compute
-  - Foreign Adversaries
+  - Geopolitics
 - number: HB5045
   title: HEALTH AI Act
   summary: To direct the Secretary of Health and Human Services to establish a grant
@@ -3469,7 +3469,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-10-31'
@@ -3757,7 +3757,7 @@ bills:
     state: NJ
     district: 5
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: HB6304
   title: AI for America Act
   summary: To codify a national strategy for artificial intelligence that promotes
@@ -4609,7 +4609,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 42 - 2.'
@@ -4863,7 +4863,7 @@ bills:
   bipartisan: false
   topics:
   - Compute
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-12-18'
@@ -4967,7 +4967,7 @@ bills:
   bipartisan: true
   topics:
   - Defense
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the House Permanent Select Committee on Intelligence.
   last_action_date: '2025-12-18'
@@ -4994,7 +4994,7 @@ bills:
   bipartisan: false
   topics:
   - Transparency/Oversight
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute by the Yeas and
     Nays: 37 - 7.'
@@ -5022,7 +5022,7 @@ bills:
     R: 11
   bipartisan: false
   topics:
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: 'Ordered to be Reported by the Yeas and Nays: 45 - 0.'
   last_action_date: '2026-03-26'
@@ -5550,7 +5550,7 @@ bills:
   bipartisan: false
   topics:
   - Energy
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the House Committee on Ways and Means.
   last_action_date: '2026-02-20'
@@ -6242,7 +6242,7 @@ bills:
   bipartisan: true
   topics:
   - Cybersecurity
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: 'Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.'
   last_action_date: '2026-04-22'
@@ -9698,7 +9698,7 @@ bills:
     district: 1
   topics:
   - Government Use
-  - Foreign Adversaries
+  - Geopolitics
 - number: HB10719
   title: Protecting Kids from Human-Like Chatbots Act
   summary: To establish age-appropriate design standards and safety safeguards for
@@ -10149,7 +10149,7 @@ bills:
   bipartisan: true
   topics:
   - Cybersecurity
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-17'
@@ -10470,7 +10470,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Catastrophic Risk
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Referred to the Committee on Foreign Affairs, and in addition to the
     Committee on Science, Space, and Technology, for a period to be subsequently determined
@@ -10710,7 +10710,7 @@ bills:
   url: https://www.congress.gov/bill/119th-congress/senate-bill/321/all-info
   topics:
   - Liability
-  - Foreign Adversaries
+  - Geopolitics
 - number: SB501
   title: Strategy for Public Health Preparedness and Response to Artificial Intelligence
     Threats
@@ -11218,7 +11218,7 @@ bills:
     state: NC
     district: 0
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: SB1699
   title: Artificial Intelligence Public Awareness and Education Campaign Act
   summary: A bill to require the Secretary of Commerce to conduct a public awareness
@@ -11601,7 +11601,7 @@ bills:
     state: PA
     district: 0
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: SB2296
   title: National Defense Authorization Act for Fiscal Year 2026
   summary: An original bill to authorize appropriations for fiscal year 2026 for military
@@ -11621,7 +11621,7 @@ bills:
   topics:
   - Child Safety
   - Defense
-  - Foreign Adversaries
+  - Geopolitics
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2025-11-12'
@@ -12358,7 +12358,7 @@ bills:
   bipartisan: true
   topics:
   - Compute
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -13600,7 +13600,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -14836,7 +14836,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -14970,7 +14970,7 @@ bills:
     state: VA
     district: 0
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: SB5417
   title: AI Emergency Button Act
   summary: A bill to require entities to include human-controlled shutdown mechanisms
@@ -15491,7 +15491,7 @@ bills:
   url: https://www.congress.gov/bill/119th-congress/senate-bill/5950/all-info
   topics:
   - Liability
-  - Foreign Adversaries
+  - Geopolitics
 - number: SB5953
   title: A bill to require frontier model developers to provide information to the
     Secretary of Commerce about national security capabilities and emerging threats,

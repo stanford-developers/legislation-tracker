@@ -535,7 +535,7 @@ bills:
   - Labor
   - Cybersecurity
   - Research/Innovation
-  - Foreign Adversaries
+  - Geopolitics
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -1547,7 +1547,7 @@ bills:
   - Cybersecurity
   - Catastrophic Risk
   - Defense
-  - Foreign Adversaries
+  - Geopolitics
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -1851,7 +1851,7 @@ bills:
   bipartisan: true
   topics:
   - Privacy
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -2720,7 +2720,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban

@@ -135,7 +135,7 @@ bills:
   bipartisan: true
   topics:
   - Privacy
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -772,7 +772,7 @@ bills:
     D: 4
   bipartisan: true
   topics:
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -2965,7 +2965,7 @@ bills:
     state: CA
     district: 40
   topics:
-  - Foreign Adversaries
+  - Geopolitics
 - number: HB8348
   title: CISA Securing AI Task Force Act
   summary: To establish in the Cybersecurity and Infrastructure Security Agency of
@@ -5223,7 +5223,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
-  - Foreign Adversaries
+  - Geopolitics
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban

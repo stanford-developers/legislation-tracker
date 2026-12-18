@@ -447,9 +447,9 @@ Defense:
     - in defense\b
     - Director of National Intelligence
 
-Foreign Adversaries:
+Geopolitics:
   description: >-
-    China and other adversary nations: export controls on AI chips or models, chip smuggling and location verification, bans on adversary AI apps or models (e.g. DeepSeek) in government, foreign adversary investment or data access, U.S.–China AI competition, international AI diplomacy and alliances.
+    AI and international relations, chiefly with China and other nations the U.S. counts as foreign adversaries: export controls on AI chips or models, chip smuggling and location verification, bans on adversary AI apps or models (e.g. DeepSeek) in government, foreign adversary investment or data access, U.S.–China AI competition, international AI diplomacy and alliances.
   keywords:
     - \bChina\b
     - Chinese
