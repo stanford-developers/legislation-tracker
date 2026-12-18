@@ -1252,8 +1252,13 @@ code {
   padding: 0 0.35rem;
 }
 
-/* On a phone each bill becomes a card: number and furthest step on top,
-   then the subject and sponsors full width. The last action is left out. */
+/* The topic tags sit under the subject in the table; the phone cards show
+   the copy under the sponsors instead. */
+.leg-tags-card { display: none; }
+
+/* On a phone each bill becomes a card: the bill number with the furthest
+   step beside it, then the subject, sponsors and topics full width. The
+   last action is left out. */
 @media (max-width: 600px) {
   .leg-table,
   .leg-table tbody {
@@ -1270,13 +1275,8 @@ code {
   }
 
   .leg-table tr {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-      "num  step"
-      "subj subj"
-      "spon spon";
-    gap: 0.35rem 1rem;
+    display: block;
+    position: relative;
     padding: 0.85rem 0;
     border-bottom: 1px solid var(--rule);
   }
@@ -1289,15 +1289,25 @@ code {
     border: 0;
   }
 
-  .leg-table td:nth-child(1) { grid-area: num; }
-  .leg-table td:nth-child(2) { grid-area: subj; }
-  .leg-table td:nth-child(3) { grid-area: spon; }
+  .leg-table td:nth-child(1) { margin-bottom: 0.35rem; }
+  .leg-table td:nth-child(3) { margin-top: 0.4rem; }
+  /* The furthest step sits at the top right, level with the bill number. */
   .leg-table td:nth-child(4) {
-    grid-area: step;
-    justify-self: end;
+    position: absolute;
+    top: 0.85rem;
+    right: 0;
+    white-space: nowrap;
     text-align: right;
     color: var(--ink-soft);
     font-size: 0.82rem;
+  }
+  /* Room for the signature below "Signed", so the subject wraps around it
+     instead of starting under it. */
+  .leg-table tr:has(.leg-sig) td:nth-child(2)::before {
+    content: "";
+    float: right;
+    width: 76px;
+    height: 22px;
   }
   .leg-table td:nth-child(4) .leg-sig { width: 64px; height: 28px; margin: 0.1rem 0 0 auto; object-position: right center; }
   .leg-table td:nth-child(5) { display: none; }
@@ -1313,4 +1323,11 @@ code {
   .leg-spons .leg-split-text,
   .leg-spons .leg-bip-mark { margin: 0; }
   .leg-spons .leg-people { width: auto; max-width: 100%; }
+
+  .leg-table td:nth-child(2) .leg-tags { display: none; }
+  .leg-spons .leg-tags-card {
+    display: flex;
+    flex-basis: 100%;
+    margin-top: 0.1rem;
+  }
 }

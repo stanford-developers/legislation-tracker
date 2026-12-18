@@ -156,9 +156,9 @@
   // The top-to-bottom layout for narrow screens.
   var NARROW = 600;  // chart widths below this use it
   var V_GUTTER = 126; // step labels, left of the bars
-  var V_RIGHT = 66;   // labels beside the stopped nodes
-  var V_TOP = 18;
-  var V_STEP = 84;    // from one step's row to the next
+  var V_RIGHT = 84;   // labels beside the stopped nodes
+  var V_TOP = 8;
+  var V_STEP = 64;    // from one step's row to the next
   var V_BOTTOM = 46;  // labels under the outcome nodes
   var V_SLOT = 96;    // room each outcome's label needs along the bottom row
 
@@ -201,7 +201,19 @@
       outX[l.source.id] = sx + l.w;
     });
 
-    return rowY(6) + NODE_W + V_BOTTOM;
+    // A session with no outcomes yet ends at the last step's row.
+    var outcomes = byId.o5 || byId.o6 || byId.o7;
+    return outcomes ? rowY(6) + NODE_W + V_BOTTOM : rowY(5) + NODE_W + 12;
+  }
+
+  // A count and its label on one line, level with the middle of a bar.
+  function countLabel(parent, x, y, n, label, small, cls) {
+    var t = el("text", { x: x, y: y + NODE_W / 2 + 5 }, parent);
+    var a = el("tspan", { "class": "leg-count" + (small ? " leg-count-sm" : "") + (cls || "") }, t);
+    a.textContent = n;
+    var b = el("tspan", { dx: 5, "class": "leg-label" + (small ? " leg-label-sm" : "") + (cls || "") }, t);
+    b.textContent = label;
+    return t;
   }
 
   function layout(width) {
@@ -293,8 +305,8 @@
     // steps: across the top, or down the left edge on a narrow screen.
     [["First chamber", 1], ["Second chamber", 3]].forEach(function (h) {
       if (vertical) {
-        var y0 = rowY(h[1]) - 30, y1 = rowY(h[1] + 1) + 30;
-        text(svg, 8, y0 + 10, h[0].toUpperCase(), "leg-house");
+        var y0 = rowY(h[1]) - 22, y1 = rowY(h[1] + 1) + NODE_W + 4;
+        text(svg, 8, y0 + 8, h[0].toUpperCase(), "leg-house");
         el("line", { x1: 0.5, x2: 0.5, y1: y0, y2: y1, "class": "leg-house-rule" }, svg);
         return;
       }
@@ -309,8 +321,7 @@
       if (byId["m" + c]) continue;
       if (vertical) {
         var gy = rowY(c);
-        text(svg, 8, gy + 6, "0", "leg-count leg-zero");
-        text(svg, 8, gy + 22, SHORT[c], "leg-label leg-zero");
+        countLabel(svg, 8, gy, "0", SHORT[c], false, " leg-zero");
         el("rect", { x: V_GUTTER + 0.5, y: gy + 0.5, width: 28, height: NODE_W - 1, rx: 2, "class": "leg-ghost" }, svg);
         continue;
       }
@@ -336,14 +347,12 @@
 
       if (vertical) {
         if (n.kind === "main") {
-          text(g, 8, n.y + 6, String(n.value), "leg-count");
-          text(g, 8, n.y + 22, n.short, "leg-label");
+          countLabel(g, 8, n.y, String(n.value), n.short);
         } else if (n.kind === "sink") {
-          // "stopped or waiting" takes two lines in the narrow margin.
-          var words = n.short.replace(" or ", " or\n").split("\n");
-          var sx = plotRight + 8;
-          text(g, sx, n.y + 6, String(n.value), "leg-count leg-count-sm");
-          words.forEach(function (w, i) { text(g, sx, n.y + 21 + i * 14, w, "leg-label leg-label-sm"); });
+          // "stopped or waiting" puts "or waiting" on a second line.
+          var words = n.short.split(" or ");
+          countLabel(g, plotRight + 8, n.y, String(n.value), words[0] + (words[1] ? " or" : ""), true);
+          if (words[1]) text(g, plotRight + 8, n.y + NODE_W / 2 + 20, words[1], "leg-label leg-label-sm");
         } else {
           text(g, n.x, n.y + NODE_W + 18, n.short, "leg-label");
           text(g, n.x, n.y + NODE_W + 35, String(n.value), "leg-count leg-count-sm");
@@ -469,6 +478,10 @@
       wrap.appendChild(tag);
     });
     r.children[1].appendChild(wrap);
+    // A copy under the sponsors, which the phone layout shows instead.
+    var copy = wrap.cloneNode(true);
+    copy.className = "leg-tags leg-tags-card";
+    r.children[2].appendChild(copy);
   });
 
   /* ---------- Topic filter ---------- */
