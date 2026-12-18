@@ -1295,6 +1295,8 @@ bills:
     party: R
     state: FL
     district: 2
+  topics:
+  - Research/Innovation
 - number: HB5230
   title: Basic Allowance for Housing Calculation Improvement Act of 2023
   summary: To direct the Secretary of Defense to carry out a pilot program under which
@@ -2191,6 +2193,7 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Health.
@@ -3319,6 +3322,8 @@ bills:
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2024-06-11'
   url: https://www.congress.gov/bill/118th-congress/house-bill/8700/all-info
+  topics:
+  - Research/Innovation
 - number: HB8756
   title: AI LEAD Act
   summary: To establish the Chief Artificial Intelligence Officers Council, Chief
@@ -3338,6 +3343,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Referred to the Committee on Oversight and Accountability, and in addition
@@ -3373,6 +3379,7 @@ bills:
   bipartisan: false
   topics:
   - Healthcare
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Health.
@@ -4106,6 +4113,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Financial Services.
@@ -4220,6 +4228,7 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -4353,6 +4362,8 @@ bills:
     party: D
     state: IL
     district: 11
+  topics:
+  - Research/Innovation
 - number: HB9497
   title: AI Advancement and Reliability Act of 2024
   summary: To amend the National Artificial Intelligence Initiative Act of 2020 to
@@ -4372,6 +4383,7 @@ bills:
   bipartisan: true
   topics:
   - Liability
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -4588,6 +4600,7 @@ bills:
   bipartisan: false
   topics:
   - Defense
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -4763,6 +4776,7 @@ bills:
   bipartisan: true
   topics:
   - Energy
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -5479,6 +5493,7 @@ bills:
     district: 0
   topics:
   - Government Use
+  - Research/Innovation
 - number: SB1596
   title: REAL Political Advertisements Act
   summary: A bill to amend the Federal Election Campaign Act of 1971 to provide further
@@ -5656,6 +5671,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  - Research/Innovation
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -5948,6 +5964,8 @@ bills:
     party: R
     state: SD
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB2765
   title: Advisory for AI-Generated Content Act
   summary: A bill to require a watermark for AI-generated materials, and for other
@@ -6201,6 +6219,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Research/Innovation
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6281,6 +6300,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Research/Innovation
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6932,6 +6952,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -7039,6 +7060,8 @@ bills:
     party: D
     state: NM
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB4306
   title: Five AIs Act 2024
   summary: A bill to direct the Secretary of Defense to establish a working group
@@ -7790,6 +7813,8 @@ bills:
     party: D
     state: NM
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB4951
   title: Unleashing AI Innovation in Financial Services Act
   summary: A bill to provide for regulatory sandboxes that permit certain persons
@@ -7809,6 +7834,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -7912,6 +7938,7 @@ bills:
   topics:
   - Labor
   - Defense
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.

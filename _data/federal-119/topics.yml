@@ -1,0 +1,27 @@
+# Hand topic tags for /federal/119th/, added on top of the automatic ones from
+# script/topics.yml; write a tag "-Topic" to take an automatic one away. A
+# refresh never touches this file. One line per bill, its number written the
+# way LegiScan writes it (no space: "HB1234"):
+#
+#   HB1234: [Privacy, -Copyright]
+
+HB2770: [Government Use, Research/Innovation]      # TAME: NOAA weather forecasting
+SB1378: [Government Use, Research/Innovation]
+HB3647: [Government Use, Research/Innovation]      # SAFE CROSS: study of AI sensors at rail crossings
+HB4974: [Government Use]                           # DETECT: AI for IRS tax-fraud detection
+HB9501: [Government Use]                           # same, AI Tax Integrity Act
+HB7294: [Cybersecurity]                            # telecom network security study
+HB9323: [Government Use, Transparency/Oversight]   # a federal Department of AI
+HB10567: [Catastrophic Risk, Transparency/Oversight] # human-controlled shutdown in all AI systems
+SB5417: [Catastrophic Risk, Transparency/Oversight]
+HB10768: [Government Use, Defense]                 # White House office on AI threats
+HB10925: [Government Use]                          # State Dept. capacity on AI-enabled trafficking
+SB3495: [Deepfakes, Private Sector Use]            # AI-enabled scams and impersonation
+SB4825: [Private Sector Use]                       # excise tax on systemically important AI
+SB5518: [Labor, Private Sector Use]                # AI Horizon Fund
+SB5896: [Research/Innovation]                      # federal support for open U.S. models
+SB2296: [-Government Use, -Private Sector Use]     # NDAA FY2026
+HB2794: [-Copyright]                               # NO FAKES (likeness, not copyright)
+HB8915: [-Copyright]
+SB1367: [-Copyright]
+SB4591: [-Copyright]

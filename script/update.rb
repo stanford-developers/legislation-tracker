@@ -264,7 +264,7 @@ def retag(names)
     File.write(path, header + data.to_yaml)
     hand_path = File.join(ROOT, "_data", name, "topics.yml")
     hand = File.exist?(hand_path) ? (YAML.load_file(hand_path) || {}) : {}
-    unknown = hand.values.flatten.uniq - TOPIC_RULES.keys
+    unknown = hand.values.flatten.map { |t| t.delete_prefix("-") }.uniq - TOPIC_RULES.keys
     puts "  #{name}/topics.yml uses tags that aren't in script/topics.yml: #{unknown.join(', ')}" unless unknown.empty?
     untagged = data["bills"].count { |b| !b["topics"] }
     puts "#{name}: retagged #{data["bills"].size - missing} bills#{", #{missing} not in the cache (left as they were)" if missing.positive?}; #{untagged} match no topic."

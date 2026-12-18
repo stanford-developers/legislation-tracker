@@ -22,6 +22,7 @@ bills:
   bipartisan: false
   topics:
   - Healthcare
+  - Research/Innovation
   stage: 1
   last_action: Referred to the Committee on Energy and Commerce, and in addition to
     the Committee on Ways and Means, for a period to be subsequently determined by
@@ -660,6 +661,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Commerce, Science, and Transportation.
@@ -1049,6 +1051,8 @@ bills:
     party: D
     state: MI
     district: 3
+  topics:
+  - Research/Innovation
 - number: HB2564
   title: Protect Victims of Digital Exploitation and Manipulation Act of 2025
   summary: To amend title 18, United States Code, to prohibit the production or distribution
@@ -2398,6 +2402,7 @@ bills:
     district: 5
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: HB4974
   title: DETECT Act of 2025
   summary: To require the Comptroller General to submit a report to the appropriate
@@ -2518,6 +2523,7 @@ bills:
   bipartisan: false
   topics:
   - Healthcare
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2025-08-26'
@@ -2689,6 +2695,8 @@ bills:
     party: R
     state: PA
     district: 1
+  topics:
+  - Research/Innovation
 - number: HB5315
   title: FAIR Act
   summary: To prohibit the Federal procurement of large language models not developed
@@ -3050,6 +3058,7 @@ bills:
   url: https://www.congress.gov/bill/119th-congress/house-bill/5388/all-info
   topics:
   - Government Use
+  - Research/Innovation
 - number: HB5466
   title: GUARD Act
   summary: To authorize the Secretary of Defense to establish a National Security
@@ -3068,6 +3077,7 @@ bills:
   topics:
   - Education
   - Defense
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2025-09-18'
@@ -3444,6 +3454,7 @@ bills:
     district: 1
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: HB5885
   title: GAIN AI Act of 2025
   summary: To require entities seeking a license to export advanced artificial intelligence
@@ -3465,6 +3476,7 @@ bills:
   - Transparency/Oversight
   - Defense
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2025-10-31'
@@ -5271,6 +5283,7 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-01-20'
@@ -5498,6 +5511,8 @@ bills:
     party: R
     state: CA
     district: 23
+  topics:
+  - Research/Innovation
 - number: HB7576
   title: AI Workforce Training Act
   summary: To amend the Internal Revenue Code of 1986 to establish a credit for workforce
@@ -5584,6 +5599,7 @@ bills:
   - Labor
   - Education
   - Energy
+  - Research/Innovation
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-02-26'
@@ -5615,6 +5631,7 @@ bills:
   bipartisan: false
   topics:
   - Energy
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Foreign Affairs.
   last_action_date: '2026-02-25'
@@ -5745,6 +5762,7 @@ bills:
   topics:
   - Education
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-03-05'
@@ -5862,6 +5880,7 @@ bills:
     district: 31
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: HB7985
   title: CHATBOT Act
   summary: To prohibit the marketing, advertising, or provision of professional services
@@ -5944,6 +5963,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -6574,6 +6594,8 @@ bills:
     party: D
     state: CA
     district: 27
+  topics:
+  - Research/Innovation
 - number: HB8526
   title: To amend the Public Health Service Act to update quality standards for mammography
     facilities for the use of AI systems, and for other purposes.
@@ -7270,6 +7292,7 @@ bills:
   bipartisan: true
   topics:
   - Energy
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-06-11'
@@ -7393,6 +7416,7 @@ bills:
   bipartisan: true
   topics:
   - Labor
+  - Research/Innovation
   stage: 1
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
     the Yeas and Nays: 35 - 0.'
@@ -7427,6 +7451,7 @@ bills:
   bipartisan: true
   topics:
   - Energy
+  - Research/Innovation
   stage: 3
   last_action: Received in the Senate and Read twice and referred to the Committee
     on Energy and Natural Resources.
@@ -7589,6 +7614,7 @@ bills:
     district: 1
   topics:
   - Transparency/Oversight
+  - Research/Innovation
 - number: HB9371
   title: SLASH Prices Act
   summary: To require disclosure when personalized algorithmic pricing is used, and
@@ -7643,6 +7669,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Research/Innovation
   stage: 2
   last_action: Placed on the Union Calendar, Calendar No. 782.
   last_action_date: '2026-11-18'
@@ -7922,6 +7949,8 @@ bills:
     party: R
     state: CA
     district: 23
+  topics:
+  - Research/Innovation
 - number: HB9566
   title: To establish a pilot program for use by U.S. Customs and Border Protection
     at land ports of entry along the Arizona border to assess the use of artificial
@@ -8055,6 +8084,7 @@ bills:
   topics:
   - Child Safety
   - Healthcare
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-07-09'
@@ -8125,6 +8155,7 @@ bills:
     district: 5
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: HB9715
   title: Intelligent Arbitration Act of 2026
   summary: To permit the use of artificial intelligence in arbitration, and for other
@@ -8259,6 +8290,7 @@ bills:
   topics:
   - Healthcare
   - Defense
+  - Research/Innovation
   stage: 1
   last_action: Referred to the Subcommittee on Oversight and Investigations.
   last_action_date: '2026-07-29'
@@ -9028,6 +9060,8 @@ bills:
   last_action: 'Ordered to be Reported by the Yeas and Nays: 26 - 21.'
   last_action_date: '2026-09-16'
   url: https://www.congress.gov/bill/119th-congress/house-bill/10152/all-info
+  topics:
+  - Research/Innovation
 - number: HB10180
   title: Self-Improving AI Monitoring Act
   summary: To amend the National Institute of Standards and Technology Act to authorize
@@ -9247,6 +9281,7 @@ bills:
   topics:
   - Child Safety
   - Healthcare
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2026-09-14'
@@ -9652,6 +9687,7 @@ bills:
   bipartisan: true
   topics:
   - Liability
+  - Research/Innovation
   stage: 1
   last_action: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
   last_action_date: '2026-09-25'
@@ -10228,6 +10264,7 @@ bills:
   topics:
   - Cybersecurity
   - Defense
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Homeland Security.
   last_action_date: '2026-11-18'
@@ -10286,6 +10323,7 @@ bills:
   - Catastrophic Risk
   - Transparency/Oversight
   - RSI
+  - Research/Innovation
   stage: 1
   last_action: Referred to the House Committee on Science, Space, and Technology.
   last_action_date: '2026-11-24'
@@ -11188,6 +11226,7 @@ bills:
   bipartisan: true
   topics:
   - Transparency/Oversight
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11507,6 +11546,7 @@ bills:
   bipartisan: false
   topics:
   - Liability
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -11662,6 +11702,7 @@ bills:
   - Automated Decision-Making
   - Government Use
   - Private Sector Use
+  - Research/Innovation
   stage: 3
   last_action: Held at the desk.
   last_action_date: '2025-11-12'
@@ -11866,6 +11907,7 @@ bills:
     district: 0
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: SB2604
   title: A bill to require the Secretary of Defense to establish the Artificial General
     Intelligence Steering Committee, and for other purposes.
@@ -12050,6 +12092,7 @@ bills:
   url: https://www.congress.gov/bill/119th-congress/senate-bill/2750/all-info
   topics:
   - Transparency/Oversight
+  - Research/Innovation
 - number: SB2766
   title: Consumer Safety Technology Act
   summary: A bill to direct the Consumer Product Safety Commission to establish a
@@ -12071,6 +12114,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -12340,6 +12384,7 @@ bills:
   topics:
   - Privacy
   - Education
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -12404,6 +12449,7 @@ bills:
   - Transparency/Oversight
   - Defense
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -12629,6 +12675,7 @@ bills:
   bipartisan: true
   topics:
   - Liability
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
     Affairs.
@@ -12658,6 +12705,7 @@ bills:
   bipartisan: true
   topics:
   - Labor
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
     and Pensions.
@@ -12805,6 +12853,7 @@ bills:
   topics:
   - Education
   - Defense
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2025-12-11'
@@ -13087,6 +13136,8 @@ bills:
     party: D
     state: NM
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB3813
   title: CLEAR Act
   summary: A bill to require a notice be submitted to the Register of Copyrights with
@@ -13165,6 +13216,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Star Print ordered on the bill.
   last_action_date: '2026-03-19'
@@ -13355,6 +13407,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-03-19'
@@ -13620,6 +13673,8 @@ bills:
     party: D
     state: DE
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB4456
   title: AI OVERWATCH Act
   summary: A bill to require the Under Secretary of Commerce for Industry and Security
@@ -13883,6 +13938,7 @@ bills:
     district: 0
   topics:
   - Private Sector Use
+  - Research/Innovation
 - number: SB4656
   title: Secure and Accountable Military AI Act of 2026
   summary: A bill to provide for secure and accountable use of artificial intelligence
@@ -14104,6 +14160,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
     Affairs.
@@ -14172,6 +14229,7 @@ bills:
   bipartisan: true
   topics:
   - Energy
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Energy and Natural Resources.
   last_action_date: '2026-06-11'
@@ -14499,6 +14557,7 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on Commerce, Science, and
     Transportation.
@@ -14928,6 +14987,7 @@ bills:
   bipartisan: true
   topics:
   - Defense
+  - Research/Innovation
   stage: 1
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2026-08-06'

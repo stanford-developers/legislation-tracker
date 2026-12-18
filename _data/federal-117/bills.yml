@@ -378,6 +378,7 @@ bills:
   topics:
   - Transparency/Oversight
   - Private Sector Use
+  - Research/Innovation
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -451,6 +452,8 @@ bills:
     party: R
     state: OH
     district: 16
+  topics:
+  - Research/Innovation
 - number: HB4468
   title: AI for Agency Impact Act
   summary: To amend chapter 3 of title 5, United States Code, to require Executive
@@ -537,6 +540,7 @@ bills:
   - Transparency/Oversight
   - Defense
   - Private Sector Use
+  - Research/Innovation
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -1141,6 +1145,8 @@ bills:
     party: D
     state: CA
     district: 29
+  topics:
+  - Research/Innovation
 - number: HB5467
   title: Healthy Technology Act of 2021
   summary: To amend the Federal Food, Drug, and Cosmetic Act to clarify that artificial
@@ -1547,6 +1553,7 @@ bills:
   - Defense
   - Government Use
   - Private Sector Use
+  - Research/Innovation
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -1974,6 +1981,7 @@ bills:
     district: 0
   topics:
   - Government Use
+  - Research/Innovation
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
@@ -1995,6 +2003,7 @@ bills:
   - Transparency/Oversight
   - Defense
   - Government Use
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2202,6 +2211,8 @@ bills:
     party: D
     state: MI
     district: 0
+  topics:
+  - Research/Innovation
 - number: SB2551
   title: AI Training Act
   summary: A bill to require the Director of the Office of Management and Budget to
@@ -2388,6 +2399,7 @@ bills:
   bipartisan: true
   topics:
   - Defense
+  - Research/Innovation
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.

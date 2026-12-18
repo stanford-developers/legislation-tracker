@@ -1,0 +1,14 @@
+# Hand topic tags for /federal/118th/, added on top of the automatic ones from
+# script/topics.yml; write a tag "-Topic" to take an automatic one away. A
+# refresh never touches this file. One line per bill, its number written the
+# way LegiScan writes it (no space: "HB1234"):
+#
+#   HB1234: [Privacy, -Copyright]
+
+HB9498: [Government Use, Research/Innovation]      # TAME: NOAA weather forecasting
+HB9737: [Cybersecurity, Transparency/Oversight]    # Secure A.I.: incident tracking
+SB4230: [Cybersecurity, Transparency/Oversight]    # Secure A.I.: incident tracking
+SB1993: [Liability]                                # Section 230 waiver for generative AI
+SB5539: [Government Use, Transparency/Oversight]   # review before federal deployment
+HB9551: [-Copyright]                               # NO FAKES (likeness, not copyright)
+SB4875: [-Copyright]

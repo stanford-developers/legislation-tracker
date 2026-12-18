@@ -34,7 +34,11 @@
   var topicMap = topicsEl ? JSON.parse(topicsEl.textContent) || {} : {};
   allBills.forEach(function (b) {
     var tags = (b.topics || []).slice();
-    (topicMap[b.number] || []).forEach(function (t) { if (tags.indexOf(t) === -1) tags.push(t); });
+    // A hand tag adds a topic; one written "-Topic" takes an automatic one away.
+    (topicMap[b.number] || []).forEach(function (t) {
+      if (t.charAt(0) === "-") tags = tags.filter(function (x) { return x !== t.slice(1); });
+      else if (tags.indexOf(t) === -1) tags.push(t);
+    });
     b.topics = tags;
   });
   var bills = allBills;

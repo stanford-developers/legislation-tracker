@@ -13,7 +13,8 @@
 #
 # These are keyword rules, so they're approximate. Hand tags in
 # _data/<tracker>/topics.yml are added on top, for anything they can't see;
-# spell a hand tag exactly like a topic here to merge them. After editing,
+# spell a hand tag exactly like a topic here to merge them, or write it
+# "-Topic" to take away an automatic topic that doesn't fit. After editing,
 # retag from the cached bills without calling LegiScan:
 #
 #   ruby script/update.rb --retag
@@ -300,3 +301,18 @@ Private Sector Use:
   - housing
   - \bfarm
   - agricultur
+
+Research/Innovation:
+  - \bresearch
+  - innovat
+  - grand challenges?
+  - fellowships?
+  - traineeships?
+  - National Artificial Intelligence Research Resource
+  - \bNAIRR\b
+  - National Artificial Intelligence Initiative
+  - open-source
+  - leadership in (AI|artificial intelligence)
+  - (AI|artificial intelligence) leadership
+  - testbeds?
+  - sandbox

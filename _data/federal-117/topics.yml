@@ -1,0 +1,10 @@
+# Hand topic tags for /federal/117th/, added on top of the automatic ones from
+# script/topics.yml; write a tag "-Topic" to take an automatic one away. A
+# refresh never touches this file. One line per bill, its number written the
+# way LegiScan writes it (no space: "HB1234"):
+#
+#   HB1234: [Privacy, -Copyright]
+
+HB7776: [-Government Use, -Private Sector Use]     # NDAA FY2023
+HB7900: [-Private Sector Use]                      # NDAA FY2023
+SB2904: [-Private Sector Use]                      # DoD AI metrics

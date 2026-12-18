@@ -837,6 +837,8 @@ bills:
     title: Senator
     party: D
     district: 22
+  topics:
+  - Research/Innovation
 - number: SB896
   title: Generative Artificial Intelligence Accountability Act.
   summary: An act to add Chapter 5.9 (commencing with Section 11549.63) to Part 1
@@ -1004,6 +1006,7 @@ bills:
   bipartisan: false
   topics:
   - Catastrophic Risk
+  - Research/Innovation
   stage: 7
   ended: true
   last_action: In Senate. Consideration of Governor's veto pending.
