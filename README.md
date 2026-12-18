@@ -72,11 +72,14 @@ ruby script/update.rb                  # the current sessions
 ruby script/update.rb california-2025  # one session, current or past
 ```
 
-**Refresh at most once a week.** The LegiScan account has a cap on total
-requests, so the script refreshes each tracker at most once every 7 days
-(last runs are kept in `.legiscan-cache/runs.json`) and skips it if asked
-sooner; `--force` overrides. A bare run only refreshes the current sessions,
-since past ones are finished. It prints how many requests it used.
+**Mind the request cap.** The LegiScan account has a cap on total requests,
+so the script refreshes each tracker at most once every `refresh_days` days
+(set in its settings; 7 if unset). The current California and federal
+sessions are set to 1 and pulled every morning; past sessions are finished
+and never pulled unless named: a bare run refreshes only the current ones.
+Last runs are kept in `.legiscan-cache/runs.json`; a tracker asked for
+sooner is skipped, and `--force` overrides. The script prints how many
+requests it used.
 
 After editing `script/topics.yml`, retag every session (topics and short titles) from the cached bill
 records with `ruby script/update.rb --retag`. It makes no LegiScan requests.

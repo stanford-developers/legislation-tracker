@@ -17,6 +17,10 @@ executive: Governor
 lower_chamber: Assembly
 titles: { Assembly: Assemblymember, Senate: Senator }
 
+# Days between LegiScan refreshes (7 if unset). The current session is pulled
+# every morning; past sessions inherit this but are only refreshed by name.
+refresh_days: 1
+
 # LegiScan full-text search. Anything it returns is then kept only if its title
 # or summary matches one of `title_patterns`, so this can be broad.
 search: >-
@@ -50,7 +54,7 @@ title_patterns:
 # Hand curation, by bill number as LegiScan writes it ("AB1018", "SB53").
 # `include` adds bills the filters missed, including constitutional amendments
 # (ACA, SCA), which are otherwise left out; `exclude` drops false positives.
-include: [AB26, AB78, SB25, ACA1]
+include: [AB26, AB78, SB25, SB42, ACA1]
 exclude: []
 
 # How the Legislature words each step in a bill's history (regular

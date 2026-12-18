@@ -5,12 +5,12 @@
 #
 #   ruby script/update.rb                  # the current sessions
 #   ruby script/update.rb california-2025  # one tracker, current or past
-#   ruby script/update.rb --force ...      # skip the once-a-week limit
+#   ruby script/update.rb --force ...      # skip the refresh limit
 #   ruby script/update.rb --retag          # redo topics and titles, from the cache
 #
 # LegiScan caps the account's total requests, so each tracker refreshes at
-# most once every 7 days (last runs are kept in .legiscan-cache/runs.json);
-# asking sooner skips it. Past sessions are finished, so a bare run leaves
+# most once every `refresh_days` (its settings; 7 if unset) days, with last
+# runs kept in .legiscan-cache/runs.json; asking sooner skips it. Past sessions are finished, so a bare run leaves
 # them alone: name one to refresh it.
 #
 # Each tracker's settings (which legislature and session, what counts as an AI
@@ -67,7 +67,7 @@ class TrackerError < StandardError; end
 TOPIC_RULES = YAML.load_file(File.join(ROOT, "script", "topics.yml"))
                   .to_h { |name, sources| [name, Regexp.new(Array(sources).join("|"), Regexp::IGNORECASE)] }
 
-WEEK = 7
+DEFAULT_REFRESH_DAYS = 7
 RUNS_FILE = File.join(CACHE_DIR, "runs.json")
 FORCE = !ARGV.delete("--force").nil?
 $requests = 0
@@ -280,8 +280,9 @@ def update(name)
 
   runs = File.exist?(RUNS_FILE) ? JSON.parse(File.read(RUNS_FILE)) : {}
   last = runs[name] && Date.parse(runs[name])
-  if last && !FORCE && Date.today < last + WEEK
-    puts "Skipped: refreshed #{last}; next refresh allowed #{last + WEEK}. (--force overrides.)"
+  every = Integer(settings.fetch("refresh_days", DEFAULT_REFRESH_DAYS))
+  if last && !FORCE && Date.today < last + every
+    puts "Skipped: refreshed #{last}; next refresh allowed #{last + every}. (--force overrides.)"
     return
   end
   FileUtils.mkdir_p(CACHE_DIR)

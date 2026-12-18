@@ -16,6 +16,10 @@ executive: President
 lower_chamber: House
 titles: { House: Representative, Senate: Senator }
 
+# Days between LegiScan refreshes (7 if unset). The current Congress is pulled
+# every morning; past ones inherit this but are only refreshed by name.
+refresh_days: 1
+
 # Congress's full text mentions AI in many unrelated bills (appropriations,
 # the NDAA), so the title filter below does most of the work.
 search: >-

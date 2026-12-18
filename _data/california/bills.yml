@@ -4,7 +4,7 @@
 session: 2027-2028 Regular Session
 years: 2027–2028
 session_ended: false
-fetched: '2026-12-17'
+fetched: '2026-12-18'
 bills:
 - number: AB1
   title: AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.
@@ -273,8 +273,8 @@ bills:
   - Private Sector Use
   stage: 0
   ended: false
-  last_action: Introduced. To print.
-  last_action_date: '2026-12-16'
+  last_action: From printer. May be heard in committee January 16.
+  last_action_date: '2026-12-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
 - number: ACA1
   title: 'State government: legislation: artificial intelligence.'
@@ -515,3 +515,32 @@ bills:
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB30
+- number: SB42
+  title: 'Public Resources: data centers.'
+  summary: An act to add Division 48 (commencing with Section 85000) to the Public
+    Resources Code, relating to public resources.
+  authors:
+  - name: Steve Padilla
+    title: Senator
+    party: D
+    district: 18
+  - name: Chris Ward
+    title: Assemblymember
+    party: D
+    district: 78
+  cosponsors: 1
+  cosponsor_list:
+  - name: Mara Elliott
+    title: Senator
+    party: D
+    district: 40
+  parties:
+    D: 3
+  bipartisan: false
+  topics:
+  - Energy
+  stage: 0
+  ended: false
+  last_action: Introduced. To Com. on RLS. for assignment. To print.
+  last_action_date: '2026-12-17'
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB42
