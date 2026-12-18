@@ -6,6 +6,10 @@
  * to a node along the bottom of the next column. Node and band heights are
  * proportional to bill counts.
  *
+ * On a narrow screen (a phone) the same diagram turns on its side: the steps
+ * run top to bottom, the bills still moving down the left, the bills that
+ * stopped peeling off to the right, and the outcomes along the bottom row.
+ *
  * Bill data is the JSON the page embeds from _data/<tracker>/bills.yml. Each
  * bill's `stage` is the furthest step it reached (see script/update.rb):
  * 0 introduced … 5 on the executive's desk, 6 signed, 7 vetoed. The chart's
@@ -149,7 +153,56 @@
   var OUTCOME_GAP = 14;
   var MIN_H = 2;     // a single bill stays visible
 
+  // The top-to-bottom layout for narrow screens.
+  var NARROW = 600;  // chart widths below this use it
+  var V_GUTTER = 126; // step labels, left of the bars
+  var V_RIGHT = 66;   // labels beside the stopped nodes
+  var V_TOP = 18;
+  var V_STEP = 84;    // from one step's row to the next
+  var V_BOTTOM = 46;  // labels under the outcome nodes
+  var V_SLOT = 96;    // room each outcome's label needs along the bottom row
+
   var colX;
+  var vertical = false;
+  var plotRight;
+
+  function rowY(row) { return V_TOP + row * V_STEP; }
+
+  // Lays out the narrow version and returns its height.
+  function layoutV(width) {
+    var total = byId.m0 ? byId.m0.value : 0;
+    var plotW = width - V_GUTTER - V_RIGHT;
+    var scale = (plotW - MIN_GAP) / Math.max(total, 1);
+    plotRight = V_GUTTER + plotW;
+
+    nodes.forEach(function (n) {
+      n.w = Math.max(n.value * scale, MIN_H);
+      n.h = NODE_W;
+      n.y = rowY(n.col);
+      if (n.kind === "main") n.x = V_GUTTER;
+      else if (n.kind === "sink") n.x = plotRight - n.w;
+    });
+
+    var x = V_GUTTER;
+    ["o6", "o7", "o5"].forEach(function (id) {
+      var n = byId[id];
+      if (!n) return;
+      n.x = x;
+      x += Math.max(n.w, V_SLOT) + OUTCOME_GAP;
+    });
+
+    // Bands leave each node left to right, matching their targets' order.
+    var outX = {};
+    links.forEach(function (l) {
+      var sx = outX[l.source.id] === undefined ? l.source.x : outX[l.source.id];
+      l.w = Math.max(l.value * scale, MIN_H);
+      l.x0 = sx;
+      l.x1 = l.target.x;
+      outX[l.source.id] = sx + l.w;
+    });
+
+    return rowY(6) + NODE_W + V_BOTTOM;
+  }
 
   function layout(width) {
     var total = byId.m0 ? byId.m0.value : 0;
@@ -159,6 +212,7 @@
 
     nodes.forEach(function (n) {
       n.x = LEFT + n.col * step;
+      n.w = NODE_W;
       n.h = Math.max(n.value * scale, MIN_H);
       if (n.kind === "main") n.y = TOP;
       else if (n.kind === "sink") n.y = TOP + PLOT_H - n.h;
@@ -185,6 +239,14 @@
   }
 
   function bandPath(l) {
+    if (vertical) {
+      var a = l.source.y + NODE_W, b = l.target.y, m = (a + b) / 2;
+      var u0 = l.x0, u1 = l.x1, w = l.w;
+      return "M" + u0 + "," + a +
+        "C" + u0 + "," + m + " " + u1 + "," + m + " " + u1 + "," + b +
+        "L" + (u1 + w) + "," + b +
+        "C" + (u1 + w) + "," + m + " " + (u0 + w) + "," + m + " " + (u0 + w) + "," + a + "Z";
+    }
     var x0 = l.source.x + NODE_W, x1 = l.target.x, xm = (x0 + x1) / 2;
     return "M" + x0 + "," + l.y0 +
       "C" + xm + "," + l.y0 + " " + xm + "," + l.y1 + " " + x1 + "," + l.y1 +
@@ -214,18 +276,28 @@
   var selected = null;
 
   function draw() {
-    var width = Math.max(chart.clientWidth, 720);
-    layout(width);
+    var cw = chart.clientWidth;
+    vertical = cw > 0 && cw < NARROW;
+    var width = vertical ? cw : Math.max(cw, 720);
+    var height;
+    if (vertical) height = layoutV(width);
+    else { layout(width); height = TOP + PLOT_H + BOTTOM; }
     chart.textContent = "";
 
     var svg = el("svg", {
-      viewBox: "0 0 " + width + " " + (TOP + PLOT_H + BOTTOM),
-      width: width, height: TOP + PLOT_H + BOTTOM, "aria-hidden": "true"
+      viewBox: "0 0 " + width + " " + height,
+      width: width, height: height, "aria-hidden": "true"
     }, chart);
 
-    // Column headers for the two chambers, each spanning its committee and
-    // floor columns.
+    // Headers for the two chambers, each spanning its committee and floor
+    // steps: across the top, or down the left edge on a narrow screen.
     [["First chamber", 1], ["Second chamber", 3]].forEach(function (h) {
+      if (vertical) {
+        var y0 = rowY(h[1]) - 30, y1 = rowY(h[1] + 1) + 30;
+        text(svg, 8, y0 + 10, h[0].toUpperCase(), "leg-house");
+        el("line", { x1: 0.5, x2: 0.5, y1: y0, y2: y1, "class": "leg-house-rule" }, svg);
+        return;
+      }
       var x0 = colX(h[1]), x1 = colX(h[1] + 1) + NODE_W + 40;
       text(svg, x0, 14, h[0].toUpperCase(), "leg-house");
       el("line", { x1: x0, x2: x1, y1: 22, y2: 22, "class": "leg-house-rule" }, svg);
@@ -235,6 +307,13 @@
     // dashed placeholder, so the whole path reads from day one of a session.
     for (var c = 0; c <= 5; c++) {
       if (byId["m" + c]) continue;
+      if (vertical) {
+        var gy = rowY(c);
+        text(svg, 8, gy + 6, "0", "leg-count leg-zero");
+        text(svg, 8, gy + 22, SHORT[c], "leg-label leg-zero");
+        el("rect", { x: V_GUTTER + 0.5, y: gy + 0.5, width: 28, height: NODE_W - 1, rx: 2, "class": "leg-ghost" }, svg);
+        continue;
+      }
       var x = colX(c);
       text(svg, x, TOP - 26, "0", "leg-count leg-zero");
       text(svg, x, TOP - 9, SHORT[c], "leg-label leg-zero");
@@ -250,11 +329,26 @@
     nodes.forEach(function (n) {
       var g = el("g", { "class": "leg-node leg-node-" + n.kind, tabindex: 0, role: "button",
         "aria-label": n.name + ": " + plural(n.value) + ". Show these bills." }, svg);
-      el("rect", { x: n.x, y: n.y, width: NODE_W, height: n.h, rx: 2 }, g);
+      el("rect", { x: n.x, y: n.y, width: n.w, height: n.h, rx: 2 }, g);
       // A wider invisible target than the 10px bar.
-      el("rect", { x: n.x - 8, y: n.y - 4, width: NODE_W + 16, height: n.h + 8, "class": "leg-hit" }, g);
+      if (vertical) el("rect", { x: n.x - 4, y: n.y - 10, width: n.w + 8, height: n.h + 20, "class": "leg-hit" }, g);
+      else el("rect", { x: n.x - 8, y: n.y - 4, width: NODE_W + 16, height: n.h + 8, "class": "leg-hit" }, g);
 
-      if (n.kind === "main") {
+      if (vertical) {
+        if (n.kind === "main") {
+          text(g, 8, n.y + 6, String(n.value), "leg-count");
+          text(g, 8, n.y + 22, n.short, "leg-label");
+        } else if (n.kind === "sink") {
+          // "stopped or waiting" takes two lines in the narrow margin.
+          var words = n.short.replace(" or ", " or\n").split("\n");
+          var sx = plotRight + 8;
+          text(g, sx, n.y + 6, String(n.value), "leg-count leg-count-sm");
+          words.forEach(function (w, i) { text(g, sx, n.y + 21 + i * 14, w, "leg-label leg-label-sm"); });
+        } else {
+          text(g, n.x, n.y + NODE_W + 18, n.short, "leg-label");
+          text(g, n.x, n.y + NODE_W + 35, String(n.value), "leg-count leg-count-sm");
+        }
+      } else if (n.kind === "main") {
         text(g, n.x, TOP - 26, String(n.value), "leg-count");
         text(g, n.x, TOP - 9, n.short, "leg-label");
       } else if (n.kind === "sink") {

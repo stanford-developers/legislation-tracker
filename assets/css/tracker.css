@@ -344,8 +344,9 @@ code {
   margin: 0 0 3rem;
 }
 
-/* Below ~720px the chart scrolls sideways inside its own box rather than
-   squeezing seven columns of labels together. */
+/* Between 600px and ~720px the chart scrolls sideways inside its own box
+   rather than squeezing seven columns of labels together; below 600px
+   tracker.js draws it top to bottom instead. */
 .leg-chart {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
@@ -1251,9 +1252,65 @@ code {
   padding: 0 0.35rem;
 }
 
+/* On a phone each bill becomes a card: number and furthest step on top,
+   then the subject and sponsors full width. The last action is left out. */
 @media (max-width: 600px) {
-  .leg-table th:nth-child(5),
-  .leg-table td:nth-child(5) {
-    display: none;
+  .leg-table,
+  .leg-table tbody {
+    display: block;
   }
+
+  .leg-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .leg-table tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "num  step"
+      "subj subj"
+      "spon spon";
+    gap: 0.35rem 1rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .leg-table tr[hidden] { display: none; }
+
+  .leg-table td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .leg-table td:nth-child(1) { grid-area: num; }
+  .leg-table td:nth-child(2) { grid-area: subj; }
+  .leg-table td:nth-child(3) { grid-area: spon; }
+  .leg-table td:nth-child(4) {
+    grid-area: step;
+    justify-self: end;
+    text-align: right;
+    color: var(--ink-soft);
+    font-size: 0.82rem;
+  }
+  .leg-table td:nth-child(4) .leg-sig { width: 64px; height: 28px; margin: 0.1rem 0 0 auto; object-position: right center; }
+  .leg-table td:nth-child(5) { display: none; }
+
+  /* Sponsor marks and their count on one line. */
+  .leg-table td.leg-spons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.6rem;
+  }
+  .leg-spons .leg-people,
+  .leg-spons .leg-split-text,
+  .leg-spons .leg-bip-mark { margin: 0; }
+  .leg-spons .leg-people { width: auto; max-width: 100%; }
 }
