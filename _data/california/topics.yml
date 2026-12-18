@@ -3,15 +3,15 @@
 # LegiScan writes it (no space: "AB1018", not "AB 1018"), then its topics:
 #
 #   AB1018: [Privacy, Labor]
-#   SB53: [Oversight/Governance]
+#   SB53: [Transparency/Oversight]
 #
 # These are added on top of the automatic topics from script/topics.yml. Use
 # only the topic names defined there, spelled exactly the same, so every
 # session shares one set of filter buttons. script/update.rb --retag lists
 # any tag that isn't one of them.
 
-AB1: [Oversight/Governance, IVOs, Whistleblowers]
-AB13: [Oversight/Governance]
+AB1: [Transparency/Oversight, IVOs, Whistleblowers]
+AB13: [Transparency/Oversight]
 AB21: [IVOs]
 AB24: [Liability]
 AB25: [Labor]
@@ -19,15 +19,15 @@ AB26: [Liability]
 AB30: [Compute]
 AB44: [Labor]
 AB78: [Privacy]
-AB79: [Oversight/Governance]
+AB79: [Transparency/Oversight]
 ACA1: [Labor, Personhood]
 SB6: [Liability]
-SB8: [Agentic AI, Oversight/Governance]
+SB8: [Agentic AI, Transparency/Oversight]
 SB11: [RSI]
 SB13: [IVOs]
-SB21: [Oversight/Governance]
+SB21: [Transparency/Oversight]
 SB25: [Cybersecurity]
-SB27: [Oversight/Governance]
+SB27: [Transparency/Oversight]
 SB28: [Whistleblowers]
 SB29: [Personhood]
 SB30: [Privacy]

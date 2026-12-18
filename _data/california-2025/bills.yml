@@ -48,6 +48,8 @@ bills:
     title: Assemblymember
     party: D
     district: 18
+  topics:
+  - Transparency/Oversight
 - number: AB412
   title: 'Generative artificial intelligence: training data: copyrighted materials.'
   summary: An act to add Title 15.3 (commencing with Section 3115) to Part 4 of Division
@@ -71,6 +73,8 @@ bills:
     title: Assemblymember
     party: D
     district: 25
+  topics:
+  - Copyright
 - number: AB489
   title: 'Health care professions: deceptive terms or letters: artificial intelligence.'
   summary: An act to add Chapter 15.5 (commencing with Section 4999.8) to Division
@@ -143,6 +147,8 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
+  - Elections
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 333, Statutes of 2026.
@@ -219,6 +225,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Deepfakes
   stage: 6
   ended: true
@@ -253,6 +260,8 @@ bills:
     title: Assemblymember
     party: D
     district: 51
+  topics:
+  - Transparency/Oversight
 - number: AB979
   title: 'California Cybersecurity Integration Center: artificial intelligence.'
   summary: An act to amend Section 8586.5 of the Government Code, relating to technology.
@@ -317,6 +326,8 @@ bills:
     title: Assemblymember
     party: D
     district: 78
+  topics:
+  - Automated Decision-Making
 - number: AB1064
   title: Leading Ethical AI Development (LEAD) for Kids Act.
   summary: An act to add Chapter 25.1 (commencing with Section 22757.20) to Division
@@ -368,7 +379,7 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 178, Statutes of 2026.
@@ -392,6 +403,8 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 733, Statutes of 2026.
   last_action_date: '2026-09-28'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1609
+  topics:
+  - Child Safety
 - number: AB1651
   title: 'State Bar of California: artificial intelligence.'
   summary: An act to add Section 6060.15 to the Business and Professions Code, relating
@@ -410,6 +423,8 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 116, Statutes of 2026.
   last_action_date: '2026-08-22'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1651
+  topics:
+  - Government Use
 - number: AB1898
   title: Workplace artificial intelligence tools.
   summary: An act to add Part 5.9 (commencing with Section 1600) to Division 2 of
@@ -470,6 +485,8 @@ bills:
     of author.'
   last_action_date: '2026-06-26'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1988
+  topics:
+  - Child Safety
 - number: AB2023
   title: 'Companion chatbots: children’s safety.'
   summary: An act to add Chapter 22.6.1 (commencing with Section 22610) to Division
@@ -517,6 +534,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Deepfakes
   stage: 6
   ended: true
@@ -693,8 +711,9 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Education
+  - Government Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State - Chapter 855, Statutes of 2026.
@@ -723,6 +742,8 @@ bills:
     of author.'
   last_action_date: '2026-06-26'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2412
+  topics:
+  - Government Use
 - number: AB2487
   title: 'Artificial intelligence: education and workforce development.'
   summary: An act to add Chapter 13 (commencing with Section 11910) to Part 1 of Division
@@ -843,6 +864,8 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2026-05-14'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2583
+  topics:
+  - Private Sector Use
 - number: AB2653
   title: 'State contracts: report: modern foundation models and associated artificial
     intelligence systems.'
@@ -862,6 +885,8 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2026-05-14'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2653
+  topics:
+  - Government Use
 - number: AB2656
   title: 'Public employees: notice: artificial intelligence performing service within
     scope of work.'
@@ -878,6 +903,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Government Use
   stage: 7
   ended: true
   last_action: Vetoed by Governor.
@@ -906,6 +932,8 @@ bills:
     title: Assemblymember
     party: D
     district: 4
+  topics:
+  - Transparency/Oversight
 - number: SB7
   title: 'Employment: automated decision systems.'
   summary: An act to add Part 5.5.5 (commencing with Section 1520) to Division 2 of
@@ -929,6 +957,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Automated Decision-Making
   stage: 7
   ended: true
   last_action: Veto sustained.
@@ -997,6 +1026,9 @@ bills:
     title: Senator
     party: D
     district: 7
+  topics:
+  - Automated Decision-Making
+  - Private Sector Use
 - number: SB53
   title: 'Artificial intelligence models: large developers.'
   summary: An act to add Chapter 25.1 (commencing with Section 22757.10) to Division
@@ -1013,7 +1045,7 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 138, Statutes of 2025.
@@ -1042,6 +1074,8 @@ bills:
   last_action: 'August 29 hearing: Held in committee and under submission.'
   last_action_date: '2025-08-29'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB69
+  topics:
+  - Government Use
 - number: SB243
   title: Companion chatbots.
   summary: An act to add Chapter 22.6 (commencing with Section 22601) to Division
@@ -1085,6 +1119,8 @@ bills:
     title: Senator
     party: D
     district: 39
+  topics:
+  - Child Safety
 - number: SB295
   title: California Preventing Algorithmic Collusion Act of 2025.
   summary: An act to add Chapter 8 (commencing with Section 17370) to Part 2 of Division
@@ -1099,7 +1135,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 4
   ended: true
   last_action: Motion to reconsider made by Assembly Member Bauer-Kahan.
@@ -1128,6 +1165,8 @@ bills:
   last_action: Ordered to inactive file on request of Assembly Member Aguiar-Curry.
   last_action_date: '2026-08-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB300
+  topics:
+  - Child Safety
 - number: SB366
   title: 'Employment: artificial intelligence.'
   summary: An act to add and repeal Section 12815.5 of the Government Code, relating
@@ -1167,6 +1206,9 @@ bills:
   last_action: 'August 29 hearing: Held in committee and under submission.'
   last_action_date: '2025-08-29'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB384
+  topics:
+  - Automated Decision-Making
+  - Private Sector Use
 - number: SB430
   title: 'Local agencies: automated decision systems.'
   summary: An act to add Chapter 5.7 (commencing with Section 51020) to Part 1 of
@@ -1185,6 +1227,9 @@ bills:
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
   last_action_date: '2026-02-02'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB430
+  topics:
+  - Automated Decision-Making
+  - Government Use
 - number: SB468
   title: 'High-risk artificial intelligence systems: duty to protect personal information.'
   summary: An act to add Title 1.81.28 (commencing with Section 1798.91.2) to Part
@@ -1200,6 +1245,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Returned to Secretary of Senate pursuant to Joint Rule 56.
@@ -1292,6 +1338,8 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 587, Statutes of 2025.
   last_action_date: '2025-10-10'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB524
+  topics:
+  - Government Use
 - number: SB574
   title: Attorneys, arbitrators, judicial officers, and alternative resolution providers.
   summary: An act to amend Section 6173 of, and to add Section 6068.1 to, the Business
@@ -1316,6 +1364,8 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 858, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB574
+  topics:
+  - Government Use
 - number: SB579
   title: Mental health and artificial intelligence working group.
   summary: An act to add and repeal Section 12817 to the Government Code, relating
@@ -1379,7 +1429,7 @@ bills:
   bipartisan: false
   topics:
   - Cybersecurity
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1428,7 +1478,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Child Safety
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 189, Statutes of 2026.
@@ -1507,6 +1558,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Automated Decision-Making
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 859, Statutes of 2026.
@@ -1565,6 +1617,8 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 861, Statutes of 2026.
   last_action_date: '2026-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1000
+  topics:
+  - Transparency/Oversight
 - number: SB1011
   title: 'Energy: Utility Infrastructure AI Safety, Oversight, and Workforce Protection
     Act.'
@@ -1581,7 +1635,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
-  - Oversight/Governance
+  - Transparency/Oversight
   - Energy
   stage: 2
   ended: true
@@ -1604,6 +1658,7 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 246, Statutes of 2026.
@@ -1754,6 +1809,7 @@ bills:
   topics:
   - Deepfakes
   - Healthcare
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: 'August 13 hearing: Held in committee and under submission.'
@@ -1788,7 +1844,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 6
   ended: true
   last_action: Chaptered by Secretary of State. Chapter 863, Statutes of 2026.
@@ -1833,3 +1889,6 @@ bills:
   last_action: 'May 14 hearing: Held in committee and under submission.'
   last_action_date: '2026-05-14'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB1248
+  topics:
+  - Automated Decision-Making
+  - Government Use

@@ -45,6 +45,7 @@ bills:
   bipartisan: false
   topics:
   - Energy
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Livestock, Dairy, and Poultry.
@@ -135,6 +136,10 @@ bills:
   bipartisan: true
   topics:
   - Privacy
+  - Defense
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -169,6 +174,7 @@ bills:
   topics:
   - Cybersecurity
   - Defense
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -357,7 +363,10 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Government Use
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on House Administration.
@@ -380,7 +389,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 2
   ended: true
   last_action: Placed on the Union Calendar, Calendar No. 195.
@@ -422,6 +431,8 @@ bills:
     party: D
     state: NY
     district: 10
+  topics:
+  - Transparency/Oversight
 - number: HB4223
   title: National AI Commission Act
   summary: To establish an artificial intelligence commission, and for other purposes.
@@ -442,7 +453,7 @@ bills:
   last_action_date: '2023-06-20'
   url: https://www.congress.gov/bill/118th-congress/house-bill/4223/all-info
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   cosponsor_list:
   - name: Ken Buck
     title: Representative
@@ -567,6 +578,7 @@ bills:
   bipartisan: true
   topics:
   - Labor
+  - Government Use
   stage: 1
   ended: true
   last_action: 'Ordered to be Reported in the Nature of a Substitute (Amended) by
@@ -603,6 +615,8 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
+  - Elections
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on House Administration.
@@ -671,6 +685,8 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Communications and Technology.
@@ -766,7 +782,8 @@ bills:
     D: 4
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Defense
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -836,7 +853,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   - Defense
   stage: 1
@@ -888,7 +905,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -1296,6 +1314,8 @@ bills:
   bipartisan: false
   topics:
   - Defense
+  - Automated Decision-Making
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -1357,6 +1377,10 @@ bills:
     party: R
     state: NY
     district: 21
+  topics:
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
 - number: HB5586
   title: DEEPFAKES Accountability Act
   summary: To protect national security against the threats posed by deepfake technology
@@ -1372,9 +1396,10 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
   - Defense
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Emergency Management and Technology.
@@ -1402,7 +1427,8 @@ bills:
     D: 16
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Innovation, Data, and Commerce.
@@ -1501,8 +1527,9 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Financial Services.
@@ -1576,6 +1603,7 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Conservation, Research, and Biotechnology.
@@ -1606,6 +1634,7 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Innovation, Data, and Commerce.
@@ -1711,6 +1740,8 @@ bills:
     party: D
     state: NJ
     district: 11
+  topics:
+  - Transparency/Oversight
 - number: HB6791
   title: Artificial Intelligence Literacy Act of 2023
   summary: To amend the Digital Equity Act of 2021 to facilitate artificial intelligence
@@ -1796,6 +1827,8 @@ bills:
     party: D
     state: CA
     district: 9
+  topics:
+  - Private Sector Use
 - number: HB6881
   title: AI Foundation Model Transparency Act of 2023
   summary: To direct the Federal Trade Commission to establish standards for making
@@ -1812,7 +1845,9 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Copyright
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -1856,7 +1891,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Accountability.
@@ -1900,7 +1936,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on Oversight and Accountability, and in addition
@@ -2014,7 +2051,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
   stage: 1
   ended: true
@@ -2039,6 +2076,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Deepfakes
   stage: 1
   ended: true
@@ -2105,7 +2143,7 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   stage: 1
   ended: true
@@ -2186,7 +2224,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on the Judiciary, and in addition to the
@@ -2217,8 +2257,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
+  - Government Use
   stage: 4
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2241,7 +2282,8 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on the Union Calendar, Calendar No. 740.
@@ -2300,6 +2342,7 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -2338,6 +2381,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -2432,8 +2476,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on Armed Services, and in addition to the
@@ -2458,6 +2503,8 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Automated Decision-Making
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on Education and the Workforce, and in addition
@@ -2488,7 +2535,7 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Ways and Means.
@@ -2520,8 +2567,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Innovation, Data, and Commerce.
@@ -2635,8 +2683,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Financial Services.
@@ -2682,6 +2731,9 @@ bills:
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2024-04-09'
   url: https://www.congress.gov/bill/118th-congress/house-bill/7913/all-info
+  topics:
+  - Transparency/Oversight
+  - Copyright
 - number: HB8005
   title: Child Exploitation and Artificial Intelligence Expert Commission Act of 2024
   summary: To establish the Commission of Experts on Child Exploitation and Artificial
@@ -2698,8 +2750,9 @@ bills:
     R: 10
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Child Safety
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -2930,6 +2983,9 @@ bills:
     party: R
     state: CA
     district: 40
+  topics:
+  - Defense
+  - Private Sector Use
 - number: HB8348
   title: CISA Securing AI Task Force Act
   summary: To establish in the Cybersecurity and Infrastructure Security Agency of
@@ -2947,7 +3003,7 @@ bills:
   bipartisan: false
   topics:
   - Cybersecurity
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
   stage: 1
   ended: true
@@ -2977,7 +3033,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on House Administration.
@@ -3056,6 +3114,8 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Elections
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on House Administration.
@@ -3204,6 +3264,9 @@ bills:
     party: D
     state: PA
     district: 17
+  topics:
+  - Automated Decision-Making
+  - Private Sector Use
 - number: HB8668
   title: AI Transparency in Elections Act of 2024
   summary: To amend the Federal Election Campaign Act of 1971 to provide further transparency
@@ -3232,6 +3295,11 @@ bills:
     party: D
     state: WA
     district: 2
+  topics:
+  - Transparency/Oversight
+  - Elections
+  - Government Use
+  - Private Sector Use
 - number: HB8700
   title: International Artificial Intelligence Research Partnership Act of 2024
   summary: To establish international artificial intelligence research partnerships,
@@ -3268,7 +3336,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on Oversight and Accountability, and in addition
@@ -3605,6 +3674,9 @@ bills:
     party: D
     state: PA
     district: 17
+  topics:
+  - Elections
+  - Government Use
 - number: HB8939
   title: To amend the Communications Act of 1934 to establish technical and procedural
     standards for artificial or prerecorded voice systems created through generative
@@ -3628,7 +3700,7 @@ bills:
   last_action_date: '2024-07-08'
   url: https://www.congress.gov/bill/118th-congress/house-bill/8939/all-info
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
 - number: HB8989
   title: TAKE IT DOWN Act
   summary: To require covered platforms to remove nonconsensual intimate visual depictions,
@@ -3771,6 +3843,9 @@ bills:
   last_action: Referred to the Subcommittee on Oversight, Investigations, and Accountability.
   last_action_date: '2024-07-15'
   url: https://www.congress.gov/bill/118th-congress/house-bill/9042/all-info
+  topics:
+  - Transparency/Oversight
+  - Government Use
 - number: HB9043
   title: To provide for Federal civilian agency laboratory development for testing
     and certification of artificial intelligence for civilian agency use, and for
@@ -3790,6 +3865,7 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Oversight, Investigations, and Accountability.
@@ -3818,6 +3894,8 @@ bills:
     the jurisdiction of the committee concerned.
   last_action_date: '2024-07-15'
   url: https://www.congress.gov/bill/118th-congress/house-bill/9044/all-info
+  topics:
+  - Government Use
 - number: HB9197
   title: Small Business Artificial Intelligence Advancement Act
   summary: To require the Director of the National Institute of Standards and Technology
@@ -3835,7 +3913,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -4025,7 +4104,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Financial Services.
@@ -4184,7 +4264,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 1
   ended: true
   last_action: Ordered to be Reported by Voice Vote.
@@ -4396,6 +4476,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Copyright
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -4661,6 +4742,9 @@ bills:
     party: D
     state: CA
     district: 49
+  topics:
+  - Elections
+  - Government Use
 - number: HB9671
   title: Department of Energy Artificial Intelligence Act of 2024
   summary: To provide guidance for and investment in the research and development
@@ -4708,6 +4792,8 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -4737,7 +4823,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 1
   ended: true
   last_action: Ordered to be Reported by Voice Vote.
@@ -4823,7 +4909,9 @@ bills:
     R: 5
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -4941,6 +5029,8 @@ bills:
     party: D
     state: TX
     district: 35
+  topics:
+  - Automated Decision-Making
 - number: HB10125
   title: AI Fraud Deterrence Act
   summary: To increase penalties for the commission of financial crimes using artificial
@@ -4957,7 +5047,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -4985,7 +5077,7 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Energy and Commerce.
@@ -5007,7 +5099,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Financial Services.
@@ -5050,6 +5143,9 @@ bills:
     party: D
     state: TX
     district: 9
+  topics:
+  - Transparency/Oversight
+  - Private Sector Use
 - number: HB10281
   title: Promoting United States Leadership in Standards Act of 2024
   summary: To promote United States leadership in technical standards by directing
@@ -5069,7 +5165,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Science, Space, and Technology.
@@ -5110,6 +5206,7 @@ bills:
   bipartisan: false
   topics:
   - Deepfakes
+  - Copyright
   stage: 1
   ended: true
   last_action: Referred to the House Committee on the Judiciary.
@@ -5145,6 +5242,10 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Defense
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -5227,6 +5328,7 @@ bills:
   bipartisan: true
   topics:
   - Child Safety
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -5299,7 +5401,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -5374,6 +5477,8 @@ bills:
     party: R
     state: IN
     district: 0
+  topics:
+  - Government Use
 - number: SB1596
   title: REAL Political Advertisements Act
   summary: A bill to amend the Federal Election Campaign Act of 1971 to provide further
@@ -5393,7 +5498,10 @@ bills:
     D: 4
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Government Use
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Rules and Administration.
@@ -5432,8 +5540,9 @@ bills:
     R: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Child Safety
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -5457,7 +5566,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -5519,7 +5629,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Education
   - Defense
   stage: 1
@@ -5544,7 +5654,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -5574,6 +5685,8 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -5640,7 +5753,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   - Defense
   stage: 1
@@ -5672,6 +5785,8 @@ bills:
   bipartisan: false
   topics:
   - Labor
+  - Automated Decision-Making
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Health, Education, Labor,
@@ -5745,6 +5860,7 @@ bills:
   bipartisan: true
   topics:
   - Healthcare
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Agriculture, Nutrition,
@@ -5793,6 +5909,8 @@ bills:
     party: R
     state: ME
     district: 0
+  topics:
+  - Transparency/Oversight
 - number: SB2714
   title: CREATE AI Act of 2024
   summary: A bill to establish the National Artificial Intelligence Research Resource,
@@ -5850,6 +5968,8 @@ bills:
     Transportation.
   last_action_date: '2023-09-12'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/2765/all-info
+  topics:
+  - Transparency/Oversight
 - number: SB2770
   title: Protect Elections from Deceptive AI Act
   summary: A bill to prohibit the distribution of materially deceptive AI-generated
@@ -5868,6 +5988,8 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Elections
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -5916,7 +6038,8 @@ bills:
     D: 12
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -5998,7 +6121,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
   stage: 1
   ended: true
@@ -6030,8 +6153,9 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -6076,7 +6200,7 @@ bills:
     R: 3
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6126,7 +6250,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Homeland Security and Governmental
@@ -6155,7 +6280,7 @@ bills:
     R: 4
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6255,6 +6380,8 @@ bills:
     party: D
     state: OR
     district: 0
+  topics:
+  - Automated Decision-Making
 - number: SB3504
   title: Digital Defense Content Provenance Act of 2023
   summary: A bill to establish a course of education and pilot program on authentication
@@ -6271,6 +6398,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Education
   - Defense
   stage: 1
@@ -6295,7 +6423,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
@@ -6325,7 +6454,10 @@ bills:
     D: 7
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Government Use
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on the Judiciary.
@@ -6435,6 +6567,9 @@ bills:
     party: D
     state: CT
     district: 0
+  topics:
+  - Automated Decision-Making
+  - Private Sector Use
 - number: SB3696
   title: DEFIANCE Act of 2024
   summary: A bill to improve rights to relief for individuals affected by non-consensual
@@ -6453,6 +6588,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Government Use
   stage: 3
   ended: true
   last_action: Held at the desk.
@@ -6518,7 +6654,7 @@ bills:
     D: 7
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   stage: 1
   ended: true
@@ -6579,7 +6715,7 @@ bills:
   topics:
   - Cybersecurity
   - Labor
-  - Oversight/Governance
+  - Transparency/Oversight
   - Education
   stage: 1
   ended: true
@@ -6612,7 +6748,7 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6666,6 +6802,11 @@ bills:
     party: R
     state: AK
     district: 0
+  topics:
+  - Transparency/Oversight
+  - Elections
+  - Government Use
+  - Private Sector Use
 - number: SB3888
   title: TAME Extreme Weather Act
   summary: A bill to mandate the use of artificial intelligence by Federal agencies
@@ -6702,6 +6843,8 @@ bills:
     party: D
     state: VT
     district: 0
+  topics:
+  - Government Use
 - number: SB3897
   title: Preparing Election Administrators for AI Act
   summary: A bill to require the Election Assistance Commission to develop voluntary
@@ -6719,7 +6862,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6752,7 +6897,8 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -6784,7 +6930,8 @@ bills:
     I: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -6988,6 +7135,8 @@ bills:
     party: D
     state: NY
     district: 0
+  topics:
+  - Private Sector Use
 - number: SB4495
   title: PREPARED for AI Act
   summary: A bill to enable safe, responsible, and agile procurement, development,
@@ -7015,6 +7164,8 @@ bills:
     party: R
     state: NC
     district: 0
+  topics:
+  - Government Use
 - number: SB4569
   title: TAKE IT DOWN Act
   summary: A bill to require covered platforms to remove nonconsensual intimate visual
@@ -7153,7 +7304,9 @@ bills:
     R: 4
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -7195,6 +7348,7 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Elections
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -7227,6 +7381,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Education
   - Defense
   stage: 1
@@ -7306,6 +7461,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Deepfakes
   stage: 1
   ended: true
@@ -7340,7 +7496,9 @@ bills:
     D: 5
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Rules and Administration.
@@ -7410,7 +7568,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -7441,6 +7599,8 @@ bills:
   bipartisan: true
   topics:
   - Education
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -7469,7 +7629,9 @@ bills:
     R: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Elections
+  - Private Sector Use
   stage: 2
   ended: true
   last_action: Read the second time. Placed on Senate Legislative Calendar under General
@@ -7529,7 +7691,8 @@ bills:
     R: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -7569,6 +7732,7 @@ bills:
   bipartisan: true
   topics:
   - Deepfakes
+  - Copyright
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on the Judiciary.
@@ -7643,7 +7807,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -7688,6 +7853,8 @@ bills:
     party: R
     state: WY
     district: 0
+  topics:
+  - Government Use
 - number: SB5031
   title: Workforce of the Future Act of 2024
   summary: A bill to promote a 21st century artificial intelligence workforce and
@@ -7780,7 +7947,8 @@ bills:
   bipartisan: true
   topics:
   - Liability
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -7819,6 +7987,8 @@ bills:
     party: D
     state: HI
     district: 0
+  topics:
+  - Automated Decision-Making
 - number: SB5222
   title: MedShield Act of 2024
   summary: A bill to require the Secretary of Health and Human Services to implement
@@ -7863,7 +8033,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
   stage: 1
   ended: true
@@ -7890,6 +8060,9 @@ bills:
   last_action: Read twice and referred to the Committee on the Judiciary.
   last_action_date: '2024-11-21'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/5379/all-info
+  topics:
+  - Transparency/Oversight
+  - Copyright
 - number: SB5436
   title: Protecting AI and Cloud Competition in Defense Act of 2024
   summary: A bill to provide for certain requirements relating to cloud, data infrastructure,
@@ -7916,6 +8089,9 @@ bills:
     party: R
     state: MO
     district: 0
+  topics:
+  - Defense
+  - Government Use
 - number: SB5539
   title: A bill to require systematic review of artificial intelligence systems before
     deployment by the Federal Government, and for other purposes.
@@ -7967,7 +8143,7 @@ bills:
   last_action_date: '2024-12-19'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/5616/all-info
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   cosponsor_list:
   - name: Jack Reed
     title: Senator
@@ -8008,7 +8184,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Finance.

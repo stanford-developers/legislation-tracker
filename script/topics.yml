@@ -97,7 +97,7 @@ Personhood:
   - personhood
   - legal (person|status|personality)
 
-Oversight/Governance:
+Transparency/Oversight:
   - oversight
   - governance
   - regulat
@@ -110,8 +110,18 @@ Oversight/Governance:
   - accountab
   - \baudit
   - (impact|risk) assessment
+  - risk management
   - safety review
   - large developers?
+  - transparen
+  - disclos
+  - \blabel
+  - watermark
+  - provenance
+  - content (credentials|origin|authenticity)
+  - incident report
+  - kill switch
+  - (AI|artificial intelligence) (security|incidents?)
 
 RSI:
   - recursive(ly)? self-improv
@@ -143,6 +153,8 @@ Deepfakes:
   - impersonat
   - NO FAKES
   - intimate (image|visual|depiction)
+  - sexually explicit
+  - spot the fakes
 
 Child Safety:
   - \bminors?\b
@@ -154,6 +166,9 @@ Child Safety:
   - obscene matter
   - age (verification|assurance)
   - parental (consent|controls?)
+  - chat ?bots?
+  - companion
+  - conversational AI
 
 Healthcare:
   - health(?! and safety code)
@@ -206,3 +221,82 @@ Defense:
   - \bNDAA\b
   - autonomous weapons?
   - weapons? systems?
+  - (Secretary|Department) of Defense
+  - in defense\b
+  - Director of National Intelligence
+  - \bChina\b
+  - Chinese
+  - \bCCP\b
+  - foreign adversar
+  - adversarial (AI|artificial intelligence|nations?|countries)
+  - countries of concern
+
+Automated Decision-Making:
+  - automated decision
+  - \balgorithm
+  - consequential decisions?
+  - high-risk
+  - \bbias
+  - discriminat
+  - civil rights
+  - profiling
+
+Elections:
+  - election(?!s code)
+  - campaign
+  - political (ads?|advertis|communications?|emails?)
+  - Political Reform Act
+  - \bvot(e|er|ers|ing)\b
+  - ballot
+
+Copyright:
+  - copyright
+  - fair use
+  - intellectual property
+  - title 17
+  - training data
+  - \bpatents?\b
+  - trademark
+
+Government Use:
+  - (state|federal|local|civilian|executive) agenc
+  - government(al)? (use|operations|services|entit|efficiency)
+  - procurement
+  - acquisitions?
+  - state contracts
+  - public (sector|services?|benefits|employees?|contracts|communications)
+  - Office of Management and Budget
+  - Department of Technology
+  - chief (AI|artificial intelligence) officer
+  - Attorney General
+  - law enforcement
+  - \bpolice
+  - \bcourts?\b
+  - judicial
+  - State Bar
+  - arbitrat
+  - Customs and Border Protection
+
+Private Sector Use:
+  - private sector
+  - businesses
+  - small business
+  - Main Street
+  - employers?
+  - compan(y|ies)
+  - commercial
+  - consumers?
+  - insur(er|ance)(?! code)
+  - financ(e|ial)
+  - \bbank
+  - \bcredit
+  - advertis
+  - pric(e|es|ing)\b
+  - price-(fixing|setting)
+  - retail
+  - grocer
+  - \brental
+  - landlord
+  - housing
+  - \bfarm
+  - agricultur

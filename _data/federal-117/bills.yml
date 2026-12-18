@@ -211,6 +211,8 @@ bills:
     party: D
     state: CA
     district: 44
+  topics:
+  - Automated Decision-Making
 - number: HB2438
   title: Justice in Forensic Algorithms Act of 2021
   summary: To prohibit the use of trade secrets privileges to prevent defense access
@@ -228,7 +230,9 @@ bills:
     D: 2
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
@@ -260,7 +264,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -290,6 +295,8 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -369,7 +376,8 @@ bills:
     D: 2
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 3
   ended: true
   last_action: Received in the Senate and Read twice and referred to the Committee
@@ -464,6 +472,8 @@ bills:
   last_action: Referred to the House Committee on Oversight and Reform.
   last_action_date: '2021-07-16'
   url: https://www.congress.gov/bill/117th-congress/house-bill/4468/all-info
+  topics:
+  - Government Use
 - number: HB4469
   title: AI in Counterterrorism Oversight Enhancement Act
   summary: To amend the Intelligence Reform and Terrorism Prevention Act of 2004 to
@@ -483,7 +493,7 @@ bills:
   bipartisan: true
   topics:
   - Privacy
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
   stage: 1
   ended: true
@@ -524,6 +534,9 @@ bills:
   topics:
   - Cybersecurity
   - Labor
+  - Transparency/Oversight
+  - Defense
+  - Private Sector Use
   stage: 4
   ended: true
   last_action: Message on Senate action sent to the House.
@@ -1053,7 +1066,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Defense
   stage: 1
   ended: true
@@ -1187,6 +1200,9 @@ bills:
     party: D
     state: MA
     district: 3
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
 - number: HB6553
   title: AI JOBS Act of 2022
   summary: To promote a 21st century artificial intelligence workforce.
@@ -1244,7 +1260,8 @@ bills:
     D: 40
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Referred to the Subcommittee on Consumer Protection and Commerce.
@@ -1462,7 +1479,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Oversight and Reform.
@@ -1492,6 +1510,7 @@ bills:
   bipartisan: true
   topics:
   - Labor
+  - Government Use
   stage: 1
   ended: true
   last_action: Ordered to be Reported (Amended) by Voice Vote.
@@ -1523,9 +1542,11 @@ bills:
   - Catastrophic Risk
   - Cybersecurity
   - Privacy
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   - Defense
+  - Government Use
+  - Private Sector Use
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-263.'
@@ -1567,6 +1588,7 @@ bills:
   topics:
   - Cybersecurity
   - Defense
+  - Government Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Armed Services.
@@ -1595,9 +1617,10 @@ bills:
   bipartisan: false
   topics:
   - Labor
-  - Oversight/Governance
+  - Transparency/Oversight
   - Healthcare
   - Defense
+  - Private Sector Use
   stage: 4
   ended: true
   last_action: 'Measure laid before Senate by unanimous consent. (consideration: CR
@@ -1807,6 +1830,10 @@ bills:
     party: R
     state: IA
     district: 4
+  topics:
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
 - number: HB9508
   title: ANTI-SOCIAL CCP Act
   summary: To protect Americans from the threat posed by certain foreign adversaries
@@ -1826,6 +1853,10 @@ bills:
   bipartisan: true
   topics:
   - Privacy
+  - Defense
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the House Committee on Foreign Affairs.
@@ -1852,6 +1883,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
+  - Transparency/Oversight
   - Deepfakes
   stage: 1
   ended: true
@@ -1874,6 +1906,7 @@ bills:
   bipartisan: false
   topics:
   - Energy
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Referred to the Committee on Agriculture, and in addition to the Committees
@@ -1939,6 +1972,8 @@ bills:
     party: R
     state: OH
     district: 0
+  topics:
+  - Government Use
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
@@ -1957,7 +1992,9 @@ bills:
     R: 1
   bipartisan: true
   topics:
+  - Transparency/Oversight
   - Defense
+  - Government Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2014,6 +2051,8 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2099,6 +2138,9 @@ bills:
     party: R
     state: WY
     district: 0
+  topics:
+  - Transparency/Oversight
+  - Automated Decision-Making
 - number: SB2120
   title: United States–Israel Artificial Intelligence Center Act
   summary: A bill to establish the United States-Israel Artificial Intelligence Center
@@ -2178,6 +2220,7 @@ bills:
   bipartisan: true
   topics:
   - Labor
+  - Government Use
   stage: 6
   ended: true
   last_action: 'Became Public Law No: 117-207.'
@@ -2205,7 +2248,7 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   - Deepfakes
   stage: 2
   ended: true
@@ -2257,6 +2300,7 @@ bills:
   bipartisan: false
   topics:
   - Defense
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Armed Services.
@@ -2294,6 +2338,8 @@ bills:
     party: D
     state: AZ
     district: 0
+  topics:
+  - Automated Decision-Making
 - number: SB3035
   title: GOOD AI Act of 2021
   summary: A bill to establish the Artificial Intelligence Hygiene Working Group,
@@ -2310,7 +2356,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Government Use
   stage: 2
   ended: true
   last_action: Placed on Senate Legislative Calendar under General Orders. Calendar
@@ -2368,7 +2415,8 @@ bills:
     D: 10
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2438,7 +2486,8 @@ bills:
     R: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Automated Decision-Making
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Commerce, Science, and
@@ -2472,7 +2521,8 @@ bills:
     D: 1
   bipartisan: true
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -2657,6 +2707,10 @@ bills:
     party: R
     state: ND
     district: 0
+  topics:
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
 - number: SB5245
   title: ANTI-SOCIAL CCP Act
   summary: A bill to protect Americans from the threat posed by certain foreign adversaries
@@ -2675,6 +2729,10 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Defense
+  - Automated Decision-Making
+  - Elections
+  - Private Sector Use
   stage: 1
   ended: true
   last_action: Read twice and referred to the Committee on Banking, Housing, and Urban
@@ -2701,3 +2759,5 @@ bills:
     Transportation.
   last_action_date: '2022-12-21'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/5351/all-info
+  topics:
+  - Automated Decision-Making

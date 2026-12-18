@@ -33,7 +33,7 @@ bills:
     D: 3
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -72,7 +72,7 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -93,6 +93,7 @@ bills:
   bipartisan: false
   topics:
   - Liability
+  - Government Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 7.
@@ -230,6 +231,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 11.
@@ -253,6 +255,9 @@ bills:
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
+  topics:
+  - Automated Decision-Making
+  - Government Use
 - number: AB98
   title: 'Financial institutions: artificial intelligence.'
   summary: An act relating to financial institutions.
@@ -270,6 +275,8 @@ bills:
   last_action: From printer. May be heard in committee January 16.
   last_action_date: '2026-12-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
+  topics:
+  - Private Sector Use
 - number: ACA1
   title: 'State government: legislation: artificial intelligence.'
   summary: A resolution to propose to the people of the State of California an amendment
@@ -349,6 +356,8 @@ bills:
   bipartisan: false
   topics:
   - Catastrophic Risk
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -369,7 +378,7 @@ bills:
   bipartisan: false
   topics:
   - IVOs
-  - Oversight/Governance
+  - Transparency/Oversight
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -390,7 +399,8 @@ bills:
     D: 1
   bipartisan: false
   topics:
-  - Oversight/Governance
+  - Transparency/Oversight
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
@@ -497,6 +507,7 @@ bills:
   bipartisan: false
   topics:
   - Privacy
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
