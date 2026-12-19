@@ -4,7 +4,7 @@
 session: 2027-2028 Regular Session
 years: 2027–2028
 session_ended: false
-fetched: '2026-12-18'
+fetched: '2026-12-19'
 bills:
 - number: AB1
   title: AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.
@@ -248,14 +248,14 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Government Use
+  - Automated Decision-Making
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
-  topics:
-  - Government Use
-  - Automated Decision-Making
 - number: AB98
   title: 'Financial institutions: artificial intelligence.'
   summary: An act relating to financial institutions.
@@ -268,13 +268,13 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Private Sector Use
   stage: 0
   ended: false
   last_action: From printer. May be heard in committee January 16.
   last_action_date: '2026-12-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
-  topics:
-  - Private Sector Use
 - number: ACA1
   title: 'State government: legislation: artificial intelligence.'
   summary: A resolution to propose to the people of the State of California an amendment
@@ -329,13 +329,13 @@ bills:
   parties:
     D: 1
   bipartisan: false
+  topics:
+  - Agentic AI
   stage: 0
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB8
-  topics:
-  - Agentic AI
 - number: SB11
   title: 'Transparency in Frontier Artificial Intelligence Act: frontier artificial
     intelligence developers: moratorium: research and development tax credits.'
@@ -536,6 +536,6 @@ bills:
   - Data Centers
   stage: 0
   ended: false
-  last_action: Introduced. To Com. on RLS. for assignment. To print.
-  last_action_date: '2026-12-17'
+  last_action: From printer. May be acted upon on or after January 17.
+  last_action_date: '2026-12-18'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB42
