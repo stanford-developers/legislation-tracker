@@ -44,8 +44,15 @@
 
   <div class="leg-table-head">
     <h2 class="leg-table-title" id="leg-table-title">All {{ data.bills.size }} bills</h2>
-    <button type="button" class="leg-clear" id="leg-clear" hidden>Show all bills</button>
+    <div class="leg-table-tools">
+      <button type="button" class="leg-clear" id="leg-clear" hidden>Show all bills</button>
+      <label class="leg-search" id="leg-search-wrap" hidden>
+        <span class="visually-hidden">Search bills</span>
+        <input type="search" id="leg-search" placeholder="Bill number, title or sponsor" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
   </div>
+  <p class="leg-no-match" id="leg-no-match" role="status" hidden></p>
   <div class="leg-table-wrap">
     <table class="leg-table">
       <thead>
@@ -54,7 +61,7 @@
       <tbody id="leg-rows">
         {%- for bill in data.bills %}
         <tr data-number="{{ bill.number }}" data-date="{{ bill.last_action_date }}">
-          <td class="leg-num"><a href="{{ bill.url }}" target="_blank" rel="noopener">{{ bill.number }}</a></td>
+          <td class="leg-num"><a href="{{ bill.url }}" target="_blank" rel="noopener">{% include bill-number.html number=bill.number group=include.group %}</a></td>
           <td>{{ bill.title | escape }}
             {%- if bill.includes %}<span class="leg-includes">Includes the {{ bill.includes | join: ", the " | escape }}</span>{% endif %}
             {%- for a in bill.authors %}
@@ -81,7 +88,7 @@
             {%- for s in site.data.signers[include.group] %}{% if bill.last_action_date >= s.from and bill.last_action_date < s.to %}{% assign signer = s %}{% endif %}{% endfor %}
             {%- if signer %}<img class="leg-sig" src="{{ '/assets/signatures/' | append: signer.image | relative_url }}" alt="Signed by {{ signer.name }}" title="{{ signer.name }}" width="88" height="40" loading="lazy">{% endif %}
             {%- endif %}</td>
-          <td class="leg-last">{{ bill.last_action | escape }}{% if bill.last_action_date %}<span class="leg-date">{{ bill.last_action_date | date: "%b %-d, %Y" }}</span>{% endif %}</td>
+          <td class="leg-last"><span class="leg-action">{{ bill.last_action | escape }}</span>{% if bill.last_action_date %}<span class="leg-date">{{ bill.last_action_date | date: "%b %-d, %Y" }}</span>{% endif %}</td>
         </tr>
         {%- endfor %}
       </tbody>

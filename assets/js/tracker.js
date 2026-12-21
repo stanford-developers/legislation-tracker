@@ -22,6 +22,9 @@
  * them). Choosing topics, or bipartisan or one-party bills, redraws the
  * diagram for those bills alone.
  *
+ * Above the table, a search box narrows the rows (not the diagram) to bills
+ * whose number, title or sponsors match. Long last actions fold to two lines.
+ *
  * Colors come from CSS classes, so the light/dark toggle restyles the chart
  * without a redraw.
  */
@@ -500,6 +503,93 @@
     r.children[2].appendChild(copy);
   });
 
+  /* ---------- Search ---------- */
+
+  // Lowercase, accents off, punctuation to spaces: "H.R. 633" -> "h r 633".
+  function norm(str) {
+    return String(str || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function compact(str) { return norm(str).replace(/ /g, ""); }
+
+  // Each row's searchable text: both forms of its number, its title, the acts
+  // it includes, and every sponsor's name.
+  var haystack = {}, numbers = {};
+  rows.forEach(function (r) {
+    var key = r.getAttribute("data-number");
+    var b = byNumber[key] || {};
+    var shown = r.children[0].textContent;
+    var names = (b.authors || []).concat(b.cosponsor_list || []).map(function (a) { return a.name; });
+    haystack[key] = " " + norm([shown, key, b.title].concat(b.includes || [], names).join(" ")) + " ";
+    numbers[key] = [compact(shown), compact(key)];
+  });
+
+  var searchWrap = document.getElementById("leg-search-wrap");
+  var searchBox = document.getElementById("leg-search");
+  var noMatch = document.getElementById("leg-no-match");
+  var query = "";
+  if (searchBox) {
+    searchWrap.hidden = false;
+    searchBox.addEventListener("input", function () {
+      query = searchBox.value.trim();
+      filterRows();
+    });
+  }
+
+  // A query shaped like a bill number ("H.R. 633", "ab316") matches the
+  // numbers it starts, and nothing else; bare digits ("633") match the digits
+  // of a number. Otherwise every word of the query must start a word of the
+  // row's text ("take it down", "schweik").
+  function matchesSearch(r) {
+    if (!query) return true;
+    var key = r.getAttribute("data-number");
+    var q = compact(query);
+    if (/^[a-z]+[0-9]+$/.test(q)) {
+      return numbers[key].some(function (n) { return n.indexOf(q) === 0; });
+    }
+    if (/^[0-9]+$/.test(q) && numbers[key].some(function (n) { return n.replace(/^[a-z]+/, "").indexOf(q) === 0; })) {
+      return true;
+    }
+    var words = norm(query).split(" ").filter(Boolean);
+    return words.length > 0 && words.every(function (w) { return haystack[key].indexOf(" " + w) !== -1; });
+  }
+
+  /* ---------- Last actions, folded to two lines ---------- */
+
+  // CSS clamps each last action to two lines once this runs; a "More"
+  // button appears only beside the ones that were cut short.
+  var table = document.querySelector(".leg-table");
+  if (table) table.classList.add("leg-clamp");
+  var actions = rows.map(function (r) {
+    var span = r.querySelector(".leg-action");
+    if (!span) return null;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "leg-more-action";
+    btn.textContent = "More";
+    btn.setAttribute("aria-expanded", "false");
+    btn.hidden = true;
+    btn.addEventListener("click", function () {
+      var open = span.classList.toggle("is-open");
+      btn.textContent = open ? "Less" : "More";
+      btn.setAttribute("aria-expanded", String(open));
+    });
+    span.insertAdjacentElement("afterend", btn);
+    return { row: r, span: span, btn: btn };
+  }).filter(Boolean);
+
+  // Measure first, then show or hide, so the page lays out once. Rows out of
+  // view (hidden, or the phone cards, which leave the column out) keep their
+  // button as it was until they can be measured.
+  function fitActions() {
+    var cut = actions.map(function (a) {
+      if (a.span.classList.contains("is-open")) return true;
+      if (a.row.hidden || !a.span.clientHeight) return null;
+      return a.span.scrollHeight > a.span.clientHeight + 1;
+    });
+    actions.forEach(function (a, i) { if (cut[i] !== null) a.btn.hidden = !cut[i]; });
+  }
+
   /* ---------- Topic filter ---------- */
 
   var topicBar = document.getElementById("leg-topic-bar");
@@ -629,21 +719,44 @@
 
   function pct(n, d) { return Math.round(100 * n / d) + "%"; }
 
-  // How many of the bills in view (the chosen topic, or all) had sponsors
-  // from both parties, and how that changes among bills that got somewhere.
+  // How many of the bills in view (the chosen topic, or all) became law,
+  // "29 of 63 bills (46%) became law." An ongoing
+  // session says so: "has become law so far".
+  function outcomeLine(pool) {
+    var n = pool.length;
+    var signed = pool.filter(function (b) { return b.stage === 6; }).length;
+    var done = !!data.session_ended;
+    var tagged = chosen.length ? " tagged " + topicPhrase() : "";
+    var line;
+    if (n === 1) {
+      line = "The only bill" + tagged + (signed
+        ? (done ? " became law" : " has become law")
+        : (done ? " did not become law" : " has not become law yet"));
+    } else if (!signed) {
+      line = "None of the " + plural(n) + tagged + (done ? " became law" : " has become law yet");
+    } else {
+      var share = Math.round(100 * signed / n);
+      line = signed + " of " + plural(n) + tagged + (share >= 1 ? " (" + share + "%)" : "") +
+        (done ? " became law" : (signed === 1 ? " has" : " have") + " become law so far");
+    }
+    return line + ".";
+  }
+
+  // Then how many had sponsors from both parties, and how that changes among
+  // bills that got somewhere.
   function renderBipartisan() {
-    if (!bipLine || !hasParties) return;
+    if (!bipLine) return;
     var pool = allBills.filter(matchesTopic);
     if (!pool.length) {
       bipLine.textContent = "No bills have all of these topics. Choose \u201cAny of these\u201d to see bills with at least one.";
       bipLine.hidden = false;
       return;
     }
-    var both = pool.filter(bipartisan).length;
+    var parts = [outcomeLine(pool)];
+    var both = hasParties ? pool.filter(bipartisan).length : 0;
     var moved = pool.filter(function (b) { return b.stage >= 3; });
     var movedBoth = moved.filter(bipartisan).length;
     // Only what happened: no sentence for a count of zero.
-    var parts = [];
     if (both) {
       parts.push(both + " of " + plural(pool.length) + (chosen.length ? " tagged " + topicPhrase() : "") +
         " (" + pct(both, pool.length) + ") had sponsors from both parties.");
@@ -654,16 +767,11 @@
       }
     }
     // One sentence per line, so a statistic never breaks across two lines
-    // mid-phrase; "Session ongoing." rides on the end of the last one.
-    if (!data.session_ended) {
-      if (parts.length) parts[parts.length - 1] += " Session ongoing.";
-      else parts.push("Session ongoing.");
-    }
-    if (!parts.length) { bipLine.hidden = true; return; }
+    // mid-phrase; the first, what became law, leads in larger type.
     bipLine.textContent = "";
-    parts.forEach(function (p) {
+    parts.forEach(function (p, i) {
       var span = document.createElement("span");
-      span.className = "leg-bip-line";
+      span.className = "leg-bip-line" + (i === 0 ? " leg-bip-lead" : "");
       span.textContent = p;
       bipLine.appendChild(span);
     });
@@ -700,7 +808,7 @@
     var shown = 0;
     rows.forEach(function (r) {
       var b = byNumber[r.getAttribute("data-number")];
-      var show = matchesTopic(b) && matchesSponsors(b) && (!selected || selected.test(b));
+      var show = matchesTopic(b) && matchesSponsors(b) && (!selected || selected.test(b)) && matchesSearch(r);
       r.hidden = !show;
       if (show) shown++;
     });
@@ -708,8 +816,17 @@
     if (chosen.length) parts.push(topicPhrase());
     if (sponsors) parts.push(sponsors === "both" ? "Bipartisan" : "One party");
     if (selected) parts.push(selected.name);
+    if (query) parts.push("\u201c" + query + "\u201d");
     title.textContent = parts.length ? parts.join(", ") + ": " + plural(shown) : allTitle;
     clear.hidden = !selected;
+    if (noMatch) {
+      noMatch.hidden = !(query && !shown);
+      if (query && !shown) {
+        noMatch.textContent = "No bills match \u201c" + query + "\u201d." +
+          (parts.length > 1 ? " The search looks only at the bills the filters above leave in view." : "");
+      }
+    }
+    fitActions();
   }
 
   function markSelection() {
@@ -729,10 +846,12 @@
   draw();
   renderTopics();
   renderBipartisan();
+  fitActions();
   // Text widths change once the web font arrives.
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { draw(); fitActions(); });
   var last = chart.clientWidth;
   window.addEventListener("resize", function () {
+    fitActions();
     if (chart.clientWidth !== last) {
       last = chart.clientWidth;
       draw();

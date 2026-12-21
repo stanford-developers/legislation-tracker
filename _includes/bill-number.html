@@ -1,0 +1,27 @@
+{%- comment -%}
+  A bill number as the legislature itself writes it, from LegiScan's compact
+  form: federal HB193 is H.R. 193 and SB12 is S. 12; California AB316 is
+  AB 316. The compact form stays the key everywhere else (data-number, the
+  hand-kept topics.yml).
+
+    {% include bill-number.html number=bill.number group="federal" %}
+{%- endcomment -%}
+{%- assign n = include.number | append: "" -%}
+{%- if include.group == "federal" -%}
+  {%- assign prefixes = "HCR:H.Con.Res. |SCR:S.Con.Res. |HJR:H.J.Res. |SJR:S.J.Res. |HB:H.R. |SB:S. |HR:H.Res. |SR:S.Res. " | split: "|" -%}
+{%- else -%}
+  {%- assign prefixes = "ACA:ACA |SCA:SCA |ACR:ACR |SCR:SCR |AJR:AJR |SJR:SJR |AB:AB |SB:SB |HR:HR |SR:SR " | split: "|" -%}
+{%- endif -%}
+{%- assign out = n -%}
+{%- for p in prefixes -%}
+  {%- assign pair = p | split: ":" -%}
+  {%- assign len = pair[0].size -%}
+  {%- assign head = n | slice: 0, len -%}
+  {%- assign next = n | slice: len, 1 -%}
+  {%- if head == pair[0] and next != "" and "0123456789" contains next -%}
+    {%- assign rest = n | slice: len, 20 -%}
+    {%- assign out = pair[1] | append: rest -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- out -}}
