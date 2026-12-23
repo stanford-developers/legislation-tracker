@@ -101,12 +101,15 @@ layout: default
     <article class="bill-main">
       {%- comment %}
         The official summary, whole and verbatim, a paragraph at a time.
-        California's digests are plain text; a CRS summary keeps its
-        paragraphs the same way (script/update.rb strips its HTML).
+        Paragraphs are separated by blank lines; a block of lines starting
+        "- " is a CRS summary's bulleted list (see plain_text in
+        script/update.rb).
       {% endcomment %}
       {%- if official.text and official.text != "" %}
       {%- capture nl2 %}
 
+{% endcapture -%}
+      {%- capture nl1 %}
 {% endcapture -%}
       {%- assign paras = official.text | split: nl2 -%}
       {%- if page.group == "federal" -%}
@@ -119,7 +122,16 @@ layout: default
         <h2 class="gist-title" id="gist-title">{{ summary_name }}</h2>
         <blockquote class="gist-quote" cite="{{ summary_url }}">
           {%- for p in paras %}{% assign t = p | strip %}{% if t != "" %}
+          {%- assign dash = t | slice: 0, 2 %}
+          {%- if dash == "- " %}
+          <ul>
+            {%- assign items = t | split: nl1 %}{% for item in items %}
+            <li>{{ item | strip | remove_first: "- " | escape }}</li>
+            {%- endfor %}
+          </ul>
+          {%- else %}
           <p>{{ t | escape }}</p>
+          {%- endif %}
           {%- endif %}{% endfor %}
         </blockquote>
         <figcaption class="gist-cite">

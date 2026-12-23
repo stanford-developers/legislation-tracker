@@ -286,10 +286,22 @@ def save_summaries(name, summaries)
   File.write(summary_path(name), header + sorted.to_yaml(line_width: -1))
 end
 
+# A CRS summary's HTML as plain text: a blank line between paragraphs, and a
+# bulleted list kept as one block, each item on its own line after "- " (the
+# bill page draws that block as a list).
 def plain_text(html)
-  paragraphs = html.to_s.scan(%r{<p\b[^>]*>(.*?)</p>}m).map(&:first)
-  paragraphs = [html.to_s] if paragraphs.empty?
-  paragraphs.map { |p| CGI.unescapeHTML(p.gsub(/<[^>]+>/, " ").gsub("&nbsp;", " ")).gsub(/[[:space:]]+/, " ").strip }.reject(&:empty?).join("\n\n")
+  # Inline tags (bold, links) vanish; any other tag is a word break.
+  clean = lambda do |t|
+    t = t.gsub(%r{</?(?:b|i|em|strong|a|span|u|sup|sub)\b[^>]*>}i, "").gsub(/<[^>]+>/, " ").gsub("&nbsp;", " ")
+    CGI.unescapeHTML(t).gsub(/[[:space:]]+/, " ").strip
+  end
+  blocks = html.to_s.scan(%r{<p\b[^>]*>(.*?)</p>|<ul\b[^>]*>(.*?)</ul>}m).map do |para, list|
+    next clean.(para) if para
+
+    list.scan(%r{<li\b[^>]*>(.*?)</li>}m).map { |(item)| clean.(item) }.reject(&:empty?).map { |item| "- #{item}" }.join("\n")
+  end
+  blocks = [clean.(html.to_s)] if blocks.empty?
+  blocks.reject(&:empty?).join("\n\n")
 end
 
 def recheck?(entry)

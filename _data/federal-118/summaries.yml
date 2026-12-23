@@ -1,10 +1,11 @@
-# Official summaries of the federal-118 bills, whose keywords tag a bill its
-# title and summary leave with no topic. Fetched by script/update.rb (see
-# "Official summaries" there); don't edit by hand.
+# Official summaries of the federal-118 bills, quoted whole on each bill's page,
+# and whose keywords tag a bill its title and summary leave with no topic.
+# Fetched by script/update.rb (see "Official summaries" there); don't edit
+# by hand.
 ---
 HB206:
   hash: 5b1725be0f1c4b92a794028b22b28496
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-01-09'
@@ -16,7 +17,7 @@ HB206:
     Currently, certain drugs may be dispensed only upon a prescription provided by a practitioner licensed by law to administer the drug. Under this bill, an AI or machine learning technology may qualify as such a prescribing practitioner if the technology is (1) authorized by state law to prescribe the drug involved; and (2) approved, cleared, or authorized under certain federal provisions pertaining to medical devices and products.
 HB598:
   hash: ba4d748478b75e4ad71aafcbc5247497
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-01-27'
@@ -24,6 +25,10 @@ HB598:
     Earth Act to Stop Climate Pollution by 2030
 
     This bill addresses climate change by establishing requirements concerning renewable energy, zero emission vehicles, regenerative agriculture, and tax incentives related to climate transition costs. Specifically, the bill requires that by 2030, 100% of
+
+    - electricity sold by certain retail electric suppliers must be from renewable energy resources (e.g., wind energy);
+    - new motor vehicles (e.g., certain cars and trucks) sold by manufacturers must be zero emission vehicles;
+    - land and livestock managed by certain publicly-traded corporations must be managed with regenerative agricultural practices.
 
     The Department of Energy (DOE), the Department of Transportation, and the Department of Agriculture (USDA) must create grants to pay up to 50% of the costs of meeting those requirements.
 
@@ -34,7 +39,7 @@ HB598:
     The bill also provides tax incentives for electric suppliers, vehicle manufacturers, and such corporations to meet the requirements established by this bill by allowing them to double certain tax deductions for qualified capital climate transitions costs.
 HB1081:
   hash: aed70cf8c3623da4206bd942c83944ed
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-02-17'
@@ -48,9 +53,14 @@ HB1081:
     These sanctions shall also apply to larger social media companies involved with countries or persons (entities or individuals) of concern, generally defined as any foreign government or person engaged in activities adverse to U.S. security and safety and includes specific countries such as China, Russia, and North Korea. For the purposes of this bill, a person of concern also includes private companies and individuals domiciled in a country of concern and subject to the substantial influence of the government.
 
     Specifically, in addition to TikTok and ByteDance, the sanctions shall apply to any social media company
+
+    - that is based in or organized under the laws of a country of concern;
+    - where a country or person of concern owns 20% of its outstanding voting stock or shares;
+    - that uses software or algorithms controlled by a country or person of concern, including through export controls; or
+    - where a country or person of concern has substantial influence over the company's data sharing or content moderation practices.
 HB1718:
   hash: 1717b89c5511a87840e734e6fb707f4c
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-03-22'
@@ -60,7 +70,7 @@ HB1718:
     This bill modifies Department of Defense policy related to its enterprise-wide procurement of cyber data products and services, including by providing for the use of artificial intelligence-based endpoint security that prevents cyber-attacks and does not require constant internet connectivity to function.
 HB2894:
   hash: 18afd9cce1913b49fb9fdea1c8e2bd9a
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-04-26'
@@ -70,7 +80,7 @@ HB2894:
     This bill prohibits the use of federal funds for an autonomous weapons system that is not subject to meaningful human control to launch a nuclear weapon or to select or engage targets for the purposes of launching a nuclear weapon. With respect to an autonomous weapons system, meaningful human control means human control of the (1) selection and engagement of targets, and (2) time, location, and manner of use.
 HB3044:
   hash: 63a492716e63db2fd8ebd4ff61baadb1
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-05-02'
@@ -86,7 +96,7 @@ HB3044:
     The bill also requires reporting to the FEC of paid internet or digital communications.
 HB3369:
   hash: 3bffe5aa9baa7a7ac68a220073dacc6b
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Reported to House
   date: '2023-10-25'
@@ -103,7 +113,7 @@ HB3831:
   checked: '2026-12-18'
 HB4223:
   hash: 714f645adb774034e163008f04ee84db
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-06-20'
@@ -121,7 +131,7 @@ HB4503:
   checked: '2026-12-18'
 HB4611:
   hash: b2d1bc517ac6772f3939341578a0e98c
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-07-13'
@@ -137,7 +147,7 @@ HB4611:
     The bill requires the Federal Election Commission to (1) promulgate regulations related to this bill, and (2) report to Congress on matters relating to compliance with and enforcement of this bill and recommendations to ensure compliance with this bill.
 HB4624:
   hash: 5f34bf67d6e6a177b3d0248da8870339
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-07-13'
@@ -147,6 +157,11 @@ HB4624:
     This bill establishes requirements for certain commercial online platforms (e.g., social media sites) that withhold or promote content through algorithms and related computational processes that use personal information.
 
     The platforms must
+
+    - make disclosures about their collection and use of personal information and their content moderation practices;
+    - retain specified records that describe how the algorithms use personal information and assess whether the algorithms produce disparate outcomes based on race and other demographic factors in terms of access to housing, employment, financial services, and related matters;
+    - employ algorithms safely and effectively; and
+    - allow users to access and transfer their personal information.
 
     If a platform uses algorithms to publish or sell advertising, it must maintain a library of the advertisements. The Federal Trade Commission must also adopt rules concerning deceptive advertising.
 
@@ -159,7 +174,7 @@ HB4624:
     The bill also provides funding for an interagency task force to study the discriminatory use of personal information by platforms' algorithms.
 HB4683:
   hash: da4cfd0fe99fc5f77e9fa94ec006c11c
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-07-17'
@@ -173,7 +188,7 @@ HB4683:
     The bill directs the Department of Commerce to establish the ban no later than 180 days after the bill is enacted and to issue the regulations necessary to implement the bill.
 HB4704:
   hash: a86b882d75f87ea274d584daaea301ad
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-07-18'
@@ -183,7 +198,7 @@ HB4704:
     This bill requires the Administration for Strategic Preparedness and Response to assess the risks posed by artificial intelligence in developing novel pathogens, viruses, bioweapons, or chemical weapons and to address these risks through related initiatives and activities, such as by including the risk assessment in the National Health Security Strategy (a coordinated strategy among federal, state, and local entities to address public health emergencies).
 HB4814:
   hash: 0d79222948f326a61588287a51a9041c
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Passed House
   date: '2024-05-14'
@@ -200,7 +215,7 @@ HB5077:
   checked: '2026-12-18'
 HB5230:
   hash: '094736e1742ae7ba7e7e99a0aaccb462'
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-08-18'
@@ -219,7 +234,7 @@ HB5628:
   checked: '2026-12-18'
 HB5808:
   hash: '0158fda21916ab9811c4cea753e6a9d6'
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-09-28'
@@ -232,7 +247,7 @@ HB5922:
   checked: '2026-12-18'
 HB6149:
   hash: 356bbef53adb607c1b79c1e9dd0663d8
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-11-01'
@@ -258,7 +273,7 @@ HB6466:
   checked: '2026-12-18'
 HB6791:
   hash: 1edd8bf9704f162a99b058ebb3ca286a
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-12-14'
@@ -272,7 +287,7 @@ HB6791:
     The bill also requires the National Telecommunications and Information Administration (NTIA), which administers the Digital Equity Competitive Grant Program, to report to Congress on any specific uses of grant funding that NTIA recommends for expansion or modification to benefit larger populations.
 HB6806:
   hash: 22d1ba110440932da489a9f5d210b0e1
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2023-12-14'
@@ -313,7 +328,7 @@ HB7394:
   checked: '2026-12-18'
 HB7528:
   hash: c5583e7255f4f1eb705326dd47931a31
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Passed House
   date: '2024-05-06'
@@ -346,7 +361,7 @@ HB7621:
   checked: '2026-12-18'
 HB7694:
   hash: 8b645e5e7d5bc467cd41cfe230f9b057
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2024-03-15'
@@ -359,7 +374,7 @@ HB7766:
   checked: '2026-12-18'
 HB7781:
   hash: 9e1e94019d1c40c8cbbeb7a3a95e87c4
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2024-03-21'
@@ -476,7 +491,7 @@ HB9720:
   checked: '2026-12-18'
 HB9737:
   hash: '0614582f9a5fd1978858d6ba189c53ac'
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2024-09-20'
@@ -495,7 +510,7 @@ HB9903:
   checked: '2026-12-18'
 HB9913:
   hash: 4d85c7167b60e98c77bd4728620e79ce
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in House
   date: '2024-10-04'
@@ -526,7 +541,7 @@ HB10550:
   checked: '2026-12-18'
 SB347:
   hash: d97bd1df67daa47c1db17bf0bc652a10
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-02-09'
@@ -540,9 +555,14 @@ SB347:
     These sanctions shall also apply to larger social media companies involved with countries or persons (entities or individuals) of concern, generally defined as any foreign government or person engaged in activities adverse to U.S. security and safety and includes specific countries such as China, Russia, and North Korea. For the purposes of this bill, a person of concern also includes private companies and individuals domiciled in a country of concern and subject to the substantial influence of the government.
 
     Specifically, in addition to TikTok and ByteDance, the sanctions shall apply to any social media company
+
+    - that is based in or organized under the laws of a country of concern;
+    - where a country or person of concern owns 20% of its outstanding voting stock or shares;
+    - that uses software or algorithms controlled by a country or person of concern, including through export controls; or
+    - where a country or person of concern has substantial influence over the company's data sharing or content moderation practices.
 SB1123:
   hash: 8c26e4a99e72222c6cafcf8851d429fa
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-03-30'
@@ -556,9 +576,13 @@ SB1123:
     Second, the bill sets forth a policy of the Armed Forces to utilize human capital infrastructure to bolster the capacity of the reserve components to evaluate, track, and provide the military departments with a qualified and known occupational standard with respect to computer programming occupational areas.
 
     With regard to each of the policies established under the bill, each military department must
+
+    - develop, discharge, and implement the policies;
+    - establish human capital infrastructure to provide the combatant commands with force capability associated with computer programming, coding, and artificial intelligence skills; and
+    - submit to Congress an implementation plan for the policies established in this bill, including an update on the implementation of the policy in budget justification materials from FY2025 and onward until all plan milestones have been met.
 SB1291:
   hash: 22b693c5f9fca7ad07c2ae00c292cc6d
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-04-26'
@@ -578,7 +602,7 @@ SB1291:
     The bill provides for enforcement by the Federal Trade Commission and state attorneys general (or other authorized state officials).
 SB1356:
   hash: 4d18102393ec1eb0f04a8607718c0efc
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-04-27'
@@ -589,12 +613,15 @@ SB1356:
 
     The task force shall
 
+    - assess existing policy, regulatory, and legal gaps for AI applications and associated data; and
+    - make recommendations to Congress and the President for legislative and regulatory reforms to ensure that uses of AI and associated data in federal government operations comport with freedom of expression, equal protection, privacy, civil liberties, civil rights, and due process.
+
     The task force may (1) engage with representatives from a private sector organization, subject to specified requirements; and (2) recommend to Congress the creation of a similar task force focused on another emerging technology.
 
     The task force shall terminate 18 months after its establishment.
 SB1394:
   hash: a44a3ac0b8e66e68216c216348c2cf5d
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-05-01'
@@ -604,7 +631,7 @@ SB1394:
     This bill prohibits the use of federal funds for an autonomous weapons system that is not subject to meaningful human control to launch a nuclear weapon or to select or engage targets for the purposes of launching a nuclear weapon. With respect to an autonomous weapons system, meaningful human control means human control of the (1) selection and engagement of targets: and (2) time, location, and manner of use.
 SB1564:
   hash: 925b5728060c30c80edf2c64c5a79be8
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-05-11'
@@ -615,12 +642,18 @@ SB1564:
 
     The program shall, at a minimum, include information relating to
 
+    - what AI is and how it works,
+    - the benefits offered and risks posed by AI,
+    - ways to mitigate the risks of AI,
+    - organizational considerations for the development and deployment of AI, and
+    - other specified topics.
+
     The program must be updated at least every two years. OPM must establish a means by which to (1) understand and measure the participation of employees in the program, and (2) receive and consider feedback from participants.
 
     The bill terminates 10 years after its enactment.
 SB1596:
   hash: b658f189fc0f188322976c02f6d4ddf8
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-05-15'
@@ -636,7 +669,7 @@ SB1596:
     The bill also requires reporting to the FEC of paid internet or digital communications.
 SB1626:
   hash: 229fee063faff111125ad5b1836b0a36
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-05-16'
@@ -651,7 +684,7 @@ SB1865:
   checked: '2026-12-18'
 SB1993:
   hash: 69aa8235c23d82e17848afa939c2deb2
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-06-14'
@@ -667,7 +700,7 @@ SB2293:
   checked: '2026-12-18'
 SB2325:
   hash: 4cf6dd9aa375a8f7c04208f7bc9afd98
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-07-13'
@@ -677,6 +710,11 @@ SB2325:
     This bill establishes requirements for certain commercial online platforms (e.g., social media sites) that withhold or promote content through algorithms and related computational processes that use personal information.
 
     The platforms must
+
+    - make disclosures about their collection and use of personal information and their content moderation practices;
+    - retain specified records that describe how the algorithms use personal information and assess whether the algorithms produce disparate outcomes based on race and other demographic factors in terms of access to housing, employment, financial services, and related matters;
+    - employ algorithms safely and effectively; and
+    - allow users to access and transfer their personal information.
 
     If a platform uses algorithms to publish or sell advertising, it must maintain a library of the advertisements. The Federal Trade Commission must also adopt rules concerning deceptive advertising.
 
@@ -689,7 +727,7 @@ SB2325:
     The bill also provides funding for an interagency task force to study the discriminatory use of personal information by platforms' algorithms.
 SB2346:
   hash: 1ccc39c6248e4ac9f11fe9a2c6f2483a
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-07-18'
@@ -699,7 +737,7 @@ SB2346:
     This bill requires the Department of Health and Human Services to develop a strategy for public health preparedness, response, and biodefense that addresses the risks to national health security posed by the misuse of artificial intelligence, such as biological weapons and viruses and bacteria that are resistant to treatment.
 SB2399:
   hash: 830d65fbb86c1628834afd7a044f281a
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-07-19'
@@ -712,7 +750,7 @@ SB2419:
   checked: '2026-12-18'
 SB2502:
   hash: 4a7f7ba081352dfe6567c380dc6e666c
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-07-26'
@@ -736,7 +774,7 @@ SB2765:
   checked: '2026-12-18'
 SB2770:
   hash: 9f0945fd3e22e371c15c630cac854933
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-09-12'
@@ -756,7 +794,7 @@ SB3004:
   checked: '2026-12-18'
 SB3050:
   hash: 75570756d381d20f9a48382e6dc307f0
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-10-17'
@@ -779,7 +817,7 @@ SB3162:
   checked: '2026-12-18'
 SB3205:
   hash: 8c005a4eb996e2ea6bf36a1c6cc11a83
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-11-02'
@@ -789,6 +827,10 @@ SB3205:
     This bill directs federal agencies to use the Artificial Intelligence Risk Management Framework developed by the National Institute of Standards and Technology (NIST) regarding the use of artificial intelligence (AI).
 
     Specifically, the bill requires NIST to issue guidelines for agencies to incorporate the framework into their AI risk management efforts, which shall, among other things
+
+    - provide standards, practices, and tools consistent with the framework and how they can leverage the framework to reduce risks to people and the planet for agency implementation in the development, procurement, and use of AI;
+    - specify appropriate cybersecurity strategies and the installation of effective cybersecurity tools to improve security of AI systems; and
+    - set minimum requirements for developing profiles for agency use of AI.
 
     The Office of Management and Budget (OMB) must issue guidance requiring federal agencies to incorporate the framework and the guidelines into their AI risk management efforts.
 
@@ -808,7 +850,7 @@ SB3504:
   checked: '2026-12-18'
 SB3554:
   hash: b2b3731e8a15da384d6b0ecd94aa0815
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2023-12-18'
@@ -832,7 +874,7 @@ SB3692:
   checked: '2026-12-18'
 SB3696:
   hash: 15eb33f5c8a4a3a1448f5ca003a79cf5
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Passed Senate
   date: '2024-07-23'
@@ -856,7 +898,7 @@ SB3792:
   checked: '2026-12-18'
 SB3849:
   hash: 938248b026ef6c27ca69692bc70ffe07
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2024-02-29'
@@ -871,7 +913,7 @@ SB3875:
   checked: '2026-12-18'
 SB3888:
   hash: 34a22829ec29006931e77c9ab040e24e
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Introduced in Senate
   date: '2024-03-06'
@@ -912,7 +954,7 @@ SB4495:
   checked: '2026-12-18'
 SB4569:
   hash: 1bee5dc15d2902c012703de0b942ec97
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Passed Senate
   date: '2024-12-03'
@@ -922,6 +964,9 @@ SB4569:
     This bill generally prohibits the online publication of intimate visual depictions of individuals, both authentic and computer-generated, and requires covered online platforms to promptly remove such depictions upon notice of their existence.
 
     Specifically, the bill prohibits the online publication of intimate visual depictions of
+
+    - an adult subject where publication is intended to cause or does cause harm to the subject, and where the depiction was created without the subject’s consent or, in the case of an authentic depiction, was created or obtained under circumstances where the adult had a reasonable expectation of privacy; or
+    - a minor subject where publication is intended to abuse or harass the minor or to arouse or gratify the sexual desire of any person.
 
     Violators are subject to criminal penalties including mandatory restitution and prison, a fine, or both. Threats to publish intimate visual depictions of a subject are similarly prohibited under the bill and subject to criminal penalties.
 
@@ -940,7 +985,7 @@ SB4614:
   checked: '2026-12-18'
 SB4664:
   hash: 212307830136cc1e6e365a3fdec4cd5f
-  checked: '2026-12-18'
+  checked: '2026-12-23'
   source: CRS summary
   version: Reported to Senate
   date: '2024-11-21'
