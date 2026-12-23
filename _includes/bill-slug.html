@@ -1,0 +1,17 @@
+{%- comment -%}
+  The last part of a bill page's address, from LegiScan's compact number:
+  federal HB193 is hr-193 and SJR5 is sjres-5 (as congress.gov writes them);
+  California AB316 is ab-316. Keep in step with script/pages.rb, which writes
+  the pages.
+
+    {% include bill-slug.html number=bill.number group="federal" %}
+{%- endcomment -%}
+{%- assign n = include.number | append: "" -%}
+{%- assign prefix = n | split: "0" | first | split: "1" | first | split: "2" | first | split: "3" | first | split: "4" | first | split: "5" | first | split: "6" | first | split: "7" | first | split: "8" | first | split: "9" | first -%}
+{%- assign digits = n | remove_first: prefix -%}
+{%- assign out = prefix | downcase -%}
+{%- if include.group == "federal" -%}
+  {%- assign map = "HB:hr|SB:s|HR:hres|SR:sres|HJR:hjres|SJR:sjres|HCR:hconres|SCR:sconres" | split: "|" -%}
+  {%- for m in map %}{% assign pair = m | split: ":" %}{% if pair[0] == prefix %}{% assign out = pair[1] %}{% endif %}{% endfor -%}
+{%- endif -%}
+{{- out }}-{{ digits -}}

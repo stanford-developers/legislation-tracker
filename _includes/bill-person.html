@@ -1,0 +1,6 @@
+{%- comment -%}
+  One sponsor on a bill's page: party, name, and seat (a member of
+  Congress's state, a state legislator's district). Used by _layouts/bill.html.
+{%- endcomment -%}
+{%- assign a = include.person -%}
+<li><span class="party party-{{ a.party }}" title="{% if a.party == 'D' %}Democrat{% elsif a.party == 'R' %}Republican{% elsif a.party == 'I' %}Independent{% else %}{{ a.party }}{% endif %}">{{ a.party }}</span><span class="person"><span class="person-name">{{ a.name | escape }}</span><span class="person-seat">{{ a.title }}, {% if a.state %}{{ a.state }}{% else %}District {{ a.district }}{% endif %}</span></span></li>

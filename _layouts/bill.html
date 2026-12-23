@@ -1,0 +1,181 @@
+---
+layout: default
+---
+{%- comment -%}
+  One bill's page, at /<group>/<session>/<bill>/ (for example
+  /california/2025-2026/sb-11/ or /federal/119th/hr-193/). Each page is a
+  stub in bills/<key>/, written by script/pages.rb, that names its tracker
+  (`key`), `group` and bill `number`; everything shown comes from
+  _data/<key>/: the bill from bills.yml, its hand topic tags from
+  topics.yml, and its official summary from summaries.yml, quoted whole.
+{%- endcomment -%}
+{%- assign data = site.data[page.key].bills -%}
+{%- assign bill = data.bills | where: "number", page.number | first -%}
+{%- assign official = site.data[page.key].summaries[page.number] -%}
+{%- assign session = site.sessions[page.group] | where: "key", page.key | first -%}
+{%- capture shown %}{% include bill-number.html number=bill.number group=page.group %}{% endcapture -%}
+{%- assign first = bill.number | slice: 0, 1 -%}
+{%- if page.group == "federal" -%}
+  {%- assign exec = "President" -%}{%- assign coword = "cosponsor" -%}{%- assign site_name = "congress.gov" -%}
+  {%- if first == "H" %}{% assign c1 = "House" %}{% assign c2 = "Senate" %}{% else %}{% assign c1 = "Senate" %}{% assign c2 = "House" %}{% endif -%}
+  {%- comment %} congress.gov: the bill's text tab, and its overview, which leads with the latest CRS summary. {% endcomment -%}
+  {%- assign text_url = bill.url | replace: "/all-info", "/text" -%}
+  {%- assign summary_url = bill.url | replace: "/all-info", "" -%}
+  {%- assign summary_name = "Congressional Research Service summary" -%}
+  {%- assign act_title = "Official title" -%}
+{%- else -%}
+  {%- assign exec = "Governor" -%}{%- assign coword = "coauthor" -%}{%- assign site_name = "leginfo" -%}
+  {%- if first == "A" %}{% assign c1 = "Assembly" %}{% assign c2 = "Senate" %}{% else %}{% assign c1 = "Senate" %}{% assign c2 = "Assembly" %}{% endif -%}
+  {%- comment %} leginfo's text page: the bill's text, with the digest printed above it. {% endcomment -%}
+  {%- assign text_url = bill.url | replace: "billStatusClient", "billTextClient" -%}
+  {%- assign summary_url = text_url -%}
+  {%- assign summary_name = official.source -%}
+  {%- assign act_title = "Laws it changes" -%}
+{%- endif -%}
+{%- comment %} Where it stands, in a phrase. {% endcomment -%}
+{%- if bill.stage == 6 -%}{% assign status = "Signed into law" %}{% assign state = "signed" %}
+{%- elsif bill.stage == 7 -%}{% assign status = "Vetoed" %}{% assign state = "vetoed" %}
+{%- elsif bill.ended or data.session_ended -%}{% assign status = "Did not pass" %}{% assign state = "died" %}
+{%- else -%}{% assign status = "In progress" %}{% assign state = "live" %}{%- endif -%}
+{%- assign signer = nil -%}
+{%- if bill.stage == 6 -%}
+  {%- for s in site.data.signers[page.group] %}{% if bill.last_action_date >= s.from and bill.last_action_date < s.to %}{% assign signer = s %}{% endif %}{% endfor -%}
+{%- endif -%}
+{%- comment %} Topics as the table shows them: a hand tag adds one, "-Topic" takes one away. {% endcomment -%}
+{%- assign topics = bill.topics | default: "" | join: "|" | split: "|" -%}
+{%- for t in site.data[page.key].topics[page.number] -%}
+  {%- assign c = t | slice: 0, 1 -%}
+  {%- if c == "-" -%}
+    {%- assign gone = t | remove_first: "-" -%}
+    {%- assign kept = "" | split: "" -%}{% for x in topics %}{% if x != gone %}{% assign kept = kept | push: x %}{% endif %}{% endfor %}{% assign topics = kept -%}
+  {%- else -%}
+    {%- unless topics contains t %}{% assign topics = topics | push: t %}{% endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<div class="wrap page bill-page">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a class="crumbs-up" href="{{ session.url | relative_url }}">{% if page.group == "federal" %}{{ session.label }}{% else %}California {{ session.label }}{% endif %} bills</a>
+  </nav>
+
+  <header class="bill-head">
+    <p class="bill-number">{{ shown }}</p>
+    <div class="bill-head-text">
+      <h1 class="bill-title">{{ bill.title | escape }}</h1>
+      <p class="bill-status bill-status-{{ state }}">
+        <span class="bill-status-word">{{ status }}</span>
+        {%- if bill.last_action %}<span class="bill-status-detail">{{ bill.last_action | escape }}{% if bill.last_action_date %} <time datetime="{{ bill.last_action_date }}">{{ bill.last_action_date | date: "%B %-d, %Y" }}</time>{% endif %}</span>{% endif %}
+      </p>
+    </div>
+    <a class="bill-official" href="{{ text_url }}" target="_blank" rel="noopener">Read the bill on {{ site_name }}</a>
+  </header>
+
+  {%- comment %} The road every bill takes, marked as far as this one got. {% endcomment %}
+  {%- capture s1 %}{{ c1 }} committee{% endcapture -%}{%- capture s2 %}{{ c1 }} floor{% endcapture -%}
+  {%- capture s3 %}{{ c2 }} committee{% endcapture -%}{%- capture s4 %}{{ c2 }} floor{% endcapture -%}
+  {%- assign steps = "Introduced|" | append: s1 | append: "|" | append: s2 | append: "|" | append: s3 | append: "|" | append: s4 | append: "|" | append: exec | split: "|" -%}
+  {%- assign reached = bill.stage -%}{% if reached > 5 %}{% assign reached = 5 %}{% endif %}
+  <section class="bill-path" aria-labelledby="bill-path-title">
+    <h2 class="visually-hidden" id="bill-path-title">How far it got</h2>
+    <ol class="path">
+      {%- for label in steps %}
+      {%- assign i = forloop.index0 %}
+      {%- if i < reached %}{% assign cls = "done" %}{% elsif i == reached %}{% if state == "live" %}{% assign cls = "here" %}{% elsif state == "died" %}{% assign cls = "stopped" %}{% else %}{% assign cls = "done" %}{% endif %}{% else %}{% assign cls = "ahead" %}{% endif %}
+      <li class="path-step path-{{ cls }}"{% if cls == "here" or cls == "stopped" %} aria-current="step"{% endif %}>
+        <span class="path-label">{{ label }}</span>
+        {%- if cls == "stopped" %}<span class="path-note">Stopped here</span>{% elsif cls == "here" %}<span class="path-note">Now</span>{% endif %}
+      </li>
+      {%- endfor %}
+      <li class="path-step path-end path-end-{{ state }}">
+        {%- if state == "vetoed" %}
+        <span class="path-label">Vetoed</span>
+        {%- else %}
+        <span class="path-label">Law</span>
+        {%- if signer %}<img class="path-sig" src="{{ '/assets/signatures/' | append: signer.image | relative_url }}" alt="Signed by {{ signer.name }}" width="88" height="40">{% endif %}
+        {%- endif %}
+      </li>
+    </ol>
+  </section>
+
+  <div class="bill-body">
+    <article class="bill-main">
+      {%- comment %}
+        The official summary, whole and verbatim, a paragraph at a time.
+        California's digests are plain text; a CRS summary keeps its
+        paragraphs the same way (script/update.rb strips its HTML).
+      {% endcomment %}
+      {%- if official.text and official.text != "" %}
+      {%- capture nl2 %}
+
+{% endcapture -%}
+      {%- assign paras = official.text | split: nl2 -%}
+      {%- if page.group == "federal" -%}
+        {%- capture vword %}{{ official.version }}{% endcapture -%}
+      {%- else -%}
+        {%- assign v = official.version | slice: -3, 3 -%}
+        {%- case v -%}{%- when "INT" -%}{% assign vword = "as introduced" %}{%- when "AMD" -%}{% assign vword = "as amended" %}{%- when "ENR" -%}{% capture vword %}as sent to the {{ exec }}{% endcapture %}{%- when "CHP" -%}{% assign vword = "as chaptered" %}{%- else -%}{% assign vword = "" %}{%- endcase -%}
+      {%- endif %}
+      <figure class="gist" aria-labelledby="gist-title">
+        <h2 class="gist-title" id="gist-title">{{ summary_name }}</h2>
+        <blockquote class="gist-quote" cite="{{ summary_url }}">
+          {%- for p in paras %}{% assign t = p | strip %}{% if t != "" %}
+          <p>{{ t | escape }}</p>
+          {%- endif %}{% endfor %}
+        </blockquote>
+        <figcaption class="gist-cite">
+          <cite><a href="{{ summary_url }}" target="_blank" rel="noopener">{{ summary_name }}, {{ shown }}</a></cite>{% if vword != "" %}, {{ vword }}{% endif %}{% if official.date %}, {{ official.date | date: "%B %-d, %Y" }}{% endif %}.
+        </figcaption>
+      </figure>
+      {%- else %}
+      <p class="bill-no-summary">{% if page.group == "federal" %}The Congressional Research Service hasn't summarized this bill yet.{% else %}No Legislative Counsel's Digest for this bill yet.{% endif %} <a href="{{ text_url }}" target="_blank" rel="noopener">Read the bill on {{ site_name }}</a>.</p>
+      {%- endif %}
+    </article>
+
+    <aside class="bill-side">
+      {%- assign d = bill.parties.D | default: 0 %}{% assign r = bill.parties.R | default: 0 %}
+      {%- assign others = 0 %}{% for p in bill.parties %}{% unless p[0] == "D" or p[0] == "R" %}{% assign others = others | plus: p[1] %}{% endunless %}{% endfor %}
+      {%- assign total = bill.authors.size | plus: bill.cosponsors %}
+      <section class="side-block" aria-labelledby="sponsors-title">
+        <h2 class="side-title" id="sponsors-title">{{ total }} {% if total == 1 %}sponsor{% else %}sponsors{% endif %}</h2>
+        <p class="side-tally">
+          <span class="leg-people" aria-hidden="true">{% if d > 0 %}{% for i in (1..d) %}<i class="leg-d"></i>{% endfor %}{% endif %}{% if r > 0 %}{% for i in (1..r) %}<i class="leg-r"></i>{% endfor %}{% endif %}{% if others > 0 %}{% for i in (1..others) %}<i class="leg-o"></i>{% endfor %}{% endif %}</span>
+          <span>
+            {%- if d > 0 %}{{ d }} {% if d == 1 %}Democrat{% else %}Democrats{% endif %}{% endif %}
+            {%- if r > 0 %}{% if d > 0 %}, {% endif %}{{ r }} {% if r == 1 %}Republican{% else %}Republicans{% endif %}{% endif %}
+            {%- if others > 0 %}{% if d > 0 or r > 0 %}, {% endif %}{{ others }} {% if others == 1 %}independent{% else %}independents{% endif %}{% endif %}
+            {%- if bill.bipartisan %}. Bipartisan.{% endif %}</span>
+        </p>
+        <h3 class="side-sub">{% if page.group == "federal" %}Sponsor{% if bill.authors.size != 1 %}s{% endif %}{% else %}Author{% if bill.authors.size != 1 %}s{% endif %}{% endif %}</h3>
+        <ul class="people">
+          {%- for a in bill.authors %}{% include bill-person.html person=a %}{% endfor %}
+        </ul>
+        {%- if bill.cosponsor_list %}
+        <h3 class="side-sub">{{ coword | capitalize }}s</h3>
+        <ul class="people">
+          {%- for a in bill.cosponsor_list %}{% include bill-person.html person=a %}{% endfor %}
+        </ul>
+        {%- elsif bill.cosponsors == 0 %}
+        <p class="side-none">No {{ coword }}s.</p>
+        {%- endif %}
+      </section>
+
+      {%- if topics.size > 0 %}
+      <section class="side-block" aria-labelledby="topics-title">
+        <h2 class="side-title" id="topics-title">Topics</h2>
+        <ul class="bill-topics">
+          {%- for t in topics %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+
+      {%- if bill.summary %}
+      <section class="side-block" aria-labelledby="law-title">
+        <h2 class="side-title" id="law-title">{{ act_title }}</h2>
+        <p class="side-act">{{ bill.summary | escape }}</p>
+      </section>
+      {%- endif %}
+
+      <a class="bill-official bill-official-side" href="{{ bill.url }}" target="_blank" rel="noopener">Votes and history on {{ site_name }}</a>
+    </aside>
+  </div>
+</div>

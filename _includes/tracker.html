@@ -61,7 +61,7 @@
       <tbody id="leg-rows">
         {%- for bill in data.bills %}
         <tr data-number="{{ bill.number }}" data-date="{{ bill.last_action_date }}">
-          <td class="leg-num"><a href="{{ bill.url }}" target="_blank" rel="noopener">{% include bill-number.html number=bill.number group=include.group %}</a></td>
+          <td class="leg-num"><a href="{{ current.url | relative_url }}{% include bill-slug.html number=bill.number group=include.group %}/">{% include bill-number.html number=bill.number group=include.group %}</a></td>
           <td>{{ bill.title | escape }}
             {%- if bill.includes %}<span class="leg-includes">Includes the {{ bill.includes | join: ", the " | escape }}</span>{% endif %}
             {%- for a in bill.authors %}

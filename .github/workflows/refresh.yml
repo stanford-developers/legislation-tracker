@@ -65,7 +65,7 @@ jobs:
 
       - name: Commit any changes
         run: |
-          git add _data script/summaries
+          git add _data bills
           if git diff --cached --quiet; then
             echo "No changes."
           else

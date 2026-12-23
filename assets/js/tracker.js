@@ -733,7 +733,7 @@
         ? (done ? " became law" : " has become law")
         : (done ? " did not become law" : " has not become law yet"));
     } else if (!signed) {
-      line = "None of the " + plural(n) + tagged + (done ? " became law" : " has become law yet");
+      line = "None of the " + plural(n) + tagged + (done ? " became law" : " have become law yet");
     } else {
       var share = Math.round(100 * signed / n);
       line = signed + " of " + plural(n) + tagged + (share >= 1 ? " (" + share + "%)" : "") +

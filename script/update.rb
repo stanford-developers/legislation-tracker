@@ -78,7 +78,6 @@ TOPIC_RULES = TOPICS.to_h { |name, t| [name, Regexp.new(Array(t["keywords"]).joi
 # --summaries (with --retag) fetches official summaries for the bills already
 # fetched, which a refresh does on its own; see "Official summaries".
 FETCH_SUMMARIES = !ARGV.delete("--summaries").nil?
-SUMMARY_DIR = File.join(ROOT, "script", "summaries")
 CONGRESS_KEY = ENV.fetch("CONGRESS_API_KEY", "").strip
 
 DEFAULT_REFRESH_DAYS = 7
@@ -241,7 +240,7 @@ end
 # intelligence"), and of a federal bill its long title. For a bill those leave
 # with no topic, the keywords are tried on the official summary, fetched from
 # public bulk data (not by scraping bill pages) and kept in
-# script/summaries/<tracker>.yml:
+# _data/<tracker>/summaries.yml:
 #
 #   California: the Legislative Counsel's Digest of each bill's latest
 #   version, from the Legislature's downloads site. Each run reads the week's
@@ -265,20 +264,26 @@ CONGRESS_TYPES = { "HB" => "hr", "SB" => "s", "HJR" => "hjres", "SJR" => "sjres"
                    "HR" => "hres", "SR" => "sres", "HCR" => "hconres", "SCR" => "sconres" }.freeze
 RECHECK_DAYS = 7
 
+# Kept in _data so each bill's page can quote it (see _layouts/bill.html).
+def summary_path(name)
+  File.join(ROOT, "_data", name, "summaries.yml")
+end
+
 def load_summaries(name)
-  path = File.join(SUMMARY_DIR, "#{name}.yml")
+  path = summary_path(name)
   File.exist?(path) ? (YAML.load_file(path) || {}) : {}
 end
 
 def save_summaries(name, summaries)
-  FileUtils.mkdir_p(SUMMARY_DIR)
+  FileUtils.mkdir_p(File.dirname(summary_path(name)))
   header = <<~YAML
-    # Official summaries of the #{name} bills, whose keywords tag a bill its
-    # title and summary leave with no topic. Fetched by script/update.rb (see
-    # "Official summaries" there); don't edit by hand.
+    # Official summaries of the #{name} bills, quoted whole on each bill's page,
+    # and whose keywords tag a bill its title and summary leave with no topic.
+    # Fetched by script/update.rb (see "Official summaries" there); don't edit
+    # by hand.
   YAML
   sorted = summaries.sort_by { |n, _| [n[/\A\D+/], n[/\d+/].to_i] }.to_h
-  File.write(File.join(SUMMARY_DIR, "#{name}.yml"), header + sorted.to_yaml(line_width: -1))
+  File.write(summary_path(name), header + sorted.to_yaml(line_width: -1))
 end
 
 def plain_text(html)
@@ -673,8 +678,10 @@ return unless $PROGRAM_NAME == __FILE__
 
 current = Dir[File.join(TRACKER_DIR, "*.yml")].sort.reject { |f| YAML.load_file(f).key?("base") }
 names = ARGV.empty? ? current.map { |f| File.basename(f, ".yml") } : ARGV
+require_relative "pages"
 if RETAG
   retag(ARGV.empty? ? Dir[File.join(TRACKER_DIR, "*.yml")].map { |f| File.basename(f, ".yml") }.sort : ARGV)
+  BillPages.write_all
   exit
 end
 failed = false
@@ -690,5 +697,6 @@ names.each do |name|
   end
   puts
 end
+BillPages.write_all   # one page per bill; see script/pages.rb
 puts "LegiScan requests this run: #{$requests}."
 exit 1 if failed
