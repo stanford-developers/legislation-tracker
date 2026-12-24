@@ -8,8 +8,12 @@
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <script>
     (function () {
-      var t = "light";
-      try { if (window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark"; } catch (e) {}
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "light";
+        try { if (window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark"; } catch (e) {}
+      }
       document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
@@ -30,6 +34,22 @@
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/federal/' | relative_url }}"{% if page.tracker == 'federal' %} aria-current="page"{% endif %}>Federal</a>
         <a href="{{ '/california/' | relative_url }}"{% if page.tracker == 'california' %} aria-current="page"{% endif %}>California</a>
+        {%- comment %}
+          A sun in the light theme; in the dark one a shadow slides across it
+          to leave a crescent and the rays draw in. assets/js/theme.js.
+        {% endcomment %}
+        <button class="theme-switch" type="button" aria-label="Switch theme">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <mask id="theme-switch-shade">
+              <rect width="24" height="24" fill="#fff" />
+              <circle class="theme-switch-shadow" cx="17" cy="7" r="6" fill="#000" />
+            </mask>
+            <circle class="theme-switch-disc" cx="12" cy="12" r="7" fill="currentColor" mask="url(#theme-switch-shade)" />
+            <g class="theme-switch-rays" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M4.6 19.4L6 18M18 6l1.4-1.4" />
+            </g>
+          </svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -42,5 +62,6 @@
       <p class="foot-copy">&copy; {{ site.lab }} {{ site.time | date: '%Y' }}</p>
     </div>
   </footer>
+  <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
