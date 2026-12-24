@@ -1,6 +1,7 @@
-# Official summaries of the california bills, whose keywords tag a bill its
-# title and summary leave with no topic. Fetched by script/update.rb (see
-# "Official summaries" there); don't edit by hand.
+# Official summaries of the california bills, quoted whole on each bill's page,
+# and whose keywords tag a bill its title and summary leave with no topic.
+# Fetched by script/update.rb (see "Official summaries" there); don't edit
+# by hand.
 ---
 AB1:
   source: Legislative Counsel's Digest
