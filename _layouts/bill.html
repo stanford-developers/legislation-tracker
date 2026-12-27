@@ -83,7 +83,7 @@ layout: default
       {%- if i < reached %}{% assign cls = "done" %}{% elsif i == reached %}{% if state == "live" %}{% assign cls = "here" %}{% elsif state == "died" %}{% assign cls = "stopped" %}{% else %}{% assign cls = "done" %}{% endif %}{% else %}{% assign cls = "ahead" %}{% endif %}
       <li class="path-step path-{{ cls }}"{% if cls == "here" or cls == "stopped" %} aria-current="step"{% endif %}>
         <span class="path-label">{{ label }}</span>
-        {%- if cls == "stopped" %}<span class="path-note">Stopped here</span>{% elsif cls == "here" %}<span class="path-note">Now</span>{% endif %}
+        {%- if cls == "stopped" %}<span class="path-note">Stopped here</span>{% elsif cls == "here" and bill.last_action_date %}<span class="path-note"><time datetime="{{ bill.last_action_date }}">{{ bill.last_action_date | date: "%b %-d, %Y" }}</time></span>{% endif %}
       </li>
       {%- endfor %}
       <li class="path-step path-end path-end-{{ state }}">
