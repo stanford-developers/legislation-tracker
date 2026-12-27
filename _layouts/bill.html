@@ -143,13 +143,13 @@ layout: default
       {%- endif %}
       {%- comment %}
         Sequence of events: roll call votes and the history entries that
-        decided the bill's course, in date order (see timeline in
+        decided the bill's course, most recent first (see timeline in
         script/update.rb). Every word is quoted from LegiScan. Floor votes on
         amendments and procedural motions fold away.
       {% endcomment %}
       {%- if bill.timeline %}
-      {%- assign major = bill.timeline | where_exp: "e", "e.minor != true" %}
-      {%- assign minor = bill.timeline | where: "minor", true %}
+      {%- assign major = bill.timeline | where_exp: "e", "e.minor != true" | reverse %}
+      {%- assign minor = bill.timeline | where: "minor", true | reverse %}
       <section class="events" aria-labelledby="events-title">
         <h2 class="events-title" id="events-title">Sequence of events</h2>
         <ol class="events-list">
