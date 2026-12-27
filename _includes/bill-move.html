@@ -1,14 +1,16 @@
 {%- comment -%}
   One entry in a bill page's sequence of events, quoted from LegiScan: a
   history action, or a roll call's description with its tally linked to the
-  official record. include.e is a timeline entry.
+  official record, in the chamber's own terms: Ayes, Noes and No vote
+  recorded in California, Yeas, Nays and Not voting in Congress. include.e
+  is a timeline entry and include.group the page's group.
 {%- endcomment -%}
 {%- assign e = include.e -%}
 <li class="event">
   <time class="event-date" datetime="{{ e.date }}">{{ e.date | date: "%b %-d, %Y" }}</time>
   <span class="event-text">{{ e.text | escape }}
     {%- if e.yea %}
-    <a class="event-tally" href="{{ e.url }}" target="_blank" rel="noopener">Yea {{ e.yea }}, Nay {{ e.nay }}{% if e.nv > 0 %}, NV {{ e.nv }}{% endif %}{% if e.absent > 0 %}, Absent {{ e.absent }}{% endif %}{% unless e.passed %}. Failed{% endunless %}</a>
+    <a class="event-tally" href="{{ e.url }}" target="_blank" rel="noopener">{% assign unrecorded = e.nv | plus: e.absent %}{% if include.group == "federal" %}Yeas {{ e.yea }}, Nays {{ e.nay }}{% if unrecorded > 0 %}, Not voting {{ unrecorded }}{% endif %}{% else %}Ayes {{ e.yea }}, Noes {{ e.nay }}{% if unrecorded > 0 %}, No vote recorded {{ unrecorded }}{% endif %}{% endif %}{% unless e.passed %}. Failed{% endunless %}</a>
     {%- endif %}
   </span>
 </li>

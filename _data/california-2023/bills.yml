@@ -42,7 +42,7 @@ bills:
     text: Read first time. To print.
   - date: '2023-03-21'
     step: 1
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -73,7 +73,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
   - date: '2023-06-27'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 15
     nay: 0
     nv: 0
@@ -82,8 +82,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
   - date: '2023-07-06'
     step: 3
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 11
     nay: 0
     nv: 0
@@ -168,7 +168,7 @@ bills:
     text: Read first time. To print.
   - date: '2023-04-11'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 8
     nay: 3
     nv: 0
@@ -177,7 +177,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB331
   - date: '2023-04-18'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 8
     nay: 3
     nv: 0
@@ -222,7 +222,7 @@ bills:
     text: Read first time. To print.
   - date: '2023-04-24'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Appropriations]
+    text: Do pass and be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -252,7 +252,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 9
     nay: 2
     nv: 0
@@ -331,7 +331,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1791
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 7
     nay: 2
     nv: 0
@@ -496,7 +496,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    text: Do pass and be re-referred to the Committee on Privacy and Consumer Protection
     yea: 8
     nay: 0
     nv: 0
@@ -505,7 +505,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -535,7 +535,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 5
     nay: 0
     nv: 0
@@ -613,7 +613,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-16'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 8
     nay: 0
     nv: 0
@@ -622,7 +622,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
   - date: '2024-04-30'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 0
     nv: 0
@@ -649,7 +649,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -811,8 +811,8 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-10'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
-      Protection]
+    text: Do pass as amended and be re-referred to the Committee on Privacy and Consumer
+      Protection
     yea: 7
     nay: 1
     nv: 0
@@ -821,7 +821,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
   - date: '2024-04-23'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Judiciary]
+    text: Do pass and be re-referred to the Committee on Judiciary
     yea: 9
     nay: 1
     nv: 0
@@ -830,7 +830,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
   - date: '2024-04-30'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Appropriations]
+    text: Do pass and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 1
     nv: 0
@@ -860,7 +860,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
   - date: '2024-06-18'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 6
     nay: 0
     nv: 0
@@ -869,7 +869,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
   - date: '2024-07-02'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -997,7 +997,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-03'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    text: Do pass and be re-referred to the Committee on Privacy and Consumer Protection
     yea: 5
     nay: 0
     nv: 0
@@ -1006,7 +1006,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 0
     nv: 0
@@ -1036,7 +1036,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
   - date: '2024-06-19'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 5
     nay: 0
     nv: 0
@@ -1045,7 +1045,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
   - date: '2024-07-02'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -1123,8 +1123,8 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-03'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
-      Protection]
+    text: Do pass as amended and be re-referred to the Committee on Privacy and Consumer
+      Protection
     yea: 7
     nay: 0
     nv: 0
@@ -1133,7 +1133,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2652
   - date: '2024-04-16'
     step: 1
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -1188,7 +1188,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-10'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Judiciary]
+    text: Do pass and be re-referred to the Committee on Judiciary
     yea: 6
     nay: 1
     nv: 0
@@ -1197,7 +1197,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 0
     nv: 0
@@ -1227,7 +1227,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
   - date: '2024-06-18'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 6
     nay: 1
     nv: 0
@@ -1236,7 +1236,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 9
     nay: 2
     nv: 0
@@ -1388,7 +1388,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-10'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 6
     nay: 1
     nv: 0
@@ -1397,7 +1397,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
   - date: '2024-04-30'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 8
     nay: 2
     nv: 0
@@ -1427,7 +1427,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
   - date: '2024-06-18'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 6
     nay: 0
     nv: 0
@@ -1436,7 +1436,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 10
     nay: 1
     nv: 0
@@ -1520,7 +1520,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-03'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 7
     nay: 0
     nv: 0
@@ -1548,7 +1548,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
   - date: '2024-06-12'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 7
     nay: 0
     nv: 0
@@ -1600,7 +1600,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -1627,7 +1627,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
   - date: '2024-06-25'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -1675,7 +1675,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-16'
     step: 1
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -1704,8 +1704,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
   - date: '2024-06-18'
     step: 3
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 10
     nay: 0
     nv: 0
@@ -1770,8 +1770,8 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-10'
     step: 1
-    text: 'Do pass as amended, and be re-referred to the Committee on [Privacy and
-      Consumer Protection] with recommendation: To Consent Calendar'
+    text: 'Do pass as amended, and be re-referred to the Committee on Privacy and
+      Consumer Protection with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
     nv: 0
@@ -1780,7 +1780,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
   - date: '2024-04-23'
     step: 1
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -1809,7 +1809,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
   - date: '2024-06-18'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 18
     nay: 0
     nv: 0
@@ -1860,7 +1860,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-16'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 8
     nay: 3
     nv: 0
@@ -1869,7 +1869,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 2
     nv: 0
@@ -1899,7 +1899,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 9
     nay: 2
     nv: 0
@@ -1958,8 +1958,8 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
-      Protection]
+    text: Do pass as amended and be re-referred to the Committee on Privacy and Consumer
+      Protection
     yea: 16
     nay: 0
     nv: 0
@@ -1968,7 +1968,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 10
     nay: 0
     nv: 0
@@ -1995,7 +1995,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
   - date: '2024-06-26'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -2159,7 +2159,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-23'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Appropriations]
+    text: Do pass and be re-referred to the Committee on Appropriations
     yea: 8
     nay: 0
     nv: 0
@@ -2199,7 +2199,7 @@ bills:
     text: Read first time. To print.
   - date: '2024-04-16'
     step: 1
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 10
     nay: 0
     nv: 0
@@ -2208,7 +2208,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
   - date: '2024-04-23'
     step: 1
-    text: Do pass and be re-referred to the Committee on [Appropriations]
+    text: Do pass and be re-referred to the Committee on Appropriations
     yea: 10
     nay: 0
     nv: 0
@@ -2238,8 +2238,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Governmental
-      Organization]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Governmental
+      Organization
     yea: 8
     nay: 2
     nv: 0
@@ -2248,7 +2248,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
   - date: '2024-06-25'
     step: 3
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 10
     nay: 2
     nv: 0
@@ -2309,7 +2309,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2023-04-11'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 12
     nay: 0
     nv: 0
@@ -2318,7 +2318,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB313
   - date: '2023-04-18'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -2378,7 +2378,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Judiciary
     yea: 14
     nay: 0
     nv: 0
@@ -2387,8 +2387,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
   - date: '2024-04-16'
     step: 1
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 11
     nay: 0
     nv: 0
@@ -2428,7 +2428,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 8
     nay: 0
     nv: 0
@@ -2510,7 +2510,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    text: Do pass, but first be re-referred to the Committee on Judiciary
     yea: 14
     nay: 0
     nv: 0
@@ -2519,8 +2519,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
   - date: '2024-04-16'
     step: 1
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 11
     nay: 0
     nv: 0
@@ -2560,7 +2560,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -2619,7 +2619,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Judiciary
     yea: 14
     nay: 0
     nv: 0
@@ -2628,8 +2628,8 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
   - date: '2024-04-16'
     step: 1
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 11
     nay: 0
     nv: 0
@@ -2669,7 +2669,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-07-02'
     step: 3
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -2765,7 +2765,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-23'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 5
     nay: 0
     nv: 0
@@ -2805,7 +2805,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-06-18'
     step: 3
-    text: 'Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    text: 'Do pass and be re-referred to the Committee on Privacy and Consumer Protection
       with recommendation: To Consent Calendar'
     yea: 7
     nay: 0
@@ -2815,7 +2815,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
   - date: '2024-07-02'
     step: 3
-    text: 'Do pass and be re-referred to the Committee on [Appropriations] with recommendation:
+    text: 'Do pass and be re-referred to the Committee on Appropriations with recommendation:
       To Consent Calendar'
     yea: 11
     nay: 0
@@ -2890,7 +2890,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-16'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Governmental Organization]
+    text: Do pass, but first be re-referred to the Committee on Governmental Organization
     yea: 10
     nay: 1
     nv: 0
@@ -2899,7 +2899,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
   - date: '2024-04-23'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 11
     nay: 1
     nv: 0
@@ -2938,7 +2938,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 8
     nay: 0
     nv: 0
@@ -2947,7 +2947,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 1
     nv: 0
@@ -3023,8 +3023,8 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-09'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Public
-      Safety]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Public
+      Safety
     yea: 11
     nay: 0
     nv: 0
@@ -3033,7 +3033,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB970
   - date: '2024-04-23'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 5
     nay: 0
     nv: 0
@@ -3183,8 +3183,8 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-02'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Governmental
-      Organization]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Governmental
+      Organization
     yea: 9
     nay: 0
     nv: 0
@@ -3193,7 +3193,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
   - date: '2024-04-23'
     step: 1
-    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    text: Do pass, but first be re-referred to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -3232,7 +3232,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    text: Do pass as amended and be re-referred to the Committee on Judiciary
     yea: 8
     nay: 0
     nv: 0
@@ -3241,7 +3241,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
   - date: '2024-07-02'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    text: Do pass as amended and be re-referred to the Committee on Appropriations
     yea: 9
     nay: 1
     nv: 0
@@ -3319,7 +3319,7 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-10'
     step: 1
-    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    text: Do pass as amended, but first amend, and re-refer to the Committee on Appropriations
     yea: 11
     nay: 0
     nv: 0
@@ -3359,8 +3359,8 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-06-18'
     step: 3
-    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
-      Protection]
+    text: Do pass as amended and be re-referred to the Committee on Privacy and Consumer
+      Protection
     yea: 16
     nay: 0
     nv: 0
@@ -3369,7 +3369,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
   - date: '2024-07-02'
     step: 3
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0
@@ -3522,8 +3522,8 @@ bills:
     text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
   - date: '2024-04-24'
     step: 1
-    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
-      with the recommendation: To Consent Calendar'
+    text: 'Do pass, but first be re-referred to the Committee on Appropriations with
+      the recommendation: To Consent Calendar'
     yea: 7
     nay: 0
     nv: 0
@@ -3563,7 +3563,7 @@ bills:
     text: In Assembly. Read first time. Held at Desk.
   - date: '2024-06-26'
     step: 3
-    text: 'Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    text: 'Do pass and be re-referred to the Committee on Privacy and Consumer Protection
       with recommendation: To Consent Calendar'
     yea: 7
     nay: 0
@@ -3573,7 +3573,7 @@ bills:
     url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
   - date: '2024-07-02'
     step: 3
-    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+    text: 'Do pass as amended, and be re-referred to the Committee on Appropriations
       with recommendation: To Consent Calendar'
     yea: 11
     nay: 0

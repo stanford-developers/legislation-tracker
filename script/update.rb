@@ -173,8 +173,9 @@ end
 #   3 committee, second house   4 floor, second house
 #   5 back in the origin for concurrence   6 the executive
 #
-# All text is quoted from LegiScan as it comes: a roll call's description
-# and tally, or a history entry's action. Votes by fewer than FLOOR_MIN
+# All text is quoted from LegiScan as it comes, less the brackets it puts
+# around committee names: a roll call's description and tally, or a history
+# entry's action. Votes by fewer than FLOOR_MIN
 # members are committee votes. California's largest committee has 16
 # members and its smaller house 40.
 
@@ -215,7 +216,7 @@ def timeline(bill, act)
     floor = floor_vote.(v)
     {
       "date" => v["date"], "step" => step.(v["chamber"], v["date"], floor),
-      "text" => v["desc"].to_s.strip, "yea" => v["yea"].to_i, "nay" => v["nay"].to_i,
+      "text" => v["desc"].to_s.delete("[]").strip, "yea" => v["yea"].to_i, "nay" => v["nay"].to_i,
       "nv" => v["nv"].to_i, "absent" => v["absent"].to_i, "passed" => v["passed"].to_i == 1,
       "minor" => floor && !decisive.(v) ? true : nil,
       "url" => v["state_link"].to_s.empty? ? v["url"] : v["state_link"]

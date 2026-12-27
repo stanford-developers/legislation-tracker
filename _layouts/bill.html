@@ -153,13 +153,13 @@ layout: default
       <section class="events" aria-labelledby="events-title">
         <h2 class="events-title" id="events-title">Sequence of events</h2>
         <ol class="events-list">
-          {%- for e in major %}{% include bill-move.html e=e %}{% endfor %}
+          {%- for e in major %}{% include bill-move.html e=e group=page.group %}{% endfor %}
         </ol>
         {%- if minor.size > 0 %}
         <details class="events-more">
           <summary>Other roll call votes ({{ minor.size }})</summary>
           <ol class="events-list">
-            {%- for e in minor %}{% include bill-move.html e=e %}{% endfor %}
+            {%- for e in minor %}{% include bill-move.html e=e group=page.group %}{% endfor %}
           </ol>
         </details>
         {%- endif %}
