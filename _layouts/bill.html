@@ -30,7 +30,7 @@ layout: default
   {%- assign text_url = bill.url | replace: "billStatusClient", "billTextClient" -%}
   {%- assign summary_url = text_url -%}
   {%- assign summary_name = official.source -%}
-  {%- assign act_title = "Laws it changes" -%}
+  {%- assign act_title = "Official title" -%}
 {%- endif -%}
 {%- comment %} Where it stands, in a phrase. {% endcomment -%}
 {%- if bill.stage == 6 -%}{% assign status = "Signed into law" %}{% assign state = "signed" %}
