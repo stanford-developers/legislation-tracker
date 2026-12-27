@@ -141,6 +141,30 @@ layout: default
       {%- else %}
       <p class="bill-no-summary">{% if page.group == "federal" %}The Congressional Research Service hasn't summarized this bill yet.{% else %}No Legislative Counsel's Digest for this bill yet.{% endif %} <a href="{{ text_url }}" target="_blank" rel="noopener">Read the bill on {{ site_name }}</a>.</p>
       {%- endif %}
+      {%- comment %}
+        Sequence of events: roll call votes and the history entries that
+        decided the bill's course, in date order (see timeline in
+        script/update.rb). Every word is quoted from LegiScan. Floor votes on
+        amendments and procedural motions fold away.
+      {% endcomment %}
+      {%- if bill.timeline %}
+      {%- assign major = bill.timeline | where_exp: "e", "e.minor != true" %}
+      {%- assign minor = bill.timeline | where: "minor", true %}
+      <section class="events" aria-labelledby="events-title">
+        <h2 class="events-title" id="events-title">Sequence of events</h2>
+        <ol class="events-list">
+          {%- for e in major %}{% include bill-move.html e=e %}{% endfor %}
+        </ol>
+        {%- if minor.size > 0 %}
+        <details class="events-more">
+          <summary>Other roll call votes ({{ minor.size }})</summary>
+          <ol class="events-list">
+            {%- for e in minor %}{% include bill-move.html e=e %}{% endfor %}
+          </ol>
+        </details>
+        {%- endif %}
+      </section>
+      {%- endif %}
     </article>
 
     <aside class="bill-side">

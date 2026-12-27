@@ -36,6 +36,106 @@ bills:
   topics:
   - Government Use
   - Automated Decision-Making
+  timeline:
+  - date: '2023-01-26'
+    step: 0
+    text: Read first time. To print.
+  - date: '2023-03-21'
+    step: 1
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-04-19'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2023-05-18'
+    step: 1
+    text: Do pass as amended
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 5
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-05-30'
+    step: 2
+    text: AB 302 Ward Assembly Third Reading
+    yea: 79
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-06-27'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-07-06'
+    step: 3
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-08-14'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-09-01'
+    step: 3
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-09-13'
+    step: 4
+    text: Special Consent AB302 Ward et al. By Allen
+    yea: 39
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-09-14'
+    step: 5
+    text: AB 302 Ward Concurrence in Senate Amendments
+    yea: 80
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB302
+  - date: '2023-09-21'
+    step: 6
+    text: Enrolled and presented to the Governor at 3:30 p.m.
+  - date: '2023-10-13'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2023-10-13'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 800, Statutes of 2023.
 - number: AB331
   title: Automated decision tools.
   summary: An act to add Chapter 25 (commencing with Section 22756) to Division 8
@@ -62,6 +162,41 @@ bills:
     district: 77
   topics:
   - Automated Decision-Making
+  timeline:
+  - date: '2023-01-30'
+    step: 0
+    text: Read first time. To print.
+  - date: '2023-04-11'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 8
+    nay: 3
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB331
+  - date: '2023-04-18'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 8
+    nay: 3
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB331
+  - date: '2023-05-17'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2023-05-18'
+    step: 1
+    text: 'In committee: Held under submission.'
+  - date: '2024-01-31'
+    step: 1
+    text: Died pursuant to Art. IV, Sec. 10(c) of the Constitution.
+  - date: '2024-02-01'
+    step: 1
+    text: 'From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.'
+    last: true
 - number: AB1008
   title: 'California Consumer Privacy Act of 2018: personal information.'
   summary: An act to amend Section 1798.140 of the Civil Code, relating to privacy.
@@ -81,6 +216,76 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 802, Statutes of 2024.
   last_action_date: '2024-09-28'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1008
+  timeline:
+  - date: '2023-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2023-04-24'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2023-05-17'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2023-05-18'
+    step: 1
+    text: Do pass
+    yea: 11
+    nay: 3
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2023-05-31'
+    step: 2
+    text: AB 1008 Bauer-Kahan Assembly Third Reading
+    yea: 61
+    nay: 15
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 9
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2024-08-30'
+    step: 4
+    text: Assembly 3rd Reading AB1008 Bauer-Kahan By Umberg
+    yea: 29
+    nay: 9
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2024-08-31'
+    step: 5
+    text: AB 1008 Bauer-Kahan Concurrence in Senate Amendments
+    yea: 55
+    nay: 15
+    nv: 0
+    absent: 9
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1008
+  - date: '2024-09-12'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 802, Statutes of 2024.
 - number: AB1791
   title: Digital content provenance.
   summary: An act to add Chapter 11.1 (commencing with Section 21760) to Division
@@ -102,6 +307,49 @@ bills:
   topics:
   - Transparency/Oversight
   - Deepfakes
+  timeline:
+  - date: '2024-01-04'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass as amended
+    yea: 7
+    nay: 1
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1791
+  - date: '2024-05-21'
+    step: 2
+    text: AB 1791 Weber Assembly Third Reading
+    yea: 50
+    nay: 10
+    nv: 0
+    absent: 20
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1791
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 7
+    nay: 2
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1791
+  - date: '2024-07-01'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1791
+  - date: '2024-08-15'
+    step: 3
+    text: 'In committee: Held under submission.'
 - number: AB1831
   title: 'Crimes: child pornography.'
   summary: An act to amend Sections 311, 311.2, 311.11, and 311.12 of the Penal Code,
@@ -242,6 +490,103 @@ bills:
     title: Assemblymember
     party: D
     district: 2
+  timeline:
+  - date: '2024-01-12'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-05-23'
+    step: 2
+    text: AB 1831 Berman Assembly Third Reading
+    yea: 71
+    nay: 0
+    nv: 0
+    absent: 9
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-07-01'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-08-31'
+    step: 4
+    text: Assembly 3rd Reading AB1831 Berman et al. By Wahab
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-08-31'
+    step: 5
+    text: AB 1831 Berman Concurrence in Senate Amendments
+    yea: 73
+    nay: 0
+    nv: 0
+    absent: 6
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1831
+  - date: '2024-09-12'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-29'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-29'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 926, Statutes of 2024.
 - number: AB1836
   title: 'Use of likeness: digital replica.'
   summary: An act to amend Section 3344.1 of the Civil Code, relating to intellectual
@@ -262,6 +607,100 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
   last_action_date: '2024-09-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1836
+  timeline:
+  - date: '2024-01-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-16'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-05-08'
+    step: 1
+    text: Do pass
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-05-20'
+    step: 2
+    text: AB 1836 Bauer-Kahan Assembly Third Reading
+    yea: 59
+    nay: 0
+    nv: 0
+    absent: 21
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 5
+    nay: 1
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-08-31'
+    step: 4
+    text: Assembly 3rd Reading AB1836 Bauer-Kahan By Ashby
+    yea: 33
+    nay: 4
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-08-31'
+    step: 5
+    text: AB 1836 BAUER-KAHAN Concurrence in Senate Amendments
+    yea: 57
+    nay: 8
+    nv: 0
+    absent: 14
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB1836
+  - date: '2024-09-12'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-17'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-17'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 258, Statutes of 2024.
 - number: AB2013
   title: 'Generative artificial intelligence: training data transparency.'
   summary: An act to add Title 15.2 (commencing with Section 3110) to Part 4 of Division
@@ -283,6 +722,64 @@ bills:
   topics:
   - Transparency/Oversight
   - Copyright
+  timeline:
+  - date: '2024-01-31'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass as amended
+    yea: 8
+    nay: 1
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2013
+  - date: '2024-05-20'
+    step: 2
+    text: AB 2013 Irwin Assembly Third Reading
+    yea: 56
+    nay: 8
+    nv: 0
+    absent: 16
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2013
+  - date: '2024-06-25'
+    step: 3
+    text: Do pass
+    yea: 10
+    nay: 1
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2013
+  - date: '2024-08-26'
+    step: 4
+    text: Assembly 3rd Reading AB2013 Irwin By Padilla
+    yea: 39
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2013
+  - date: '2024-08-27'
+    step: 5
+    text: AB 2013 Irwin Concurrence in Senate Amendments
+    yea: 75
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2013
+  - date: '2024-09-05'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 817, Statutes of 2024.
 - number: AB2355
   title: 'Political Reform Act of 1974: political advertisements: artificial intelligence.'
   summary: An act to amend Sections 84504, 84504.1, 84504.2, 84504.3, 84054.4, and
@@ -308,6 +805,122 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2355
   topics:
   - Elections
+  timeline:
+  - date: '2024-02-12'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-10'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
+      Protection]
+    yea: 7
+    nay: 1
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Judiciary]
+    yea: 9
+    nay: 1
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 1
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-05-15'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 13
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-05-22'
+    step: 2
+    text: AB 2355 Wendy Carrillo Assembly Third Reading
+    yea: 64
+    nay: 0
+    nv: 0
+    absent: 16
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 6
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-08-27'
+    step: 4
+    text: Assembly 3rd Reading AB2355 Wendy Carrillo et al By Wilk
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-08-28'
+    step: 5
+    text: AB 2355 Wendy Carrillo Concurrence in Senate Amendments
+    yea: 75
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2355
+  - date: '2024-09-09'
+    step: 6
+    text: Enrolled and presented to the Governor at 3:30 p.m.
+  - date: '2024-09-17'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-17'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 260, Statutes of 2024.
 - number: AB2512
   title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
   summary: An act to amend Section 2871 of the Public Utilities Code, relating to
@@ -328,6 +941,14 @@ bills:
   last_action: Re-referred to Com. on C. & C.
   last_action_date: '2024-02-27'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2512
+  timeline:
+  - date: '2024-02-13'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-02-27'
+    step: 1
+    text: Re-referred to Com. on C. & C.
+    last: true
 - number: AB2602
   title: 'Contracts against public policy: personal or professional services: digital
     replicas.'
@@ -370,6 +991,112 @@ bills:
     title: Assemblymember
     party: D
     district: 40
+  timeline:
+  - date: '2024-02-14'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-03'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 11
+    nay: 1
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-05-22'
+    step: 2
+    text: AB 2602 Kalra Assembly Third Reading
+    yea: 62
+    nay: 0
+    nv: 0
+    absent: 18
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-06-19'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-08-27'
+    step: 4
+    text: Assembly 3rd Reading AB2602 Kalra et al. By Smallwood-Cuevas
+    yea: 37
+    nay: 1
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-08-28'
+    step: 5
+    text: AB 2602 Kalra Concurrence in Senate Amendments
+    yea: 73
+    nay: 0
+    nv: 0
+    absent: 6
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2602
+  - date: '2024-09-09'
+    step: 6
+    text: Enrolled and presented to the Governor at 3:30 p.m.
+  - date: '2024-09-17'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-17'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 259, Statutes of 2024.
 - number: AB2652
   title: 'State Department of Education: artificial intelligence working group.'
   summary: An act to add Section 33328.5 to the Education Code, relating to the State
@@ -390,6 +1117,36 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2024-05-16'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2652
+  timeline:
+  - date: '2024-02-14'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-03'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
+      Protection]
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2652
+  - date: '2024-04-16'
+    step: 1
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2652
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: 'In committee: Held under submission.'
 - number: AB2655
   title: Defending Democracy from Deepfake Deception Act of 2024.
   summary: An act to amend Section 35 of the Code of Civil Procedure, and to add Chapter
@@ -425,6 +1182,112 @@ bills:
     title: Assemblymember
     party: D
     district: 38
+  timeline:
+  - date: '2024-02-14'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-10'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Judiciary]
+    yea: 6
+    nay: 1
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 11
+    nay: 1
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-05-22'
+    step: 2
+    text: AB 2655 Berman Assembly Third Reading
+    yea: 56
+    nay: 1
+    nv: 0
+    absent: 23
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 6
+    nay: 1
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 9
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 5
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-08-27'
+    step: 4
+    text: Assembly 3rd Reading AB2655 Berman et al. By Umberg
+    yea: 31
+    nay: 9
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-08-28'
+    step: 5
+    text: AB 2655 Berman Concurrence in Senate Amendments
+    yea: 59
+    nay: 8
+    nv: 0
+    absent: 12
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2655
+  - date: '2024-09-09'
+    step: 6
+    text: Enrolled and presented to the Governor at 3:30 p.m.
+  - date: '2024-09-17'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-17'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 261, Statutes of 2024.
 - number: AB2811
   title: 'Attorneys: court filings: artificial intelligence.'
   summary: An act to add Section 6068.1 to the Business and Professions Code, relating
@@ -444,6 +1307,14 @@ bills:
     of author.'
   last_action_date: '2024-04-01'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2811
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-01'
+    step: 1
+    text: 'In committee: Set, first hearing. Hearing canceled at the request of author.'
+    last: true
 - number: AB2839
   title: 'Elections: deceptive media in advertisements.'
   summary: An act to amend Section 35 of the Code of Civil Procedure, and to add Section
@@ -511,6 +1382,112 @@ bills:
     title: Assemblymember
     party: D
     district: 2
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-10'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 6
+    nay: 1
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 8
+    nay: 2
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-05-15'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 11
+    nay: 3
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-05-22'
+    step: 2
+    text: AB 2839 Pellerin Assembly Third Reading
+    yea: 59
+    nay: 4
+    nv: 0
+    absent: 17
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 6
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 10
+    nay: 1
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 5
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-08-29'
+    step: 4
+    text: Assembly 3rd Reading AB2839 Pellerin et al. By Blakespear Urgency Clause
+    yea: 32
+    nay: 6
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-08-30'
+    step: 5
+    text: AB 2839 Pellerin Concurrence - Urgency Added
+    yea: 63
+    nay: 8
+    nv: 0
+    absent: 8
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2839
+  - date: '2024-09-11'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-17'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-17'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 262, Statutes of 2024.
 - number: AB2876
   title: 'Pupil instruction: media literacy: artificial intelligence literacy: curriculum
     frameworks: instructional materials.'
@@ -537,6 +1514,65 @@ bills:
     title: Assemblymember
     party: D
     district: 30
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-03'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
+  - date: '2024-05-01'
+    step: 1
+    text: Do pass. To Consent Calendar
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
+  - date: '2024-05-09'
+    step: 2
+    text: AB 2876 Berman Consent Calendar Second Day Regular Session
+    yea: 65
+    nay: 0
+    nv: 0
+    absent: 15
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
+  - date: '2024-06-12'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
+  - date: '2024-08-20'
+    step: 4
+    text: Assembly 3rd Reading AB2876 Berman et al. By Padilla
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2876
+  - date: '2024-08-27'
+    step: 6
+    text: Enrolled and presented to the Governor at 12 p.m.
+  - date: '2024-09-29'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-29'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 927, Statutes of 2024.
 - number: AB2877
   title: 'California Consumer Privacy Act of 2018: artificial intelligence: training.'
   summary: An act to amend Sections 1798.99.90, 1798.121, 1798.130, 1798.140, 1798.145,
@@ -558,6 +1594,58 @@ bills:
   last_action: 'In committee: Held under submission.'
   last_action_date: '2024-08-15'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2877
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
+  - date: '2024-05-08'
+    step: 1
+    text: Do pass
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
+  - date: '2024-05-20'
+    step: 2
+    text: AB 2877 Bauer-Kahan Assembly Third Reading
+    yea: 73
+    nay: 0
+    nv: 0
+    absent: 7
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
+  - date: '2024-06-25'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2877
+  - date: '2024-08-15'
+    step: 3
+    text: 'In committee: Held under submission.'
 - number: AB2885
   title: Artificial intelligence.
   summary: An act to amend Section 22675 of the Business and Professions Code, to
@@ -581,6 +1669,76 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 843, Statutes of 2024.
   last_action_date: '2024-09-28'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2885
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-16'
+    step: 1
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-05-08'
+    step: 1
+    text: Do pass. To Consent Calendar
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-05-16'
+    step: 2
+    text: AB 2885 Bauer-Kahan Consent Calendar Second Day Regular Session
+    yea: 71
+    nay: 0
+    nv: 0
+    absent: 9
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-06-18'
+    step: 3
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 10
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-08-30'
+    step: 4
+    text: Assembly 3rd Reading AB2885 Bauer-Kahan et al. By Umberg
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-08-31'
+    step: 2
+    text: AB 2885 Bauer-Kahan Concurrence in Senate Amendments
+    yea: 76
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2885
+  - date: '2024-09-13'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 843, Statutes of 2024.
 - number: AB2905
   title: 'Telecommunications: automatic dialing-announcing devices: artificial voices.'
   summary: An act to amend Section 2874 of the Public Utilities Code, relating to
@@ -606,6 +1764,76 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 316, Statutes of 2024.
   last_action_date: '2024-09-20'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2905
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-10'
+    step: 1
+    text: 'Do pass as amended, and be re-referred to the Committee on [Privacy and
+      Consumer Protection] with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-04-23'
+    step: 1
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-05-15'
+    step: 1
+    text: Do pass. To Consent Calendar
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-05-21'
+    step: 2
+    text: AB 2905 Low Consent Calendar Second Day Regular Session
+    yea: 71
+    nay: 0
+    nv: 0
+    absent: 9
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 18
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-08-19'
+    step: 4
+    text: Assembly 3rd Reading AB2905 Low et al. By Dodd
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2905
+  - date: '2024-08-27'
+    step: 6
+    text: Enrolled and presented to the Governor at 12 p.m.
+  - date: '2024-09-20'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-20'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 316, Statutes of 2024.
 - number: AB2930
   title: Automated decision systems.
   summary: An act to add Chapter 25 (commencing with Section 22756) to Division 8
@@ -626,6 +1854,80 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2930
   topics:
   - Automated Decision-Making
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-16'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 8
+    nay: 3
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 2
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 11
+    nay: 4
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-05-21'
+    step: 2
+    text: AB 2930 Bauer-Kahan Assembly Third Reading
+    yea: 50
+    nay: 14
+    nv: 0
+    absent: 16
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 9
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 4
+    nay: 2
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB2930
+  - date: '2024-08-31'
+    step: 3
+    text: Ordered to inactive file at the request of Senator Umberg.
+    last: true
 - number: AB3030
   title: 'Health care services: artificial intelligence.'
   summary: An act to add Chapter 2.13 (commencing with Section 1339.75) to Division
@@ -650,6 +1952,102 @@ bills:
   last_action: Chaptered by Secretary of State - Chapter 848, Statutes of 2024.
   last_action_date: '2024-09-28'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3030
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
+      Protection]
+    yea: 16
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 10
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-05-08'
+    step: 1
+    text: Do pass. To Consent Calendar
+    yea: 15
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-05-20'
+    step: 2
+    text: AB 3030 Calderon Assembly Third Reading
+    yea: 71
+    nay: 0
+    nv: 0
+    absent: 9
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-06-26'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-08-30'
+    step: 4
+    text: Special Consent AB3030 Calderon By Limón
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-08-31'
+    step: 5
+    text: AB 3030 Calderon Concurrence in Senate Amendments By AGUIAR-CURRY
+    yea: 75
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3030
+  - date: '2024-09-13'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State - Chapter 848, Statutes of 2024.
 - number: AB3050
   title: Artificial intelligence.
   summary: An act to add Section 11547.6 to the Government Code, relating to state
@@ -672,6 +2070,14 @@ bills:
   - Transparency/Oversight
   - Government Use
   - Deepfakes
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-03-21'
+    step: 1
+    text: Referred to Coms. on P. & C.P. and JUD.
+    last: true
 - number: AB3058
   title: 'California Unconditional Benefit Program: employment replaced by automation
     or artificial intelligence: pilot program.'
@@ -694,6 +2100,14 @@ bills:
     of author.'
   last_action_date: '2024-04-08'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3058
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Hearing canceled at the request of author.'
+    last: true
 - number: AB3095
   title: Artificial intelligence.
   summary: An act relating to technology.
@@ -711,6 +2125,14 @@ bills:
   last_action: From printer. May be heard in committee March 18.
   last_action_date: '2024-02-17'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3095
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-02-17'
+    step: 1
+    text: From printer. May be heard in committee March 18.
+    last: true
 - number: AB3204
   title: Data Digesters Registration Act.
   summary: An act to add Title 1.81.8 (commencing with Section 1798.321) to Part 4
@@ -731,6 +2153,25 @@ bills:
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3204
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Appropriations]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3204
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: 'In committee: Held under submission.'
 - number: AB3211
   title: California Digital Content Provenance Standards.
   summary: An act to add Chapter 41 (commencing with Section 22949.90) to Division
@@ -752,6 +2193,90 @@ bills:
   last_action: Ordered to inactive file at the request of Senator Gonzalez.
   last_action_date: '2024-08-31'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3211
+  timeline:
+  - date: '2024-02-16'
+    step: 0
+    text: Read first time. To print.
+  - date: '2024-04-16'
+    step: 1
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 10
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Appropriations]
+    yea: 10
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-05-08'
+    step: 1
+    text: 'In committee: Set, first hearing. Referred to APPR. suspense file.'
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-05-22'
+    step: 2
+    text: AB 3211 Wicks Assembly Third Reading
+    yea: 62
+    nay: 0
+    nv: 0
+    absent: 18
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Governmental
+      Organization]
+    yea: 8
+    nay: 2
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-06-25'
+    step: 3
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 10
+    nay: 2
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-08-05'
+    step: 3
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass
+    yea: 4
+    nay: 2
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB3211
+  - date: '2024-08-31'
+    step: 3
+    text: Ordered to inactive file at the request of Senator Gonzalez.
+    last: true
 - number: SB313
   title: 'Department of Technology: Office of Artificial Intelligence: state agency
     public interface: use of AI.'
@@ -778,6 +2303,44 @@ bills:
     district: 16
   topics:
   - Government Use
+  timeline:
+  - date: '2023-02-06'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2023-04-11'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 12
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB313
+  - date: '2023-04-18'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB313
+  - date: '2023-05-01'
+    step: 1
+    text: Placed on suspense file
+    yea: 6
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB313
+  - date: '2023-05-18'
+    step: 1
+    text: 'May 18 hearing: Held in committee and under submission.'
+  - date: '2024-02-01'
+    step: 1
+    text: Returned to Secretary of Senate pursuant to Joint Rule 56.
+    last: true
 - number: SB892
   title: 'Public contracts: automated decision systems: procurement standards.'
   summary: An act to add Section 12100.1 to the Public Contract Code, relating to
@@ -809,6 +2372,109 @@ bills:
     title: Senator
     party: D
     district: 28
+  timeline:
+  - date: '2024-01-03'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-04-16'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-04-29'
+    step: 1
+    text: Placed on suspense file
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-05-23'
+    step: 2
+    text: Special Consent SB892 Padilla
+    yea: 37
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 12
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-08-28'
+    step: 4
+    text: SB 892 Padilla Senate Third Reading By Irwin
+    yea: 75
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-08-31'
+    step: 2
+    text: Unfinished Business SB892 Padilla et al. Concurrence
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB892
+  - date: '2024-09-11'
+    step: 6
+    text: Enrolled and presented to the Governor at 3 p.m.
+  - date: '2024-09-20'
+    step: 5
+    text: Vetoed by the Governor.
+  - date: '2024-09-20'
+    step: 5
+    text: In Senate. Consideration of Governor's veto pending.
+    last: true
 - number: SB893
   title: California Artificial Intelligence Research Hub.
   summary: An act to add Chapter 5.1 (commencing with Section 11530) to Part 1 of
@@ -838,6 +2504,75 @@ bills:
     district: 22
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-01-03'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Judiciary]
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-04-16'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-04-29'
+    step: 1
+    text: Placed on suspense file
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-05-23'
+    step: 2
+    text: Special Consent SB893 Padilla et al
+    yea: 37
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB893
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: 'August 15 hearing: Held in committee and under submission.'
 - number: SB896
   title: Generative Artificial Intelligence Accountability Act.
   summary: An act to add Chapter 5.9 (commencing with Section 11549.63) to Part 1
@@ -878,6 +2613,110 @@ bills:
     title: Senator
     party: D
     district: 22
+  timeline:
+  - date: '2024-01-03'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-04-16'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-04-29'
+    step: 1
+    text: Placed on suspense file
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-05-24'
+    step: 2
+    text: Special Consent SB896 Dodd et al
+    yea: 38
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-07-02'
+    step: 3
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-08-26'
+    step: 4
+    text: SB 896 Dodd Senate Third Reading By Low
+    yea: 76
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-08-28'
+    step: 5
+    text: Special Consent SB896 Dodd et al
+    yea: 39
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB896
+  - date: '2024-09-04'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-29'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-29'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 928, Statutes of 2024.
 - number: SB926
   title: 'Crimes: distribution of intimate images.'
   summary: An act to amend Section 647 of the Penal Code, relating to crimes.
@@ -920,6 +2759,110 @@ bills:
     title: Senator
     party: R
     district: 23
+  timeline:
+  - date: '2024-01-12'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-05-06'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-05-24'
+    step: 2
+    text: Special Consent SB926 Wahab et al
+    yea: 38
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-06-18'
+    step: 3
+    text: 'Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+      with recommendation: To Consent Calendar'
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-07-02'
+    step: 3
+    text: 'Do pass and be re-referred to the Committee on [Appropriations] with recommendation:
+      To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-08-28'
+    step: 4
+    text: SB 926 Wahab Senate Third Reading By McCarty
+    yea: 75
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-08-30'
+    step: 5
+    text: Special Consent SB926 Wahab et al
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB926
+  - date: '2024-09-10'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-19'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-19'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 289, Statutes of 2024.
 - number: SB942
   title: California AI Transparency Act.
   summary: An act to add Chapter 25 (commencing with Section 22757) to Division 8
@@ -941,6 +2884,115 @@ bills:
   topics:
   - Transparency/Oversight
   - Consumer Protection
+  timeline:
+  - date: '2024-01-17'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-16'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Governmental Organization]
+    yea: 10
+    nay: 1
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 1
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-05-06'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-05-21'
+    step: 2
+    text: Senate 3rd Reading SB942 Becker
+    yea: 32
+    nay: 1
+    nv: 0
+    absent: 7
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-05-22'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 1
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-08-28'
+    step: 4
+    text: SB 942 Becker Senate Third Reading By Kalra
+    yea: 73
+    nay: 0
+    nv: 0
+    absent: 6
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-08-29'
+    step: 5
+    text: Unfinished Business SB942 Becker Concurrence
+    yea: 35
+    nay: 2
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB942
+  - date: '2024-09-09'
+    step: 6
+    text: Enrolled and presented to the Governor at 3 p.m.
+  - date: '2024-09-19'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-19'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 291, Statutes of 2024.
 - number: SB970
   title: Artificial intelligence technology.
   summary: An act to add Chapter 22.7 (commencing with Section 22650) to Division
@@ -965,6 +3017,41 @@ bills:
   topics:
   - Deepfakes
   - Liability
+  timeline:
+  - date: '2024-01-25'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-09'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Public
+      Safety]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB970
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB970
+  - date: '2024-05-06'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB970
+  - date: '2024-05-16'
+    step: 1
+    text: 'May 16 hearing: Held in committee and under submission.'
 - number: SB981
   title: Sexually explicit digital images.
   summary: An act to add Chapter 22.7 (commencing with Section 22670) to Division
@@ -995,6 +3082,67 @@ bills:
     district: 23
   topics:
   - Deepfakes
+  timeline:
+  - date: '2024-01-29'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-30'
+    step: 1
+    text: Do pass as amended
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB981
+  - date: '2024-05-13'
+    step: 2
+    text: Senate 3rd Reading SB981 Wahab
+    yea: 36
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB981
+  - date: '2024-05-13'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended
+    yea: 10
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB981
+  - date: '2024-08-12'
+    step: 4
+    text: SB 981 Wahab Senate Third Reading By Bauer-Kahan
+    yea: 73
+    nay: 0
+    nv: 0
+    absent: 6
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB981
+  - date: '2024-08-19'
+    step: 5
+    text: Unfinished Business SB981 Wahab et al. Concurrence
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB981
+  - date: '2024-08-23'
+    step: 6
+    text: Enrolled and presented to the Governor at 2 p.m.
+  - date: '2024-09-19'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-19'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 292, Statutes of 2024.
 - number: SB1047
   title: Safe and Secure Innovation for Frontier Artificial Intelligence Models Act.
   summary: An act to add Chapter 22.6 (commencing with Section 22602) to Division
@@ -1029,6 +3177,117 @@ bills:
     title: Senator
     party: D
     district: 27
+  timeline:
+  - date: '2024-02-07'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-02'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Governmental
+      Organization]
+    yea: 9
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-04-23'
+    step: 1
+    text: Do pass, but first be re-referred to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 5
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-05-06'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 5
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-05-21'
+    step: 2
+    text: Senate 3rd Reading SB1047 Wiener et al
+    yea: 32
+    nay: 1
+    nv: 0
+    absent: 7
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-05-22'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Judiciary]
+    yea: 8
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-07-02'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Appropriations]
+    yea: 9
+    nay: 1
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass as amended
+    yea: 11
+    nay: 3
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-08-28'
+    step: 4
+    text: SB 1047 Wiener Senate Third Reading By Bennett
+    yea: 48
+    nay: 16
+    nv: 0
+    absent: 15
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-08-29'
+    step: 5
+    text: Unfinished Business SB1047 Wiener et al. Concurrence
+    yea: 30
+    nay: 9
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1047
+  - date: '2024-09-09'
+    step: 6
+    text: Enrolled and presented to the Governor at 3 p.m.
+  - date: '2024-09-29'
+    step: 5
+    text: Vetoed by the Governor.
+  - date: '2024-09-29'
+    step: 5
+    text: In Senate. Consideration of Governor's veto pending.
+    last: true
 - number: SB1120
   title: 'Health care coverage: utilization review.'
   summary: An act to amend Section 1367.01 of the Health and Safety Code, and to amend
@@ -1054,6 +3313,109 @@ bills:
     title: Senator
     party: D
     district: 22
+  timeline:
+  - date: '2024-02-13'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-10'
+    step: 1
+    text: Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-04-22'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-05-23'
+    step: 2
+    text: Special Consent SB1120 Becker
+    yea: 37
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-06-18'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Privacy and Consumer
+      Protection]
+    yea: 16
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-07-02'
+    step: 3
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-08-30'
+    step: 4
+    text: SB 1120 Becker Senate Third Reading By Reyes
+    yea: 76
+    nay: 0
+    nv: 0
+    absent: 3
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-08-31'
+    step: 2
+    text: Unfinished Business SB1120 Becker et al. Concurrence
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1120
+  - date: '2024-09-11'
+    step: 6
+    text: Enrolled and presented to the Governor at 3 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 879, Statutes of 2024.
 - number: SB1154
   title: California Preventing Algorithmic Collusion Act of 2024.
   summary: An act to add Chapter 8 (commencing with Section 17370) to Part 2 of Division
@@ -1083,6 +3445,14 @@ bills:
     title: Senator
     party: D
     district: 15
+  timeline:
+  - date: '2024-02-14'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-17'
+    step: 1
+    text: Set for hearing April 23.
+    last: true
 - number: SB1235
   title: 'Public postsecondary education: Artificial Intelligence and Deepfake Working
     Group.'
@@ -1105,6 +3475,14 @@ bills:
   last_action: April 24 set for first hearing canceled at the request of author.
   last_action_date: '2024-04-24'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB1235
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-24'
+    step: 1
+    text: April 24 set for first hearing canceled at the request of author.
+    last: true
 - number: SB1288
   title: 'Public schools: artificial intelligence working group.'
   summary: An act to add and repeal Section 33328.5 of the Education Code, relating
@@ -1138,3 +3516,108 @@ bills:
     title: Senator
     party: D
     district: 3
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2024-04-24'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-05-06'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-05-16'
+    step: 1
+    text: Do pass as amended
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-05-24'
+    step: 2
+    text: Special Consent SB1288 Becker et al
+    yea: 38
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-05-24'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2024-06-26'
+    step: 3
+    text: 'Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+      with recommendation: To Consent Calendar'
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-07-02'
+    step: 3
+    text: 'Do pass as amended, and be re-referred to the Committee on [Appropriations]
+      with recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-08-07'
+    step: 3
+    text: August 7 set for first hearing. Placed on suspense file.
+  - date: '2024-08-15'
+    step: 3
+    text: Do pass
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-08-26'
+    step: 4
+    text: SB 1288 Becker Senate Third Reading By Muratsuchi
+    yea: 77
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-08-28'
+    step: 5
+    text: Special Consent SB1288 Becker et al
+    yea: 39
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240SB1288
+  - date: '2024-09-04'
+    step: 6
+    text: Enrolled and presented to the Governor at 4 p.m.
+  - date: '2024-09-28'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2024-09-28'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 893, Statutes of 2024.

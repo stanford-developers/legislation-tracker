@@ -213,6 +213,14 @@ bills:
     district: 44
   topics:
   - Liability
+  timeline:
+  - date: '2021-03-23'
+    step: 0
+    text: Introduced in House
+  - date: '2021-03-24'
+    step: 1
+    text: Referred to the Subcommittee on Communications and Technology.
+    last: true
 - number: HB2438
   title: Justice in Forensic Algorithms Act of 2021
   summary: To prohibit the use of trade secrets privileges to prevent defense access
@@ -243,6 +251,14 @@ bills:
     party: D
     state: PA
     district: 2
+  timeline:
+  - date: '2021-04-08'
+    step: 0
+    text: Introduced in House
+  - date: '2021-10-19'
+    step: 1
+    text: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
+    last: true
 - number: HB2989
   title: Financial Transparency Act of 2021
   summary: To amend securities and banking laws to make the information reported to
@@ -278,6 +294,24 @@ bills:
     party: R
     state: NC
     district: 10
+  timeline:
+  - date: '2021-05-04'
+    step: 0
+    text: Introduced in House
+  - date: '2021-10-25'
+    step: 2
+    text: On motion to suspend the rules and pass the bill, as amended
+    yea: 400
+    nay: 19
+    nv: 0
+    absent: 12
+    passed: true
+    url: https://clerk.house.gov/Votes/2021333
+  - date: '2021-10-26'
+    step: 3
+    text: Received in the Senate and Read twice and referred to the Committee on Banking,
+      Housing, and Urban Affairs.
+    last: true
 - number: HB3611
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: To prohibit the discriminatory use of personal information by online platforms
@@ -357,6 +391,14 @@ bills:
     party: D
     state: NY
     district: 12
+  timeline:
+  - date: '2021-05-28'
+    step: 0
+    text: Introduced in House
+  - date: '2021-05-31'
+    step: 1
+    text: Referred to the Subcommittee on Consumer Protection and Commerce.
+    last: true
 - number: HB3723
   title: AI for Consumer Product Safety Act
   summary: To direct the Consumer Product Safety Commission to establish a pilot program
@@ -408,6 +450,15 @@ bills:
     party: R
     state: TX
     district: 3
+  timeline:
+  - date: '2021-06-04'
+    step: 0
+    text: Introduced in House
+  - date: '2021-06-24'
+    step: 3
+    text: Received in the Senate and Read twice and referred to the Committee on Commerce,
+      Science, and Transportation.
+    last: true
 - number: HB3844
   title: Fellowships and Traineeships for Early-Career AI Researchers Act
   summary: To support fellowships and traineeships for early-career artificial intelligence
@@ -451,6 +502,14 @@ bills:
     district: 16
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2021-06-11'
+    step: 0
+    text: Introduced in House
+  - date: '2021-06-11'
+    step: 1
+    text: Referred to the House Committee on Science, Space, and Technology.
+    last: true
 - number: HB4468
   title: AI for Agency Impact Act
   summary: To amend chapter 3 of title 5, United States Code, to require Executive
@@ -474,6 +533,14 @@ bills:
   url: https://www.congress.gov/bill/117th-congress/house-bill/4468/all-info
   topics:
   - Government Use
+  timeline:
+  - date: '2021-07-16'
+    step: 0
+    text: Introduced in House
+  - date: '2021-07-16'
+    step: 1
+    text: Referred to the House Committee on Oversight and Reform.
+    last: true
 - number: HB4469
   title: AI in Counterterrorism Oversight Enhancement Act
   summary: To amend the Intelligence Reform and Terrorism Prevention Act of 2004 to
@@ -515,6 +582,18 @@ bills:
     party: R
     state: OH
     district: 8
+  timeline:
+  - date: '2021-07-16'
+    step: 0
+    text: Introduced in House
+  - date: '2021-07-20'
+    step: 1
+    text: Ordered to be Reported in the Nature of a Substitute (Amended) by Voice
+      Vote.
+  - date: '2021-07-20'
+    step: 1
+    text: Committee Consideration and Mark-up Session Held.
+    last: true
 - number: HB4521
   title: United States Innovation and Competition Act of 2021
   summary: To provide for a coordinated Federal research initiative to ensure continued
@@ -1049,6 +1128,363 @@ bills:
     party: D
     state: AL
     district: 7
+  timeline:
+  - date: '2021-07-19'
+    step: 0
+    text: Introduced in House
+  - date: '2022-01-19'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Bice (OK) amendment (A010) H.Amdt.166
+    yea: 279
+    nay: 153
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202226
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Bonamici amendments (A003) H.Amdt.159
+    yea: 262
+    nay: 168
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202219
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Castro (TX) amendment (A006) H.Amdt.162
+    yea: 216
+    nay: 214
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202222
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Crenshaw amendment (A007) H.Amdt.163
+    yea: 264
+    nay: 163
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202223
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Garamendi amendment (A008) H.Amdt.164
+    yea: 367
+    nay: 59
+    nv: 0
+    absent: 7
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202224
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Jayapal amendment (A005) H.Amdt.161
+    yea: 181
+    nay: 248
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/202221
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Jayapal amendment (A009) H.Amdt.165
+    yea: 175
+    nay: 255
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/202225
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Johnson (TX) amendments (A002) H.Amdt.158
+    yea: 221
+    nay: 211
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202218
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Lofgren amendments (A004) H.Amdt.160
+    yea: 204
+    nay: 225
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/202220
+  - date: '2022-02-03'
+    step: 2
+    text: On agreeing to the Perry amendment (A011) H.Amdt.167
+    yea: 196
+    nay: 235
+    nv: 0
+    absent: 2
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/202227
+  - date: '2022-02-04'
+    step: 2
+    text: On agreeing to the Levin (MI) amendment (A013) H.Amdt.169
+    yea: 238
+    nay: 193
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202229
+  - date: '2022-02-04'
+    step: 2
+    text: On agreeing to the Steel amendment (A012) H.Amdt.168
+    yea: 265
+    nay: 166
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/202228
+  - date: '2022-02-04'
+    step: 2
+    text: On motion to recommit
+    yea: 211
+    nay: 221
+    nv: 0
+    absent: 1
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/202230
+  - date: '2022-02-04'
+    step: 2
+    text: On passage
+    yea: 222
+    nay: 210
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://clerk.house.gov/Votes/202231
+  - date: '2022-03-21'
+    step: 4
+    text: Cloture on the motion to proceed to the measure
+    yea: 66
+    nay: 29
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00097.htm
+  - date: '2022-03-23'
+    step: 4
+    text: Motion to proceed to consideration of measure
+    yea: 66
+    nay: 31
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00100.htm
+  - date: '2022-03-28'
+    step: 4
+    text: Cloture S.Amdt.5002
+    yea: 68
+    nay: 28
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00108.htm
+  - date: '2022-03-28'
+    step: 4
+    text: Passed Senate, under the order of 3/24/2022, having achieved 60 votes in
+      the affirmative, with an amendment
+    yea: 68
+    nay: 28
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00109.htm
+  - date: '2022-03-30'
+    step: 5
+    text: On motion that the House disagree to the Senate amendment, and request a
+      conference Agreed to without objection.
+  - date: '2022-03-31'
+    step: 5
+    text: On motion that the House instruct conferees
+    yea: 351
+    nay: 74
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022100
+  - date: '2022-04-28'
+    step: 4
+    text: Cloture on the motion to insist on the amendment of the Senate to H.R. 4521,
+      agree to the request for conference, and authorize the Presiding Officer to
+      appoint conferees
+    yea: 68
+    nay: 29
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00141.htm
+  - date: '2022-04-28'
+    step: 4
+    text: Motion to insist on the amendment of the Senate to H.R. 4521, agree to the
+      request for conference, and authorize the Presiding Officer to appoint conferees
+      agreed to.
+    yea: 67
+    nay: 27
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00142.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Barrasso to instruct Senate conferees (OCS 5-Year Plan)
+    yea: 53
+    nay: 44
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00148.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Capito to instruct Senate conferees (Climate Emergency
+      Declaration)
+    yea: 49
+    nay: 47
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00157.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Cotton to instruct Senate conferees (Green Climate Fund
+      to DARPA)
+    yea: 50
+    nay: 44
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00151.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Cruz to instruct Senate conferees (Iran)
+    yea: 86
+    nay: 12
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00149.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Hassan to instruct Senate conferees (R&D Tax Credit)
+    yea: 90
+    nay: 5
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00154.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Johnson to instruct Senate conferees (Reject Mink Fur
+      Prohibition)
+    yea: 59
+    nay: 33
+    nv: 0
+    absent: 8
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00152.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Lankford to instruct Senate conferees (Iran), under the
+      order of 4/27/22, having achieved 60 votes in the affirmative, was
+    yea: 62
+    nay: 33
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00155.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Lee to instruct Senate conferees (Green Climate Fund)
+      rejected in Senate
+    yea: 48
+    nay: 49
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00150.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Sanders to instruct Senate conferees (NASA) rejected in
+      Senate
+    yea: 17
+    nay: 78
+    nv: 0
+    absent: 5
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00156.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Sanders to instruct Senate conferees (Warrants) rejected
+      in Senate
+    yea: 6
+    nay: 87
+    nv: 0
+    absent: 7
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00153.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Scott SC, to instruct Senate conferees (Prohibits Co2
+      Mandate without China) rejected in Senate
+    yea: 47
+    nay: 49
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00159.htm
+  - date: '2022-05-04'
+    step: 4
+    text: Motion by Senator Toomey to instruct Senate conferees (Trade, Section 301)
+    yea: 53
+    nay: 43
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00158.htm
+  - date: '2022-05-05'
+    step: 4
+    text: Message on Senate action sent to the House.
+    last: true
 - number: HB4985
   title: Digital Defense Leadership Act
   summary: To implement certain recommendations of the National Security Commission
@@ -1082,6 +1518,14 @@ bills:
     district: 52
   topics:
   - Defense
+  timeline:
+  - date: '2021-08-06'
+    step: 0
+    text: Introduced in House
+  - date: '2021-08-09'
+    step: 1
+    text: Referred to the Subcommittee on Water Resources and Environment.
+    last: true
 - number: HB5148
   title: United States–Israel Artificial Intelligence Center Act
   summary: To establish the United States-Israel Artificial Intelligence Center to
@@ -1141,6 +1585,14 @@ bills:
     district: 29
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2021-09-03'
+    step: 0
+    text: Introduced in House
+  - date: '2021-10-12'
+    step: 1
+    text: Referred to the Subcommittee on Middle East, North Africa and Global Counterterrorism.
+    last: true
 - number: HB5467
   title: Healthy Technology Act of 2021
   summary: To amend the Federal Food, Drug, and Cosmetic Act to clarify that artificial
@@ -1164,6 +1616,14 @@ bills:
   last_action: Referred to the Subcommittee on Health.
   last_action_date: '2021-10-01'
   url: https://www.congress.gov/bill/117th-congress/house-bill/5467/all-info
+  timeline:
+  - date: '2021-09-30'
+    step: 0
+    text: Introduced in House
+  - date: '2021-10-01'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB5921
   title: Filter Bubble Transparency Act
   summary: To require that internet platforms give users the option to engage with
@@ -1202,6 +1662,14 @@ bills:
     district: 3
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2021-11-09'
+    step: 0
+    text: Introduced in House
+  - date: '2021-11-10'
+    step: 1
+    text: Referred to the Subcommittee on Consumer Protection and Commerce.
+    last: true
 - number: HB6553
   title: AI JOBS Act of 2022
   summary: To promote a 21st century artificial intelligence workforce.
@@ -1243,6 +1711,14 @@ bills:
     party: D
     state: NH
     district: 1
+  timeline:
+  - date: '2022-02-01'
+    step: 0
+    text: Introduced in House
+  - date: '2022-04-05'
+    step: 3
+    text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+    last: true
 - number: HB6580
   title: Algorithmic Accountability Act of 2022
   summary: To direct the Federal Trade Commission to require impact assessments of
@@ -1463,6 +1939,14 @@ bills:
     party: D
     state: CA
     district: 51
+  timeline:
+  - date: '2022-02-03'
+    step: 0
+    text: Introduced in House
+  - date: '2022-02-04'
+    step: 1
+    text: Referred to the Subcommittee on Consumer Protection and Commerce.
+    last: true
 - number: HB7296
   title: GOOD AI Act of 2022
   summary: To establish the Artificial Intelligence Hygiene Working Group, and for
@@ -1491,6 +1975,14 @@ bills:
     party: R
     state: OH
     district: 16
+  timeline:
+  - date: '2022-03-30'
+    step: 0
+    text: Introduced in House
+  - date: '2022-03-30'
+    step: 1
+    text: Referred to the House Committee on Oversight and Reform.
+    last: true
 - number: HB7683
   title: AI Training Act
   summary: To require the Director of the Office of Management and Budget to establish
@@ -1521,6 +2013,13 @@ bills:
     party: R
     state: KY
     district: 1
+  timeline:
+  - date: '2022-05-06'
+    step: 0
+    text: Introduced in House
+  - date: '2022-05-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB7776
   title: James M. Inhofe National Defense Authorization Act for Fiscal Year 2023
   summary: To provide for improvements to the rivers and harbors of the United States,
@@ -1571,6 +2070,72 @@ bills:
     party: R
     state: NC
     district: 7
+  timeline:
+  - date: '2022-05-16'
+    step: 0
+    text: Introduced in House
+  - date: '2022-05-18'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
+  - date: '2022-06-08'
+    step: 2
+    text: On motion to suspend the rules and pass the bill, as amended
+    yea: 384
+    nay: 37
+    nv: 0
+    absent: 6
+    passed: true
+    url: https://clerk.house.gov/Votes/2022253
+  - date: '2022-07-28'
+    step: 4
+    text: Passed Senate, under the order of 7/20/2022, having achieved 60 votes in
+      the affirmative, with an amendment
+    yea: 93
+    nay: 1
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00273.htm
+  - date: '2022-12-15'
+    step: 4
+    text: SENATE AGREED (FREE TEXT)
+    yea: 83
+    nay: 11
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00396.htm
+  - date: '2022-12-15'
+    step: 4
+    text: FREE TEXT
+    yea: 40
+    nay: 54
+    nv: 0
+    absent: 6
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00395.htm
+  - date: '2022-12-15'
+    step: 4
+    text: CLOTURE MOTION
+    yea: 47
+    nay: 47
+    nv: 0
+    absent: 6
+    passed: false
+    minor: true
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm
+  - date: '2022-12-22'
+    step: 5
+    text: Presented to President.
+  - date: '2022-12-23'
+    step: 5
+    text: Signed by President.
+  - date: '2022-12-23'
+    step: 5
+    text: 'Became Public Law No: 117-263.'
 - number: HB7811
   title: AI for National Security Act
   summary: To make certain improvements to the enterprise-wide procurement of cyber
@@ -1601,6 +2166,14 @@ bills:
     party: D
     state: CA
     district: 20
+  timeline:
+  - date: '2022-05-18'
+    step: 0
+    text: Introduced in House
+  - date: '2022-05-18'
+    step: 1
+    text: Referred to the House Committee on Armed Services.
+    last: true
 - number: HB7900
   title: National Defense Authorization Act for Fiscal Year 2023
   summary: To authorize appropriations for fiscal year 2023 for military activities
@@ -1629,6 +2202,423 @@ bills:
   url: https://www.congress.gov/bill/117th-congress/house-bill/7900/all-info
   includes:
   - AI in Counterterrorism Oversight Enhancement Act
+  timeline:
+  - date: '2022-05-27'
+    step: 0
+    text: Introduced in House
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Escobar amendment (A007) H.Amdt.251
+    yea: 219
+    nay: 209
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022314
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Foster amendment (A013) H.Amdt.257
+    yea: 216
+    nay: 209
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022320
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Garamendi amendment (A014) H.Amdt.258
+    yea: 118
+    nay: 309
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022321
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Jayapal amendment (A011) H.Amdt.255
+    yea: 155
+    nay: 272
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022318
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Jones amendment (A003) H.Amdt.247
+    yea: 221
+    nay: 207
+    nv: 0
+    absent: 2
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022311
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Khanna amendment (A008) H.Amdt.252
+    yea: 215
+    nay: 212
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022315
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Kim (NJ) amendment (A005) H.Amdt.249
+    yea: 220
+    nay: 207
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022313
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Lee (CA) amendment (A009) H.Amdt.253
+    yea: 78
+    nay: 350
+    nv: 0
+    absent: 2
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022316
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Lee (CA) amendment (A010) H.Amdt.254
+    yea: 151
+    nay: 277
+    nv: 0
+    absent: 2
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022317
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Norton amendment (A016) H.Amdt.260
+    yea: 218
+    nay: 209
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022323
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Rice (NY) amendment (A019) H.Amdt.263
+    yea: 220
+    nay: 205
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022326
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Sanchez amendment (A017) H.Amdt.261
+    yea: 207
+    nay: 219
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022324
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Schakowsky amendment (A004) H.Amdt.248
+    yea: 220
+    nay: 209
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022312
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Schiff amendment (A002) H.Amdt.246
+    yea: 218
+    nay: 207
+    nv: 0
+    absent: 5
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022310
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Schneider amendment (A018) H.Amdt.262
+    yea: 218
+    nay: 208
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022325
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Smith (WA) amendment (A012) H.Amdt.256
+    yea: 208
+    nay: 221
+    nv: 0
+    absent: 1
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022319
+  - date: '2022-07-13'
+    step: 2
+    text: On agreeing to the Tlaib amendment (A015) H.Amdt.259
+    yea: 156
+    nay: 270
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022322
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Aguilar amendment (A020) H.Amdt.264
+    yea: 217
+    nay: 206
+    nv: 0
+    absent: 7
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022327
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Bowman amendment (A028) H.Amdt.272
+    yea: 155
+    nay: 273
+    nv: 0
+    absent: 2
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022335
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Connolly amendment (A039) H.Amdt.283
+    yea: 215
+    nay: 201
+    nv: 0
+    absent: 14
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022344
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Connolly amendment (A043) H.Amdt.287
+    yea: 170
+    nay: 257
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022348
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the DeGette amendment (A041) H.Amdt.285
+    yea: 219
+    nay: 207
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022346
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Evans amendment (A042) H.Amdt.286
+    yea: 220
+    nay: 206
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022347
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Garamendi amendment (A034) H.Amdt.278
+    yea: 195
+    nay: 232
+    nv: 0
+    absent: 3
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022340
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Green, Al (TX) amendment (A037) H.Amdt.281
+    yea: 216
+    nay: 208
+    nv: 0
+    absent: 6
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022343
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Jayapal amendment (A030) H.Amdt.274
+    yea: 207
+    nay: 219
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022337
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Keating amendment (A029) H.Amdt.273
+    yea: 208
+    nay: 217
+    nv: 0
+    absent: 5
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022336
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Langevin amendment H.Amdt.279
+    yea: 226
+    nay: 201
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022341
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Levin (MI) amendment (A023) H.Amdt.267
+    yea: 233
+    nay: 196
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022330
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Meng amendment (A045) H.Amdt.289
+    yea: 243
+    nay: 187
+    nv: 0
+    absent: 0
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022349
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Neguse amendment (A040) H.Amdt.284
+    yea: 214
+    nay: 201
+    nv: 0
+    absent: 15
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022345
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Pallone amendment (A032) H.Amdt.276
+    yea: 244
+    nay: 179
+    nv: 0
+    absent: 7
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022339
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Schiff amendment (A036) H.Amdt.280
+    yea: 215
+    nay: 213
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022342
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Smith (WA) amendments (A025) as modified H.Amdt.269
+    yea: 330
+    nay: 99
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022332
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Smith (WA) amendments (A026) H.Amdt.270
+    yea: 362
+    nay: 64
+    nv: 0
+    absent: 4
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022333
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Smith (WA) amendments (A027) H.Amdt.271
+    yea: 277
+    nay: 150
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022334
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Speier amendment (A022) H.Amdt.266
+    yea: 216
+    nay: 211
+    nv: 0
+    absent: 3
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022329
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Speier amendment (A024) H.Amdt.268
+    yea: 226
+    nay: 203
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022331
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Speier amendment (A031) H.Amdt.275
+    yea: 222
+    nay: 195
+    nv: 0
+    absent: 13
+    passed: true
+    minor: true
+    url: https://clerk.house.gov/Votes/2022338
+  - date: '2022-07-14'
+    step: 2
+    text: On agreeing to the Torres (CA) amendment (A021) H.Amdt.265
+    yea: 209
+    nay: 217
+    nv: 0
+    absent: 4
+    passed: false
+    minor: true
+    url: https://clerk.house.gov/Votes/2022328
+  - date: '2022-07-14'
+    step: 2
+    text: On passage
+    yea: 329
+    nay: 101
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://clerk.house.gov/Votes/2022350
+  - date: '2022-10-11'
+    step: 3
+    text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6063-6466)'
+    last: true
 - number: HB8160
   title: Political BIAS Emails Act of 2022
   summary: To prohibit providers of email services from using filtering algorithms
@@ -1832,6 +2822,14 @@ bills:
     district: 4
   topics:
   - Elections
+  timeline:
+  - date: '2022-06-21'
+    step: 0
+    text: Introduced in House
+  - date: '2022-06-21'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB9508
   title: ANTI-SOCIAL CCP Act
   summary: To protect Americans from the threat posed by certain foreign adversaries
@@ -1863,6 +2861,14 @@ bills:
     party: D
     state: IL
     district: 8
+  timeline:
+  - date: '2022-12-13'
+    step: 0
+    text: Introduced in House
+  - date: '2022-12-13'
+    step: 1
+    text: Referred to the House Committee on Foreign Affairs.
+    last: true
 - number: HB9631
   title: Preventing Deepfakes of Intimate Images Act
   summary: To prohibit the disclosure of intimate digital depictions, and for other
@@ -1885,6 +2891,14 @@ bills:
   last_action: Referred to the House Committee on the Judiciary.
   last_action_date: '2022-12-20'
   url: https://www.congress.gov/bill/117th-congress/house-bill/9631/all-info
+  timeline:
+  - date: '2022-12-20'
+    step: 0
+    text: Introduced in House
+  - date: '2022-12-20'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB9678
   title: Earth Act of 2022
   summary: To ensure 100 percent renewable electricity, zero emission vehicles, and
@@ -1909,6 +2923,17 @@ bills:
     the jurisdiction of the committee concerned.
   last_action_date: '2022-12-22'
   url: https://www.congress.gov/bill/117th-congress/house-bill/9678/all-info
+  timeline:
+  - date: '2022-12-22'
+    step: 0
+    text: Introduced in House
+  - date: '2022-12-22'
+    step: 1
+    text: Referred to the Committee on Agriculture, and in addition to the Committees
+      on Ways and Means, and Energy and Commerce, for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: SB1257
   title: AI Scholarship-for-Service Act
   summary: A bill to establish a Federal artificial intelligence scholarship-for-service
@@ -1936,6 +2961,10 @@ bills:
     party: R
     state: SD
     district: 0
+  timeline:
+  - date: '2021-04-20'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB1353
   title: Advancing American AI Act
   summary: A bill to promote United States values and fulfill agency missions through
@@ -1968,6 +2997,20 @@ bills:
   - Government Use
   - Automated Decision-Making
   - Privacy
+  timeline:
+  - date: '2021-04-22'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2021-05-12'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2022-12-19'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      669.
+    last: true
 - number: SB1705
   title: AICT Act of 2021
   summary: A bill to establish a coordinated Federal initiative to accelerate the
@@ -2000,6 +3043,10 @@ bills:
     party: R
     state: OH
     district: 0
+  timeline:
+  - date: '2021-05-19'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB1776
   title: Artificial Intelligence for the Military Act of 2021
   summary: A bill to implement recommendations relating to military training on emerging
@@ -2028,6 +3075,10 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2021-05-20'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB1896
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: A bill to prohibit the discriminatory use of personal information by online
@@ -2068,6 +3119,10 @@ bills:
     party: D
     state: NJ
     district: 0
+  timeline:
+  - date: '2021-05-27'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2024
   title: Filter Bubble Transparency Act
   summary: A bill to require that internet platforms give users the option to engage
@@ -2133,6 +3188,10 @@ bills:
     district: 0
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2021-06-10'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2120
   title: United States–Israel Artificial Intelligence Center Act
   summary: A bill to establish the United States-Israel Artificial Intelligence Center
@@ -2196,6 +3255,10 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2021-06-17'
+    step: 0
+    text: Read twice and referred to the Committee on Foreign Relations.
 - number: SB2551
   title: AI Training Act
   summary: A bill to require the Director of the Office of Management and Budget to
@@ -2226,6 +3289,39 @@ bills:
     party: R
     state: OH
     district: 0
+  timeline:
+  - date: '2021-07-29'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2021-08-04'
+    step: 2
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      without amendment favorably.
+  - date: '2021-12-18'
+    step: 2
+    text: S.Amdt.4896 Amendment SA 4896 agreed to in Senate by Unanimous Consent.
+  - date: '2021-12-18'
+    step: 2
+    text: Passed Senate with an amendment by Unanimous Consent.
+  - date: '2022-09-29'
+    step: 4
+    text: On motion to suspend the rules and pass the bill
+    yea: 393
+    nay: 29
+    nv: 0
+    absent: 10
+    passed: true
+    url: https://clerk.house.gov/Votes/2022464
+  - date: '2022-10-17'
+    step: 5
+    text: Presented to President.
+  - date: '2022-10-17'
+    step: 5
+    text: Signed by President.
+  - date: '2022-10-17'
+    step: 5
+    text: 'Became Public Law No: 117-207.'
 - number: SB2559
   title: Deepfake Task Force Act
   summary: A bill to establish the National Deepfake and Digital Provenance Task Force,
@@ -2276,6 +3372,20 @@ bills:
     party: D
     state: MI
     district: 0
+  timeline:
+  - date: '2021-07-29'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2021-08-04'
+    step: 2
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      without amendment favorably.
+  - date: '2022-05-24'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      382.
+    last: true
 - number: SB2904
   title: Department of Defense Artificial Intelligence Metrics Act of 2021
   summary: A bill to require the Secretary of Defense to establish performance objectives
@@ -2299,6 +3409,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2021-09-30'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/2904/all-info
+  timeline:
+  - date: '2021-09-30'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB3029
   title: Protecting Americans from Dangerous Algorithms Act
   summary: A bill to amend section 230(c) of the Communications Act of 1934 to remove
@@ -2333,6 +3447,10 @@ bills:
     district: 0
   topics:
   - Liability
+  timeline:
+  - date: '2021-10-20'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3035
   title: GOOD AI Act of 2021
   summary: A bill to establish the Artificial Intelligence Hygiene Working Group,
@@ -2362,6 +3480,20 @@ bills:
     party: R
     state: OH
     district: 0
+  timeline:
+  - date: '2021-10-21'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2021-11-03'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2022-02-28'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      283.
+    last: true
 - number: SB3175
   title: Advancing American Artificial Intelligence Innovation Act of 2021
   summary: A bill to authorize the Secretary of Defense to carry out a pilot program
@@ -2391,6 +3523,10 @@ bills:
     party: R
     state: OH
     district: 0
+  timeline:
+  - date: '2021-11-04'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB3572
   title: Algorithmic Accountability Act of 2022
   summary: A bill to direct the Federal Trade Commission to require impact assessments
@@ -2462,6 +3598,10 @@ bills:
     party: D
     state: MA
     district: 0
+  timeline:
+  - date: '2022-02-03'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3608
   title: Social Media NUDGE Act
   summary: A bill to require the Federal Trade Commission to identify content-agnostic
@@ -2492,6 +3632,10 @@ bills:
     party: R
     state: WY
     district: 0
+  timeline:
+  - date: '2022-02-09'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4295
   title: Financial Data Transparency Act of 2022
   summary: A bill to amend securities and banking laws to make the information reported
@@ -2538,6 +3682,11 @@ bills:
     party: R
     state: SC
     district: 0
+  timeline:
+  - date: '2022-05-24'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
 - number: SB4409
   title: Political BIAS Emails Act of 2022
   summary: A bill to prohibit providers of email services from using filtering algorithms
@@ -2702,6 +3851,11 @@ bills:
     district: 0
   topics:
   - Elections
+  timeline:
+  - date: '2022-06-15'
+    step: 0
+    text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+      (Sponsor introductory remarks on measure: CR S2969-2970)'
 - number: SB5245
   title: ANTI-SOCIAL CCP Act
   summary: A bill to protect Americans from the threat posed by certain foreign adversaries
@@ -2727,6 +3881,11 @@ bills:
     Affairs.
   last_action_date: '2022-12-13'
   url: https://www.congress.gov/bill/117th-congress/senate-bill/5245/all-info
+  timeline:
+  - date: '2022-12-13'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
 - number: SB5351
   title: Stopping Unlawful Negative Machine Impacts through National Evaluation Act
   summary: A bill to clarify the applicability of civil rights law to algorithmic
@@ -2750,3 +3909,7 @@ bills:
   topics:
   - Automated Decision-Making
   - Liability
+  timeline:
+  - date: '2022-12-21'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.

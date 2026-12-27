@@ -28,6 +28,24 @@ bills:
     Noes 2.) (April 20). Re-referred to Com. on P. & C.P.'
   last_action_date: '2022-04-21'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1651
+  timeline:
+  - date: '2022-01-13'
+    step: 0
+    text: Read first time. To print.
+  - date: '2022-04-20'
+    step: 1
+    text: Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]
+    yea: 5
+    nay: 2
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220AB1651
+  - date: '2022-04-21'
+    step: 1
+    text: 'From committee: Do pass and re-refer to Com. on P. & C.P. (Ayes 5. Noes
+      2.) (April 20). Re-referred to Com. on P. & C.P.'
+    last: true
 - number: SB1216
   title: 'Secretary of Government Operations: deepfakes.'
   summary: An act to add and repeal Section 11547.5 of the Government Code, relating
@@ -52,3 +70,116 @@ bills:
   last_action: Chaptered by Secretary of State. Chapter 885, Statutes of 2022.
   last_action_date: '2022-09-30'
   url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1216
+  timeline:
+  - date: '2022-02-17'
+    step: 0
+    text: Introduced. Read first time. To Com. on RLS. for assignment. To print.
+  - date: '2022-03-29'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Judiciary] with
+      the recommendation: To Consent Calendar'
+    yea: 14
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-04-19'
+    step: 1
+    text: 'Do pass, but first be re-referred to the Committee on [Appropriations]
+      with the recommendation: To Consent Calendar'
+    yea: 11
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-05-02'
+    step: 1
+    text: Placed on suspense file
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-05-19'
+    step: 1
+    text: Do pass
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-05-25'
+    step: 2
+    text: Special Consent SB1216
+    yea: 39
+    nay: 0
+    nv: 0
+    absent: 1
+    passed: true
+    minor: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-05-26'
+    step: 3
+    text: In Assembly. Read first time. Held at Desk.
+  - date: '2022-06-14'
+    step: 3
+    text: Do pass as amended and be re-referred to the Committee on [Accountability
+      and Administrative Review]
+    yea: 9
+    nay: 0
+    nv: 0
+    absent: 2
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-06-29'
+    step: 3
+    text: Do pass and be re-referred to the Committee on [Appropriations]
+    yea: 7
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-08-03'
+    step: 3
+    text: August 3 set for first hearing. Placed on suspense file.
+  - date: '2022-08-11'
+    step: 3
+    text: Do pass as amended
+    yea: 12
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-08-18'
+    step: 4
+    text: SB 1216 Gonzalez Senate Third Reading By Berman
+    yea: 76
+    nay: 0
+    nv: 0
+    absent: 4
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-08-22'
+    step: 2
+    text: Unfinished Business SB1216 Gonzalez et al. Concurrence
+    yea: 40
+    nay: 0
+    nv: 0
+    absent: 0
+    passed: true
+    url: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SB1216
+  - date: '2022-08-26'
+    step: 6
+    text: Enrolled and presented to the Governor at 2 p.m.
+  - date: '2022-09-30'
+    step: 6
+    text: Approved by the Governor.
+  - date: '2022-09-30'
+    step: 6
+    text: Chaptered by Secretary of State. Chapter 885, Statutes of 2022.

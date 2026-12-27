@@ -66,7 +66,9 @@ LegiScan's sponsor list (authors, coauthors, cosponsors); a bill is
 Each bill has its own page, linked from its number in the table: its
 sponsors and coauthors or cosponsors, how far it got, and its official
 summary quoted whole (the Legislative Counsel's Digest, or the CRS summary,
-cited and linked to where it's published). Nothing on it is written by us or
+cited and linked to where it's published), then its sequence of events:
+roll call votes with their tallies and the history entries that decided its
+course, quoted from LegiScan. Nothing on it is written by us or
 by AI. GitHub Pages runs no plugins, so `script/pages.rb` writes a stub page
 per bill from `_data`; `script/update.rb` runs it after each refresh, and it
 can be run alone any time (it makes no LegiScan requests).
@@ -111,7 +113,7 @@ with `CONGRESS_API_KEY`, if set), and commits any changed bills, which
 republishes the site. To run it sooner, use **Run workflow** on the repo's
 Actions tab (it skips a session already pulled that day, UTC).
 
-To retag every session (topics and short titles) from the cached bill
+To retag every session (topics, short titles and sequences of events) from the cached bill
 records, run `ruby script/update.rb --retag`, for instance after editing
 keywords. It makes no LegiScan requests. Add `--summaries` to fetch official
 summaries for bills already fetched (a refresh does this on its own).

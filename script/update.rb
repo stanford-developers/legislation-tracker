@@ -164,6 +164,88 @@ def stage_of(bill, act, holding)
   0
 end
 
+# --- How it moved --------------------------------------------------------------
+#
+# Every recorded vote, and the actions that decided a bill's course, in date
+# order, each placed on the path the page draws (`step`):
+#
+#   0 introduced   1 committee, origin   2 floor, origin
+#   3 committee, second house   4 floor, second house
+#   5 back in the origin for concurrence   6 the executive
+#
+# All text is quoted from LegiScan as it comes: a roll call's description
+# and tally, or a history entry's action. Votes by fewer than FLOOR_MIN
+# members are committee votes. California's largest committee has 16
+# members and its smaller house 40.
+
+FLOOR_MIN = 30
+# The floor votes that pass a bill or settle its final text. Others (on
+# amendments, cloture, motions to recommit or instruct) are marked `minor`.
+DECISIVE = /passage|pass the bill|third reading|3rd reading|concurrence|concur in|conference report/i
+KEY_ACTIONS = Regexp.union(
+  /suspense file/i, /held (in committee|under submission|at desk)/i, /\bdied\b/i, /failed passage/i,
+  /reconsideration granted/i, /vetoed/i, /approved by (the )?governor/i, /chaptered by/i,
+  /enrolled and presented/i, /presented to (the )?president/i, /signed by (the )?president/i,
+  /became public law/i, /(passed|agreed to).*(voice vote|unanimous consent|without objection)/i,
+  /ordered to be reported/i
+)
+
+def timeline(bill, act)
+  origin = bill["body"]
+  history = bill.fetch("history", [])
+  votes = bill.fetch("votes", [])
+  floor_vote = ->(v) { v["total"].to_i >= FLOOR_MIN }
+  # When the bill first passed each house: a passing floor vote, or the
+  # legislature saying so.
+  passed = {}
+  decisive = ->(v) { floor_vote.(v) && v["desc"].to_s =~ DECISIVE }
+  votes.select { |v| decisive.(v) && v["passed"].to_i == 1 }.each { |v| passed[v["chamber"]] ||= v["date"] }
+  history.each do |h|
+    passed[h["chamber"]] ||= h["date"] if (act[:passed] && h["action"] =~ act[:passed]) ||
+                                          h["action"] =~ /\bpassed (house|senate)\b/i
+  end
+  step = lambda do |chamber, date, floor|
+    next 6 if chamber.to_s.empty?
+    next(floor ? 2 : 1) if chamber == origin && (passed[origin].nil? || date <= passed[origin])
+    next 5 if chamber == origin
+    floor ? 4 : 3
+  end
+
+  events = votes.map do |v|
+    floor = floor_vote.(v)
+    {
+      "date" => v["date"], "step" => step.(v["chamber"], v["date"], floor),
+      "text" => v["desc"].to_s.strip, "yea" => v["yea"].to_i, "nay" => v["nay"].to_i,
+      "nv" => v["nv"].to_i, "absent" => v["absent"].to_i, "passed" => v["passed"].to_i == 1,
+      "minor" => floor && !decisive.(v) ? true : nil,
+      "url" => v["state_link"].to_s.empty? ? v["url"] : v["state_link"]
+    }.compact
+  end
+  first = history.first
+  events << { "date" => first["date"], "step" => 0, "text" => first["action"] } if first
+  history.drop(1).each do |h|
+    next unless h["action"] =~ KEY_ACTIONS
+    # A roll call already shows this; the action only repeats its tally.
+    next if h["action"] =~ /\(ayes \d+|yeas and nays|roll no/i
+
+    floor = (act[:floor] && h["action"] =~ act[:floor]) ||
+            (h["action"] =~ /\b(passed|agreed to)\b/i && h["action"] !~ /reported|committee/i) ||
+            (passed[h["chamber"]] && h["date"] >= passed[h["chamber"]])
+    s = step.(h["chamber"], h["date"], floor)
+    # A roll call that day already tells it.
+    next if events.any? { |e| e["yea"] && e["date"] == h["date"] && e["step"] == s }
+    events << { "date" => h["date"], "step" => s, "text" => h["action"] }
+  end
+  # A bill that stopped: end on what last happened to it.
+  last = history.last
+  if last && events.none? { |e| e["date"] == last["date"] && e["text"] == last["action"] }
+    ch = last["chamber"]
+    events << { "date" => last["date"], "step" => step.(ch, last["date"], passed[ch] && last["date"] >= passed[ch]),
+                "text" => last["action"], "last" => true }
+  end
+  events.each_with_index.sort_by { |e, i| [e["date"], e["step"], i] }.map(&:first)
+end
+
 # --- One tracker -----------------------------------------------------------
 
 # --- Short titles ------------------------------------------------------------
@@ -502,6 +584,7 @@ def retag(names)
 
     ai = Regexp.union(settings.fetch("title_patterns").map { |p| pattern(p) })
     overrides = settings.fetch("short_titles", nil) || {}
+    act = settings.fetch("actions", {}).to_h { |k, v| [k.to_sym, pattern(v)] }
 
     header = File.readlines(path).take_while { |l| l.start_with?("#") }.join
     data = YAML.load_file(path)
@@ -518,6 +601,7 @@ def retag(names)
       if includes.empty? then b.delete("includes") else b["includes"] = includes end
       others = people(record, settings.fetch("titles"), settings.fetch("lower_chamber"))[1]
       if others.empty? then b.delete("cosponsor_list") else b["cosponsor_list"] = others end
+      b["timeline"] = timeline(record, act)
     end
     File.write(path, header + data.to_yaml)
     hand_path = File.join(ROOT, "_data", name, "topics.yml")
@@ -644,6 +728,7 @@ def update(name)
                  (act[:died] && bill.fetch("history", []).any? { |h| h["action"] =~ act[:died] }),
       "last_action" => last["action"],
       "last_action_date" => last["date"],
+      "timeline" => timeline(bill, act),
       "url" => bill["state_link"].to_s.empty? ? bill["url"] : bill["state_link"]
     }.compact
   end

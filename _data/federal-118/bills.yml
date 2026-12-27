@@ -29,6 +29,14 @@ bills:
   last_action: Referred to the Subcommittee on Health.
   last_action_date: '2023-01-20'
   url: https://www.congress.gov/bill/118th-congress/house-bill/206/all-info
+  timeline:
+  - date: '2023-01-09'
+    step: 0
+    text: Introduced in House
+  - date: '2023-01-20'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB598
   title: Earth Act to Stop Climate Pollution by 2030
   summary: To ensure 100 percent renewable electricity, zero emission vehicles, and
@@ -116,6 +124,14 @@ bills:
     party: D
     state: DC
     district: 0
+  timeline:
+  - date: '2023-01-27'
+    step: 0
+    text: Introduced in House
+  - date: '2023-02-23'
+    step: 1
+    text: Referred to the Subcommittee on Livestock, Dairy, and Poultry.
+    last: true
 - number: HB1081
   title: ANTI-SOCIAL CCP Act
   summary: To protect Americans from the threat posed by certain foreign adversaries
@@ -152,6 +168,14 @@ bills:
     party: R
     state: FL
     district: 16
+  timeline:
+  - date: '2023-02-17'
+    step: 0
+    text: Introduced in House
+  - date: '2023-02-17'
+    step: 1
+    text: Referred to the House Committee on Foreign Affairs.
+    last: true
 - number: HB1718
   title: AI for National Security Act
   summary: To make certain improvements to the enterprise-wide procurement of cyber
@@ -187,6 +211,14 @@ bills:
     party: D
     state: NY
     district: 18
+  timeline:
+  - date: '2023-03-22'
+    step: 0
+    text: Introduced in House
+  - date: '2023-03-22'
+    step: 1
+    text: Referred to the House Committee on Armed Services.
+    last: true
 - number: HB2894
   title: Block Nuclear Launch by Autonomous Artificial Intelligence Act of 2023
   summary: To prohibit the use of Federal funds to launch a nuclear weapon using an
@@ -341,6 +373,17 @@ bills:
     party: D
     state: WA
     district: 2
+  timeline:
+  - date: '2023-04-26'
+    step: 0
+    text: Introduced in House
+  - date: '2023-04-26'
+    step: 1
+    text: Referred to the Committee on Armed Services, and in addition to the Committee
+      on Foreign Affairs, for a period to be subsequently determined by the Speaker,
+      in each case for consideration of such provisions as fall within the jurisdiction
+      of the committee concerned.
+    last: true
 - number: HB3044
   title: REAL Political Advertisements Act
   summary: To amend the Federal Election Campaign Act of 1971 to provide further transparency
@@ -367,6 +410,14 @@ bills:
   last_action: Referred to the House Committee on House Administration.
   last_action_date: '2023-05-02'
   url: https://www.congress.gov/bill/118th-congress/house-bill/3044/all-info
+  timeline:
+  - date: '2023-05-02'
+    step: 0
+    text: Introduced in House
+  - date: '2023-05-02'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB3369
   title: AI Accountability Act
   summary: To direct the Assistant Secretary of Commerce for Communications and Information
@@ -399,6 +450,14 @@ bills:
     party: R
     state: CA
     district: 23
+  timeline:
+  - date: '2023-05-16'
+    step: 0
+    text: Introduced in House
+  - date: '2023-10-25'
+    step: 1
+    text: Placed on the Union Calendar, Calendar No. 195.
+    last: true
 - number: HB3831
   title: AI Disclosure Act of 2023
   summary: To require generative artificial intelligence to disclose that their output
@@ -426,6 +485,14 @@ bills:
     district: 10
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2023-06-05'
+    step: 0
+    text: Introduced in House
+  - date: '2023-06-09'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB4223
   title: National AI Commission Act
   summary: To establish an artificial intelligence commission, and for other purposes.
@@ -496,6 +563,14 @@ bills:
     party: R
     state: PA
     district: 1
+  timeline:
+  - date: '2023-06-20'
+    step: 0
+    text: Introduced in House
+  - date: '2023-06-20'
+    step: 1
+    text: Referred to the House Committee on Science, Space, and Technology.
+    last: true
 - number: HB4498
   title: Jobs of the Future Act of 2023
   summary: To promote a 21st century artificial intelligence workforce.
@@ -551,6 +626,17 @@ bills:
     party: R
     state: IA
     district: 3
+  timeline:
+  - date: '2023-07-06'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-06'
+    step: 1
+    text: Referred to the Committee on Education and the Workforce, and in addition
+      to the Committee on Science, Space, and Technology, for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: HB4503
   title: AI Training Expansion Act of 2023
   summary: To amend the Artificial Intelligence Training for the Acquisition Workforce
@@ -587,6 +673,15 @@ bills:
     party: D
     state: MN
     district: 3
+  timeline:
+  - date: '2023-07-10'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-12'
+    step: 1
+    text: 'Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas
+      and Nays: 39 - 2.'
+    last: true
 - number: HB4611
   title: Candidate Voice Fraud Prohibition Act
   summary: To amend the Federal Election Campaign Act of 1971 to prohibit the distribution,
@@ -659,6 +754,14 @@ bills:
     party: D
     state: WA
     district: 9
+  timeline:
+  - date: '2023-07-13'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-13'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB4624
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: To prohibit the discriminatory use of personal information by online platforms
@@ -753,6 +856,14 @@ bills:
     party: D
     state: PA
     district: 12
+  timeline:
+  - date: '2023-07-13'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-14'
+    step: 1
+    text: Referred to the Subcommittee on Communications and Technology.
+    last: true
 - number: HB4683
   title: Closing Loopholes for the Overseas Use and Development of Artificial Intelligence
     Act
@@ -824,6 +935,14 @@ bills:
     party: D
     state: MN
     district: 3
+  timeline:
+  - date: '2023-07-17'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-17'
+    step: 1
+    text: Referred to the House Committee on Foreign Affairs.
+    last: true
 - number: HB4704
   title: Artificial Intelligence and Biosecurity Risk Assessment Act
   summary: To require the Assistant Secretary for Preparedness and Response shall
@@ -874,6 +993,14 @@ bills:
     party: R
     state: PA
     district: 1
+  timeline:
+  - date: '2023-07-18'
+    step: 0
+    text: Introduced in House
+  - date: '2023-07-21'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB4814
   title: Consumer Safety Technology Act
   summary: To direct the Consumer Product Safety Commission to establish a pilot program
@@ -920,6 +1047,25 @@ bills:
     party: D
     state: FL
     district: 14
+  timeline:
+  - date: '2023-07-20'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-14'
+    step: 2
+    text: 'On motion to suspend the rules and pass the bill, as amended Agreed to
+      by voice vote. (text: CR H3032-3033)'
+  - date: '2024-05-14'
+    step: 2
+    text: Motion to reconsider laid on the table Agreed to without objection.
+  - date: '2024-05-14'
+    step: 2
+    text: The title of the measure was amended. Agreed to without objection.
+  - date: '2024-05-15'
+    step: 3
+    text: Received in the Senate and Read twice and referred to the Committee on Commerce,
+      Science, and Transportation.
+    last: true
 - number: HB5077
   title: CREATE AI Act of 2023
   summary: To establish the National Artificial Intelligence Research Resource, and
@@ -1283,6 +1429,13 @@ bills:
     district: 2
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2023-07-28'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB5230
   title: Basic Allowance for Housing Calculation Improvement Act of 2023
   summary: To direct the Secretary of Defense to carry out a pilot program under which
@@ -1307,6 +1460,14 @@ bills:
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2023-08-18'
   url: https://www.congress.gov/bill/118th-congress/house-bill/5230/all-info
+  timeline:
+  - date: '2023-08-18'
+    step: 0
+    text: Introduced in House
+  - date: '2023-08-18'
+    step: 1
+    text: Referred to the House Committee on Armed Services.
+    last: true
 - number: HB5495
   title: Political BIAS Emails Act of 2023
   summary: To prohibit providers of email services from using filtering algorithms
@@ -1365,6 +1526,14 @@ bills:
     district: 21
   topics:
   - Elections
+  timeline:
+  - date: '2023-09-14'
+    step: 0
+    text: Introduced in House
+  - date: '2023-09-15'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB5586
   title: DEEPFAKES Accountability Act
   summary: To protect national security against the threats posed by deepfake technology
@@ -1393,6 +1562,14 @@ bills:
     party: D
     state: MD
     district: 4
+  timeline:
+  - date: '2023-09-20'
+    step: 0
+    text: Introduced in House
+  - date: '2023-09-20'
+    step: 1
+    text: Referred to the Subcommittee on Emergency Management and Technology.
+    last: true
 - number: HB5628
   title: Algorithmic Accountability Act of 2023
   summary: To direct the Federal Trade Commission to require impact assessments of
@@ -1493,6 +1670,14 @@ bills:
     party: D
     state: PA
     district: 17
+  timeline:
+  - date: '2023-09-21'
+    step: 0
+    text: Introduced in House
+  - date: '2023-09-22'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB5808
   title: Preventing Deep Fake Scams Act
   summary: To establish the Task Force on Artificial Intelligence in the Financial
@@ -1570,6 +1755,14 @@ bills:
     party: D
     state: NY
     district: 14
+  timeline:
+  - date: '2023-09-28'
+    step: 0
+    text: Introduced in House
+  - date: '2023-09-28'
+    step: 1
+    text: Referred to the House Committee on Financial Services.
+    last: true
 - number: HB5922
   title: CROP for Farming Act
   summary: To amend the Food Security Act of 1985 to address emissions of certain
@@ -1598,6 +1791,14 @@ bills:
     party: D
     state: MI
     district: 0
+  timeline:
+  - date: '2023-10-11'
+    step: 0
+    text: Introduced in House
+  - date: '2024-01-18'
+    step: 1
+    text: Referred to the Subcommittee on Conservation, Research, and Biotechnology.
+    last: true
 - number: HB6149
   title: Protecting Kids on Social Media Act
   summary: To require that social media platforms verify the age of their users, prohibit
@@ -1629,6 +1830,14 @@ bills:
     party: D
     state: NY
     district: 18
+  timeline:
+  - date: '2023-11-01'
+    step: 0
+    text: Introduced in House
+  - date: '2023-11-03'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB6425
   title: To direct the Secretary of Defense to establish a working group to develop
     and coordinate an artificial intelligence initiative among the Five Eyes countries,
@@ -1693,6 +1902,17 @@ bills:
     party: D
     state: NJ
     district: 5
+  timeline:
+  - date: '2023-11-15'
+    step: 0
+    text: Introduced in House
+  - date: '2023-11-15'
+    step: 1
+    text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+      on Armed Services, and Intelligence (Permanent Select), for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: HB6466
   title: AI Labeling Act of 2023
   summary: To require disclosures for AI-generated content, and for other purposes.
@@ -1725,6 +1945,14 @@ bills:
     district: 11
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2023-11-21'
+    step: 0
+    text: Introduced in House
+  - date: '2023-11-24'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB6791
   title: Artificial Intelligence Literacy Act of 2023
   summary: To amend the Digital Equity Act of 2021 to facilitate artificial intelligence
@@ -1773,6 +2001,14 @@ bills:
     party: R
     state: PA
     district: 1
+  timeline:
+  - date: '2023-12-14'
+    step: 0
+    text: Introduced in House
+  - date: '2023-12-15'
+    step: 1
+    text: Referred to the Subcommittee on Communications and Technology.
+    last: true
 - number: HB6806
   title: Farm Tech Act
   summary: To provide for the establishment of a program to certify artificial intelligence
@@ -1812,6 +2048,15 @@ bills:
     district: 9
   topics:
   - Private Sector Use
+  timeline:
+  - date: '2023-12-14'
+    step: 0
+    text: Introduced in House
+  - date: '2024-08-29'
+    step: 1
+    text: Referred to the Subcommittee on General Farm Commodities, Risk Management,
+      and Credit.
+    last: true
 - number: HB6881
   title: AI Foundation Model Transparency Act of 2023
   summary: To direct the Federal Trade Commission to establish standards for making
@@ -1857,6 +2102,14 @@ bills:
     party: D
     state: MI
     district: 12
+  timeline:
+  - date: '2023-12-22'
+    step: 0
+    text: Introduced in House
+  - date: '2023-12-22'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB6886
   title: TAG Act
   summary: To direct agencies to be transparent when using automated and augmented
@@ -1902,6 +2155,14 @@ bills:
     party: D
     state: MD
     district: 6
+  timeline:
+  - date: '2023-12-22'
+    step: 0
+    text: Introduced in House
+  - date: '2023-12-22'
+    step: 1
+    text: Referred to the House Committee on Oversight and Accountability.
+    last: true
 - number: HB6936
   title: Federal Artificial Intelligence Risk Management Act of 2024
   summary: To require Federal agencies to use the Artificial Intelligence Risk Management
@@ -1950,6 +2211,17 @@ bills:
     party: D
     state: VA
     district: 7
+  timeline:
+  - date: '2024-01-10'
+    step: 0
+    text: Introduced in House
+  - date: '2024-01-10'
+    step: 1
+    text: Referred to the Committee on Oversight and Accountability, and in addition
+      to the Committee on Science, Space, and Technology, for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: HB6943
   title: No AI FRAUD Act
   summary: To provide for individual property rights in likeness and voice.
@@ -2018,6 +2290,14 @@ bills:
     party: D
     state: MN
     district: 3
+  timeline:
+  - date: '2024-01-10'
+    step: 0
+    text: Introduced in House
+  - date: '2024-01-10'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB7120
   title: R U REAL Act
   summary: To direct the Federal Trade Commission to revise the Telemarketing Sales
@@ -2044,6 +2324,14 @@ bills:
   last_action: Referred to the Subcommittee on Innovation, Data, and Commerce.
   last_action_date: '2024-02-02'
   url: https://www.congress.gov/bill/118th-congress/house-bill/7120/all-info
+  timeline:
+  - date: '2024-01-29'
+    step: 0
+    text: Introduced in House
+  - date: '2024-02-02'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB7123
   title: QUIET Act
   summary: To amend the Communications Act of 1934 to require disclosures with respect
@@ -2112,6 +2400,14 @@ bills:
     party: D
     state: NC
     district: 13
+  timeline:
+  - date: '2024-01-29'
+    step: 0
+    text: Introduced in House
+  - date: '2024-02-02'
+    step: 1
+    text: Referred to the Subcommittee on Communications and Technology.
+    last: true
 - number: HB7197
   title: Artificial Intelligence Environmental Impacts Act of 2024
   summary: To require the Administrator of the Environmental Protection Agency to
@@ -2159,6 +2455,15 @@ bills:
     party: D
     state: CA
     district: 44
+  timeline:
+  - date: '2024-02-01'
+    step: 0
+    text: Introduced in House
+  - date: '2024-02-02'
+    step: 1
+    text: Referred to the Subcommittee on Environment, Manufacturing, and Critical
+      Materials.
+    last: true
 - number: HB7381
   title: HEALTH AI Healthcare Enhancement And Learning Through Harnessing Artificial
     Intelligence Act
@@ -2195,6 +2500,14 @@ bills:
     party: R
     state: NY
     district: 19
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-02-16'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB7394
   title: Justice in Forensic Algorithms Act of 2024
   summary: To prohibit the use of trade secrets privileges to prevent defense access
@@ -2228,6 +2541,17 @@ bills:
     party: D
     state: PA
     district: 3
+  timeline:
+  - date: '2024-02-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-02-15'
+    step: 1
+    text: Referred to the Committee on the Judiciary, and in addition to the Committee
+      on Science, Space, and Technology, for a period to be subsequently determined
+      by the Speaker, in each case for consideration of such provisions as fall within
+      the jurisdiction of the committee concerned.
+    last: true
 - number: HB7528
   title: Comment Integrity and Management Act of 2024
   summary: To amend section 206 of the E-Government Act of 2002 to improve the integrity
@@ -2251,6 +2575,26 @@ bills:
     No. 712.
   last_action_date: '2024-12-17'
   url: https://www.congress.gov/bill/118th-congress/house-bill/7528/all-info
+  timeline:
+  - date: '2024-03-05'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-06'
+    step: 2
+    text: 'On motion to suspend the rules and pass the bill, as amended Agreed to
+      by voice vote. (text: CR H2844-2845)'
+  - date: '2024-05-06'
+    step: 2
+    text: Motion to reconsider laid on the table Agreed to without objection.
+  - date: '2024-11-20'
+    step: 3
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-17'
+    step: 3
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      712.
+    last: true
 - number: HB7532
   title: Federal A.I. Governance and Transparency Act of 2024
   summary: To amend chapter 35 of title 44, United States Code, to establish Federal
@@ -2310,6 +2654,14 @@ bills:
     party: D
     state: CA
     district: 17
+  timeline:
+  - date: '2024-03-05'
+    step: 0
+    text: Introduced in House
+  - date: '2024-12-18'
+    step: 1
+    text: Placed on the Union Calendar, Calendar No. 740.
+    last: true
 - number: HB7567
   title: Protect Victims of Digital Exploitation and Manipulation Act of 2024
   summary: To amend title 18, United States Code, to prohibit the production or distribution
@@ -2349,6 +2701,14 @@ bills:
     party: R
     state: VA
     district: 5
+  timeline:
+  - date: '2024-03-06'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-06'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB7569
   title: DEFIANCE Act of 2024
   summary: To improve rights to relief for individuals affected by non-consensual
@@ -2443,6 +2803,14 @@ bills:
     party: R
     state: FL
     district: 3
+  timeline:
+  - date: '2024-03-06'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-06'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB7603
   title: To direct the Secretary of Defense to ensure that the audit of the financial
     statements of the Department of Defense for fiscal year 2024 is conducted using
@@ -2472,6 +2840,17 @@ bills:
     jurisdiction of the committee concerned.
   last_action_date: '2024-03-08'
   url: https://www.congress.gov/bill/118th-congress/house-bill/7603/all-info
+  timeline:
+  - date: '2024-03-08'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-08'
+    step: 1
+    text: Referred to the Committee on Armed Services, and in addition to the Committee
+      on Appropriations, for a period to be subsequently determined by the Speaker,
+      in each case for consideration of such provisions as fall within the jurisdiction
+      of the committee concerned.
+    last: true
 - number: HB7621
   title: No Robot Bosses Act
   summary: To prohibit certain uses of automated decision systems by employers, and
@@ -2503,6 +2882,18 @@ bills:
     party: D
     state: PA
     district: 17
+  timeline:
+  - date: '2024-03-12'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-12'
+    step: 1
+    text: Referred to the Committee on Education and the Workforce, and in addition
+      to the Committees on House Administration, and Oversight and Accountability,
+      for a period to be subsequently determined by the Speaker, in each case for
+      consideration of such provisions as fall within the jurisdiction of the committee
+      concerned.
+    last: true
 - number: HB7694
   title: No AI Audits Act
   summary: To amend the Internal Revenue Code of 1986 to limit the use of artificial
@@ -2531,6 +2922,14 @@ bills:
     party: R
     state: MO
     district: 7
+  timeline:
+  - date: '2024-03-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-15'
+    step: 1
+    text: Referred to the House Committee on Ways and Means.
+    last: true
 - number: HB7766
   title: Protecting Consumers from Deceptive AI Act
   summary: To require the National Institute of Standards and Technology to establish
@@ -2649,6 +3048,14 @@ bills:
     party: D
     state: CT
     district: 5
+  timeline:
+  - date: '2024-03-21'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-22'
+    step: 1
+    text: Referred to the Subcommittee on Innovation, Data, and Commerce.
+    last: true
 - number: HB7781
   title: AI PLAN Act
   summary: To require a report on the economic and national security risks posed by
@@ -2695,6 +3102,14 @@ bills:
     party: D
     state: OR
     district: 1
+  timeline:
+  - date: '2024-03-21'
+    step: 0
+    text: Introduced in House
+  - date: '2024-03-21'
+    step: 1
+    text: Referred to the House Committee on Financial Services.
+    last: true
 - number: HB7913
   title: Generative AI Copyright Disclosure Act of 2024
   summary: To require a notice be submitted to the Register of Copyrights with respect
@@ -2717,6 +3132,14 @@ bills:
   topics:
   - Transparency/Oversight
   - Copyright
+  timeline:
+  - date: '2024-04-09'
+    step: 0
+    text: Introduced in House
+  - date: '2024-04-09'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB8005
   title: Child Exploitation and Artificial Intelligence Expert Commission Act of 2024
   summary: To establish the Commission of Experts on Child Exploitation and Artificial
@@ -2860,6 +3283,14 @@ bills:
     party: D
     state: NY
     district: 3
+  timeline:
+  - date: '2024-04-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-04-15'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB8283
   title: Clean CLAIMS Act
   summary: To amend title XI of the Social Security Act to provide for a demonstration
@@ -2887,6 +3318,14 @@ bills:
     party: R
     state: IA
     district: 2
+  timeline:
+  - date: '2024-05-07'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-10'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB8315
   title: ENFORCE Act
   summary: To amend the Export Control Reform Act of 2018 to prevent foreign adversaries
@@ -2966,6 +3405,14 @@ bills:
     district: 40
   topics:
   - Geopolitics
+  timeline:
+  - date: '2024-05-08'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-22'
+    step: 1
+    text: 'Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 3.'
+    last: true
 - number: HB8348
   title: CISA Securing AI Task Force Act
   summary: To establish in the Cybersecurity and Infrastructure Security Agency of
@@ -2995,6 +3442,14 @@ bills:
     party: D
     state: MS
     district: 2
+  timeline:
+  - date: '2024-05-10'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-10'
+    step: 1
+    text: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
+    last: true
 - number: HB8353
   title: Preparing Election Administrators for AI Act
   summary: To require the Election Assistance Commission to develop voluntary guidelines
@@ -3074,6 +3529,14 @@ bills:
     party: D
     state: MI
     district: 13
+  timeline:
+  - date: '2024-05-10'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-10'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB8384
   title: Protect Elections from Deceptive AI Act
   summary: To prohibit the distribution of materially deceptive AI-generated audio
@@ -3114,6 +3577,14 @@ bills:
     party: R
     state: PA
     district: 1
+  timeline:
+  - date: '2024-05-14'
+    step: 0
+    text: Introduced in House
+  - date: '2024-05-14'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB8622
   title: Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of
     2024
@@ -3245,6 +3716,14 @@ bills:
   - Private Sector Use
   - Consumer Protection
   - Liability
+  timeline:
+  - date: '2024-06-05'
+    step: 0
+    text: Introduced in House
+  - date: '2024-06-05'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB8668
   title: AI Transparency in Elections Act of 2024
   summary: To amend the Federal Election Campaign Act of 1971 to provide further transparency
@@ -3276,6 +3755,14 @@ bills:
   topics:
   - Transparency/Oversight
   - Elections
+  timeline:
+  - date: '2024-06-07'
+    step: 0
+    text: Introduced in House
+  - date: '2024-06-07'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB8700
   title: International Artificial Intelligence Research Partnership Act of 2024
   summary: To establish international artificial intelligence research partnerships,
@@ -3297,6 +3784,14 @@ bills:
   url: https://www.congress.gov/bill/118th-congress/house-bill/8700/all-info
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-06-11'
+    step: 0
+    text: Introduced in House
+  - date: '2024-06-11'
+    step: 1
+    text: Referred to the House Committee on Foreign Affairs.
+    last: true
 - number: HB8756
   title: AI LEAD Act
   summary: To establish the Chief Artificial Intelligence Officers Council, Chief
@@ -3334,6 +3829,17 @@ bills:
     party: R
     state: IA
     district: 3
+  timeline:
+  - date: '2024-06-14'
+    step: 0
+    text: Introduced in House
+  - date: '2024-06-14'
+    step: 1
+    text: Referred to the Committee on Oversight and Accountability, and in addition
+      to the Committee on Science, Space, and Technology, for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: HB8832
   title: Maintaining Innovation and Safe Technologies Act
   summary: To direct the Secretary of Health and Human Services to issue guidance
@@ -3361,6 +3867,14 @@ bills:
     party: R
     state: OK
     district: 1
+  timeline:
+  - date: '2024-06-25'
+    step: 0
+    text: Introduced in House
+  - date: '2024-12-17'
+    step: 1
+    text: Referred to the Subcommittee on Health.
+    last: true
 - number: HB8858
   title: Securing Elections From AI Deception Act
   summary: To prohibit the use of artificial intelligence to deprive or defraud individuals
@@ -3654,6 +4168,14 @@ bills:
   topics:
   - Elections
   - Liability
+  timeline:
+  - date: '2024-06-27'
+    step: 0
+    text: Introduced in House
+  - date: '2024-06-27'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB8939
   title: To amend the Communications Act of 1934 to establish technical and procedural
     standards for artificial or prerecorded voice systems created through generative
@@ -3678,6 +4200,14 @@ bills:
   url: https://www.congress.gov/bill/118th-congress/house-bill/8939/all-info
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2024-07-08'
+    step: 0
+    text: Introduced in House
+  - date: '2024-07-08'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB8989
   title: TAKE IT DOWN Act
   summary: To require covered platforms to remove nonconsensual intimate visual depictions,
@@ -3801,6 +4331,14 @@ bills:
     party: R
     state: TX
     district: 25
+  timeline:
+  - date: '2024-07-10'
+    step: 0
+    text: Introduced in House
+  - date: '2024-07-10'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB9042
   title: Civilian Agency AI Watermark Act
   summary: To provide for civilian agency artificial intelligence watermarks, and
@@ -3823,6 +4361,14 @@ bills:
   topics:
   - Transparency/Oversight
   - Government Use
+  timeline:
+  - date: '2024-07-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-07-15'
+    step: 1
+    text: Referred to the Subcommittee on Oversight, Investigations, and Accountability.
+    last: true
 - number: HB9043
   title: To provide for Federal civilian agency laboratory development for testing
     and certification of artificial intelligence for civilian agency use, and for
@@ -3847,6 +4393,14 @@ bills:
   last_action: Referred to the Subcommittee on Oversight, Investigations, and Accountability.
   last_action_date: '2024-07-15'
   url: https://www.congress.gov/bill/118th-congress/house-bill/9043/all-info
+  timeline:
+  - date: '2024-07-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-07-15'
+    step: 1
+    text: Referred to the Subcommittee on Oversight, Investigations, and Accountability.
+    last: true
 - number: HB9044
   title: To provide for citizen engagement on the development and adoption of Federal
     civilian agency use of artificial intelligence, and for other purposes.
@@ -3872,6 +4426,17 @@ bills:
   url: https://www.congress.gov/bill/118th-congress/house-bill/9044/all-info
   topics:
   - Government Use
+  timeline:
+  - date: '2024-07-15'
+    step: 0
+    text: Introduced in House
+  - date: '2024-07-15'
+    step: 1
+    text: Referred to the Committee on Oversight and Accountability, and in addition
+      to the Committee on Homeland Security, for a period to be subsequently determined
+      by the Speaker, in each case for consideration of such provisions as fall within
+      the jurisdiction of the committee concerned.
+    last: true
 - number: HB9197
   title: Small Business Artificial Intelligence Advancement Act
   summary: To require the Director of the National Institute of Standards and Technology
@@ -3917,6 +4482,13 @@ bills:
     party: D
     state: IL
     district: 11
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9211
   title: LIFT AI Act
   summary: To improve educational efforts related to artificial intelligence literacy
@@ -4005,6 +4577,13 @@ bills:
     party: D
     state: CO
     district: 2
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9215
   title: Workforce for AI Trust Act
   summary: To facilitate the growth of multidisciplinary and diverse teams that can
@@ -4064,6 +4643,13 @@ bills:
     party: D
     state: IL
     district: 11
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported by Voice Vote.
 - number: HB9309
   title: Unleashing AI Innovation in Financial Services Act
   summary: To provide for regulatory sandboxes that permit certain persons to experiment
@@ -4093,6 +4679,14 @@ bills:
     party: D
     state: NY
     district: 15
+  timeline:
+  - date: '2024-08-06'
+    step: 0
+    text: Introduced in House
+  - date: '2024-08-06'
+    step: 1
+    text: Referred to the House Committee on Financial Services.
+    last: true
 - number: HB9402
   title: NSF AI Education Act of 2024
   summary: To support National Science Foundation education and professional development
@@ -4176,6 +4770,13 @@ bills:
     party: D
     state: CO
     district: 2
+  timeline:
+  - date: '2024-08-23'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9403
   title: Expanding AI Voices Act
   summary: To support a broad and diverse interdisciplinary research community for
@@ -4223,6 +4824,13 @@ bills:
     party: D
     state: IL
     district: 11
+  timeline:
+  - date: '2024-08-23'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9466
   title: AI Development Practices Act of 2024
   summary: To direct the National Institute of Standards and Technology to catalog
@@ -4283,6 +4891,13 @@ bills:
     party: D
     state: IL
     district: 11
+  timeline:
+  - date: '2024-09-06'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported by Voice Vote.
 - number: HB9475
   title: AI Grand Challenges Act of 2024
   summary: To authorize the Director of the National Science Foundation to identify
@@ -4332,6 +4947,14 @@ bills:
     district: 11
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-09-06'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-06'
+    step: 1
+    text: Referred to the House Committee on Science, Space, and Technology.
+    last: true
 - number: HB9497
   title: AI Advancement and Reliability Act of 2024
   summary: To amend the National Artificial Intelligence Initiative Act of 2020 to
@@ -4412,6 +5035,13 @@ bills:
     party: D
     state: CO
     district: 2
+  timeline:
+  - date: '2024-09-09'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-11'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9498
   title: TAME Extreme Weather Act
   summary: To direct the use of artificial intelligence by National Oceanic and Atmospheric
@@ -4438,6 +5068,14 @@ bills:
     party: D
     state: CA
     district: 15
+  timeline:
+  - date: '2024-09-09'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-09'
+    step: 1
+    text: Referred to the House Committee on Science, Space, and Technology.
+    last: true
 - number: HB9551
   title: NO FAKES Act of 2024
   summary: To protect intellectual property rights in the voice and visual likeness
@@ -4517,6 +5155,14 @@ bills:
     party: D
     state: RI
     district: 2
+  timeline:
+  - date: '2024-09-12'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-12'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB9607
   title: Workforce of the Future Act of 2024
   summary: To promote a 21st century artificial intelligence workforce and to authorize
@@ -4550,6 +5196,17 @@ bills:
     party: D
     state: MO
     district: 5
+  timeline:
+  - date: '2024-09-16'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-16'
+    step: 1
+    text: Referred to the Committee on Education and the Workforce, and in addition
+      to the Committee on Science, Space, and Technology, for a period to be subsequently
+      determined by the Speaker, in each case for consideration of such provisions
+      as fall within the jurisdiction of the committee concerned.
+    last: true
 - number: HB9626
   title: AIxBio Defense Sandbox Act
   summary: To direct the Department of Defense to develop a plan for the establishment
@@ -4573,6 +5230,14 @@ bills:
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2024-09-17'
   url: https://www.congress.gov/bill/118th-congress/house-bill/9626/all-info
+  timeline:
+  - date: '2024-09-17'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-17'
+    step: 1
+    text: Referred to the House Committee on Armed Services.
+    last: true
 - number: HB9639
   title: AI Ads Act
   summary: To amend the Federal Election Campaign Act of 1971 to clarify that the
@@ -4725,6 +5390,14 @@ bills:
   topics:
   - Deepfakes
   - Elections
+  timeline:
+  - date: '2024-09-17'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-17'
+    step: 1
+    text: Referred to the House Committee on House Administration.
+    last: true
 - number: HB9671
   title: Department of Energy Artificial Intelligence Act of 2024
   summary: To provide guidance for and investment in the research and development
@@ -4754,6 +5427,13 @@ bills:
     party: D
     state: OR
     district: 1
+  timeline:
+  - date: '2024-09-18'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-25'
+    step: 1
+    text: Ordered to be Reported (Amended) by Voice Vote.
 - number: HB9673
   title: Consumers LEARN AI Act
   summary: To direct the Secretary of Commerce to develop a national strategy regarding
@@ -4783,6 +5463,14 @@ bills:
     party: R
     state: NY
     district: 19
+  timeline:
+  - date: '2024-09-19'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-19'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB9720
   title: AI Incident Reporting and Security Enhancement Act
   summary: To direct the Director of the National Institute of Standards and Technology
@@ -4824,6 +5512,13 @@ bills:
     party: R
     state: IA
     district: 3
+  timeline:
+  - date: '2024-09-20'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-25'
+    step: 1
+    text: Ordered to be Reported by Voice Vote.
 - number: HB9737
   title: Secure A.I. Act of 2024
   summary: To improve the tracking and processing of security and safety incidents
@@ -4851,6 +5546,14 @@ bills:
     district: 8
   topics:
   - Cybersecurity
+  timeline:
+  - date: '2024-09-20'
+    step: 0
+    text: Introduced in House
+  - date: '2024-09-20'
+    step: 1
+    text: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.
+    last: true
 - number: HB9903
   title: Next Generation Military Education Act
   summary: To provide personnel of the Department of Defense with increased access
@@ -4874,6 +5577,14 @@ bills:
   last_action: Referred to the House Committee on Armed Services.
   last_action_date: '2024-10-01'
   url: https://www.congress.gov/bill/118th-congress/house-bill/9903/all-info
+  timeline:
+  - date: '2024-10-01'
+    step: 0
+    text: Introduced in House
+  - date: '2024-10-01'
+    step: 1
+    text: Referred to the House Committee on Armed Services.
+    last: true
 - number: HB9913
   title: Ending FCC Meddling in Our Elections Act
   summary: To prohibit the Federal Communications Commission from promulgating or
@@ -4918,6 +5629,14 @@ bills:
     party: R
     state: CA
     district: 1
+  timeline:
+  - date: '2024-10-04'
+    step: 0
+    text: Introduced in House
+  - date: '2024-10-04'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB10092
   title: Eliminating Bias in Algorithmic Systems Act of 2024
   summary: To require agencies that use, fund, or oversee algorithms to have an office
@@ -5012,6 +5731,14 @@ bills:
   topics:
   - Government Use
   - Automated Decision-Making
+  timeline:
+  - date: '2024-11-01'
+    step: 0
+    text: Introduced in House
+  - date: '2024-11-01'
+    step: 1
+    text: Referred to the House Committee on Oversight and Accountability.
+    last: true
 - number: HB10125
   title: AI Fraud Deterrence Act
   summary: To increase penalties for the commission of financial crimes using artificial
@@ -5042,6 +5769,14 @@ bills:
     party: R
     state: CA
     district: 3
+  timeline:
+  - date: '2024-11-14'
+    step: 0
+    text: Introduced in House
+  - date: '2024-11-14'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: HB10212
   title: SCAM Platform Act
   summary: To direct the Federal Communications Commission to provide an online tool
@@ -5064,6 +5799,14 @@ bills:
   last_action: Referred to the House Committee on Energy and Commerce.
   last_action_date: '2024-11-21'
   url: https://www.congress.gov/bill/118th-congress/house-bill/10212/all-info
+  timeline:
+  - date: '2024-11-21'
+    step: 0
+    text: Introduced in House
+  - date: '2024-11-21'
+    step: 1
+    text: Referred to the House Committee on Energy and Commerce.
+    last: true
 - number: HB10262
   title: AI Act of 2024
   summary: To require the financial regulators to carry out studies on the realized
@@ -5097,6 +5840,14 @@ bills:
     party: D
     state: TX
     district: 9
+  timeline:
+  - date: '2024-11-26'
+    step: 0
+    text: Introduced in House
+  - date: '2024-11-26'
+    step: 1
+    text: Referred to the House Committee on Financial Services.
+    last: true
 - number: HB10263
   title: Responsible AI Disclosure Act of 2024
   summary: To require the Federal financial agencies to carry out a study and report
@@ -5127,6 +5878,14 @@ bills:
   - Transparency/Oversight
   - Government Use
   - Private Sector Use
+  timeline:
+  - date: '2024-11-26'
+    step: 0
+    text: Introduced in House
+  - date: '2024-11-26'
+    step: 1
+    text: Referred to the House Committee on Financial Services.
+    last: true
 - number: HB10281
   title: Promoting United States Leadership in Standards Act of 2024
   summary: To promote United States leadership in technical standards by directing
@@ -5168,6 +5927,14 @@ bills:
     party: D
     state: CA
     district: 36
+  timeline:
+  - date: '2024-12-04'
+    step: 0
+    text: Introduced in House
+  - date: '2024-12-04'
+    step: 1
+    text: Referred to the House Committee on Science, Space, and Technology.
+    last: true
 - number: HB10550
   title: To amend the Trademark Act of 1946 to clarify the applicability of Federal
     trademark law in the area of digital replicas of identifying characteristics of
@@ -5204,6 +5971,14 @@ bills:
     party: R
     state: VA
     district: 6
+  timeline:
+  - date: '2024-12-20'
+    step: 0
+    text: Introduced in House
+  - date: '2024-12-20'
+    step: 1
+    text: Referred to the House Committee on the Judiciary.
+    last: true
 - number: SB347
   title: ANTI-SOCIAL CCP Act
   summary: A bill to protect Americans from the threat posed by certain foreign adversaries
@@ -5266,6 +6041,11 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2023-02-09'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
 - number: SB1123
   title: MARTTE Act of 2023
   summary: A bill to ensure computer programming, coding, and artificial intelligence
@@ -5287,6 +6067,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2023-03-30'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/1123/all-info
+  timeline:
+  - date: '2023-03-30'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB1291
   title: Protecting Kids on Social Media Act
   summary: A bill to require that social media platforms verify the age of their users,
@@ -5364,6 +6148,10 @@ bills:
     party: R
     state: KS
     district: 0
+  timeline:
+  - date: '2023-04-26'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB1356
   title: ASSESS AI Act
   summary: A bill to establish a task force on organizational structure for artificial
@@ -5386,6 +6174,10 @@ bills:
     Transportation.
   last_action_date: '2023-04-27'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/1356/all-info
+  timeline:
+  - date: '2023-04-27'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB1394
   title: Block Nuclear Launch by Autonomous Artificial Intelligence Act of 2023
   summary: A bill to prohibit the use of Federal funds to launch a nuclear weapon
@@ -5427,6 +6219,10 @@ bills:
     party: I
     state: VT
     district: 0
+  timeline:
+  - date: '2023-05-01'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB1564
   title: AI Leadership Training Act
   summary: A bill to require the Director of the Office of Personnel Management to
@@ -5457,6 +6253,20 @@ bills:
     district: 0
   topics:
   - Government Use
+  timeline:
+  - date: '2023-05-11'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2023-05-17'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2023-11-02'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      234.
+    last: true
 - number: SB1596
   title: REAL Political Advertisements Act
   summary: A bill to amend the Federal Election Campaign Act of 1971 to provide further
@@ -5499,6 +6309,10 @@ bills:
     party: D
     state: VT
     district: 0
+  timeline:
+  - date: '2023-05-15'
+    step: 0
+    text: Read twice and referred to the Committee on Rules and Administration.
 - number: SB1626
   title: ASK Act
   summary: A bill to require the Federal Communications Commission, in consultation
@@ -5524,6 +6338,10 @@ bills:
     Transportation.
   last_action_date: '2023-05-16'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/1626/all-info
+  timeline:
+  - date: '2023-05-16'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB1865
   title: TAG Act
   summary: A bill to direct agencies to be transparent when using automated and augmented
@@ -5560,6 +6378,20 @@ bills:
     party: R
     state: OK
     district: 0
+  timeline:
+  - date: '2023-06-07'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2023-06-14'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2023-08-22'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      192.
+    last: true
 - number: SB1993
   title: A bill to waive immunity under section 230 of the Communications Act of 1934
     for claims and charges related to generative artificial intelligence.
@@ -5590,6 +6422,10 @@ bills:
     district: 0
   topics:
   - Liability
+  timeline:
+  - date: '2023-06-14'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2222
   title: Digital Defense Content Provenance Act of 2023
   summary: A bill to require the Director of the Defense Media Activity to establish
@@ -5614,6 +6450,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2023-07-10'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/2222/all-info
+  timeline:
+  - date: '2023-07-10'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB2293
   title: AI LEAD Act
   summary: A bill to establish the Chief Artificial Intelligence Officers Council,
@@ -5645,6 +6485,20 @@ bills:
     party: R
     state: TX
     district: 0
+  timeline:
+  - date: '2023-07-13'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2023-07-26'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-09-10'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      495.
+    last: true
 - number: SB2325
   title: Algorithmic Justice and Online Platform Transparency Act
   summary: A bill to prohibit the discriminatory use of personal information by online
@@ -5680,6 +6534,10 @@ bills:
     party: D
     state: MA
     district: 0
+  timeline:
+  - date: '2023-07-13'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2346
   title: Strategy for Public Health Preparedness and Response to Artificial Intelligence
     Threats
@@ -5711,6 +6569,11 @@ bills:
     party: D
     state: MA
     district: 0
+  timeline:
+  - date: '2023-07-18'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB2399
   title: Artificial Intelligence and Biosecurity Risk Assessment Act
   summary: A bill to require the Assistant Secretary for Preparedness and Response
@@ -5742,6 +6605,11 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2023-07-19'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB2419
   title: No Robot Bosses Act
   summary: A bill to prohibit certain uses of automated decision systems by employers,
@@ -5787,6 +6655,11 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2023-07-20'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB2502
   title: Artificial Intelligence Bug Bounty Act of 2023
   summary: A bill to require the Chief Data and Artificial Intelligence Officer of
@@ -5817,6 +6690,10 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2023-07-26'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB2564
   title: CROP for Farming Act
   summary: A bill to amend the Food Security Act of 1985 to address emissions of certain
@@ -5846,6 +6723,11 @@ bills:
     party: R
     state: IN
     district: 0
+  timeline:
+  - date: '2023-07-27'
+    step: 0
+    text: Read twice and referred to the Committee on Agriculture, Nutrition, and
+      Forestry.
 - number: SB2691
   title: AI Labeling Act of 2023
   summary: A bill to require disclosures for AI-generated content, and for other purposes.
@@ -5884,6 +6766,10 @@ bills:
     district: 0
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2023-07-27'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2714
   title: CREATE AI Act of 2024
   summary: A bill to establish the National Artificial Intelligence Research Resource,
@@ -5923,6 +6809,19 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2023-07-27'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-17'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      721.
+    last: true
 - number: SB2765
   title: Advisory for AI-Generated Content Act
   summary: A bill to require a watermark for AI-generated materials, and for other
@@ -5945,6 +6844,10 @@ bills:
   url: https://www.congress.gov/bill/118th-congress/senate-bill/2765/all-info
   topics:
   - Transparency/Oversight
+  timeline:
+  - date: '2023-09-12'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB2770
   title: Protect Elections from Deceptive AI Act
   summary: A bill to prohibit the distribution of materially deceptive AI-generated
@@ -5997,6 +6900,19 @@ bills:
     party: R
     state: NE
     district: 0
+  timeline:
+  - date: '2023-09-12'
+    step: 0
+    text: Read twice and referred to the Committee on Rules and Administration.
+  - date: '2024-05-15'
+    step: 1
+    text: Committee on Rules and Administration. Ordered to be reported with an amendment
+      in the nature of a substitute favorably.
+  - date: '2024-05-15'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      388.
+    last: true
 - number: SB2892
   title: Algorithmic Accountability Act of 2023
   summary: A bill to direct the Federal Trade Commission to require impact assessments
@@ -6078,6 +6994,10 @@ bills:
     party: D
     state: MA
     district: 0
+  timeline:
+  - date: '2023-09-21'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3004
   title: A bill to specify control and management of Department of Defense data and
     to establish the Chief Digital and Artificial Intelligence Officer Governing Council,
@@ -6109,6 +7029,10 @@ bills:
     party: R
     state: SD
     district: 0
+  timeline:
+  - date: '2023-10-03'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB3050
   title: Artificial Intelligence Advancement Act of 2023
   summary: A bill to require a report on artificial intelligence regulation in the
@@ -6157,6 +7081,10 @@ bills:
     party: D
     state: MI
     district: 0
+  timeline:
+  - date: '2023-10-17'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB3162
   title: TEST AI Act of 2024
   summary: A bill to improve the requirement for the Director of the National Institute
@@ -6209,6 +7137,19 @@ bills:
     party: D
     state: VT
     district: 0
+  timeline:
+  - date: '2023-10-30'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-17'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      722.
+    last: true
 - number: SB3205
   title: Federal Artificial Intelligence Risk Management Act of 2023
   summary: A bill to require Federal agencies to use the Artificial Intelligence Risk
@@ -6240,6 +7181,11 @@ bills:
     party: D
     state: VA
     district: 0
+  timeline:
+  - date: '2023-11-02'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
 - number: SB3312
   title: Artificial Intelligence Research, Innovation, and Accountability Act of 2024
   summary: A bill to provide a framework for artificial intelligence innovation and
@@ -6299,6 +7245,20 @@ bills:
     party: R
     state: WY
     district: 0
+  timeline:
+  - date: '2023-11-15'
+    step: 0
+    text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+      (text: CR S5543-5549)'
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-18'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      723.
+    last: true
 - number: SB3478
   title: Eliminating Bias in Algorithmic Systems Act of 2023
   summary: A bill to require agencies that use, fund, or oversee algorithms to have
@@ -6359,6 +7319,11 @@ bills:
   topics:
   - Government Use
   - Automated Decision-Making
+  timeline:
+  - date: '2023-12-12'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
 - number: SB3504
   title: Digital Defense Content Provenance Act of 2023
   summary: A bill to establish a course of education and pilot program on authentication
@@ -6384,6 +7349,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2023-12-13'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/3504/all-info
+  timeline:
+  - date: '2023-12-13'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB3554
   title: FAIRR Act
   summary: A bill to amend the Financial Stability Act of 2010 to provide the Financial
@@ -6414,6 +7383,15 @@ bills:
     party: R
     state: LA
     district: 0
+  timeline:
+  - date: '2023-12-18'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
+  - date: '2024-02-08'
+    step: 1
+    text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+    last: true
 - number: SB3686
   title: Preventing Algorithmic Collusion Act of 2024
   summary: A bill to prevent anticompetitive conduct through the use of pricing algorithms
@@ -6471,6 +7449,10 @@ bills:
     party: D
     state: CT
     district: 0
+  timeline:
+  - date: '2024-01-30'
+    step: 0
+    text: Read twice and referred to the Committee on the Judiciary.
 - number: SB3692
   title: Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of
     2024
@@ -6548,6 +7530,10 @@ bills:
   - Private Sector Use
   - Consumer Protection
   - Liability
+  timeline:
+  - date: '2024-01-30'
+    step: 0
+    text: Read twice and referred to the Committee on the Judiciary.
 - number: SB3696
   title: DEFIANCE Act of 2024
   summary: A bill to improve rights to relief for individuals affected by non-consensual
@@ -6613,6 +7599,21 @@ bills:
     party: D
     state: VT
     district: 0
+  timeline:
+  - date: '2024-01-30'
+    step: 0
+    text: Read twice and referred to the Committee on the Judiciary.
+  - date: '2024-07-23'
+    step: 2
+    text: S.Amdt.3049 Amendment SA 3049 agreed to in Senate by Unanimous Consent.
+  - date: '2024-07-23'
+    step: 2
+    text: 'Passed Senate with an amendment by Voice Vote. (text of amendment in the
+      nature of a substitute: CR S5317-5318)'
+  - date: '2024-07-24'
+    step: 3
+    text: Held at the desk.
+    last: true
 - number: SB3732
   title: Artificial Intelligence Environmental Impacts Act of 2024
   summary: A bill to require the Administrator of the Environmental Protection Agency
@@ -6670,6 +7671,10 @@ bills:
     party: D
     state: CA
     district: 0
+  timeline:
+  - date: '2024-02-01'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3792
   title: Technology Workforce Framework Act of 2024
   summary: A bill to expand the functions of the National Institute of Standards and
@@ -6706,6 +7711,10 @@ bills:
     party: R
     state: MO
     district: 0
+  timeline:
+  - date: '2024-02-08'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3849
   title: Promoting United States Leadership in Standards Act of 2024
   summary: A bill to promote United States leadership in technical standards by directing
@@ -6748,6 +7757,19 @@ bills:
     party: R
     state: IN
     district: 0
+  timeline:
+  - date: '2024-02-29'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-08-01'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      482.
+    last: true
 - number: SB3875
   title: AI Transparency in Elections Act of 2024
   summary: A bill to amend the Federal Election Campaign Act of 1971 to provide further
@@ -6782,6 +7804,19 @@ bills:
   topics:
   - Transparency/Oversight
   - Elections
+  timeline:
+  - date: '2024-03-06'
+    step: 0
+    text: Read twice and referred to the Committee on Rules and Administration.
+  - date: '2024-05-15'
+    step: 1
+    text: Committee on Rules and Administration. Ordered to be reported with an amendment
+      in the nature of a substitute favorably.
+  - date: '2024-05-15'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      389.
+    last: true
 - number: SB3888
   title: TAME Extreme Weather Act
   summary: A bill to mandate the use of artificial intelligence by Federal agencies
@@ -6820,6 +7855,10 @@ bills:
     district: 0
   topics:
   - Government Use
+  timeline:
+  - date: '2024-03-06'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB3897
   title: Preparing Election Administrators for AI Act
   summary: A bill to require the Election Assistance Commission to develop voluntary
@@ -6855,6 +7894,19 @@ bills:
     party: D
     state: AZ
     district: 0
+  timeline:
+  - date: '2024-03-11'
+    step: 0
+    text: Read twice and referred to the Committee on Rules and Administration.
+  - date: '2024-05-15'
+    step: 1
+    text: Committee on Rules and Administration. Ordered to be reported with an amendment
+      in the nature of a substitute favorably.
+  - date: '2024-05-15'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      390.
+    last: true
 - number: SB3975
   title: AI CONSENT Act
   summary: A bill to require companies to receive consent from consumers to having
@@ -6883,6 +7935,10 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2024-03-19'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4178
   title: Future of Artificial Intelligence Innovation Act of 2024
   summary: A bill to establish artificial intelligence standards, metrics, and evaluation
@@ -6951,6 +8007,19 @@ bills:
     party: D
     state: NY
     district: 0
+  timeline:
+  - date: '2024-04-18'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-18'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      725.
+    last: true
 - number: SB4230
   title: Secure A.I. Act of 2024
   summary: A bill to improve the tracking and processing of security and safety incidents
@@ -6980,6 +8049,10 @@ bills:
     district: 0
   topics:
   - Cybersecurity
+  timeline:
+  - date: '2024-05-01'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4236
   title: AI Grand Challenges Act of 2024
   summary: A bill to authorize the Director of the National Science Foundation to
@@ -7015,6 +8088,10 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-05-01'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4306
   title: Five AIs Act 2024
   summary: A bill to direct the Secretary of Defense to establish a working group
@@ -7044,6 +8121,10 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2024-05-09'
+    step: 0
+    text: Read twice and referred to the Committee on Foreign Relations.
 - number: SB4394
   title: NSF AI Education Act of 2024
   summary: A bill to support National Science Foundation education and professional
@@ -7078,6 +8159,19 @@ bills:
     party: D
     state: NY
     district: 0
+  timeline:
+  - date: '2024-05-22'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-08-01'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      486.
+    last: true
 - number: SB4487
   title: Small Business Artificial Intelligence Training Act of 2024
   summary: A bill to require the Secretary of Commerce to develop artificial intelligence
@@ -7113,6 +8207,19 @@ bills:
     district: 0
   topics:
   - Private Sector Use
+  timeline:
+  - date: '2024-06-11'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-08-01'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      487.
+    last: true
 - number: SB4495
   title: PREPARED for AI Act
   summary: A bill to enable safe, responsible, and agile procurement, development,
@@ -7142,6 +8249,20 @@ bills:
     district: 0
   topics:
   - Government Use
+  timeline:
+  - date: '2024-06-11'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-16'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      697.
+    last: true
 - number: SB4569
   title: TAKE IT DOWN Act
   summary: A bill to require covered platforms to remove nonconsensual intimate visual
@@ -7265,6 +8386,25 @@ bills:
     party: D
     state: NJ
     district: 0
+  timeline:
+  - date: '2024-06-18'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 1
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-03'
+    step: 2
+    text: S.Amdt.3309 Amendment SA 3309 agreed to in Senate by Unanimous Consent.
+  - date: '2024-12-03'
+    step: 2
+    text: 'Passed Senate with an amendment by Voice Vote. (text of amendment in the
+      nature of a substitute: CR S6783-6785)'
+  - date: '2024-12-04'
+    step: 3
+    text: Held at the desk.
+    last: true
 - number: SB4594
   title: Ending FCC Meddling in Our Elections Act
   summary: A bill to prohibit the Federal Communications Commission from promulgating
@@ -7304,6 +8444,10 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2024-06-18'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4596
   title: Artificial Intelligence Public Awareness and Education Campaign Act
   summary: A bill to require the Secretary of Commerce to conduct a public awareness
@@ -7335,6 +8479,19 @@ bills:
     party: D
     state: HI
     district: 0
+  timeline:
+  - date: '2024-06-20'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 2
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      without amendment favorably.
+  - date: '2024-12-18'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      726.
+    last: true
 - number: SB4600
   title: A bill to require the Assistant to the Secretary of Defense for Public Affairs
     to provide a briefing on the status of establishing a course of education on authentication
@@ -7364,6 +8521,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2024-06-20'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/4600/all-info
+  timeline:
+  - date: '2024-06-20'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB4614
   title: SMART in Schools Act
   summary: A bill to direct the Secretary of Health and Human Services and the Secretary
@@ -7389,6 +8550,11 @@ bills:
     and Pensions.
   last_action_date: '2024-06-20'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/4614/all-info
+  timeline:
+  - date: '2024-06-20'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB4664
   title: Department of Energy AI Act
   summary: A bill to require the Secretary of Energy to establish a program to promote
@@ -7419,6 +8585,19 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-07-10'
+    step: 0
+    text: Read twice and referred to the Committee on Energy and Natural Resources.
+  - date: '2024-11-19'
+    step: 1
+    text: Committee on Energy and Natural Resources. Ordered to be reported with an
+      amendment in the nature of a substitute favorably.
+  - date: '2024-11-21'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      631.
+    last: true
 - number: SB4674
   title: Content Origin Protection and Integrity from Edited and Deepfaked Media Act
     of 2024
@@ -7455,6 +8634,10 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2024-07-11'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4714
   title: Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2024
   summary: A bill to prohibit the distribution of false AI-generated election media
@@ -7501,6 +8684,10 @@ bills:
     party: D
     state: RI
     district: 0
+  timeline:
+  - date: '2024-07-11'
+    step: 0
+    text: Read twice and referred to the Committee on Rules and Administration.
 - number: SB4758
   title: A bill to require the Secretary of Defense to carry out a pilot program on
     using artificial intelligence-enabled software to optimize the workflow and operations
@@ -7527,6 +8714,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2024-07-24'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/4758/all-info
+  timeline:
+  - date: '2024-07-24'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB4769
   title: VET Artificial Intelligence Act
   summary: A bill to require the Director of the National Institute of Standards and
@@ -7557,6 +8748,19 @@ bills:
     party: R
     state: WV
     district: 0
+  timeline:
+  - date: '2024-07-24'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  - date: '2024-07-31'
+    step: 2
+    text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+      with amendments favorably.
+  - date: '2024-12-18'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      727.
+    last: true
 - number: SB4838
   title: Consumers LEARN AI Act
   summary: A bill to direct the Secretary of Commerce to develop a national strategy
@@ -7587,6 +8791,10 @@ bills:
     party: R
     state: SD
     district: 0
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4853
   title: Ending FCC Meddling in Our Elections Act
   summary: A bill to prohibit the Federal Communications Commission from promulgating
@@ -7617,6 +8825,16 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+      Calendar under Read the First Time.
+  - date: '2024-07-31'
+    step: 1
+    text: Read the second time. Placed on Senate Legislative Calendar under General
+      Orders. Calendar No. 449.
+    last: true
 - number: SB4862
   title: A bill to ensure that new advances in artificial intelligence are ethically
     adopted to improve the health of all individuals, and for other purposes.
@@ -7647,6 +8865,11 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB4870
   title: A bill to require reports on artificial intelligence regulation in the financial
     services industry.
@@ -7687,6 +8910,11 @@ bills:
     party: R
     state: IN
     district: 0
+  timeline:
+  - date: '2024-07-30'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
 - number: SB4875
   title: NO FAKES Act of 2024
   summary: A bill to protect intellectual property rights in the voice and visual
@@ -7736,6 +8964,10 @@ bills:
     party: R
     state: TN
     district: 0
+  timeline:
+  - date: '2024-07-31'
+    step: 0
+    text: Read twice and referred to the Committee on the Judiciary.
 - number: SB4896
   title: AI Innovation and Development for Efficiency Act of 2024
   summary: A bill to authorize the National Science Foundation to support research
@@ -7764,6 +8996,10 @@ bills:
     district: 0
   topics:
   - Research/Innovation
+  timeline:
+  - date: '2024-07-31'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB4951
   title: Unleashing AI Innovation in Financial Services Act
   summary: A bill to provide for regulatory sandboxes that permit certain persons
@@ -7795,6 +9031,11 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2024-08-01'
+    step: 0
+    text: Read twice and referred to the Committee on Banking, Housing, and Urban
+      Affairs.
 - number: SB4976
   title: Artificial Intelligence Acquisitions Act of 2024
   summary: A bill to require the Office of Information and Communication Technology
@@ -7829,6 +9070,10 @@ bills:
     district: 0
   topics:
   - Government Use
+  timeline:
+  - date: '2024-08-01'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB5031
   title: Workforce of the Future Act of 2024
   summary: A bill to promote a 21st century artificial intelligence workforce and
@@ -7865,6 +9110,11 @@ bills:
     party: D
     state: CA
     district: 0
+  timeline:
+  - date: '2024-09-12'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB5058
   title: AI ACCORD Act of 2024
   summary: A bill to require the Secretary of Defense to submit to Congress a strategy
@@ -7902,6 +9152,10 @@ bills:
     party: R
     state: NC
     district: 0
+  timeline:
+  - date: '2024-09-16'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB5109
   title: Modernizing Data Practices to Improve Government Act
   summary: A bill to amend section 3520A of title 44, United States Code, to extend
@@ -7934,6 +9188,20 @@ bills:
     party: R
     state: IN
     district: 0
+  timeline:
+  - date: '2024-09-19'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
+  - date: '2024-09-25'
+    step: 1
+    text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+      with an amendment in the nature of a substitute favorably.
+  - date: '2024-12-19'
+    step: 1
+    text: Placed on Senate Legislative Calendar under General Orders. Calendar No.
+      744.
+    last: true
 - number: SB5152
   title: Artificial Intelligence Civil Rights Act of 2024
   summary: A bill to establish protections for individual rights with respect to computational
@@ -7962,6 +9230,10 @@ bills:
     district: 0
   topics:
   - Automated Decision-Making
+  timeline:
+  - date: '2024-09-24'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB5222
   title: MedShield Act of 2024
   summary: A bill to require the Secretary of Health and Human Services to implement
@@ -7991,6 +9263,11 @@ bills:
     party: D
     state: NM
     district: 0
+  timeline:
+  - date: '2024-09-25'
+    step: 0
+    text: Read twice and referred to the Committee on Health, Education, Labor, and
+      Pensions.
 - number: SB5239
   title: AWARE Act of 2024
   summary: A bill to require the Secretary of Defense to manage risks relating to
@@ -8012,6 +9289,10 @@ bills:
   last_action: Read twice and referred to the Committee on Armed Services.
   last_action_date: '2024-09-25'
   url: https://www.congress.gov/bill/118th-congress/senate-bill/5239/all-info
+  timeline:
+  - date: '2024-09-25'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB5379
   title: TRAIN Act
   summary: A bill to create an administrative subpoena process to assist copyright
@@ -8035,6 +9316,10 @@ bills:
   topics:
   - Transparency/Oversight
   - Copyright
+  timeline:
+  - date: '2024-11-21'
+    step: 0
+    text: Read twice and referred to the Committee on the Judiciary.
 - number: SB5436
   title: Protecting AI and Cloud Competition in Defense Act of 2024
   summary: A bill to provide for certain requirements relating to cloud, data infrastructure,
@@ -8064,6 +9349,10 @@ bills:
   topics:
   - Government Use
   - Defense
+  timeline:
+  - date: '2024-12-05'
+    step: 0
+    text: Read twice and referred to the Committee on Armed Services.
 - number: SB5539
   title: A bill to require systematic review of artificial intelligence systems before
     deployment by the Federal Government, and for other purposes.
@@ -8093,6 +9382,11 @@ bills:
     district: 0
   topics:
   - Government Use
+  timeline:
+  - date: '2024-12-16'
+    step: 0
+    text: Read twice and referred to the Committee on Homeland Security and Governmental
+      Affairs.
 - number: SB5616
   title: A bill to establish the Artificial Intelligence Safety Review Office in the
     Department of Commerce, and for other purposes.
@@ -8139,6 +9433,10 @@ bills:
     party: D
     state: NH
     district: 0
+  timeline:
+  - date: '2024-12-19'
+    step: 0
+    text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
 - number: SB5620
   title: A bill to require the Government Accountability Office to conduct a study
     on the use of commercial-off-the-shelf products and artificial intelligence technologies
@@ -8170,3 +9468,7 @@ bills:
     party: R
     state: LA
     district: 0
+  timeline:
+  - date: '2024-12-19'
+    step: 0
+    text: Read twice and referred to the Committee on Finance.
