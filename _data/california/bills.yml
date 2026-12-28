@@ -4,7 +4,7 @@
 session: 2027-2028 Regular Session
 years: 2027–2028
 session_ended: false
-fetched: '2026-12-27'
+fetched: '2026-12-28'
 bills:
 - number: AB1
   title: AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.
@@ -38,7 +38,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -47,6 +46,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1
 - number: AB13
   title: 'Pupil instruction: artificial intelligence.'
   summary: An act to amend Section 33328.5 of the Education Code, relating to pupil
@@ -66,7 +66,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB13
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -75,6 +74,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB13
 - number: AB21
   title: 'Artificial intelligence: audits: assessments.'
   summary: An act relating to artificial intelligence.
@@ -93,7 +93,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB21
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -102,6 +101,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB21
 - number: AB24
   title: 'Attorney General civil actions: developer liability.'
   summary: An act to add Section 12537 to the Government Code, relating to artificial
@@ -121,7 +121,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB24
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -130,6 +129,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB24
 - number: AB25
   title: 'Worker data: prohibitions: artificial intelligence.'
   summary: An act to add Part 5.9 (commencing with Section 1590) to Division 2 of
@@ -171,7 +171,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB25
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -180,6 +179,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB25
 - number: AB26
   title: 'Crimes: parties to a crime.'
   summary: An act to add Section 34 to the Penal Code, relating to crimes.
@@ -198,7 +198,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB26
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -207,6 +206,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB26
 - number: AB30
   title: 'CalCompute: University of California.'
   summary: An act to amend Section 11546.8 of the Government Code, relating to artificial
@@ -230,7 +230,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB30
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -239,6 +238,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB30
 - number: AB44
   title: Workplace artificial intelligence tools.
   summary: An act relating to employment.
@@ -257,7 +257,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB44
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -266,6 +265,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB44
 - number: AB78
   title: Surveillance pricing.
   summary: An act relating to consumer protection.
@@ -298,7 +298,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB78
   timeline:
   - date: '2026-12-11'
     step: 0
@@ -307,6 +306,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 11.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB78
 - number: AB79
   title: 'Department of Technology: high-risk automated decision systems: inventory.'
   summary: An act to amend Section 11546.45.5 of the Government Code, relating to
@@ -327,7 +327,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 11.
   last_action_date: '2026-12-12'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
   timeline:
   - date: '2026-12-11'
     step: 0
@@ -336,6 +335,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 11.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB79
 - number: AB98
   title: 'Financial institutions: artificial intelligence.'
   summary: An act relating to financial institutions.
@@ -354,7 +354,6 @@ bills:
   ended: false
   last_action: From printer. May be heard in committee January 16.
   last_action_date: '2026-12-17'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
   timeline:
   - date: '2026-12-16'
     step: 0
@@ -363,6 +362,7 @@ bills:
     step: 1
     text: From printer. May be heard in committee January 16.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB98
 - number: ACA1
   title: 'State government: legislation: artificial intelligence.'
   summary: A resolution to propose to the people of the State of California an amendment
@@ -381,11 +381,11 @@ bills:
   ended: false
   last_action: Introduced. To print.
   last_action_date: '2026-12-07'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280ACA1
   timeline:
   - date: '2026-12-07'
     step: 0
     text: Introduced. To print.
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280ACA1
 - number: SB6
   title: 'Crime: artificial intelligence liability.'
   summary: An act to add Chapter 5 (commencing with Section 653.80) to Title 15 of
@@ -406,7 +406,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB6
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -415,6 +414,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB6
 - number: SB8
   title: Agentic artificial intelligence.
   summary: An act to add Chapter 25.9 (commencing with Section 22759) to Division
@@ -435,7 +435,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB8
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -444,6 +443,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB8
 - number: SB11
   title: 'Transparency in Frontier Artificial Intelligence Act: frontier artificial
     intelligence developers: moratorium: research and development tax credits.'
@@ -468,7 +468,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB11
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -477,6 +476,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB11
 - number: SB13
   title: 'Independent verification organizations: AI safety standards.'
   summary: An act to add Chapter 14.1 (commencing with Section 8898.5) to Division
@@ -497,7 +497,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB13
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -506,6 +505,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB13
 - number: SB21
   title: 'Artificial intelligence: commercial use: safety review.'
   summary: An act to add Chapter 25.5 (commencing with Section 22759) to Division
@@ -526,7 +526,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB21
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -535,6 +534,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB21
 - number: SB25
   title: 'Cybersecurity: critical infrastructure.'
   summary: An act relating to cybersecurity.
@@ -558,7 +558,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB25
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -567,6 +566,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB25
 - number: SB27
   title: 'Very large frontier developers: research and development reports.'
   summary: An act to amend Section 22757.11 of, and to add Sections 22757.20, 22757.21,
@@ -589,7 +589,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -598,6 +597,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27
 - number: SB28
   title: 'Artificial intelligence models: whistleblower protections.'
   summary: An act to amend Sections 1107 and 1107.1 of the Labor Code, relating to
@@ -617,7 +617,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB28
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -626,6 +625,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB28
 - number: SB29
   title: Personhood.
   summary: An act to add Part 1.1 (commencing with Section 42) of Division 1 of the
@@ -645,7 +645,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB29
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -654,6 +653,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB29
 - number: SB30
   title: 'Consumer privacy: personal information: training artificial intelligence
     systems.'
@@ -673,7 +673,6 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 7.
   last_action_date: '2026-12-08'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB30
   timeline:
   - date: '2026-12-07'
     step: 0
@@ -682,6 +681,7 @@ bills:
     step: 1
     text: From printer. May be acted upon on or after January 7.
     last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB30
 - number: SB42
   title: 'Public Resources: data centers.'
   summary: An act to add Division 48 (commencing with Section 85000) to the Public
@@ -710,8 +710,12 @@ bills:
   ended: false
   last_action: From printer. May be acted upon on or after January 17.
   last_action_date: '2026-12-18'
-  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB42
   timeline:
   - date: '2026-12-17'
     step: 0
     text: Introduced. To Com. on RLS. for assignment. To print.
+  - date: '2026-12-18'
+    step: 1
+    text: From printer. May be acted upon on or after January 17.
+    last: true
+  url: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB42
